@@ -82,6 +82,7 @@ export default function ArticleViewPage() {
   const navigate = useNavigate()
   const [article, setArticle] = useState(null)
   const [source, setSource] = useState(null)
+  const [missingId, setMissingId] = useState(null)
   const [relatedArticles, setRelatedArticles] = useState([])
   const [copied, setCopied] = useState(false)
   const [entered, setEntered] = useState(false)
@@ -100,6 +101,7 @@ export default function ArticleViewPage() {
     loadCode(codeKey).then(data => {
       const found = findArticle(data, articleId)
       setArticle(found || null)
+      setMissingId(found ? null : articleId)
       setSource(data?.sourceUrl ? { url: data.sourceUrl, importedAt: data.importedAt } : null)
       if (found?.relatedArticles?.length) {
         const related = found.relatedArticles.map(relId => {
@@ -236,6 +238,17 @@ export default function ArticleViewPage() {
       setExplanation('Error connecting to AI assistant. Please try again.')
     }
     setLoadingExplanation(false)
+  }
+
+  if (missingId === articleId) {
+    return (
+      <PageBackground>
+        <div className="min-h-screen flex flex-col items-center justify-center gap-4 px-6 pt-14 text-center">
+          <p className="text-white/60 text-sm">This article isn&apos;t in the library&apos;s current text of this code.</p>
+          <Link to="/search" className="text-sm underline text-white/60 hover:text-white">Search the library</Link>
+        </div>
+      </PageBackground>
+    )
   }
 
   if (!article) {
