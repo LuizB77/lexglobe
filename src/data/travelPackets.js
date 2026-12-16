@@ -214,9 +214,9 @@ export const travelPackets = {
         icon: '🚗',
         label: 'Driving',
         body: [
-          'Once you become a resident of Spain, your US licence is valid for up to six months. After that, you may need to get a Spanish licence. Check the rules with ',
+          'As a tourist, you can generally drive with your valid licence, but you may also need an International Driving Permit. Check with ',
           { text: 'DGT', href: 'https://www.dgt.es' },
-          '. An IDP is strongly recommended alongside your US license for rental agencies and traffic stops. Autopistas (toll highways) are common — have a card ready or get a peaje (toll payment) tag from your rental car company.',
+          ' before you travel. Once you become a resident of Spain, your US licence is valid for up to six months. After that, you may need to get a Spanish licence. Check the rules with DGT. An IDP is strongly recommended alongside your US license for rental agencies and traffic stops. Autopistas (toll highways) are common — have a card ready or get a peaje (toll payment) tag from your rental car company.',
         ],
       },
       {
@@ -340,9 +340,9 @@ export const travelPackets = {
         icon: '🚗',
         label: 'Driving',
         body: [
-          'Once you become a resident of Spain, your CNH is valid for up to six months. Brazil and Spain have an exchange agreement, so you can usually swap it for a Spanish licence if you got it before becoming a resident. Check the rules with ',
+          'As a tourist, you can generally drive with your valid licence, but you may also need an International Driving Permit. Check with ',
           { text: 'DGT', href: 'https://www.dgt.es' },
-          '. An IDP (Permissão Internacional para Dirigir) is recommended. Autopistas (toll highways) are widespread; have a card ready.',
+          ' before you travel. Once you become a resident of Spain, your CNH is valid for up to six months. Brazil and Spain have an exchange agreement, so you can usually swap it for a Spanish licence if you got it before becoming a resident. Check the rules with DGT. An IDP (Permissão Internacional para Dirigir) is recommended. Autopistas (toll highways) are widespread; have a card ready.',
         ],
       },
       {
