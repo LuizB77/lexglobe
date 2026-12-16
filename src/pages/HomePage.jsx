@@ -213,6 +213,8 @@ export default function HomePage() {
           setUsaHovered(country?.code === 'US')
         }}
         globeRef={globeRef}
+        route={route}
+        zooming={isZooming}
         onMobileCountryTap={(country) => {
           if (country?.code === 'BR') {
             setBrazilHovered(true)

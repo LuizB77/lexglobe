@@ -47,6 +47,16 @@ export default function RoutePicker({ from, to, onChange }) {
         <CountrySelect label="From" value={from} taken={to} onChange={code => onChange({ from: code, to })} />
         <span aria-hidden="true" className="pb-3 text-[#6B8CAE]">→</span>
         <CountrySelect label="To" value={to} taken={from} onChange={code => onChange({ from, to: code })} />
+        {(from || to) && (
+          <button
+            type="button"
+            onClick={() => onChange({ from: '', to: '' })}
+            className="col-span-3 min-h-[44px] rounded-xl text-xs font-semibold text-[#6B8CAE]
+              border border-[#6B8CAE]/40 bg-[#6B8CAE]/10 hover:bg-[#6B8CAE]/25"
+          >
+            Clear route ✕
+          </button>
+        )}
       </div>
     </div>
   )

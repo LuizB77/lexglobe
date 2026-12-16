@@ -3,6 +3,7 @@ import Globe from 'react-globe.gl'
 import * as THREE from 'three'
 import * as solar from 'solar-calculator'
 import countries from '../../data/countries.json'
+import useRouteArc from './useRouteArc'
 
 const ACTIVE_CODES = new Set(
   countries.filter(c => c.active).map(c => c.code)
@@ -77,7 +78,7 @@ function sunPosAt(dt) {
   return [longitude - solar.equationOfTime(t) / 4, solar.declination(t)]
 }
 
-export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap }) {
+export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming }) {
   const internalRef = useRef()
   const globeRef = externalRef || internalRef
   const [globeData, setGlobeData] = useState([])
@@ -156,25 +157,48 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     return () => window.removeEventListener('resize', handleResize)
   }, [])
 
+  // Route arc. While a route is active nothing else may move or spin the camera.
+  const [globeReady, setGlobeReady] = useState(false)
+  const handleGlobeReady = useCallback(() => setGlobeReady(true), [])
+  const routeActive = Boolean(route?.from && route?.to)
+  const routeActiveRef = useRef(routeActive)
+  const introTimerRef = useRef()
+
+  useEffect(() => {
+    const wasActive = routeActiveRef.current
+    routeActiveRef.current = routeActive
+    if (routeActive) {
+      clearTimeout(introTimerRef.current)
+    } else if (wasActive && globeRef.current) {
+      // Route cleared: resume spinning and back out if we were zoomed in close
+      const globe = globeRef.current
+      globe.controls().autoRotate = true
+      globe.controls().minDistance = routeActiveRef.current ? 135 : 150
+      if (globe.pointOfView().altitude < 1.8) globe.pointOfView({ altitude: 1.8 }, 1800)
+    }
+  }, [routeActive, globeRef])
+
+  const arcProps = useRouteArc(globeRef, route, globeReady, zooming)
+
   // Globe controls
   useEffect(() => {
     const globe = globeRef.current
     if (!globe || globeData.length === 0) return
-    globe.controls().autoRotate = true
+    globe.controls().autoRotate = !routeActiveRef.current
     globe.controls().autoRotateSpeed = 0.35
     globe.controls().enableZoom = true
-    globe.controls().minDistance = 150
+    globe.controls().minDistance = routeActiveRef.current ? 135 : 150
     globe.controls().maxDistance = 550
   }, [globeData])
 
   // Initial camera
   useEffect(() => {
     const globe = globeRef.current
-    if (!globe || globeData.length === 0) return
-    const timer = setTimeout(() => {
+    if (!globe || globeData.length === 0 || routeActiveRef.current) return
+    introTimerRef.current = setTimeout(() => {
       globe.pointOfView({ lat: -14.2, lng: -51.9, altitude: 1.8 }, 1500)
     }, 600)
-    return () => clearTimeout(timer)
+    return () => clearTimeout(introTimerRef.current)
   }, [globeData])
 
   // Update globeRotation uniform whenever camera moves
@@ -247,7 +271,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   const handleHover = useCallback((feat) => {
     const globe = globeRef.current
-    if (globe) globe.controls().autoRotate = !feat
+    if (globe) globe.controls().autoRotate = !feat && !routeActiveRef.current
     setHoveredFeat(feat || null)
     document.body.style.cursor = feat ? 'pointer' : 'default'
     if (onCountryHover) {
@@ -263,7 +287,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     const data = getCountryData(feat)
     if (!data) return
     setTimeout(() => {
-      if (globeRef.current) globeRef.current.controls().autoRotate = true
+      if (globeRef.current && !routeActiveRef.current) globeRef.current.controls().autoRotate = true
     }, 100)
     if (isMobile && onMobileCountryTap) {
       onMobileCountryTap(data)
@@ -285,6 +309,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     <div className="absolute inset-0" style={{ background: '#05070d' }}>
       <Globe
         ref={globeRef}
+        {...arcProps}
+        onGlobeReady={handleGlobeReady}
         width={dimensions.width}
         height={dimensions.height}
         backgroundColor="rgba(0,0,0,0)"
