@@ -12,6 +12,7 @@ import BookmarksPage from './pages/BookmarksPage'
 import ProfilePage from './pages/ProfilePage'
 import SearchPage from './pages/SearchPage'
 import TravelPage from './pages/TravelPage'
+import RoutePreviewPage from './pages/RoutePreviewPage'
 
 const PAGE_TITLES = {
   '/': 'LexGlobe — Explore Brazilian Law on a 3D Globe',
@@ -53,6 +54,7 @@ export default function App() {
           <Route path="/search" element={<SearchPage />} />
           <Route path="/travel" element={<TravelPage />} />
           <Route path="/travel/:origin/:destination" element={<TravelPage />} />
+          <Route path="/route-preview" element={<RoutePreviewPage />} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>

@@ -1,0 +1,50 @@
+/* Plain text unless the flag can be clipped to the letters. */
+.flag-text {
+  color: #f5f5f0;
+}
+
+/*
+ * The outline sits behind the fill. Stroking the filled text itself would also
+ * draw the overlapping shapes that Inter builds some letters from.
+ */
+.flag-outline {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.flag-outline::before {
+  content: attr(data-label);
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .flag-text {
+    background: var(--flag, #f5f5f0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* The fill covers the inner half of this 1px stroke, leaving 0.5px. */
+  .flag-outline {
+    display: block;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px rgba(245, 245, 240, 0.6);
+  }
+}
+
+@media (forced-colors: active) {
+  .flag-text {
+    background: none;
+    color: CanvasText;
+    -webkit-text-fill-color: CanvasText;
+  }
+
+  .flag-outline {
+    display: none;
+  }
+}
