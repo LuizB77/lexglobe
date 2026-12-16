@@ -1,11 +1,13 @@
 import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { useBookmarks } from '../hooks/useBookmarks'
-import { loadCode } from '../utils/searchEngine'
+import { loadCode, findArticle } from '../utils/searchEngine'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
 
 const CODE_META = {
+  constituicaoSP: { label: 'Constituição SP', spine: '#FFD700', color: '#5B8DB8' },
+  constituicaoRJ: { label: 'Constituição RJ', spine: '#FFD700', color: '#66BB6A' },
   constituicao: { label: 'Constituição Federal', spine: '#FFD700', color: '#FFD700' },
   codigoPenal:  { label: 'Código Penal', spine: '#E53E3E', color: '#ff6b6b' },
   codigoCivil:  { label: 'Código Civil', spine: '#7F77DD', color: '#a89fe8' },
@@ -27,6 +29,7 @@ const CODE_META = {
 }
 
 const PREFIX_TO_CODE = {
+  csp: 'constituicaoSP', crj: 'constituicaoRJ',
   cf: 'constituicao', cp: 'codigoPenal', cc: 'codigoCivil',
   clt: 'clt', eca: 'eca', cdc: 'cdc',
   cfpt: 'constituicaoPT', cppt: 'codigoPenalPT', ccpt: 'codigoCivilPT',
@@ -56,7 +59,9 @@ export default function BookmarksPage() {
           if (!codeKey) continue
           try {
             const data = await loadCode(codeKey)
-            const found = data?.articles?.find(a => a.id === id)
+            const match = findArticle(data, id)
+            // Keep the saved id, so removing the bookmark still works
+            const found = match && { ...match, id }
             if (found) articles.push({ ...found, countryCode, codeKey })
           } catch {}
         }

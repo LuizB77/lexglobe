@@ -1,7 +1,10 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { loadCode } from '../utils/searchEngine'
+import { loadCode, findArticle } from '../utils/searchEngine'
+import { askClaude } from '../utils/claude'
+import { translateArticle } from '../utils/translate'
+import FormattedText from '../components/ui/FormattedText'
 import BookmarkButton from '../components/ui/BookmarkButton'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
@@ -81,6 +84,8 @@ export default function ArticleViewPage() {
   const { countryCode, articleId } = useParams()
   const navigate = useNavigate()
   const [article, setArticle] = useState(null)
+  const [source, setSource] = useState(null)
+  const [missingId, setMissingId] = useState(null)
   const [relatedArticles, setRelatedArticles] = useState([])
   const [copied, setCopied] = useState(false)
   const [entered, setEntered] = useState(false)
@@ -90,6 +95,8 @@ export default function ArticleViewPage() {
   const [translatedText, setTranslatedText] = useState(null)
   const [translating, setTranslating] = useState(false)
   const [selectedLang, setSelectedLang] = useState('original')
+  // A long translation can finish after the reader has moved on
+  const translationRequest = useRef(0)
 
   const codeKey = getCodeKeyFromId(articleId)
   const meta = CODE_META[codeKey] || { label: 'Legal Code', color: '#6B8CAE', spine: '#FFD700' }
@@ -97,8 +104,10 @@ export default function ArticleViewPage() {
   useEffect(() => {
     if (!codeKey) return
     loadCode(codeKey).then(data => {
-      const found = data?.articles?.find(a => a.id === articleId)
+      const found = findArticle(data, articleId)
       setArticle(found || null)
+      setMissingId(found ? null : articleId)
+      setSource(data?.sourceUrl ? { url: data.sourceUrl, importedAt: data.importedAt } : null)
       if (found?.relatedArticles?.length) {
         const related = found.relatedArticles.map(relId => {
           const relCodeKey = getCodeKeyFromId(relId)
@@ -114,6 +123,7 @@ export default function ArticleViewPage() {
   }, [articleId, codeKey])
 
   useEffect(() => {
+    translationRequest.current++
     setTranslatedText(null)
     setSelectedLang('original')
     setTranslating(false)
@@ -126,55 +136,28 @@ export default function ArticleViewPage() {
   }
 
   async function handleTranslate(lang) {
+    const request = ++translationRequest.current
     if (lang === 'original') {
       setSelectedLang('original')
       setTranslatedText(null)
+      setTranslating(false)
       return
     }
     setSelectedLang(lang)
-    const cacheKey = `lexglobe_translation_${articleId}_${lang}`
+    // The import date keeps answers about replaced text from being reused
+    const cacheKey = `lexglobe_translation_${articleId}_${lang}${source ? `_${source.importedAt}` : ''}`
     const cached = localStorage.getItem(cacheKey)
-    if (cached) { setTranslatedText(cached); return }
-
-    const apiKey = import.meta.env.VITE_CLAUDE_API_KEY
-    if (!apiKey || apiKey === 'your_key_here') {
-      setTranslatedText(
-        lang === 'pt' ? '🔐 Tradução em breve — esta funcionalidade requer uma conta ativa.'
-        : lang === 'es' ? '🔐 Traducción próximamente — esta función requiere una cuenta activa.'
-        : '🔐 Translation coming soon — this feature requires an active account.'
-      )
-      return
-    }
+    if (cached) { setTranslatedText(cached); setTranslating(false); return }
 
     setTranslating(true)
     try {
-      const langNames = { en: 'English', pt: 'Brazilian Portuguese', es: 'Spanish' }
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-          'anthropic-dangerous-direct-browser-access': 'true',
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-4-6',
-          max_tokens: 1500,
-          messages: [{
-            role: 'user',
-            content: `Translate the following legal article text to ${langNames[lang]}. Keep legal terminology accurate. Keep article numbers and section references exactly as they appear. Return only the translated text, nothing else.\n\nArticle: ${article.text}`,
-          }],
-        }),
-      })
-      if (!response.ok) throw new Error(`API error: ${response.status}`)
-      const data = await response.json()
-      const translated = data?.content?.[0]?.text?.trim()
-      if (translated) {
-        setTranslatedText(translated)
-        localStorage.setItem(cacheKey, translated)
-      } else throw new Error('No translation returned')
+      const translated = await translateArticle(article.text, lang)
+      localStorage.setItem(cacheKey, translated)
+      if (request !== translationRequest.current) return
+      setTranslatedText(translated)
     } catch (err) {
       console.error('Translation error:', err)
+      if (request !== translationRequest.current) return
       setTranslatedText(
         lang === 'pt' ? '⚠️ Não foi possível traduzir agora. Tente novamente mais tarde.'
         : lang === 'es' ? '⚠️ No se pudo traducir ahora. Inténtalo de nuevo más tarde.'
@@ -190,49 +173,38 @@ export default function ArticleViewPage() {
     setLoadingExplanation(true)
     setExplanation(null)
 
-    const cacheKey = `lexglobe_explain_${articleId}_${lang}`
+    const cacheKey = `lexglobe_explain_${articleId}_${lang}${source ? `_${source.importedAt}` : ''}`
     const cached = localStorage.getItem(cacheKey)
     if (cached) { setExplanation(cached); setLoadingExplanation(false); return }
 
     try {
-      const apiKey = import.meta.env.VITE_CLAUDE_API_KEY
-      if (!apiKey || apiKey === 'your_key_here') {
-        setExplanation('🔐 Add your API key to enable AI explanations.')
-        setLoadingExplanation(false)
-        return
-      }
-      const prompt = lang === 'pt'
-        ? `Explique o Art. ${article.number} (${article.title}) de forma clara e simples, como se estivesse explicando para alguém sem formação jurídica. Use linguagem do dia a dia, dê um exemplo prático se possível. Máximo 3 parágrafos curtos.\n\nTexto do artigo: ${article.text.slice(0, 800)}`
-        : `Explain Art. ${article.number} (${article.title}) in plain English, as if explaining to someone with no legal background. Use everyday language and give a practical example if possible. Maximum 3 short paragraphs.\n\nArticle text: ${article.text.slice(0, 800)}`
-
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-          'anthropic-dangerous-direct-browser-access': 'true',
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-4-6',
-          max_tokens: 400,
-          messages: [{ role: 'user', content: prompt }],
-        }),
+      const text = await askClaude('explain', {
+        lang,
+        number: article.number,
+        title: article.title,
+        text: article.text,
       })
-      if (!response.ok) throw new Error(`API error: ${response.status}`)
-      const data = await response.json()
-      const text = data?.content?.[0]?.text?.trim()
-      if (text) {
-        setExplanation(text)
-        localStorage.setItem(cacheKey, text)
-      } else {
-        setExplanation('Could not generate explanation. Check your API key.')
-      }
+      setExplanation(text)
+      localStorage.setItem(cacheKey, text)
     } catch (err) {
       console.error('Explain error:', err)
-      setExplanation('Error connecting to AI assistant. Please try again.')
+      setExplanation(
+        lang === 'pt' ? '⚠️ A explicação por IA está indisponível agora. Tente novamente mais tarde.'
+        : '⚠️ AI explanations are unavailable right now. Please try again later.'
+      )
     }
     setLoadingExplanation(false)
+  }
+
+  if (missingId === articleId) {
+    return (
+      <PageBackground>
+        <div className="min-h-screen flex flex-col items-center justify-center gap-4 px-6 pt-14 text-center">
+          <p className="text-white/60 text-sm">This article isn&apos;t in the library&apos;s current text of this code.</p>
+          <Link to="/search" className="text-sm underline text-white/60 hover:text-white">Search the library</Link>
+        </div>
+      </PageBackground>
+    )
   }
 
   if (!article) {
@@ -316,6 +288,23 @@ export default function ArticleViewPage() {
             >
               {meta.label}
             </span>
+            {article.revoked && (
+              <span
+                className="ml-2 px-3 py-1 rounded-full text-xs font-semibold"
+                style={{ background: 'rgba(229,62,62,0.18)', color: '#FEB2B2' }}
+              >
+                Revoked · Revogado
+              </span>
+            )}
+            {source && (
+              <p className="text-xs text-white/40 mt-3 break-words">
+                Source:{' '}
+                <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-white/70">
+                  {source.url.replace('https://www.', '')}
+                </a>
+                {' '}· imported {source.importedAt}
+              </p>
+            )}
           </GlassCard>
           </motion.div>
 
@@ -470,9 +459,9 @@ export default function ArticleViewPage() {
 
             {explanation && !loadingExplanation && (
               <div className="px-5 py-5">
-                <p className="text-white/70 text-sm leading-relaxed whitespace-pre-line">
-                  {explanation}
-                </p>
+                <div className="text-white/70 text-sm leading-relaxed">
+                  <FormattedText text={explanation} />
+                </div>
                 <div className="mt-4 pt-3 flex items-center justify-between"
                   style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                   <p className="text-xs text-white/30">✦ AI · For educational purposes only</p>

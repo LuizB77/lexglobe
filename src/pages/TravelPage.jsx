@@ -4,6 +4,7 @@ import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
 import TripPlannerModal from '../components/travel/TripPlannerModal'
 import TripCard from '../components/travel/TripCard'
+import RouteTitle from '../components/route/RouteTitle'
 import { travelPackets } from '../data/travelPackets'
 import { getTrips, deleteTrip, updateTrip } from '../utils/tripStorage'
 
@@ -16,6 +17,26 @@ const COUNTRIES = [
 
 const COUNTRY_FLAGS = { BR: '🇧🇷', PT: '🇵🇹', ES: '🇪🇸', US: '🇺🇸' }
 const COUNTRY_NAMES = { BR: 'Brazil', PT: 'Portugal', ES: 'Spain', US: 'USA' }
+
+const ROUTE_COUNTRIES = {
+  BR: { country: 'brazil', label: COUNTRY_NAMES.BR },
+  PT: { country: 'portugal', label: COUNTRY_NAMES.PT },
+  ES: { country: 'spain', label: COUNTRY_NAMES.ES },
+  US: { country: 'usa', label: COUNTRY_NAMES.US },
+}
+
+// A section body is a string, or a list of strings and { text, href } links.
+function SectionBody({ body }) {
+  return [body].flat().map((part, i) =>
+    typeof part === 'string' ? (
+      part
+    ) : (
+      <a key={i} href={part.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+        {part.text}
+      </a>
+    ),
+  )
+}
 
 const BUTTON_STYLE = {
   background: 'rgba(107,140,174,0.15)',
@@ -203,11 +224,19 @@ export default function TravelPage() {
         <div className="max-w-3xl mx-auto px-4 pt-20 pb-16">
           <BackButton navigate={navigate} />
 
-          <div className="mb-8">
-            <p className="text-2xl mb-2">{packet.flagFrom} → {packet.flagTo}</p>
-            <h1 className="text-3xl font-black" style={{ color: '#f5f5f0' }}>
-              {packet.title}
-            </h1>
+          <div className="mb-8 text-center">
+            <RouteTitle
+              as="h1"
+              from={ROUTE_COUNTRIES[origin.toUpperCase()]}
+              to={ROUTE_COUNTRIES[destination.toUpperCase()]}
+            />
+            <p className="text-lg font-semibold text-[#f5f5f0]">{packet.title}</p>
+            <p className="mt-3 inline-block rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-xs font-semibold text-amber-300">
+              Draft, not lawyer-reviewed
+            </p>
+            <p className="mt-2 text-xs text-white/60">
+              Rules change. Confirm with the official source before you act.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
@@ -223,7 +252,7 @@ export default function TravelPage() {
                   </span>
                 </div>
                 <p className="text-sm leading-relaxed" style={{ color: 'rgba(245,245,240,0.80)' }}>
-                  {section.body}
+                  <SectionBody body={section.body} />
                 </p>
               </GlassCard>
             ))}

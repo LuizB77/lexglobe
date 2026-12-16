@@ -11,17 +11,6 @@ const COUNTRIES = [
   { code: 'US', label: 'USA', flag: '🇺🇸', color: '#1a2a4a' },
 ]
 
-const CODEKEY_TO_COUNTRY = {
-  constituicao: 'BR', codigoPenal: 'BR', codigoCivil: 'BR', clt: 'BR', eca: 'BR', cdc: 'BR',
-  constituicaoSP: 'BR',
-  constituicaoPT: 'PT', codigoPenalPT: 'PT', codigoCivilPT: 'PT', codigoTrabalho: 'PT',
-  codigoProcessoPenal: 'PT', codigoProcessoCivil: 'PT', codigoComercial: 'PT', codigoEstrada: 'PT',
-  constitucionES: 'ES', codigoPenalES: 'ES', codigoCivilES: 'ES', estatutoTrabajadores: 'ES',
-  usConstitution: 'US', title18Criminal: 'US', title42CivilRights: 'US', title29Labor: 'US',
-  title26Tax: 'US', title15Commerce: 'US', title8Immigration: 'US', title20Education: 'US',
-  title31Finance: 'US', title49Transportation: 'US',
-}
-
 const SUGGESTIONS = [
   { label: 'tenant rights', emoji: '🏠' },
   { label: 'direitos do consumidor', emoji: '🛒' },
@@ -111,12 +100,9 @@ export default function SearchPage() {
         const perCountry = await Promise.all(
           COUNTRIES.map(c => search(q, c.code))
         )
-        for (const hits of perCountry) {
-          for (const hit of hits) {
-            const cc = CODEKEY_TO_COUNTRY[hit.codeKey]
-            merged.push({ ...hit, countryCode: cc })
-          }
-        }
+        merged = perCountry.flatMap((hits, i) =>
+          hits.map(h => ({ ...h, countryCode: COUNTRIES[i].code }))
+        )
       } else {
         const hits = await search(q, filter)
         merged = hits.map(h => ({ ...h, countryCode: filter }))

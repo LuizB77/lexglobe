@@ -58,6 +58,11 @@ export async function loadCode(codeKey) {
   return cache[codeKey]
 }
 
+// An article can answer to an id an older copy of the data used
+export function findArticle(data, id) {
+  return data?.articles?.find(a => a.id === id) || data?.articles?.find(a => a.aliases?.includes(id))
+}
+
 export async function loadAllCodes(countryCode) {
   const keys = COUNTRY_CODES[countryCode] || COUNTRY_CODES['BR']
   const results = await Promise.all(keys.map(k => loadCode(k)))
@@ -67,35 +72,83 @@ export async function loadAllCodes(countryCode) {
   }, {})
 }
 
+const RESULT_LIMIT = 10
+
+// Ignore accents, case and extra spaces
+function normalize(value) {
+  return (value || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim()
+}
+
+// Normalizing thousands of articles on every keystroke is wasteful, so do it once each
+const normalizedCache = new WeakMap()
+function normalized(article) {
+  let fields = normalizedCache.get(article)
+  if (!fields) {
+    fields = { title: normalize(article.title), text: normalize(article.text) }
+    normalizedCache.set(article, fields)
+  }
+  return fields
+}
+
+// Literal matches, best first: full phrase (title, then text), then every word
+function literalMatches(query, entries) {
+  const phrase = normalize(query)
+  const words = phrase.split(' ')
+    .map(w => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ''))
+    .filter(Boolean)
+  const titlePhrase = []
+  const textPhrase = []
+  const titleWords = []
+  const allWords = []
+  if (!words.length) return []
+
+  for (const { source, article } of entries) {
+    const { title, text } = normalized(source)
+    if (title.includes(phrase)) titlePhrase.push(article)
+    else if (text.includes(phrase)) textPhrase.push(article)
+    else if (words.every(w => title.includes(w))) titleWords.push(article)
+    else if (words.every(w => title.includes(w) || text.includes(w))) allWords.push(article)
+  }
+  return [...titlePhrase, ...textPhrase, ...titleWords, ...allWords]
+}
+
 export async function search(query, countryCode, codeKey = null) {
   if (!query || query.trim().length < 2) return []
-  let articles = []
-  if (codeKey && CODE_MAP[codeKey]) {
-    const data = await loadCode(codeKey)
-    articles = (data.articles || []).map(a => ({
-      ...a, codeKey, codeName: data.displayName, codeColor: data.color
-    }))
-  } else {
-    const allCodes = await loadAllCodes(countryCode)
-    for (const [key, data] of Object.entries(allCodes)) {
-      const withMeta = (data.articles || []).map(a => ({
-        ...a, codeKey: key, codeName: data.displayName, codeColor: data.color,
-      }))
-      articles.push(...withMeta)
+  const codes = codeKey && CODE_MAP[codeKey]
+    ? { [codeKey]: await loadCode(codeKey) }
+    : await loadAllCodes(countryCode)
+  const entries = []
+  for (const [key, data] of Object.entries(codes)) {
+    for (const source of data.articles || []) {
+      entries.push({
+        source,
+        article: { ...source, codeKey: key, codeName: data.displayName, codeColor: data.color },
+      })
     }
   }
-  const exactMatch = articles.find(a => a.number === query.trim())
-  const fuse = new Fuse(articles, {
-    keys: [
-      { name: 'number', weight: 0.4 },
-      { name: 'title', weight: 0.3 },
-      { name: 'text', weight: 0.2 },
-      { name: 'tags', weight: 0.1 },
-    ],
-    threshold: 0.4,
-    includeScore: true,
-  })
-  const fuseResults = fuse.search(query).slice(0, 10).map(r => r.item)
-  if (exactMatch) return [exactMatch, ...fuseResults.filter(a => a.id !== exactMatch.id)]
-  return fuseResults
+
+  const results = new Map()
+  const add = article => {
+    if (results.size < RESULT_LIMIT) results.set(`${article.codeKey}:${article.id}`, article)
+  }
+
+  const exactMatch = entries.find(e => e.source.number === query.trim())
+  if (exactMatch) add(exactMatch.article)
+  literalMatches(query, entries).forEach(add)
+
+  // Fuzzy matching fills what's left, which covers typos
+  if (results.size < RESULT_LIMIT) {
+    const fuse = new Fuse(entries.map(e => e.article), {
+      keys: [
+        { name: 'number', weight: 0.4 },
+        { name: 'title', weight: 0.3 },
+        { name: 'text', weight: 0.2 },
+        { name: 'tags', weight: 0.1 },
+      ],
+      threshold: 0.4,
+      includeScore: true,
+    })
+    fuse.search(query).forEach(r => add(r.item))
+  }
+  return [...results.values()]
 }
