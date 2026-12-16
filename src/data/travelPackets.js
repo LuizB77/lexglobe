@@ -12,7 +12,7 @@ export const travelPackets = {
       {
         icon: '🍺',
         label: 'Drinking Age',
-        body: 'The legal drinking age in the USA is 21 — no exceptions, even if you\'re 30 and from a country where 18 is legal. Bars and liquor stores card aggressively; have your passport ready. Drinking in public spaces (parks, streets, beaches) is illegal in most cities and can result in a fine.',
+        body: 'The legal drinking age in the USA is 21 — with only limited exceptions in some states, even if you\'re 30 and from a country where 18 is legal. Bars and liquor stores card aggressively; have your passport ready. Drinking in public spaces (parks, streets, beaches) is illegal in most cities and can result in a fine.',
       },
       {
         icon: '💵',
@@ -32,7 +32,7 @@ export const travelPackets = {
       {
         icon: '🚨',
         label: 'Emergency Numbers',
-        body: 'Emergency (police, fire, ambulance): 911. Non-emergency police: varies by city — in NYC it\'s 311. Brazilian Consulate in New York: +1 (212) 777-7777. Brazilian Embassy in Washington D.C.: +1 (202) 238-2700. Save these before you land.',
+        body: 'Emergency (police, fire, ambulance): 911. Non-emergency police: varies by city — in NYC it\'s 311. Brazilian Consulate in New York: +1 (917) 943-7155, after-hours emergencies +1 (646) 403-2676. Brazilian Embassy in Washington D.C.: +1 (202) 238-2700. Save these before you land.',
       },
     ],
   },
