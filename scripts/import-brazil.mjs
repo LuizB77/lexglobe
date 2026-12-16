@@ -293,7 +293,11 @@ async function run() {
       }),
       // ADCT numbering starts again at 1, so it gets its own numbers and ids.
       // Where an old id already pointed at an ADCT article, it keeps that id.
-      ...adct.map(a => toEntry(a, (!mainNumbers.has(a.number) && oldIds.get(a.number)) || `${code.prefix}_t_${a.number}`, `T-${a.number}`)),
+      ...adct.map(a => {
+        // The old data listed some ADCT articles without the "T-"
+        const before = oldIds.get(`T-${a.number}`) || (!mainNumbers.has(a.number) && oldIds.get(a.number))
+        return toEntry(a, before || `${code.prefix}_t_${a.number}`, `T-${a.number}`)
+      }),
     ]
     const { country, code: key, displayName, color } = old
     writeFileSync(file, JSON.stringify({ country, code: key, displayName, color, sourceUrl: url, importedAt, articles }, null, 2) + '\n')
