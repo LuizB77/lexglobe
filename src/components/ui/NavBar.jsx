@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
+import { User } from 'lucide-react'
 import { useAuth } from '../../context/AuthContext'
 
 const NAV_ITEMS = [
@@ -22,8 +23,9 @@ function Tab({ children, setPosition, onClick, isActive, isGlobe }) {
         const { width } = ref.current.getBoundingClientRect()
         setPosition({ width, opacity: 1, left: ref.current.offsetLeft })
       }}
-      className="relative z-10 block cursor-pointer px-2.5 py-1.5
-        sm:px-4 sm:py-2 text-xs font-semibold uppercase tracking-wide
+      className="relative z-10 flex flex-auto items-center justify-center h-11
+        sm:block sm:flex-none sm:h-auto cursor-pointer sm:px-4 sm:py-2
+        text-xs font-semibold sm:uppercase sm:tracking-wide
         select-none whitespace-nowrap"
       style={{
         color: 'rgba(255,255,255,0.80)',
@@ -62,7 +64,7 @@ export default function NavBar() {
   return (
     <div
       className="fixed top-0 left-0 right-0 z-50 flex items-center
-        justify-between px-4 py-2"
+        justify-between gap-1 px-2 py-1 sm:gap-0 sm:px-4 sm:py-2"
       style={{
         background: 'rgba(5,10,20,0.55)',
         backdropFilter: 'blur(20px)',
@@ -72,7 +74,7 @@ export default function NavBar() {
       {/* Logo */}
       <button
         onClick={() => navigate('/')}
-        className="flex items-center gap-2 flex-shrink-0"
+        className="hidden sm:flex items-center gap-2 flex-shrink-0"
       >
         <span className="text-lg">🌐</span>
         <span
@@ -85,7 +87,8 @@ export default function NavBar() {
 
       {/* Sliding cursor nav */}
       <ul
-        className="relative flex w-fit rounded-full p-1 border-2"
+        className="relative flex flex-1 min-w-0 rounded-full px-1 border-2
+          sm:flex-none sm:w-fit sm:p-1"
         style={{
           backgroundColor: 'rgba(255,255,255,0.08)',
           borderColor: 'rgba(255,255,255,0.20)',
@@ -113,7 +116,7 @@ export default function NavBar() {
       {user ? (
         <button
           onClick={() => navigate('/profile')}
-          className="w-9 h-9 rounded-full flex items-center justify-center
+          className="w-11 h-11 sm:w-9 sm:h-9 rounded-full flex items-center justify-center
             flex-shrink-0 font-bold text-sm transition-all"
           style={{
             background: 'rgba(107,140,174,0.20)',
@@ -135,7 +138,9 @@ export default function NavBar() {
       ) : (
         <button
           onClick={() => navigate('/auth')}
-          className="px-3 py-2 rounded-full text-xs font-semibold
+          aria-label="Sign in"
+          className="flex items-center justify-center w-11 h-11 sm:block
+            sm:w-auto sm:h-auto sm:px-3 sm:py-2 rounded-full text-xs font-semibold
             uppercase tracking-wide transition-colors border-2
             flex-shrink-0 whitespace-nowrap"
           style={{
@@ -145,7 +150,8 @@ export default function NavBar() {
             backdropFilter: 'blur(16px)',
           }}
         >
-          Sign in
+          <User size={20} aria-hidden="true" className="sm:hidden" />
+          <span className="hidden sm:inline">Sign in</span>
         </button>
       )}
     </div>
