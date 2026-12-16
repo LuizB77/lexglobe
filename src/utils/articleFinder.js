@@ -181,6 +181,13 @@ function rankByWords(terms, entries) {
     .sort((a, b) => b.matched - a.matched || b.score - a.score)
 }
 
+// False for something like "pode explicar melhor?", which only makes sense as a
+// follow-up to the previous answer
+export function hasSearchTerms(question, country) {
+  const text = normalize(question)
+  return articleNumbers(text).length > 0 || queryTerms(namedCodes(text, country).rest).length > 0
+}
+
 // codes: { codeKey: { displayName, color, articles } }, federal codes first
 export function findInCodes(question, country, codes) {
   const text = normalize(question)

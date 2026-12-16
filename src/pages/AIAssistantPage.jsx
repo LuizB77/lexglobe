@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { useParams, useSearchParams, useNavigate } from 'react-router-dom'
 import { loadCode } from '../utils/searchEngine'
-import { findArticles } from '../utils/articleFinder'
+import { findArticles, hasSearchTerms } from '../utils/articleFinder'
 import FormattedText from '../components/ui/FormattedText'
 import { askClaude } from '../utils/claude'
 import countries from '../data/countries.json'
@@ -172,8 +172,12 @@ export default function AIAssistantPage() {
       const forServer = a => ({ codeName: a.codeName, number: a.number, title: a.title, text: a.text })
       const found = (await findArticles(q, country)).map(forServer)
 
+      // A follow-up with nothing to look up reuses the last answer's articles
+      const previous = messages.findLast(m => m.articles)?.articles || []
+      const followUp = previous.length > 0 && !hasSearchTerms(q, country)
+
       // With no article to answer from, don't ask the AI
-      if (!found.length && !preloadedArticle) {
+      if (!found.length && !followUp && !preloadedArticle) {
         setMessages(prev => [
           ...prev.map(m => m === userMsg ? { ...m, skip: true } : m),
           { role: 'assistant', content: notFoundMessage(country), skip: true },
@@ -189,7 +193,7 @@ export default function AIAssistantPage() {
         const ck = getCodeKeyFromId(preloadedArticle.id)
         viewing = { ...forServer(preloadedArticle), codeName: CODE_META[ck]?.label || ck }
       }
-      const articles = pickArticles(found, messages.findLast(m => m.articles)?.articles || [])
+      const articles = pickArticles(found, previous)
 
       const reply = await askClaude('assistant', {
         country,
