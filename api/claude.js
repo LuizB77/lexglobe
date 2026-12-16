@@ -3,7 +3,8 @@
 // inputs; the model, prompts and token limits are decided here.
 import Anthropic from '@anthropic-ai/sdk'
 
-const MODEL = 'claude-sonnet-4-6'
+const MODEL = 'claude-haiku-5-5'
+// The model thinks before it answers, and thinking counts toward max_tokens
 const MAX_BODY_BYTES = 500_000
 const MAX_ARTICLE = 30_000 // the longest article in the library is about 23,400
 const MAX_PART = 6_000 // translations arrive in parts; see src/utils/translate.js
@@ -65,7 +66,7 @@ const TASKS = {
     const language = Object.hasOwn(LANGUAGES, inputs.lang) && LANGUAGES[inputs.lang]
     if (!language) throw new BadInput(400, 'invalid_input')
     return {
-      max_tokens: 4000,
+      max_tokens: 12_000,
       messages: user(`Translate the following legal article text to ${language}. It may be one part of a longer article: translate all of it and add nothing. Keep legal terminology accurate. Keep article numbers, section references and line breaks exactly as they appear. Return only the translated text, nothing else.\n\nArticle: ${text(inputs.text, MAX_PART)}`),
     }
   },
@@ -74,18 +75,18 @@ const TASKS = {
     if (inputs.lang !== 'pt' && inputs.lang !== 'en') throw new BadInput(400, 'invalid_input')
     const { number, title, text: body } = article(inputs)
     return {
-      max_tokens: 1000,
+      max_tokens: 4000,
       messages: user(inputs.lang === 'pt'
-        ? `Explique o Art. ${number} (${title}) de forma clara e simples, como se estivesse explicando para alguém sem formação jurídica. Use linguagem do dia a dia, dê um exemplo prático se possível. Máximo 3 parágrafos curtos.\n\nTexto do artigo: ${body}`
-        : `Explain Art. ${number} (${title}) in plain English, as if explaining to someone with no legal background. Use everyday language and give a practical example if possible. Maximum 3 short paragraphs.\n\nArticle text: ${body}`),
+        ? `Explique o Art. ${number} (${title}) de forma clara e simples, como se estivesse explicando para alguém sem formação jurídica. Use linguagem do dia a dia, dê um exemplo prático se possível. Máximo 3 parágrafos curtos. Use apenas o texto do artigo e não acrescente nenhum fato de fora: nada de outras leis, penas, prazos ou valores que não estejam no texto. O exemplo deve apenas ilustrar o que o texto diz.\n\nTexto do artigo: ${body}`
+        : `Explain Art. ${number} (${title}) in plain English, as if explaining to someone with no legal background. Use everyday language and give a practical example if possible. Maximum 3 short paragraphs. Use only the article's text and add no outside facts: no other laws, penalties, deadlines or amounts that aren't in it. The example must only illustrate what the text says.\n\nArticle text: ${body}`),
     }
   },
 
   daily(inputs) {
     const { number, title, text: body } = article(inputs)
     return {
-      max_tokens: 1500,
-      messages: user(`Explique este artigo de lei de forma clara para estudantes e imigrantes. Use linguagem simples, dê um exemplo prático. Máximo 3 parágrafos curtos. Responda em português.\n\nArtigo: Art. ${number} - ${title}\nTexto: ${body}`),
+      max_tokens: 4000,
+      messages: user(`Explique este artigo de lei de forma clara para estudantes e imigrantes. Use linguagem simples, dê um exemplo prático. Máximo 3 parágrafos curtos. Use apenas o texto do artigo e não acrescente nenhum fato de fora: nada de outras leis, penas, prazos ou valores que não estejam no texto. O exemplo deve apenas ilustrar o que o texto diz. Responda em português.\n\nArtigo: Art. ${number} - ${title}\nTexto: ${body}`),
     }
   },
 
@@ -124,7 +125,7 @@ const TASKS = {
     if (!context && !viewing) throw new BadInput(400, 'no_articles')
 
     return {
-      max_tokens: 1000,
+      max_tokens: 4000,
       system: assistantSystem(country),
       messages: [
         ...history,
@@ -182,7 +183,12 @@ async function handle(request) {
 
   try {
     const client = new Anthropic({ apiKey, maxRetries: 1, timeout: 60_000 })
-    const message = await client.messages.create({ model: MODEL, ...params })
+    const message = await client.messages.create({ model: MODEL, output_config: { effort: 'low' }, ...params })
+    // A declined request can carry partial text; it isn't an answer
+    if (message.stop_reason === 'refusal') {
+      console.error('Claude declined the request:', body.task)
+      return reply(502, { error: 'unavailable' })
+    }
     const answer = message.content.find(block => block.type === 'text')?.text?.trim()
     if (!answer) return reply(502, { error: 'unavailable' })
     // These answers are saved by the browser, so half an answer is no answer

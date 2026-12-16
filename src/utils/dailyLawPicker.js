@@ -20,7 +20,9 @@ export function saveExplanation(entry, explanation, countryCode = 'BR') {
 }
 
 export async function getDailyLaw(countryCode = 'BR') {
-  const today = new Date().toISOString().split('T')[0]
+  // Local date, like getDayOfYear. The UTC date changes in the evening in the
+  // Americas, which would ask the AI again for the same day's article
+  const today = new Date().toLocaleDateString('en-CA') // YYYY-MM-DD
   const cacheKey = keyFor(today, countryCode)
   const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || '{}')
   if (cached[cacheKey]) return cached[cacheKey]
