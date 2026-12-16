@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { useBookmarks } from '../hooks/useBookmarks'
-import { loadCode } from '../utils/searchEngine'
+import { loadCode, findArticle } from '../utils/searchEngine'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
 
@@ -59,7 +59,9 @@ export default function BookmarksPage() {
           if (!codeKey) continue
           try {
             const data = await loadCode(codeKey)
-            const found = data?.articles?.find(a => a.id === id)
+            const match = findArticle(data, id)
+            // Keep the saved id, so removing the bookmark still works
+            const found = match && { ...match, id }
             if (found) articles.push({ ...found, countryCode, codeKey })
           } catch {}
         }
