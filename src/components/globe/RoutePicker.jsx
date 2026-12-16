@@ -7,7 +7,7 @@ const COUNTRIES = [
 
 function CountrySelect({ label, value, taken, onChange }) {
   return (
-    <label className="block min-w-0">
+    <label className="block flex-1 min-w-0">
       <span className="block text-[10px] uppercase tracking-widest text-white/50 mb-1">
         {label}
       </span>
@@ -32,12 +32,12 @@ function CountrySelect({ label, value, taken, onChange }) {
 export default function RoutePicker({ from, to, onChange }) {
   return (
     // Wrapper ignores pointer events so the globe stays draggable around the card
-    <div className="absolute top-16 left-0 right-0 z-10 flex justify-center px-3 pointer-events-none">
+    <div className="absolute top-16 left-0 right-0 z-10 flex justify-center px-2 sm:px-3 pointer-events-none">
       <div
         role="group"
         aria-label="Plan a route"
-        className="pointer-events-auto grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]
-          items-end gap-2 w-full max-w-md rounded-2xl p-3 shadow-2xl"
+        className="pointer-events-auto flex items-end gap-1 sm:gap-2 w-full max-w-md
+          rounded-2xl p-2 sm:p-3 shadow-2xl"
         style={{
           background: 'rgba(5,10,20,0.60)',
           backdropFilter: 'blur(20px)',
@@ -45,16 +45,17 @@ export default function RoutePicker({ from, to, onChange }) {
         }}
       >
         <CountrySelect label="From" value={from} taken={to} onChange={code => onChange({ from: code, to })} />
-        <span aria-hidden="true" className="pb-3 text-[#6B8CAE]">→</span>
+        <span aria-hidden="true" className="hidden min-[360px]:inline pb-3 text-[#6B8CAE]">→</span>
         <CountrySelect label="To" value={to} taken={from} onChange={code => onChange({ from, to: code })} />
         {(from || to) && (
           <button
             type="button"
+            aria-label="Clear route"
             onClick={() => onChange({ from: '', to: '' })}
-            className="col-span-3 min-h-[44px] rounded-xl text-xs font-semibold text-[#6B8CAE]
+            className="shrink-0 w-11 h-11 rounded-xl text-sm text-[#6B8CAE]
               border border-[#6B8CAE]/40 bg-[#6B8CAE]/10 hover:bg-[#6B8CAE]/25"
           >
-            Clear route ✕
+            ✕
           </button>
         )}
       </div>

@@ -1,97 +1,76 @@
-import { useEffect, useMemo, useState } from 'react'
-
-const COORDS = {
-  BR: { lat: -14.2, lng: -51.9 },
-  PT: { lat: 39.5, lng: -8 },
-  ES: { lat: 40, lng: -3.7 },
-  US: { lat: 38, lng: -97 },
-}
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import * as THREE from 'three'
+import { ARC_END_ALT, describeArc, frameArc, toVec } from './routeGeometry'
 
 const FLY_MS = 1500
 const DRAW_MS = 1800
-const CAMERA_FOV = 50 // vertical degrees, globe.gl's default
-const PICKER_BOTTOM = 240 // px from the top of the screen covered by nav + picker
-const MIN_VIEW_ALT = 0.35
-const MIN_ARC_ALT = 0.05 // keeps very short routes (PT–ES) lifted off the ground
+const GLOBE_RADIUS = 100 // globe.gl's world units
 
-const RAD = Math.PI / 180
-const NO_ARCS = []
+// Core first: each wider layer is then drawn over the one inside it
+const GLOW_LAYERS = [
+  { width: 0.24, color: 'rgba(240,247,253,1)' },
+  { width: 0.85, color: 'rgba(150,185,215,0.34)' },
+  { width: 1.8, color: 'rgba(107,140,174,0.18)' },
+  { width: 3.1, color: 'rgba(107,140,174,0.08)' },
+]
+const NONE = []
 
-function toVec({ lat, lng }, radius = 1) {
-  return [
-    radius * Math.cos(lat * RAD) * Math.sin(lng * RAD),
-    radius * Math.sin(lat * RAD),
-    radius * Math.cos(lat * RAD) * Math.cos(lng * RAD),
-  ]
-}
-
-function toLatLng([x, y, z]) {
+// Screen area left free for the route: below the picker, clear of the edges
+function freeArea() {
+  const picker = document.querySelector('[aria-label="Plan a route"]')
+  const top = picker ? picker.getBoundingClientRect().bottom : 160
+  const side = Math.max(32, window.innerWidth * 0.1)
   return {
-    lat: Math.atan2(y, Math.hypot(x, z)) / RAD,
-    lng: Math.atan2(x, z) / RAD,
+    left: side,
+    right: window.innerWidth - side,
+    top: top + 40,
+    bottom: window.innerHeight - 64,
   }
 }
 
-const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+const frame = arc => frameArc(arc, { width: window.innerWidth, height: window.innerHeight }, freeArea())
 
-function describeArc(from, to) {
-  const start = COORDS[from]
-  const end = COORDS[to]
-  const a = toVec(start)
-  const b = toVec(end)
-  const angle = Math.acos(dot(a, b)) // radians
-  const sum = [a[0] + b[0], a[1] + b[1], a[2] + b[2]]
-  return {
-    start,
-    end,
-    angle,
-    mid: toLatLng(sum),
-    altitude: Math.max(MIN_ARC_ALT, angle * 0.25),
-    // thinner lines on short arcs so they don't turn into a blob
-    width: Math.min(1, Math.max(0.25, angle / 0.6)),
+// Moves the globe on screen without turning the camera. Returns a cancel function.
+function shiftGlobe(globe, [x, y], duration) {
+  const camera = globe.camera()
+  const from = camera.view?.enabled ? [-camera.view.offsetX, -camera.view.offsetY] : [0, 0]
+  const began = performance.now()
+  let request
+  const step = () => {
+    const t = duration ? Math.min(1, (performance.now() - began) / duration) : 1
+    const eased = t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2
+    const { innerWidth: w, innerHeight: h } = window
+    camera.setViewOffset(
+      w, h,
+      -(from[0] + (x - from[0]) * eased),
+      -(from[1] + (y - from[1]) * eased),
+      w, h,
+    )
+    if (t < 1) request = requestAnimationFrame(step)
   }
+  step()
+  return () => cancelAnimationFrame(request)
 }
 
-// Camera position that fits the whole arc into the screen area below the picker
-function viewOfArc({ start, end, angle, mid, altitude: height }) {
-  const a = toVec(start)
-  const b = toVec(end)
-  const points = Array.from({ length: 9 }, (_, i) => {
-    const t = i / 8
-    const p = a.map((v, k) => v * (1 - t) + b[k] * t)
-    const radius = (1 + height * Math.sin(Math.PI * t)) / Math.hypot(...p)
-    return p.map(v => v * radius)
-  })
-
-  const tanY = Math.tan((CAMERA_FOV / 2) * RAD)
-  const tanX = tanY * (window.innerWidth / window.innerHeight)
-  // Screen edges in -1..1 units, y pointing up
-  const top = 1 - (2 * PICKER_BOTTOM) / window.innerHeight
-  const bottom = -0.9
-  const side = 0.85
-  // Preferred camera latitude: a bit south of the arc so its height reads as a curve
-  const preferred = -Math.max(4, (angle / RAD) * 0.4)
-
-  for (let distance = 1 + MIN_VIEW_ALT; distance < 4.5; distance += 0.05) {
-    let best = null
-    for (let tilt = -40; tilt <= 40; tilt++) {
-      const center = { lat: mid.lat + tilt, lng: mid.lng }
-      const forward = toVec(center)
-      const east = [Math.cos(center.lng * RAD), 0, -Math.sin(center.lng * RAD)]
-      const north = toVec({ lat: center.lat + 90, lng: center.lng })
-      const fits = points.every(p => {
-        const depth = distance - dot(p, forward)
-        const x = dot(p, east) / depth / tanX
-        const y = dot(p, north) / depth / tanY
-        return Math.abs(x) <= side && y <= top && y >= bottom
-      })
-      if (fits && (!best || Math.abs(tilt - preferred) < Math.abs(best.tilt - preferred))) {
-        best = { tilt, ...center }
-      }
-    }
-    if (best) return { lat: best.lat, lng: best.lng, altitude: distance - 1 }
+let glowTexture
+function makeDot(d) {
+  if (!glowTexture) {
+    const canvas = document.createElement('canvas')
+    canvas.width = canvas.height = 64
+    const context = canvas.getContext('2d')
+    const gradient = context.createRadialGradient(32, 32, 0, 32, 32, 32)
+    gradient.addColorStop(0, 'rgba(245,250,255,1)')
+    gradient.addColorStop(0.22, 'rgba(210,228,245,0.95)')
+    gradient.addColorStop(0.45, 'rgba(107,140,174,0.45)')
+    gradient.addColorStop(1, 'rgba(107,140,174,0)')
+    context.fillStyle = gradient
+    context.fillRect(0, 0, 64, 64)
+    glowTexture = new THREE.CanvasTexture(canvas)
   }
-  return { ...mid, altitude: 3.5 }
+  const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTexture, depthWrite: false }))
+  sprite.scale.setScalar(d.size)
+  sprite.position.set(...toVec(d, GLOBE_RADIUS * (1 + ARC_END_ALT)))
+  return sprite
 }
 
 const startLat = d => d.start.lat
@@ -101,64 +80,101 @@ const endLng = d => d.end.lng
 const altitude = d => d.altitude
 const color = d => d.color
 const stroke = d => d.stroke
+const keepPosition = () => {}
 
 // Flies the camera along the picked route and returns the arc props for <Globe>.
 // `route` must be a new object every time the selection changes.
 export default function useRouteArc(globeRef, route, ready, paused) {
   const [progress, setProgress] = useState({ route: null, drawn: false })
+  const drawnRef = useRef(null)
 
-  const arcs = useMemo(() => {
-    if (!route?.from || !route?.to) return []
+  const scene = useMemo(() => {
+    if (!route?.from || !route?.to) return null
     const arc = describeArc(route.from, route.to)
-    // Core goes first: drawn after the glow it would be hidden inside it
-    return [
-      { ...arc, color: '#d6e6f5', stroke: 0.35 * arc.width },
-      { ...arc, color: 'rgba(107,140,174,0.40)', stroke: 1.4 * arc.width },
-    ]
+    // Lines and dots are sized for how far away the camera will end up
+    const zoom = Math.min(1.1, Math.max(0.4, frame(arc).view.altitude / 1.8))
+    const arcs = GLOW_LAYERS.map(l => ({ ...arc, color: l.color, stroke: l.width * zoom }))
+    const dots = [arc.start, arc.end].map(p => ({ ...p, size: 4 * zoom }))
+    return { arc, arcs, startDot: [dots[0]], dots }
   }, [route])
 
   useEffect(() => {
     const globe = globeRef.current
-    if (paused || !ready || !globe || arcs.length === 0) return
+    if (!ready || !globe) return
+    // No route, or the camera is busy entering a country: put the globe back in the middle
+    if (!scene || paused) return shiftGlobe(globe, [0, 0], FLY_MS)
 
     globe.controls().autoRotate = false
-    // let short routes zoom in past the usual limit (radius 100 units)
-    globe.controls().minDistance = 100 * (1 + MIN_VIEW_ALT)
-    const view = viewOfArc(arcs[0])
+    const { view, offset } = frame(scene.arc)
     const timers = []
+    let cancelShift
 
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       globe.pointOfView(view)
+      cancelShift = shiftGlobe(globe, offset, 0)
       timers.push(setTimeout(() => setProgress({ route, drawn: true })))
     } else {
-      globe.pointOfView({ ...arcs[0].start, altitude: 1.4 }, FLY_MS)
+      globe.pointOfView({ ...scene.arc.start, altitude: 1.4 }, FLY_MS)
+      cancelShift = shiftGlobe(globe, [0, 0], FLY_MS)
       timers.push(setTimeout(() => {
         setProgress({ route, drawn: false })
         globe.pointOfView(view, DRAW_MS)
+        cancelShift = shiftGlobe(globe, offset, DRAW_MS)
       }, FLY_MS))
       timers.push(setTimeout(() => setProgress({ route, drawn: true }), FLY_MS + DRAW_MS))
     }
 
-    return () => timers.forEach(clearTimeout)
-  }, [globeRef, route, ready, arcs, paused])
+    return () => {
+      timers.forEach(clearTimeout)
+      cancelShift()
+    }
+  }, [globeRef, route, ready, scene, paused])
 
-  const started = progress.route === route
+  const started = scene !== null && progress.route === route
   const drawn = started && progress.drawn
 
+  // Reframe a finished arc when the window changes size or the phone is turned
+  useEffect(() => {
+    drawnRef.current = drawn && !paused ? scene : null
+  }, [drawn, paused, scene])
+
+  const reframe = useCallback(() => {
+    // wait two frames so the globe has taken its new size first
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const globe = globeRef.current
+      if (!globe || !drawnRef.current) return
+      const { view, offset } = frame(drawnRef.current.arc)
+      globe.pointOfView(view)
+      shiftGlobe(globe, offset, 0)
+    }))
+  }, [globeRef])
+
+  useEffect(() => {
+    window.addEventListener('resize', reframe)
+    return () => window.removeEventListener('resize', reframe)
+  }, [reframe])
+
   return {
-    arcsData: started ? arcs : NO_ARCS,
+    arcsData: started ? scene.arcs : NONE,
     arcStartLat: startLat,
     arcStartLng: startLng,
     arcEndLat: endLat,
     arcEndLng: endLng,
+    arcStartAltitude: ARC_END_ALT,
+    arcEndAltitude: ARC_END_ALT,
     arcAltitude: altitude,
     arcColor: color,
     arcStroke: stroke,
+    arcCircularResolution: 12,
     // One dash as long as the arc slides in once, then the line is made solid
     arcDashLength: 1,
     arcDashGap: drawn ? 0 : 2,
     arcDashInitialGap: drawn ? 0 : 1,
     arcDashAnimateTime: drawn ? 0 : DRAW_MS,
     arcsTransitionDuration: 0,
+    // Glowing dot at each end; the far one appears once the line reaches it
+    customLayerData: drawn ? scene.dots : started ? scene.startDot : NONE,
+    customThreeObject: makeDot,
+    customThreeObjectUpdate: keepPosition,
   }
 }

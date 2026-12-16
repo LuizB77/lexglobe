@@ -173,7 +173,6 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
       // Route cleared: resume spinning and back out if we were zoomed in close
       const globe = globeRef.current
       globe.controls().autoRotate = true
-      globe.controls().minDistance = routeActiveRef.current ? 135 : 150
       if (globe.pointOfView().altitude < 1.8) globe.pointOfView({ altitude: 1.8 }, 1800)
     }
   }, [routeActive, globeRef])
@@ -187,7 +186,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     globe.controls().autoRotate = !routeActiveRef.current
     globe.controls().autoRotateSpeed = 0.35
     globe.controls().enableZoom = true
-    globe.controls().minDistance = routeActiveRef.current ? 135 : 150
+    globe.controls().minDistance = 150
     globe.controls().maxDistance = 550
   }, [globeData])
 
