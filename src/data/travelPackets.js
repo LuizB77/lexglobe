@@ -235,12 +235,16 @@ export const travelPackets = {
       {
         icon: '🚗',
         label: 'Driving',
-        body: 'Your Brazilian CNH is valid in Portugal for up to 185 days. After that, you must exchange it — Brazil has a bilateral agreement with Portugal that allows CNH exchange without retaking the full exam (bring certified translation and documentation). Tolls are common on Portuguese highways; rent a car with a transponder or use the Toll Service Point option at rental agencies.',
+        body: [
+          'A valid Brazilian CNH can generally be used in Portugal without exchanging it, but conditions apply, including age and when it was issued. Check the current rules with ',
+          { text: 'IMT', href: 'https://www.imt-ip.pt' },
+          '. Tolls are common on Portuguese highways; rent a car with a transponder or use the Toll Service Point option at rental agencies.',
+        ],
       },
       {
         icon: '🍺',
         label: 'Drinking Age',
-        body: 'Portugal\'s drinking age is 18, same as Brazil. Wine and beer are cheap and available everywhere. There\'s no public drinking ban in most areas. Drunk driving limit is 0.5g/L — slightly stricter than Brazilian limits, and enforcement is active.',
+        body: 'Portugal\'s drinking age is 18, same as Brazil. Wine and beer are cheap and available everywhere. There\'s no public drinking ban in most areas. Drunk driving limit is 0.5g/L, and enforcement is active.',
       },
       {
         icon: '💵',
@@ -255,7 +259,11 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Brazilians can enter Portugal visa-free for up to 90 days in a 180-day period. To stay and work, the most common paths are the CPLP Mobility Agreement (for cultural/professional ties), the Portugal D3 Highly Qualified Visa, or applying for residency through the Autorização de Residência for Brazilians (ARBr), which grants simplified residency under the bilateral treaty of 1971.',
+        body: [
+          'Brazilians can enter Portugal visa-free for up to 90 days in a 180-day period. To live or work in Portugal, expect to need the right visa from a Portuguese consulate before you travel. This includes CPLP residency. Check the current rules with ',
+          { text: 'AIMA', href: 'https://aima.gov.pt' },
+          '.',
+        ],
       },
       {
         icon: '🚨',
