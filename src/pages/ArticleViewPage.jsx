@@ -3,6 +3,7 @@ import { useParams, useNavigate, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { loadCode } from '../utils/searchEngine'
 import { askClaude } from '../utils/claude'
+import FormattedText from '../components/ui/FormattedText'
 import BookmarkButton from '../components/ui/BookmarkButton'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
@@ -417,9 +418,9 @@ export default function ArticleViewPage() {
 
             {explanation && !loadingExplanation && (
               <div className="px-5 py-5">
-                <p className="text-white/70 text-sm leading-relaxed whitespace-pre-line">
-                  {explanation}
-                </p>
+                <div className="text-white/70 text-sm leading-relaxed">
+                  <FormattedText text={explanation} />
+                </div>
                 <div className="mt-4 pt-3 flex items-center justify-between"
                   style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                   <p className="text-xs text-white/30">✦ AI · For educational purposes only</p>

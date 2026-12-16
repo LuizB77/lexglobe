@@ -4,6 +4,7 @@ import { getDailyLaw } from '../utils/dailyLawPicker'
 import { askClaude } from '../utils/claude'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
+import FormattedText from '../components/ui/FormattedText'
 
 const CODE_META = {
   constituicao:    { label: 'Constituição Federal', spine: '#FFD700', color: '#FFD700' },
@@ -155,7 +156,9 @@ export default function DailyLawPage() {
                 style={{ animationDelay: '300ms' }} />
             </div>
           ) : explanation ? (
-            <p className="text-sm text-white/80 leading-relaxed">{explanation}</p>
+            <div className="text-sm text-white/80 leading-relaxed">
+              <FormattedText text={explanation} />
+            </div>
           ) : (
             <p className="text-sm text-white/40">
               AI explanations are unavailable right now. Please try again later.

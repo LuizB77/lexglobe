@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from 'react'
 import { useParams, useSearchParams, useNavigate } from 'react-router-dom'
-import { search, loadCode } from '../utils/searchEngine'
+import { loadCode } from '../utils/searchEngine'
+import { findArticles } from '../utils/articleFinder'
+import FormattedText from '../components/ui/FormattedText'
 import { askClaude } from '../utils/claude'
 import countries from '../data/countries.json'
 
@@ -66,12 +68,35 @@ const PREFIX_TO_CODE = {
   t49: 'title49Transportation',
 }
 
+const NOT_FOUND = {
+  pt: 'Não encontrei nenhum artigo sobre isso na biblioteca. Tente reformular a pergunta ou usar o número do artigo (ex: artigo 157).',
+  es: 'No encontré ningún artículo sobre esto en la biblioteca. Intenta reformular la pregunta o usar el número del artículo (ej.: artículo 38).',
+  en: "I couldn't find an article about this in the library. Try rephrasing the question or using an article number (e.g. section 1983).",
+}
+const notFoundMessage = country =>
+  [...({ BR: ['pt'], PT: ['pt'], ES: ['es'] }[country] || []), 'en'].map(l => NOT_FOUND[l]).join('\n\n')
+
+// The articles to send: the ones found for this question, plus some from the
+// last answer so a follow-up keeps its context. Sized to the server's limits.
+function pickArticles(found, previous) {
+  const unique = new Map()
+  for (const a of [...found.slice(0, previous.length ? 5 : 8), ...previous, ...found]) {
+    unique.set(`${a.codeName}:${a.number}:${a.text}`, a)
+  }
+  let total = 0
+  return [...unique.values()].slice(0, 8).filter(a => {
+    if (total + a.text.length > 100000) return false
+    total += a.text.length
+    return true
+  })
+}
+
 // The server limits how much conversation it accepts, so send the latest part
 function recentHistory(messages) {
   const recent = []
   let length = 0
   for (const m of [...messages].reverse()) {
-    if (m.unavailable || (m.role !== 'user' && m.role !== 'assistant')) continue
+    if (m.skip || (m.role !== 'user' && m.role !== 'assistant')) continue
     const content = m.content.slice(0, 8000)
     length += content.length
     if (recent.length === 20 || length > 30000) break
@@ -84,17 +109,13 @@ function getCodeKeyFromId(id) {
   return PREFIX_TO_CODE[id?.split('_')[0]] || null
 }
 
-function CitedArticle({ text }) {
+function citedArticles(text) {
   // Highlight "Art. X do/da CODE" patterns in purple
   const parts = text.split(/(Art\.\s*\d+[^\s,;.]*(?:\s+d[ao]\s+[\wÀ-ú\s]+?)?(?=\s|,|;|\.|$))/gi)
-  return (
-    <span>
-      {parts.map((part, i) =>
-        /^Art\.\s*\d+/i.test(part)
-          ? <span key={i} className="font-semibold" style={{ color: '#7F77DD' }}>{part}</span>
-          : part
-      )}
-    </span>
+  return parts.map((part, i) =>
+    /^Art\.\s*\d+/i.test(part)
+      ? <span key={i} className="font-semibold" style={{ color: '#7F77DD' }}>{part}</span>
+      : part
   )
 }
 
@@ -146,33 +167,45 @@ export default function AIAssistantPage() {
     setMessages(prev => [...prev, userMsg])
 
     try {
-      // 1. Fuse.js search for relevant articles
-      const relevant = await search(q, countryCode)
-      const topArticles = relevant.slice(0, 8)
+      // 1. Find the articles that answer this question
+      const country = ['PT', 'ES', 'US'].includes(countryCode) ? countryCode : 'BR'
+      const forServer = a => ({ codeName: a.codeName, number: a.number, title: a.title, text: a.text })
+      const found = (await findArticles(q, country)).map(forServer)
+
+      // With no article to answer from, don't ask the AI
+      if (!found.length && !preloadedArticle) {
+        setMessages(prev => [
+          ...prev.map(m => m === userMsg ? { ...m, skip: true } : m),
+          { role: 'assistant', content: notFoundMessage(country), skip: true },
+        ])
+        setLoading(false)
+        inputRef.current?.focus()
+        return
+      }
 
       // 2. Send the question with those articles as context
-      const forServer = a => ({ codeName: a.codeName, number: a.number, title: a.title, text: a.text })
-
       let viewing
       if (preloadedArticle) {
         const ck = getCodeKeyFromId(preloadedArticle.id)
         viewing = { ...forServer(preloadedArticle), codeName: CODE_META[ck]?.label || ck }
       }
+      const articles = pickArticles(found, messages.findLast(m => m.articles)?.articles || [])
 
       const reply = await askClaude('assistant', {
+        country,
         question: q,
         history: recentHistory(messages),
-        articles: topArticles.map(forServer),
+        articles,
         viewing,
       })
 
-      setMessages(prev => [...prev, { role: 'assistant', content: reply }])
+      setMessages(prev => [...prev, { role: 'assistant', content: reply, articles }])
     } catch (err) {
       console.error('AI error:', err)
       setMessages(prev => [...prev, {
         role: 'assistant',
         content: '⚠️ O assistente de IA está indisponível no momento. Tente novamente mais tarde.\n\nThe AI assistant is unavailable right now. Please try again later.',
-        unavailable: true,
+        skip: true,
       }])
     }
 
@@ -262,7 +295,9 @@ export default function AIAssistantPage() {
               }`}
               style={msg.role === 'user' ? { backgroundColor: 'rgba(127,119,221,0.2)' } : { backgroundColor: 'rgba(255,255,255,0.06)' }}
             >
-              <CitedArticle text={msg.content} />
+              {msg.role === 'user'
+                ? <span>{citedArticles(msg.content)}</span>
+                : <FormattedText text={msg.content} highlight={citedArticles} />}
             </div>
           </div>
         ))}

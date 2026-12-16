@@ -14,7 +14,17 @@ const MAX_HISTORY_TOTAL = 30_000
 
 const LANGUAGES = { en: 'English', pt: 'Brazilian Portuguese', es: 'Spanish' }
 
-const ASSISTANT_SYSTEM = "Você é um assistente jurídico especializado em direito brasileiro. Use apenas os artigos fornecidos como contexto. Sempre cite o número do artigo e o código (ex: Art. 157 do Código Penal). Responda em português se a pergunta for em português, em inglês se for em inglês. Seja claro, objetivo e educativo. Sempre inclua ao final: 'Esta informação é apenas para fins educativos e não substitui aconselhamento jurídico profissional.'"
+const COUNTRIES = { BR: 'Brazil', PT: 'Portugal', ES: 'Spain', US: 'the United States' }
+
+const assistantSystem = country => `You are a legal information assistant for the law of ${country}. The question comes with articles from a law library.
+
+- Use only the supplied articles. Never state laws, penalties, deadlines, amounts or dates from memory. If the articles don't answer the question, say so plainly.
+- Say which article and code each point comes from.
+- A reference such as "lei 157" or "law 157" could mean article 157 of a code or a law numbered 157. Say so briefly, and don't describe laws that weren't supplied.
+- Ignore supplied articles that aren't relevant to the question.
+- Your earlier answers in the conversation are not a source.
+- Answer in the language of the user's question, and end with a sentence in that same language saying this is for educational purposes only and is not professional legal advice.
+- Don't use headings or emojis. Short paragraphs, bold and simple lists are fine.`
 
 class BadInput extends Error {
   constructor(status, code) {
@@ -78,6 +88,8 @@ const TASKS = {
   },
 
   assistant(inputs) {
+    const country = Object.hasOwn(COUNTRIES, inputs.country) && COUNTRIES[inputs.country]
+    if (!country) throw new BadInput(400, 'invalid_input')
     const question = text(inputs.question, MAX_QUESTION)
 
     let historyLength = 0
@@ -106,9 +118,12 @@ const TASKS = {
       viewing = `O usuário está visualizando especificamente: Art. ${number} - ${title} (${text(inputs.viewing.codeName, 200, { optional: true })}): ${body}\n\n`
     }
 
+    // With nothing to answer from, the model would answer from memory
+    if (!context && !viewing) throw new BadInput(400, 'no_articles')
+
     return {
       max_tokens: 1000,
-      system: ASSISTANT_SYSTEM,
+      system: assistantSystem(country),
       messages: [
         ...history,
         ...user(`${viewing}Contexto dos artigos relevantes:\n\n${context}\n\nPergunta: ${question}`),
