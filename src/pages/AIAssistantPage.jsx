@@ -73,7 +73,7 @@ const EXCLUDED_MESSAGE = "The assistant can't use this code yet: the library's c
 const NOT_FOUND = {
   pt: 'Não encontrei nenhum artigo sobre isso na biblioteca. Tente reformular a pergunta ou usar o número do artigo (ex: artigo 157).',
   es: 'No encontré ningún artículo sobre esto en la biblioteca. Intenta reformular la pregunta o usar el número del artículo (ej.: artículo 38).',
-  en: "I couldn't find an article about this in the library. Try rephrasing the question or using an article number (e.g. section 1983).",
+  en: "I couldn't find an article about this in the library. Try rephrasing the question or using an article number (e.g. section 1111).",
 }
 const notFoundMessage = country =>
   [...({ BR: ['pt'], PT: ['pt'], ES: ['es'] }[country] || []), 'en'].map(l => NOT_FOUND[l]).join('\n\n')
@@ -82,7 +82,7 @@ const notFoundMessage = country =>
 // last answer so a follow-up keeps its context. Sized to the server's limits.
 function pickArticles(found, previous) {
   const unique = new Map()
-  for (const a of [...found, ...previous.slice(0, 4)]) {
+  for (const a of [...found, ...previous.slice(0, found.length ? 4 : 12)]) {
     unique.set(`${a.codeName}:${a.number}:${a.text}`, a)
   }
   let total = 0
