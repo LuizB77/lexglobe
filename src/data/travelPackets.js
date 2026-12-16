@@ -17,7 +17,7 @@ export const travelPackets = {
       {
         icon: '💵',
         label: 'Customs / Money',
-        body: 'You can bring any amount of money into the US, but amounts over $10,000 USD (or equivalent) must be declared on CBP Form 6059B at customs — failure to declare is a federal offense. Credit cards work everywhere; Visa and Mastercard are universally accepted. Tipping 18–20% at restaurants is culturally expected, not optional.',
+        body: 'You can bring any amount of money into the US. If you carry more than $10,000, declare it on your customs declaration (Form 6059B) and file FinCEN Form 105. Failure to declare is a federal offense. Credit cards work everywhere; Visa and Mastercard are universally accepted. Tipping 18–20% at restaurants is culturally expected, not optional.',
       },
       {
         icon: '🏠',
@@ -50,7 +50,7 @@ export const travelPackets = {
       {
         icon: '🍺',
         label: 'Drinking Age',
-        body: 'The legal drinking age in Brazil is 18. Alcohol is widely available and sold in supermarkets, bars, and convenience stores at all hours in most states. Drinking in public is generally tolerated. Drunk driving is taken very seriously — Brazil has a zero-tolerance law (0.05g/L blood alcohol), and penalties include license suspension and criminal charges.',
+        body: 'The legal drinking age in Brazil is 18. Alcohol is widely available and sold in supermarkets, bars, and convenience stores at all hours in most states. Drinking in public is generally tolerated. Brazil has zero tolerance for drinking and driving. Penalties include license suspension and criminal charges.',
       },
       {
         icon: '💵',
@@ -65,7 +65,11 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'As of January 2024, Americans can enter Brazil visa-free for up to 90 days (extendable to 180 days per year), reversing the previous reciprocity requirement. Working in Brazil on a tourist entry is illegal; you\'d need a VITEM V work visa sponsored by a Brazilian employer. The process involves approval from the Ministry of Labor.',
+        body: [
+          'US citizens need a visa to visit Brazil, including for tourism. You can apply online for an ',
+          { text: 'e-Visa', href: 'https://brazil.vfsevisa.com/' },
+          '. Working in Brazil on a tourist entry is illegal; you\'d need a VITEM V work visa sponsored by a Brazilian employer. The process involves approval from the Ministry of Labor.',
+        ],
       },
       {
         icon: '🚨',
@@ -93,7 +97,7 @@ export const travelPackets = {
       {
         icon: '💵',
         label: 'Customs / Money',
-        body: 'Amounts over $10,000 USD must be declared at US customs. Portugal uses the euro — exchange to USD at the airport or use your card; major EU bank cards work well in the US. Tipping is expected: 18–20% at restaurants, $1–2 per drink at bars, and a few dollars for hotel staff.',
+        body: 'If you carry more than $10,000, declare it on your customs declaration (Form 6059B) and file FinCEN Form 105. Portugal uses the euro — exchange to USD at the airport or use your card; major EU bank cards work well in the US. Tipping is expected: 18–20% at restaurants, $1–2 per drink at bars, and a few dollars for hotel staff.',
       },
       {
         icon: '🏠',
@@ -103,7 +107,11 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Portugal is part of the Visa Waiver Program (VWP) — Portuguese citizens can enter the US for up to 90 days without a visa using ESTA (Electronic System for Travel Authorization). Apply for ESTA online before departing; it costs $21. You cannot work on an ESTA/VWP entry; employment requires an H, O, or L visa.',
+        body: [
+          'Portugal is part of the Visa Waiver Program (VWP) — Portuguese citizens can enter the US for up to 90 days without a visa using ESTA (Electronic System for Travel Authorization). Apply for ESTA online before departing. Check the current fee on the ',
+          { text: 'official ESTA site', href: 'https://esta.cbp.dhs.gov' },
+          '. You cannot work on an ESTA/VWP entry; employment requires an H, O, or L visa.',
+        ],
       },
       {
         icon: '🚨',
@@ -121,7 +129,11 @@ export const travelPackets = {
       {
         icon: '🚗',
         label: 'Driving',
-        body: 'A US driver\'s license is valid in Portugal for up to 185 days. An IDP (obtainable from AAA in the US before departure) makes things easier with rental agencies. Drive on the right side. Speed cameras are everywhere — stick to posted limits. Toll roads (vias verde) require either a toll transponder or cash at manual lanes; most rental cars have one included.',
+        body: [
+          'A valid US licence can generally be used in Portugal without exchanging it, but conditions apply. Check the current rules with ',
+          { text: 'IMT', href: 'https://www.imt-ip.pt' },
+          '. An IDP (obtainable from AAA in the US before departure) makes things easier with rental agencies. Drive on the right side. Speed cameras are everywhere — stick to posted limits. Toll roads (vias verde) require either a toll transponder or cash at manual lanes; most rental cars have one included.',
+        ],
       },
       {
         icon: '🍺',
@@ -141,7 +153,7 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Americans can enter Portugal (and the entire Schengen Area) for up to 90 days in any 180-day period without a visa. Working is not permitted on this tourist allowance. For longer stays, Portugal offers a D8 Digital Nomad Visa for remote workers earning above a minimum threshold (~€3,480/month). The D7 Passive Income Visa is another option for retirees or investors.',
+        body: 'Americans can enter Portugal (and the entire Schengen Area) for up to 90 days in any 180-day period without a visa. Working is not permitted on this tourist allowance. For longer stays, Portugal offers a D8 Digital Nomad Visa for remote workers earning above a minimum threshold. The minimum income changes every year. Check the current amount with the consulate. The D7 Passive Income Visa is another option for retirees or investors.',
       },
       {
         icon: '🚨',
@@ -169,7 +181,7 @@ export const travelPackets = {
       {
         icon: '💵',
         label: 'Customs / Money',
-        body: 'Amounts over $10,000 must be declared at US customs. The US uses USD — exchange euros at airport kiosks or withdraw from ATMs (your Spanish card will work with a foreign transaction fee). Tipping is a social obligation in the US: 18–20% at restaurants, a few dollars for taxi drivers and hotel staff.',
+        body: 'If you carry more than $10,000, declare it on your customs declaration (Form 6059B) and file FinCEN Form 105. The US uses USD — exchange euros at airport kiosks or withdraw from ATMs (your Spanish card will work with a foreign transaction fee). Tipping is a social obligation in the US: 18–20% at restaurants, a few dollars for taxi drivers and hotel staff.',
       },
       {
         icon: '🏠',
@@ -179,7 +191,11 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Spain is in the Visa Waiver Program — use ESTA to enter the US for up to 90 days without a visa. Apply at esta.cbp.dhs.gov before departure ($21 fee). Working on an ESTA is illegal. The US has no dedicated digital nomad visa; remote work on a tourist entry exists in a legal grey area that US immigration does not formally permit.',
+        body: [
+          'Spain is in the Visa Waiver Program — use ESTA to enter the US for up to 90 days without a visa. Apply at esta.cbp.dhs.gov before departure. Check the current fee on the ',
+          { text: 'official ESTA site', href: 'https://esta.cbp.dhs.gov' },
+          '. Working on an ESTA is illegal. The US has no dedicated digital nomad visa; remote work on a tourist entry exists in a legal grey area that US immigration does not formally permit.',
+        ],
       },
       {
         icon: '🚨',
@@ -197,7 +213,11 @@ export const travelPackets = {
       {
         icon: '🚗',
         label: 'Driving',
-        body: 'A US driver\'s license is valid in Spain for up to 6 months as a tourist; after that, you must exchange it for a Spanish license. An IDP is strongly recommended alongside your US license for rental agencies and traffic stops. Autopistas (toll highways) are common — have a card ready or get a peaje (toll payment) tag from your rental car company.',
+        body: [
+          'As a tourist, you can generally drive with your valid licence, but you may also need an International Driving Permit. Check with ',
+          { text: 'DGT', href: 'https://www.dgt.es' },
+          ' before you travel. Once you become a resident of Spain, your US licence is valid for up to six months. After that, you may need to get a Spanish licence. Check the rules with DGT. An IDP is strongly recommended alongside your US license for rental agencies and traffic stops. Autopistas (toll highways) are common — have a card ready or get a peaje (toll payment) tag from your rental car company.',
+        ],
       },
       {
         icon: '🍺',
@@ -217,7 +237,7 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Americans can enter Spain (Schengen Area) for up to 90 days in any 180-day period without a visa. Working is not allowed on this allowance. Spain offers a Digital Nomad Visa (Ley de Startups) for remote workers earning at least €2,646/month from non-Spanish sources. The process requires applying at a Spanish consulate in the US before departure.',
+        body: 'Americans can enter Spain (Schengen Area) for up to 90 days in any 180-day period without a visa. Working is not allowed on this allowance. Spain offers a Digital Nomad Visa (Ley de Startups) for remote workers with income from non-Spanish sources. The minimum income changes every year. Check the current amount with the consulate. The process requires applying at a Spanish consulate in the US before departure.',
       },
       {
         icon: '🚨',
@@ -235,12 +255,16 @@ export const travelPackets = {
       {
         icon: '🚗',
         label: 'Driving',
-        body: 'Your Brazilian CNH is valid in Portugal for up to 185 days. After that, you must exchange it — Brazil has a bilateral agreement with Portugal that allows CNH exchange without retaking the full exam (bring certified translation and documentation). Tolls are common on Portuguese highways; rent a car with a transponder or use the Toll Service Point option at rental agencies.',
+        body: [
+          'A valid Brazilian CNH can generally be used in Portugal without exchanging it, but conditions apply, including age and when it was issued. Check the current rules with ',
+          { text: 'IMT', href: 'https://www.imt-ip.pt' },
+          '. Tolls are common on Portuguese highways; rent a car with a transponder or use the Toll Service Point option at rental agencies.',
+        ],
       },
       {
         icon: '🍺',
         label: 'Drinking Age',
-        body: 'Portugal\'s drinking age is 18, same as Brazil. Wine and beer are cheap and available everywhere. There\'s no public drinking ban in most areas. Drunk driving limit is 0.5g/L — slightly stricter than Brazilian limits, and enforcement is active.',
+        body: 'Portugal\'s drinking age is 18, same as Brazil. Wine and beer are cheap and available everywhere. There\'s no public drinking ban in most areas. Drunk driving limit is 0.5g/L, and enforcement is active.',
       },
       {
         icon: '💵',
@@ -255,7 +279,11 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Brazilians can enter Portugal visa-free for up to 90 days in a 180-day period. To stay and work, the most common paths are the CPLP Mobility Agreement (for cultural/professional ties), the Portugal D3 Highly Qualified Visa, or applying for residency through the Autorização de Residência for Brazilians (ARBr), which grants simplified residency under the bilateral treaty of 1971.',
+        body: [
+          'Brazilians can enter Portugal visa-free for up to 90 days in a 180-day period. To live or work in Portugal, expect to need the right visa from a Portuguese consulate before you travel. This includes CPLP residency. Check the current rules with ',
+          { text: 'AIMA', href: 'https://aima.gov.pt' },
+          '.',
+        ],
       },
       {
         icon: '🚨',
@@ -278,7 +306,7 @@ export const travelPackets = {
       {
         icon: '🍺',
         label: 'Drinking Age',
-        body: 'Brazil\'s legal drinking age is 18, same as Portugal. Beer (especially cold draft chopp) is a central part of Brazilian social life. Drinking in public is generally tolerated. The drunk driving law is strict — zero tolerance in practice (0.05g/L limit), with roadside breathalyzer checkpoints (blitz) common in cities.',
+        body: 'Brazil\'s legal drinking age is 18, same as Portugal. Beer (especially cold draft chopp) is a central part of Brazilian social life. Drinking in public is generally tolerated. Brazil has zero tolerance for drinking and driving. Roadside breathalyzer checkpoints (blitz) are common in cities.',
       },
       {
         icon: '💵',
@@ -293,7 +321,7 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Portugal and Brazil have a long-standing bilateral treaty (Tratado de Amizade, Cooperação e Consulta) that gives Portuguese nationals near-equal status to Brazilians in Brazil. You can live, work, and access most public services without a work visa if you invoke treaty rights (Igualdade de Direitos). Apply at the Brazilian Federal Police for a CRNM residence card. As an EU citizen, you also benefit from Brazil\'s growing digital nomad frameworks.',
+        body: 'Portugal and Brazil have a long-standing bilateral treaty (Tratado de Amizade, Cooperação e Consulta) that gives Portuguese nationals near-equal status to Brazilians in Brazil. You can access most public services if you invoke treaty rights (Igualdade de Direitos). To live or work in Brazil, check the current residence rules for Portuguese citizens with a Brazilian consulate. Apply at the Brazilian Federal Police for a CRNM residence card. As an EU citizen, you also benefit from Brazil\'s growing digital nomad frameworks.',
       },
       {
         icon: '🚨',
@@ -311,7 +339,11 @@ export const travelPackets = {
       {
         icon: '🚗',
         label: 'Driving',
-        body: 'Your Brazilian CNH is accepted in Spain for up to 6 months as a tourist. Spain and Brazil do not have a full license exchange agreement — if you stay longer, you\'ll need to take the Spanish driving test. An IDP (Permissão Internacional para Dirigir) is recommended. Autopistas (toll highways) are widespread; have a card ready.',
+        body: [
+          'As a tourist, you can generally drive with your valid licence, but you may also need an International Driving Permit. Check with ',
+          { text: 'DGT', href: 'https://www.dgt.es' },
+          ' before you travel. Once you become a resident of Spain, your CNH is valid for up to six months. Brazil and Spain have an exchange agreement, so you can usually swap it for a Spanish licence if you got it before becoming a resident. Check the rules with DGT. An IDP (Permissão Internacional para Dirigir) is recommended. Autopistas (toll highways) are widespread; have a card ready.',
+        ],
       },
       {
         icon: '🍺',
@@ -331,7 +363,7 @@ export const travelPackets = {
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'Brazilians can enter Spain (Schengen Area) for up to 90 days in a 180-day period without a visa. Working without authorization is illegal. Spain offers a Digital Nomad Visa (Ley de Startups) requiring proof of remote income from non-Spanish employers (~€2,646/month minimum). Apply at the Spanish consulate in Brazil before departure; processing takes 20–45 days.',
+        body: 'Brazilians can enter Spain (Schengen Area) for up to 90 days in a 180-day period without a visa. Working without authorization is illegal. Spain offers a Digital Nomad Visa (Ley de Startups) requiring proof of remote income from non-Spanish employers. The minimum income changes every year. Check the current amount with the consulate. Apply at the Spanish consulate in Brazil before departure; processing takes 20–45 days.',
       },
       {
         icon: '🚨',
@@ -349,12 +381,12 @@ export const travelPackets = {
       {
         icon: '🚗',
         label: 'Driving',
-        body: 'Your Spanish EU license is valid in Brazil for up to 180 days as a tourist. Spain and Brazil do not have a bilateral license exchange agreement, so for longer stays you\'ll need to take the full Brazilian exam. Traffic drives on the right, same as Spain. Watch out for motorbikes weaving through traffic — very common in Brazilian cities.',
+        body: 'Your Spanish EU license is valid in Brazil for up to 180 days as a tourist. Brazil and Spain have a licence exchange agreement. Check the steps with the Detran in your state. Traffic drives on the right, same as Spain. Watch out for motorbikes weaving through traffic — very common in Brazilian cities.',
       },
       {
         icon: '🍺',
         label: 'Drinking Age',
-        body: 'Brazil\'s drinking age is 18, same as Spain. Ice-cold chopp (draft beer) and caipirinhas are the national favorites. Drinking in public is generally tolerated. Brazil has strict drunk driving laws (0.05g/L) with regular police checkpoints (blitz) in cities — even one drink before driving is risky.',
+        body: 'Brazil\'s drinking age is 18, same as Spain. Ice-cold chopp (draft beer) and caipirinhas are the national favorites. Drinking in public is generally tolerated. Brazil has zero tolerance for drinking and driving. Police checkpoints (blitz) are regular in cities — even one drink before driving is risky.',
       },
       {
         icon: '💵',
@@ -397,17 +429,21 @@ export const travelPackets = {
       {
         icon: '💵',
         label: 'Customs / Money',
-        body: 'Both countries use the euro — no currency exchange needed. As EU member states, there are no customs restrictions for goods for personal use when traveling between them. Card payments work seamlessly across the border. Spanish VAT (IVA) is 21% on most goods, same rate as Portugal.',
+        body: 'Both countries use the euro — no currency exchange needed. As EU member states, there are no customs restrictions for goods for personal use when traveling between them. Card payments work seamlessly across the border. Spanish VAT (IVA) is 21% on most goods.',
       },
       {
         icon: '🏠',
         label: 'Renting',
-        body: 'As an EU citizen, you can rent freely in Spain. For stays over 3 months, register your EU residency at the Oficina de Extranjería and get a NIE. Spanish NIE is required for bank accounts, tax filing, and longer leases. EU freedom of movement applies fully — you don\'t need a visa or work permit to live and work in Spain.',
+        body: [
+          'As an EU citizen, you can rent freely in Spain. If you stay longer than three months, you may need to register as an EU resident. Check the ',
+          { text: 'official steps', href: 'https://europa.eu/youreurope/citizens/residence/' },
+          '. Spanish NIE is required for bank accounts, tax filing, and longer leases. EU freedom of movement applies fully — you don\'t need a visa or work permit to live and work in Spain.',
+        ],
       },
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'EU freedom of movement means you can live, work, and study in Spain indefinitely with your Portuguese passport. No visa, no work permit, no sponsor needed. Register at the local city hall (padrón municipal) and the Spanish tax authority (Agencia Tributaria). Your Portuguese social security contributions may transfer under EU agreements.',
+        body: 'EU freedom of movement means you can live, work, and study in Spain indefinitely with your Portuguese passport. No visa, no work permit, no sponsor needed. Your Portuguese social security contributions may transfer under EU agreements.',
       },
       {
         icon: '🚨',
@@ -440,12 +476,16 @@ export const travelPackets = {
       {
         icon: '🏠',
         label: 'Renting',
-        body: 'As an EU citizen, you have full freedom of movement and can rent or buy property in Portugal freely. For stays over 3 months, register your EU residency at the SEF (Serviço de Estrangeiros e Fronteiras, now AIMA). A NIF (Portuguese tax number) is needed for leases and banking — get it at a Finanças office or through a tax representative online. Lisbon and Porto have tight rental markets; start searching early.',
+        body: [
+          'As an EU citizen, you have full freedom of movement and can rent or buy property in Portugal freely. If you stay longer than three months, you may need to register as an EU resident. Check the ',
+          { text: 'official steps', href: 'https://europa.eu/youreurope/citizens/residence/' },
+          '. A NIF (Portuguese tax number) is needed for leases and banking — get it at a Finanças office or through a tax representative online. Lisbon and Porto have tight rental markets; start searching early.',
+        ],
       },
       {
         icon: '✈️',
         label: 'Visa / Work',
-        body: 'EU freedom of movement gives Spanish nationals the right to live and work in Portugal without a visa or work permit. Register at the local municipality (Junta de Freguesia) and obtain your NIF. Your Spanish social security contributions may transfer under EU portability agreements. Portugal has been actively attracting Spanish remote workers — cost of living is lower and quality of life high.',
+        body: 'EU freedom of movement gives Spanish nationals the right to live and work in Portugal without a visa or work permit. Obtain your NIF. Your Spanish social security contributions may transfer under EU portability agreements. Portugal has been actively attracting Spanish remote workers — cost of living is lower and quality of life high.',
       },
       {
         icon: '🚨',
