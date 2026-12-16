@@ -58,6 +58,11 @@ export async function loadCode(codeKey) {
   return cache[codeKey]
 }
 
+// An article can answer to an id an older copy of the data used
+export function findArticle(data, id) {
+  return data?.articles?.find(a => a.id === id) || data?.articles?.find(a => a.aliases?.includes(id))
+}
+
 export async function loadAllCodes(countryCode) {
   const keys = COUNTRY_CODES[countryCode] || COUNTRY_CODES['BR']
   const results = await Promise.all(keys.map(k => loadCode(k)))
