@@ -71,6 +71,72 @@ const dayNightShader = {
   `
 }
 
+const getPolygonGeometry = feat => feat.geometry
+const getPolygonSideColor = () => null
+
+const INVISIBLE_CAP_MATERIAL = new THREE.MeshBasicMaterial({ visible: false })
+const HOVER_ACTIVE_CAP_MATERIAL = new THREE.MeshBasicMaterial({
+  color: 0xb4e6c8,
+  transparent: true,
+  opacity: 0.35,
+  side: THREE.DoubleSide,
+})
+const HOVER_INACTIVE_CAP_MATERIAL = new THREE.MeshBasicMaterial({
+  color: 0xffffff,
+  transparent: true,
+  opacity: 0.12,
+  side: THREE.DoubleSide,
+})
+
+function buildInactiveBordersLine(features, getCountryCode) {
+  const r = 100 * 1.0041
+  const rad = Math.PI / 180
+  const toPoint = (lng, lat, out) => {
+    const phi = (90 - lat) * rad
+    const theta = (90 - lng) * rad
+    const sinPhi = Math.sin(phi)
+    out.push(
+      r * sinPhi * Math.cos(theta),
+      r * Math.cos(phi),
+      r * sinPhi * Math.sin(theta),
+    )
+  }
+  const positions = []
+  for (const feat of features) {
+    const code = getCountryCode(feat)
+    if (code && ACTIVE_CODES.has(code)) continue
+    const geom = feat?.geometry
+    if (!geom) continue
+    const rings = geom.type === 'Polygon'
+      ? geom.coordinates
+      : geom.type === 'MultiPolygon'
+        ? geom.coordinates.flat(1)
+        : []
+    for (const ring of rings) {
+      for (let i = 0; i < ring.length - 1; i++) {
+        const [lng1, lat1] = ring[i]
+        const [lng2, lat2] = ring[i + 1]
+        const span = Math.max(Math.abs(lng2 - lng1), Math.abs(lat2 - lat1))
+        const steps = span > 5 ? Math.ceil(span / 5) : 1
+        for (let s = 0; s < steps; s++) {
+          const t0 = s / steps
+          const t1 = (s + 1) / steps
+          toPoint(lng1 + (lng2 - lng1) * t0, lat1 + (lat2 - lat1) * t0, positions)
+          toPoint(lng1 + (lng2 - lng1) * t1, lat1 + (lat2 - lat1) * t1, positions)
+        }
+      }
+    }
+  }
+  const geometry = new THREE.BufferGeometry()
+  geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3))
+  const material = new THREE.LineBasicMaterial({
+    color: 0xffffff,
+    transparent: true,
+    opacity: 0.06,
+  })
+  return new THREE.LineSegments(geometry, material)
+}
+
 function sunPosAt(dt) {
   const day = new Date(+dt).setUTCHours(0, 0, 0, 0)
   const t = solar.century(dt)
@@ -159,10 +225,27 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   // Route arc. While a route is active nothing else may move or spin the camera.
   const [globeReady, setGlobeReady] = useState(false)
+  const [routeLanded, setRouteLanded] = useState(false)
   const handleGlobeReady = useCallback(() => setGlobeReady(true), [])
+  const handleLandedChange = useCallback(landed => {
+    setRouteLanded(landed)
+    onRouteLandedChange?.(landed)
+  }, [onRouteLandedChange])
   const routeActive = Boolean(route?.from && route?.to && route.from !== route.to)
+  const isFlightAnimating = routeActive && !routeLanded
   const routeActiveRef = useRef(routeActive)
   const introTimerRef = useRef()
+
+  useEffect(() => {
+    if (!globeReady || !globeRef.current) return
+    globeRef.current.renderer()?.setPixelRatio(Math.min(1.5, window.devicePixelRatio || 1))
+  }, [globeReady, globeRef])
+
+  useEffect(() => {
+    if (!isFlightAnimating) return
+    setHoveredFeat(null)
+    document.body.style.cursor = 'default'
+  }, [isFlightAnimating])
 
   useEffect(() => {
     const wasActive = routeActiveRef.current
@@ -181,7 +264,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     }
   }, [routeActive, globeRef])
 
-  const arcProps = useRouteArc(globeRef, route, globeReady, zooming, onRouteLandedChange)
+  const arcProps = useRouteArc(globeRef, route, globeReady, zooming, handleLandedChange)
 
   // Globe controls
   useEffect(() => {
@@ -233,6 +316,21 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     return numericToAlpha2[String(feat?.id ?? '').padStart(3, '0')] || null
   }, [])
 
+  // Render all faint inactive borders in a single batched draw call instead of ~285 separate LineSegments
+  useEffect(() => {
+    const globe = globeRef.current
+    if (!globeReady || !globe || globeData.length === 0) return
+    const scene = globe.scene()
+    if (!scene) return
+    const borders = buildInactiveBordersLine(globeData, getCountryCode)
+    scene.add(borders)
+    return () => {
+      scene.remove(borders)
+      borders.geometry.dispose()
+      borders.material.dispose()
+    }
+  }, [globeReady, globeData, globeRef, getCountryCode])
+
   const getCountryData = useCallback((feat) => {
     const code = getCountryCode(feat)
     return countries.find(c => c.code === code) || null
@@ -240,15 +338,13 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   const hoveredId = hoveredFeat?.id
 
-  const polygonCapColor = useCallback((feat) => {
+  const polygonCapMaterial = useCallback((feat) => {
     const code = getCountryCode(feat)
     const isHovered = feat.id === hoveredId
     const isActive = code ? ACTIVE_CODES.has(code) : false
-    if (isHovered && isActive) return 'rgba(180, 230, 200, 0.35)'
-    if (isHovered && !isActive) return 'rgba(255, 255, 255, 0.12)'
-    // Fully transparent for inactive, non-hovered — combined
-    // with 0 altitude this means no geometry distortion at all
-    return 'rgba(0, 0, 0, 0)'
+    if (isHovered && isActive) return HOVER_ACTIVE_CAP_MATERIAL
+    if (isHovered && !isActive) return HOVER_INACTIVE_CAP_MATERIAL
+    return INVISIBLE_CAP_MATERIAL
   }, [hoveredId, getCountryCode])
 
   const polygonStroke = useCallback((feat) => {
@@ -260,9 +356,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         ? 'rgba(180, 230, 200, 0.9)'
         : 'rgba(150, 200, 255, 0.75)'
     }
-    // Inactive countries: very faint border, only slightly
-    // brighter on hover, no altitude change accompanying it
-    return isHovered ? 'rgba(255,255,255,0.3)' : 'rgba(255,255,255,0.06)'
+    // Non-hovered inactive borders are rendered in one batched LineSegments object
+    return isHovered ? 'rgba(255,255,255,0.3)' : null
   }, [getCountryCode, hoveredId])
 
   const polygonAltitude = useCallback((feat) => {
@@ -299,6 +394,24 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     }
   }, [getCountryData, onCountryClick, onMobileCountryTap, isMobile])
 
+  const polygonLabel = useCallback(feat => {
+    const data = getCountryData(feat)
+    if (!data) return ''
+    const dotColor = data.active ? '#60a5fa' : '#666'
+    const label = data.active ? '● Law library available' : 'Coming soon'
+    return `<div style="
+      background:rgba(5,13,26,0.92);
+      border:1px solid rgba(96,165,250,0.4);
+      border-radius:10px;padding:8px 14px;
+      color:white;font-family:system-ui;font-size:13px;
+      pointer-events:none;backdrop-filter:blur(8px)
+    ">
+      <span style="font-size:18px">${data.flag || ''}</span>
+      <strong style="margin-left:8px">${data.name}</strong>
+      <div style="color:${dotColor};font-size:11px;margin-top:3px">${label}</div>
+    </div>`
+  }, [getCountryData])
+
   if (!globeMaterial) {
     return (
       <div className="absolute inset-0 flex items-center justify-center"
@@ -324,33 +437,18 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         atmosphereColor="#6ba8d8"
         atmosphereAltitude={0.15}
         polygonsData={globeData}
-        polygonGeoJsonGeometry={feat => feat.geometry}
-        polygonCapColor={polygonCapColor}
-        polygonSideColor={() => 'rgba(0,0,0,0)'}
+        polygonGeoJsonGeometry={getPolygonGeometry}
+        polygonCapMaterial={polygonCapMaterial}
+        polygonSideColor={getPolygonSideColor}
         polygonStrokeColor={polygonStroke}
         polygonAltitude={polygonAltitude}
         polygonsTransitionDuration={300}
         polygonCapCurvatureResolution={5}
+        enablePointerInteraction={!isFlightAnimating}
         onPolygonHover={handleHover}
         onPolygonClick={handleClick}
         onZoom={handleZoom}
-        polygonLabel={feat => {
-          const data = getCountryData(feat)
-          if (!data) return ''
-          const dotColor = data.active ? '#60a5fa' : '#666'
-          const label = data.active ? '● Law library available' : 'Coming soon'
-          return `<div style="
-            background:rgba(5,13,26,0.92);
-            border:1px solid rgba(96,165,250,0.4);
-            border-radius:10px;padding:8px 14px;
-            color:white;font-family:system-ui;font-size:13px;
-            pointer-events:none;backdrop-filter:blur(8px)
-          ">
-            <span style="font-size:18px">${data.flag||''}</span>
-            <strong style="margin-left:8px">${data.name}</strong>
-            <div style="color:${dotColor};font-size:11px;margin-top:3px">${label}</div>
-          </div>`
-        }}
+        polygonLabel={polygonLabel}
       />
     </div>
   )

@@ -126,7 +126,6 @@ export default function useRouteArc(globeRef, route, ready, paused, onLandedChan
         globe.pointOfView(view, DRAW_MS)
         cancelShift = shiftGlobe(globe, offset, DRAW_MS)
       }, FLY_MS))
-      timers.push(setTimeout(() => setProgress({ route, drawn: true }), FLY_MS + DRAW_MS))
     }
 
     return () => {
@@ -142,12 +141,21 @@ export default function useRouteArc(globeRef, route, ready, paused, onLandedChan
     onLandedChange?.(drawn)
   }, [drawn, onLandedChange])
 
-  // Fly the small white airplane once along the active arc, or place it at destination on reduced motion
+  // Fly the small white airplane and draw the arc from the same timing,
+  // or place both at destination on reduced motion.
   useEffect(() => {
     const globe = globeRef.current
     if (!ready || !globe || !started || !scene) return
     const threeScene = globe.scene()
     if (!threeScene) return
+
+    const arcUniforms = []
+    threeScene.traverse(obj => {
+      if (obj.__globeObjType === 'arc') {
+        const dashTranslate = obj.children?.[0]?.material?.uniforms?.dashTranslate
+        if (dashTranslate) arcUniforms.push(dashTranslate)
+      }
+    })
 
     const airplane = createAirplaneMesh()
     airplane.group.scale.setScalar(scene.planeScale)
@@ -163,23 +171,30 @@ export default function useRouteArc(globeRef, route, ready, paused, onLandedChan
       rotMatrix: new THREE.Matrix4(),
     }
 
+    const syncAt = t => {
+      for (let i = 0; i < arcUniforms.length; i++) arcUniforms[i].value = t
+      placeAirplaneOnCurve(airplane.group, scene.curve, t, scratch)
+    }
+
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (reducedMotion) {
-      placeAirplaneOnCurve(airplane.group, scene.curve, 1, scratch)
+      syncAt(1)
       return () => {
         threeScene.remove(airplane.group)
         airplane.dispose()
       }
     }
 
-    placeAirplaneOnCurve(airplane.group, scene.curve, 0, scratch)
+    syncAt(0)
     const began = performance.now()
     let rafId = null
     const step = now => {
       const t = Math.min(1, (now - began) / DRAW_MS)
-      placeAirplaneOnCurve(airplane.group, scene.curve, t, scratch)
+      syncAt(t)
       if (t < 1) {
         rafId = requestAnimationFrame(step)
+      } else {
+        setProgress({ route, drawn: true })
       }
     }
     rafId = requestAnimationFrame(step)
@@ -189,7 +204,7 @@ export default function useRouteArc(globeRef, route, ready, paused, onLandedChan
       threeScene.remove(airplane.group)
       airplane.dispose()
     }
-  }, [globeRef, ready, started, scene])
+  }, [globeRef, ready, started, scene, route])
 
   // Reframe a finished arc when the window changes size or the phone is turned
   useEffect(() => {
@@ -224,11 +239,11 @@ export default function useRouteArc(globeRef, route, ready, paused, onLandedChan
     arcColor: color,
     arcStroke: stroke,
     arcCircularResolution: 12,
-    // One dash as long as the arc slides in once, then the line is made solid
+    // One dash as long as the arc is driven from the same RAF tick as the airplane, then made solid
     arcDashLength: 1,
     arcDashGap: drawn ? 0 : 2,
     arcDashInitialGap: drawn ? 0 : 1,
-    arcDashAnimateTime: drawn ? 0 : DRAW_MS,
+    arcDashAnimateTime: 0,
     arcsTransitionDuration: 0,
     // Glowing dot at each end; the far one appears once the line reaches it
     customLayerData: drawn ? scene.dots : started ? scene.startDot : NONE,
