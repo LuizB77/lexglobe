@@ -170,10 +170,11 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     if (routeActive) {
       clearTimeout(introTimerRef.current)
     } else if (wasActive && globeRef.current) {
-      // Route cleared: resume spinning and back out if we were zoomed in close
+      // Route cleared: resume spinning at the normal distance. This also overrides
+      // any route camera move that is still running.
       const globe = globeRef.current
       globe.controls().autoRotate = true
-      if (globe.pointOfView().altitude < 1.8) globe.pointOfView({ altitude: 1.8 }, 1800)
+      globe.pointOfView({ altitude: 1.8 }, 1800)
     }
   }, [routeActive, globeRef])
 
