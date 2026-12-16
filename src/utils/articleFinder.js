@@ -242,7 +242,7 @@ export function findInCodes(question, country, codes) {
 }
 
 // These US files hold table of contents fragments, not law, until re-imported
-export const EXCLUDED_CODES = ['title8Immigration', 'title15Commerce', 'title20Education', 'title29Labor', 'title42CivilRights']
+export const EXCLUDED_CODES = ['title8Immigration', 'title15Commerce', 'title20Education', 'title29Labor', 'title42CivilRights', 'title26Tax', 'title31Finance', 'title49Transportation']
 
 export const assistantCodes = codes =>
   Object.fromEntries(Object.entries(codes).filter(([key]) => !EXCLUDED_CODES.includes(key)))
