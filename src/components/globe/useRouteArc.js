@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
-import { ARC_END_ALT, describeArc, frameArc, toVec } from './routeGeometry'
+import { ARC_END_ALT, arcControlPoints, describeArc, frameArc, toVec } from './routeGeometry'
+import { createAirplaneMesh, placeAirplaneOnCurve } from './routeAirplane'
 
 const FLY_MS = 1500
 const DRAW_MS = 1800
@@ -91,11 +92,15 @@ export default function useRouteArc(globeRef, route, ready, paused) {
   const scene = useMemo(() => {
     if (!route?.from || !route?.to) return null
     const arc = describeArc(route.from, route.to)
-    // Lines and dots are sized for how far away the camera will end up
+    // Lines, dots, and plane are sized for how far away the camera will end up
     const zoom = Math.min(1.1, Math.max(0.4, frame(arc).view.altitude / 1.8))
     const arcs = GLOW_LAYERS.map(l => ({ ...arc, color: l.color, stroke: l.width * zoom }))
     const dots = [arc.start, arc.end].map(p => ({ ...p, size: 4 * zoom }))
-    return { arc, arcs, startDot: [dots[0]], dots }
+    const controlVectors = arcControlPoints(arc).map(
+      ([x, y, z]) => new THREE.Vector3(x * GLOBE_RADIUS, y * GLOBE_RADIUS, z * GLOBE_RADIUS),
+    )
+    const curve = new THREE.CubicBezierCurve3(...controlVectors)
+    return { arc, arcs, startDot: [dots[0]], dots, curve, planeScale: 2.6 * zoom }
   }, [route])
 
   useEffect(() => {
@@ -132,6 +137,55 @@ export default function useRouteArc(globeRef, route, ready, paused) {
 
   const started = scene !== null && progress.route === route
   const drawn = started && progress.drawn
+
+  // Fly the small white airplane once along the active arc, or place it at destination on reduced motion
+  useEffect(() => {
+    const globe = globeRef.current
+    if (!ready || !globe || !started || !scene) return
+    const threeScene = globe.scene()
+    if (!threeScene) return
+
+    const airplane = createAirplaneMesh()
+    airplane.group.scale.setScalar(scene.planeScale)
+    airplane.group.renderOrder = 2
+    threeScene.add(airplane.group)
+
+    const scratch = {
+      pos: new THREE.Vector3(),
+      tangent: new THREE.Vector3(),
+      up: new THREE.Vector3(),
+      right: new THREE.Vector3(),
+      orthoUp: new THREE.Vector3(),
+      rotMatrix: new THREE.Matrix4(),
+    }
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (reducedMotion) {
+      placeAirplaneOnCurve(airplane.group, scene.curve, 1, scratch)
+      return () => {
+        threeScene.remove(airplane.group)
+        airplane.dispose()
+      }
+    }
+
+    placeAirplaneOnCurve(airplane.group, scene.curve, 0, scratch)
+    const began = performance.now()
+    let rafId = null
+    const step = now => {
+      const t = Math.min(1, (now - began) / DRAW_MS)
+      placeAirplaneOnCurve(airplane.group, scene.curve, t, scratch)
+      if (t < 1) {
+        rafId = requestAnimationFrame(step)
+      }
+    }
+    rafId = requestAnimationFrame(step)
+
+    return () => {
+      if (rafId !== null) cancelAnimationFrame(rafId)
+      threeScene.remove(airplane.group)
+      airplane.dispose()
+    }
+  }, [globeRef, ready, started, scene])
 
   // Reframe a finished arc when the window changes size or the phone is turned
   useEffect(() => {

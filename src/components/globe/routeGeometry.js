@@ -49,19 +49,32 @@ export function describeArc(from, to) {
   }
 }
 
-// The same cubic Bézier that three-globe draws, sampled from start to end
-export function arcPoints({ start, end, angle, altitude }, samples = 40) {
+// The four cubic Bézier control points used by three-globe, in unit globe radii
+export function arcControlPoints({ start, end, angle, altitude }) {
   const a = toVec(start)
   const b = toVec(end)
-  const onGreatCircle = (t, radius) =>
-    mix(a, b, (radius * Math.sin((1 - t) * angle)) / Math.sin(angle), (radius * Math.sin(t * angle)) / Math.sin(angle))
+  const sinAngle = Math.sin(angle)
+  const onGreatCircle = (t, radius) => {
+    if (sinAngle < 1e-6) return a.map(v => v * radius)
+    return mix(
+      a,
+      b,
+      (radius * Math.sin((1 - t) * angle)) / sinAngle,
+      (radius * Math.sin(t * angle)) / sinAngle,
+    )
+  }
   const control = 1 + altitude + (altitude - ARC_END_ALT) * 0.5
-  const p = [
+  return [
     onGreatCircle(0, 1 + ARC_END_ALT),
     onGreatCircle(0.25, control),
     onGreatCircle(0.75, control),
     onGreatCircle(1, 1 + ARC_END_ALT),
   ]
+}
+
+// The same cubic Bézier that three-globe draws, sampled from start to end
+export function arcPoints(arc, samples = 40) {
+  const p = arcControlPoints(arc)
   return Array.from({ length: samples + 1 }, (_, i) => {
     const t = i / samples
     const u = 1 - t
