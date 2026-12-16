@@ -9,7 +9,9 @@ export function getDayOfYear() {
 export async function getDailyLaw(countryCode = 'BR') {
   const CACHE_KEY = 'lexglobe_daily'
   const today = new Date().toISOString().split('T')[0]
-  const cacheKey = `${today}_${countryCode}`
+  // Change this when the library text is re-imported, so a stored copy of the
+  // old text isn't shown for the rest of the day
+  const cacheKey = `${today}_${countryCode}_2026-12-16`
   const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || '{}')
   if (cached[cacheKey]) return cached[cacheKey]
 
@@ -60,6 +62,7 @@ export async function getDailyLaw(countryCode = 'BR') {
   for (const mod of modules) {
     const data = mod.default || mod
     for (const article of data.articles || []) {
+      if (article.revoked || article.vetoed) continue
       allArticles.push({
         ...article,
         codeKey: data.code,

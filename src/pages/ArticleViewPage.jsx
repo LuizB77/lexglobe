@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { loadCode } from '../utils/searchEngine'
+import { loadCode, findArticle } from '../utils/searchEngine'
 import BookmarkButton from '../components/ui/BookmarkButton'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
@@ -81,6 +81,8 @@ export default function ArticleViewPage() {
   const { countryCode, articleId } = useParams()
   const navigate = useNavigate()
   const [article, setArticle] = useState(null)
+  const [source, setSource] = useState(null)
+  const [missingId, setMissingId] = useState(null)
   const [relatedArticles, setRelatedArticles] = useState([])
   const [copied, setCopied] = useState(false)
   const [entered, setEntered] = useState(false)
@@ -97,8 +99,10 @@ export default function ArticleViewPage() {
   useEffect(() => {
     if (!codeKey) return
     loadCode(codeKey).then(data => {
-      const found = data?.articles?.find(a => a.id === articleId)
+      const found = findArticle(data, articleId)
       setArticle(found || null)
+      setMissingId(found ? null : articleId)
+      setSource(data?.sourceUrl ? { url: data.sourceUrl, importedAt: data.importedAt } : null)
       if (found?.relatedArticles?.length) {
         const related = found.relatedArticles.map(relId => {
           const relCodeKey = getCodeKeyFromId(relId)
@@ -132,7 +136,8 @@ export default function ArticleViewPage() {
       return
     }
     setSelectedLang(lang)
-    const cacheKey = `lexglobe_translation_${articleId}_${lang}`
+    // The import date keeps answers about replaced text from being reused
+    const cacheKey = `lexglobe_translation_${articleId}_${lang}${source ? `_${source.importedAt}` : ''}`
     const cached = localStorage.getItem(cacheKey)
     if (cached) { setTranslatedText(cached); return }
 
@@ -190,7 +195,7 @@ export default function ArticleViewPage() {
     setLoadingExplanation(true)
     setExplanation(null)
 
-    const cacheKey = `lexglobe_explain_${articleId}_${lang}`
+    const cacheKey = `lexglobe_explain_${articleId}_${lang}${source ? `_${source.importedAt}` : ''}`
     const cached = localStorage.getItem(cacheKey)
     if (cached) { setExplanation(cached); setLoadingExplanation(false); return }
 
@@ -233,6 +238,17 @@ export default function ArticleViewPage() {
       setExplanation('Error connecting to AI assistant. Please try again.')
     }
     setLoadingExplanation(false)
+  }
+
+  if (missingId === articleId) {
+    return (
+      <PageBackground>
+        <div className="min-h-screen flex flex-col items-center justify-center gap-4 px-6 pt-14 text-center">
+          <p className="text-white/60 text-sm">This article isn&apos;t in the library&apos;s current text of this code.</p>
+          <Link to="/search" className="text-sm underline text-white/60 hover:text-white">Search the library</Link>
+        </div>
+      </PageBackground>
+    )
   }
 
   if (!article) {
@@ -316,6 +332,23 @@ export default function ArticleViewPage() {
             >
               {meta.label}
             </span>
+            {article.revoked && (
+              <span
+                className="ml-2 px-3 py-1 rounded-full text-xs font-semibold"
+                style={{ background: 'rgba(229,62,62,0.18)', color: '#FEB2B2' }}
+              >
+                Revoked · Revogado
+              </span>
+            )}
+            {source && (
+              <p className="text-xs text-white/40 mt-3 break-words">
+                Source:{' '}
+                <a href={source.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-white/70">
+                  {source.url.replace('https://www.', '')}
+                </a>
+                {' '}· imported {source.importedAt}
+              </p>
+            )}
           </GlassCard>
           </motion.div>
 
