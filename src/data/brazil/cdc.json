@@ -18,7 +18,8 @@
         "estabelece",
         "normas"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_2",
@@ -32,7 +33,8 @@
         "jurídica",
         "adquire"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_3",
@@ -46,7 +48,8 @@
         "pessoa",
         "física"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_4",
@@ -60,7 +63,8 @@
         "relações",
         "consumidor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Política Nacional de Relações de Consumo"
     },
     {
       "id": "cdc_5",
@@ -74,7 +78,8 @@
         "criação",
         "público"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Política Nacional de Relações de Consumo"
     },
     {
       "id": "cdc_6",
@@ -88,7 +93,8 @@
         "proteção",
         "contra"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Dos Direitos Básicos do Consumidor"
     },
     {
       "id": "cdc_7",
@@ -102,7 +108,8 @@
         "excluem",
         "outros"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Dos Direitos Básicos do Consumidor"
     },
     {
       "id": "cdc_8",
@@ -116,7 +123,9 @@
         "informações",
         "produto"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Proteção à Saúde e Segurança"
     },
     {
       "id": "cdc_9",
@@ -130,7 +139,9 @@
         "potencialmente",
         "nocivos"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Proteção à Saúde e Segurança"
     },
     {
       "id": "cdc_10",
@@ -144,7 +155,9 @@
         "consumo",
         "produto"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Proteção à Saúde e Segurança"
     },
     {
       "id": "cdc_11",
@@ -155,6 +168,8 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Proteção à Saúde e Segurança",
       "vetoed": true
     },
     {
@@ -169,7 +184,9 @@
         "fabricante",
         "produtor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade pelo Fato do Produto e do Serviço"
     },
     {
       "id": "cdc_13",
@@ -183,7 +200,9 @@
         "importador",
         "comerciante"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade pelo Fato do Produto e do Serviço"
     },
     {
       "id": "cdc_14",
@@ -197,7 +216,9 @@
         "riscos",
         "defeituoso"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade pelo Fato do Produto e do Serviço"
     },
     {
       "id": "cdc_15",
@@ -208,6 +229,8 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade pelo Fato do Produto e do Serviço",
       "vetoed": true
     },
     {
@@ -219,6 +242,8 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade pelo Fato do Produto e do Serviço",
       "vetoed": true
     },
     {
@@ -233,7 +258,9 @@
         "vítimas",
         "evento"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade pelo Fato do Produto e do Serviço"
     },
     {
       "id": "cdc_18",
@@ -247,7 +274,9 @@
         "consumo",
         "partes"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_19",
@@ -261,7 +290,9 @@
         "fornecedores",
         "respondem"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_20",
@@ -275,7 +306,9 @@
         "aqueles",
         "reexecução"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_21",
@@ -289,7 +322,9 @@
         "objetivo",
         "reparação"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_22",
@@ -303,7 +338,9 @@
         "concessionárias",
         "permissionárias"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_23",
@@ -317,7 +354,9 @@
         "qualidade",
         "inadequação"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_24",
@@ -331,7 +370,9 @@
         "serviço",
         "independe"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_25",
@@ -345,7 +386,9 @@
         "vedada",
         "estipulação"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Responsabilidade por Vício do Produto e do Serviço"
     },
     {
       "id": "cdc_26",
@@ -359,7 +402,9 @@
         "serviço",
         "duráveis"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Decadência e da Prescrição"
     },
     {
       "id": "cdc_27",
@@ -373,7 +418,9 @@
         "causados",
         "produto"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Decadência e da Prescrição"
     },
     {
       "id": "cdc_28",
@@ -387,7 +434,9 @@
         "personalidade",
         "quando"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos",
+      "section": "Da Desconsideração da Personalidade Jurídica"
     },
     {
       "id": "cdc_29",
@@ -401,7 +450,9 @@
         "consumidores",
         "pessoas"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Das Disposições Gerais"
     },
     {
       "id": "cdc_30",
@@ -415,7 +466,9 @@
         "precisa",
         "veiculada"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Oferta"
     },
     {
       "id": "cdc_31",
@@ -429,7 +482,9 @@
         "apresentação",
         "serviços"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Oferta"
     },
     {
       "id": "cdc_32",
@@ -443,7 +498,9 @@
         "importadores",
         "deverão"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Oferta"
     },
     {
       "id": "cdc_33",
@@ -457,7 +514,9 @@
         "reembolso",
         "postal"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Oferta"
     },
     {
       "id": "cdc_34",
@@ -471,7 +530,9 @@
         "solidariamente",
         "responsável"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Oferta"
     },
     {
       "id": "cdc_35",
@@ -485,7 +546,9 @@
         "publicidade",
         "fornecedor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Oferta"
     },
     {
       "id": "cdc_36",
@@ -499,7 +562,9 @@
         "imediatamente",
         "identifique"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Publicidade"
     },
     {
       "id": "cdc_37",
@@ -513,7 +578,9 @@
         "abusiva",
         "omissão"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Publicidade"
     },
     {
       "id": "cdc_38",
@@ -527,7 +594,9 @@
         "comunicação",
         "publicitária"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Publicidade"
     },
     {
       "id": "cdc_39",
@@ -541,7 +610,9 @@
         "produtos",
         "produto"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Das Práticas Abusivas"
     },
     {
       "id": "cdc_40",
@@ -555,7 +626,9 @@
         "serviços",
         "fornecedor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Das Práticas Abusivas"
     },
     {
       "id": "cdc_41",
@@ -569,7 +642,9 @@
         "sujeitos",
         "regime"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Das Práticas Abusivas"
     },
     {
       "id": "cdc_42",
@@ -583,7 +658,9 @@
         "inadimplente",
         "exposto"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Cobrança de Dívidas"
     },
     {
       "id": "cdc_42-A",
@@ -597,7 +674,9 @@
         "débitos",
         "apresentados"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Da Cobrança de Dívidas"
     },
     {
       "id": "cdc_43",
@@ -611,7 +690,9 @@
         "crédito",
         "acesso"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Dos Bancos de Dados e Cadastros de Consumidores"
     },
     {
       "id": "cdc_44",
@@ -625,7 +706,9 @@
         "defesa",
         "consumidor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Dos Bancos de Dados e Cadastros de Consumidores"
     },
     {
       "id": "cdc_45",
@@ -636,6 +719,8 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Das Práticas Comerciais",
+      "section": "Dos Bancos de Dados e Cadastros de Consumidores",
       "vetoed": true
     },
     {
@@ -650,7 +735,9 @@
         "consumo",
         "obrigarão"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Disposições Gerais"
     },
     {
       "id": "cdc_47",
@@ -664,7 +751,9 @@
         "maneira",
         "favorável"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Disposições Gerais"
     },
     {
       "id": "cdc_48",
@@ -678,7 +767,9 @@
         "escritos",
         "particulares"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Disposições Gerais"
     },
     {
       "id": "cdc_49",
@@ -692,7 +783,9 @@
         "contar",
         "assinatura"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Disposições Gerais"
     },
     {
       "id": "cdc_50",
@@ -706,7 +799,9 @@
         "conferida",
         "mediante"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Disposições Gerais"
     },
     {
       "id": "cdc_51",
@@ -720,7 +815,9 @@
         "qualquer",
         "direito"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Das Cláusulas Abusivas"
     },
     {
       "id": "cdc_52",
@@ -734,7 +831,9 @@
         "fornecimento",
         "produtos"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Das Cláusulas Abusivas"
     },
     {
       "id": "cdc_53",
@@ -748,7 +847,9 @@
         "compra",
         "móveis"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Das Cláusulas Abusivas"
     },
     {
       "id": "cdc_54",
@@ -762,7 +863,9 @@
         "cláusulas",
         "cláusula"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Proteção Contratual",
+      "section": "Dos Contratos de Adesão"
     },
     {
       "id": "cdc_54-A",
@@ -776,7 +879,8 @@
         "capítulo",
         "superendividamento"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA PREVENÇÃO E DO TRATAMENTO DO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_54-B",
@@ -790,7 +894,8 @@
         "oferta",
         "crédito"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA PREVENÇÃO E DO TRATAMENTO DO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_54-C",
@@ -804,7 +909,8 @@
         "vetado",
         "contratação"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA PREVENÇÃO E DO TRATAMENTO DO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_54-D",
@@ -818,7 +924,8 @@
         "código",
         "fornecedor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA PREVENÇÃO E DO TRATAMENTO DO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_54-E",
@@ -830,6 +937,7 @@
         "incluído"
       ],
       "relatedArticles": [],
+      "chapter": "DA PREVENÇÃO E DO TRATAMENTO DO SUPERENDIVIDAMENTO",
       "vetoed": true
     },
     {
@@ -844,7 +952,8 @@
         "fornecedor",
         "produto"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA PREVENÇÃO E DO TRATAMENTO DO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_54-G",
@@ -858,7 +967,8 @@
         "contrato",
         "fornecedor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA PREVENÇÃO E DO TRATAMENTO DO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_55",
@@ -872,7 +982,8 @@
         "consumo",
         "estados"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Sanções Administrativas"
     },
     {
       "id": "cdc_56",
@@ -886,7 +997,8 @@
         "sanções",
         "cassação"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Sanções Administrativas"
     },
     {
       "id": "cdc_57",
@@ -900,7 +1012,8 @@
         "provisória",
         "graduada"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Sanções Administrativas"
     },
     {
       "id": "cdc_58",
@@ -914,7 +1027,8 @@
         "apreensão",
         "inutilização"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Sanções Administrativas"
     },
     {
       "id": "cdc_59",
@@ -928,7 +1042,8 @@
         "interdição",
         "suspensão"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Sanções Administrativas"
     },
     {
       "id": "cdc_60",
@@ -942,7 +1057,8 @@
         "abusiva",
         "vetado"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Sanções Administrativas"
     },
     {
       "id": "cdc_61",
@@ -1233,7 +1349,8 @@
         "defesa",
         "exercida"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_82",
@@ -1247,7 +1364,8 @@
         "protegidos",
         "código"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_83",
@@ -1261,7 +1379,8 @@
         "protegidos",
         "código"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_84",
@@ -1275,7 +1394,8 @@
         "resultado",
         "prático"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_85",
@@ -1286,6 +1406,7 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Disposições Gerais",
       "vetoed": true
     },
     {
@@ -1297,6 +1418,7 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Disposições Gerais",
       "vetoed": true
     },
     {
@@ -1311,7 +1433,8 @@
         "associação",
         "autora"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_88",
@@ -1325,7 +1448,8 @@
         "regresso",
         "poderá"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_89",
@@ -1336,6 +1460,7 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Disposições Gerais",
       "vetoed": true
     },
     {
@@ -1350,7 +1475,8 @@
         "normas",
         "código"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Disposições Gerais"
     },
     {
       "id": "cdc_91",
@@ -1364,7 +1490,8 @@
         "próprio",
         "interesse"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_92",
@@ -1378,7 +1505,8 @@
         "atuará",
         "sempre"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_93",
@@ -1392,7 +1520,8 @@
         "âmbito",
         "ressalvada"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_94",
@@ -1406,7 +1535,8 @@
         "oficial",
         "interessados"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_95",
@@ -1420,7 +1550,8 @@
         "genérica",
         "fixando"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_96",
@@ -1431,6 +1562,7 @@
         "vetado"
       ],
       "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos",
       "vetoed": true
     },
     {
@@ -1445,7 +1577,8 @@
         "poderão",
         "promovidas"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_98",
@@ -1459,7 +1592,8 @@
         "sentença",
         "condenatória"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_99",
@@ -1473,7 +1607,8 @@
         "decorrentes",
         "condenação"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_100",
@@ -1487,7 +1622,8 @@
         "habilitação",
         "interessados"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações Coletivas Para a Defesa de Interesses Individuais Homogêneos"
     },
     {
       "id": "cdc_101",
@@ -1501,7 +1637,8 @@
         "processo",
         "segurador"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações de Responsabilidade do Fornecedor de Produtos e Serviços"
     },
     {
       "id": "cdc_102",
@@ -1515,7 +1652,8 @@
         "poderão",
         "propor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Das Ações de Responsabilidade do Fornecedor de Produtos e Serviços"
     },
     {
       "id": "cdc_103",
@@ -1529,7 +1667,8 @@
         "parágrafo",
         "julgada"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Coisa Julgada"
     },
     {
       "id": "cdc_104",
@@ -1543,7 +1682,8 @@
         "previstas",
         "parágrafo"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "Da Coisa Julgada"
     },
     {
       "id": "cdc_104-A",
@@ -1557,7 +1697,8 @@
         "dívidas",
         "credor"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA CONCILIAÇÃO NO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_104-B",
@@ -1571,7 +1712,8 @@
         "processo",
         "superendividamento"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA CONCILIAÇÃO NO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_104-C",
@@ -1585,7 +1727,8 @@
         "incluído",
         "superendividamento"
       ],
-      "relatedArticles": []
+      "relatedArticles": [],
+      "chapter": "DA CONCILIAÇÃO NO SUPERENDIVIDAMENTO"
     },
     {
       "id": "cdc_105",

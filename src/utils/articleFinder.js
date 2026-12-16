@@ -2,7 +2,7 @@
 // box query, so this is separate from search() in searchEngine.js.
 import { loadAllCodes } from './searchEngine.js'
 
-const LIMIT = 8
+const LIMIT = 8 // the server accepts a few more, for the previous answer's articles
 
 function normalize(value) {
   return (value || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim()
@@ -115,7 +115,7 @@ what which how much many long when where who whom why
 i you he she it we they my your his her its our their them
 am is are was were be been being do does did have has had can could may might must should will would shall
 get got make need want happens happen take takes time case someone person people
-law laws article section code right legal country brazil brazilian spain spanish portuguese usa united states america american
+law laws article section code right country brazil brazilian spain spanish portuguese usa united states america american
 tell explain say says there any some not no yes more very better example detail details
 melhor detalhe detalhes exemplo pode explicar mejor detalle ejemplo puedes explicame
 `.split(/\s+/).filter(Boolean))
@@ -144,20 +144,34 @@ function indexed(article) {
     const counts = new Map()
     const body = words(article.text).map(stem)
     for (const w of body) counts.set(w, (counts.get(w) || 0) + 1)
-    entry = { title: new Set(words(article.title).map(stem)), counts, length: body.length }
+    entry = {
+      title: new Set(words(article.title).map(stem)),
+      // The chapter and section say what an article is about, even when its own
+      // words don't
+      heading: new Set(words(`${article.chapter || ''} ${article.section || ''}`).map(stem)),
+      text: normalize(article.text),
+      counts,
+      length: body.length,
+    }
     indexCache.set(article, entry)
   }
   return entry
 }
 
+const ASKS_AMOUNT = /\b(quant[oa]s?|cuant[oa]s?|how (many|much|long))\b/
+
+// A figure followed by the word, as in "30 (trinta) dias"
+const amountsOf = (text, term) =>
+  text.match(new RegExp(`\\d[\\d.,]*\\s*(\\([^)]{0,40}\\)\\s*)?${term}`, 'gu'))?.length ?? 0
+
 // BM25: every matched word adds to the score, rare words and titles count for
 // more, and very long articles don't win just by being long
-function rankByWords(terms, entries) {
+function rankByWords(terms, entries, asksAmount) {
   if (!terms.length) return []
   const docs = entries.map(entry => ({ ...entry, ...indexed(entry.source) }))
   const average = docs.reduce((sum, d) => sum + d.length, 0) / docs.length
   const weight = new Map(terms.map(term => {
-    const n = docs.filter(d => d.counts.has(term) || d.title.has(term)).length
+    const n = docs.filter(d => d.counts.has(term) || d.title.has(term) || d.heading.has(term)).length
     return [term, Math.log(1 + (docs.length - n + 0.5) / (n + 0.5))]
   }))
 
@@ -168,10 +182,17 @@ function rankByWords(terms, entries) {
       for (const term of terms) {
         const count = d.counts.get(term) || 0
         const inTitle = d.title.has(term)
-        if (!count && !inTitle) continue
+        const inHeading = d.heading.has(term)
+        if (!count && !inTitle && !inHeading) continue
         matched++
         const frequency = count * 2.2 / (count + 1.2 * (0.25 + 0.75 * d.length / average))
-        score += weight.get(term) * (frequency + (inTitle ? 1.5 : 0))
+        score += weight.get(term) * (frequency + (inTitle ? 1.5 : 0) + (inHeading ? 2 : 0))
+        // "How many days?" is answered by articles that state numbers of days,
+        // and more so by one that sets out several
+        if (asksAmount) {
+          const stated = amountsOf(d.text, term)
+          score += weight.get(term) * 4 * stated / (stated + 2)
+        }
       }
       // A state constitution is rarely what a general question is about
       if (STATE_CODES.includes(d.article.codeKey)) score *= 0.6
@@ -209,8 +230,10 @@ export function findInCodes(question, country, codes) {
   }
 
   const terms = queryTerms(rest)
-  let ranked = rankByWords(terms, keys.length ? inNamed : entries)
-  if (!ranked.length && keys.length) ranked = rankByWords(terms, entries)
+  const inForce = list => list.filter(e => !e.source.revoked && !e.source.vetoed)
+  const asksAmount = ASKS_AMOUNT.test(text)
+  let ranked = rankByWords(terms, inForce(keys.length ? inNamed : entries), asksAmount)
+  if (!ranked.length && keys.length) ranked = rankByWords(terms, inForce(entries), asksAmount)
   if (!ranked.length) return []
   // With several words, an article sharing only one of them is noise once
   // others share more
@@ -218,6 +241,12 @@ export function findInCodes(question, country, codes) {
   return ranked.filter(r => r.matched >= Math.min(most, 2)).slice(0, LIMIT).map(r => r.article)
 }
 
+// These US files hold table of contents fragments, not law, until re-imported
+export const EXCLUDED_CODES = ['title8Immigration', 'title15Commerce', 'title20Education', 'title29Labor', 'title42CivilRights']
+
+export const assistantCodes = codes =>
+  Object.fromEntries(Object.entries(codes).filter(([key]) => !EXCLUDED_CODES.includes(key)))
+
 export async function findArticles(question, country) {
-  return findInCodes(question, country, await loadAllCodes(country))
+  return findInCodes(question, country, assistantCodes(await loadAllCodes(country)))
 }

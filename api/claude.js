@@ -4,9 +4,11 @@
 import Anthropic from '@anthropic-ai/sdk'
 
 const MODEL = 'claude-sonnet-4-6'
-const MAX_BODY_BYTES = 300_000
-const MAX_ARTICLE = 20_000 // the longest article in the library is about 18,400
-const MAX_ARTICLES_TOTAL = 100_000
+const MAX_BODY_BYTES = 500_000
+const MAX_ARTICLE = 30_000 // the longest article in the library is about 23,400
+const MAX_PART = 6_000 // translations arrive in parts; see src/utils/translate.js
+const MAX_ARTICLES = 12
+const MAX_ARTICLES_TOTAL = 150_000
 const MAX_QUESTION = 2_000
 const MAX_HISTORY_ITEMS = 20
 const MAX_HISTORY_ITEM = 8_000
@@ -63,27 +65,26 @@ const TASKS = {
     const language = Object.hasOwn(LANGUAGES, inputs.lang) && LANGUAGES[inputs.lang]
     if (!language) throw new BadInput(400, 'invalid_input')
     return {
-      max_tokens: 1500,
-      messages: user(`Translate the following legal article text to ${language}. Keep legal terminology accurate. Keep article numbers and section references exactly as they appear. Return only the translated text, nothing else.\n\nArticle: ${text(inputs.text, MAX_ARTICLE)}`),
+      max_tokens: 4000,
+      messages: user(`Translate the following legal article text to ${language}. It may be one part of a longer article: translate all of it and add nothing. Keep legal terminology accurate. Keep article numbers, section references and line breaks exactly as they appear. Return only the translated text, nothing else.\n\nArticle: ${text(inputs.text, MAX_PART)}`),
     }
   },
 
   explain(inputs) {
     if (inputs.lang !== 'pt' && inputs.lang !== 'en') throw new BadInput(400, 'invalid_input')
     const { number, title, text: body } = article(inputs)
-    const excerpt = body.slice(0, 800)
     return {
-      max_tokens: 400,
+      max_tokens: 1000,
       messages: user(inputs.lang === 'pt'
-        ? `Explique o Art. ${number} (${title}) de forma clara e simples, como se estivesse explicando para alguém sem formação jurídica. Use linguagem do dia a dia, dê um exemplo prático se possível. Máximo 3 parágrafos curtos.\n\nTexto do artigo: ${excerpt}`
-        : `Explain Art. ${number} (${title}) in plain English, as if explaining to someone with no legal background. Use everyday language and give a practical example if possible. Maximum 3 short paragraphs.\n\nArticle text: ${excerpt}`),
+        ? `Explique o Art. ${number} (${title}) de forma clara e simples, como se estivesse explicando para alguém sem formação jurídica. Use linguagem do dia a dia, dê um exemplo prático se possível. Máximo 3 parágrafos curtos.\n\nTexto do artigo: ${body}`
+        : `Explain Art. ${number} (${title}) in plain English, as if explaining to someone with no legal background. Use everyday language and give a practical example if possible. Maximum 3 short paragraphs.\n\nArticle text: ${body}`),
     }
   },
 
   daily(inputs) {
     const { number, title, text: body } = article(inputs)
     return {
-      max_tokens: 1000,
+      max_tokens: 1500,
       messages: user(`Explique este artigo de lei de forma clara para estudantes e imigrantes. Use linguagem simples, dê um exemplo prático. Máximo 3 parágrafos curtos. Responda em português.\n\nArtigo: Art. ${number} - ${title}\nTexto: ${body}`),
     }
   },
@@ -105,7 +106,7 @@ const TASKS = {
     while (history[0]?.role === 'assistant') history.shift()
 
     let articlesLength = 0
-    const context = list(inputs.articles ?? [], 8).map(a => {
+    const context = list(inputs.articles ?? [], MAX_ARTICLES).map(a => {
       const { number, title, text: body } = article(a)
       articlesLength += body.length
       return `[${text(a.codeName, 200, { optional: true })} - Art. ${number} - ${title}]\n${body}`
@@ -156,11 +157,11 @@ async function handle(request) {
   if (!fromThisSite(request)) return reply(403, { error: 'forbidden' })
 
   let params
+  let body
   try {
     if (Number(request.headers.get('content-length')) > MAX_BODY_BYTES) throw new BadInput(413, 'input_too_long')
     const raw = await request.text()
     if (new TextEncoder().encode(raw).length > MAX_BODY_BYTES) throw new BadInput(413, 'input_too_long')
-    let body
     try {
       body = JSON.parse(raw)
     } catch {
@@ -184,6 +185,11 @@ async function handle(request) {
     const message = await client.messages.create({ model: MODEL, ...params })
     const answer = message.content.find(block => block.type === 'text')?.text?.trim()
     if (!answer) return reply(502, { error: 'unavailable' })
+    // These answers are saved by the browser, so half an answer is no answer
+    if (body.task !== 'assistant' && message.stop_reason === 'max_tokens') {
+      console.error('Claude answer was cut off:', body.task)
+      return reply(502, { error: 'cut_off' })
+    }
     return reply(200, { text: answer })
   } catch (err) {
     // Status and type only: nothing from the request or the key goes to the logs

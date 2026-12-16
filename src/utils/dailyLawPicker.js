@@ -6,12 +6,22 @@ export function getDayOfYear() {
   return Math.floor(diff / oneDay)
 }
 
+const CACHE_KEY = 'lexglobe_daily'
+// Change the date when the library text is re-imported, so a stored copy of the
+// old text isn't shown for the rest of the day
+const keyFor = (date, countryCode) => `${date}_${countryCode}_2026-12-16`
+
+// Kept with that day's article, so later visits don't ask the AI again
+export function saveExplanation(entry, explanation, countryCode = 'BR') {
+  const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || '{}')
+  const key = keyFor(entry.date, countryCode)
+  cached[key] = { ...entry, explanation }
+  localStorage.setItem(CACHE_KEY, JSON.stringify(cached))
+}
+
 export async function getDailyLaw(countryCode = 'BR') {
-  const CACHE_KEY = 'lexglobe_daily'
   const today = new Date().toISOString().split('T')[0]
-  // Change this when the library text is re-imported, so a stored copy of the
-  // old text isn't shown for the rest of the day
-  const cacheKey = `${today}_${countryCode}_2026-12-16`
+  const cacheKey = keyFor(today, countryCode)
   const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || '{}')
   if (cached[cacheKey]) return cached[cacheKey]
 

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
-import { getDailyLaw } from '../utils/dailyLawPicker'
+import { getDailyLaw, saveExplanation } from '../utils/dailyLawPicker'
 import { askClaude } from '../utils/claude'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
@@ -58,16 +58,12 @@ export default function DailyLawPage() {
           title: law.title,
           text: law.text,
         })
-        const CACHE_KEY = 'lexglobe_daily'
-        const todayKey = new Date().toISOString().split('T')[0]
-        try {
-          const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || '{}')
-          if (cached[todayKey]) {
-            cached[todayKey].explanation = text
-            localStorage.setItem(CACHE_KEY, JSON.stringify(cached))
-          }
-        } catch {}
         setExplanation(text)
+        try {
+          saveExplanation(law, text)
+        } catch (err) {
+          console.error('Could not save the explanation:', err)
+        }
       } catch (err) {
         console.error('Explanation error:', err)
       }

@@ -1,8 +1,9 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { loadCode, findArticle } from '../utils/searchEngine'
 import { askClaude } from '../utils/claude'
+import { translateArticle } from '../utils/translate'
 import FormattedText from '../components/ui/FormattedText'
 import BookmarkButton from '../components/ui/BookmarkButton'
 import PageBackground from '../components/ui/PageBackground'
@@ -94,6 +95,8 @@ export default function ArticleViewPage() {
   const [translatedText, setTranslatedText] = useState(null)
   const [translating, setTranslating] = useState(false)
   const [selectedLang, setSelectedLang] = useState('original')
+  // A long translation can finish after the reader has moved on
+  const translationRequest = useRef(0)
 
   const codeKey = getCodeKeyFromId(articleId)
   const meta = CODE_META[codeKey] || { label: 'Legal Code', color: '#6B8CAE', spine: '#FFD700' }
@@ -120,6 +123,7 @@ export default function ArticleViewPage() {
   }, [articleId, codeKey])
 
   useEffect(() => {
+    translationRequest.current++
     setTranslatedText(null)
     setSelectedLang('original')
     setTranslating(false)
@@ -132,24 +136,28 @@ export default function ArticleViewPage() {
   }
 
   async function handleTranslate(lang) {
+    const request = ++translationRequest.current
     if (lang === 'original') {
       setSelectedLang('original')
       setTranslatedText(null)
+      setTranslating(false)
       return
     }
     setSelectedLang(lang)
     // The import date keeps answers about replaced text from being reused
     const cacheKey = `lexglobe_translation_${articleId}_${lang}${source ? `_${source.importedAt}` : ''}`
     const cached = localStorage.getItem(cacheKey)
-    if (cached) { setTranslatedText(cached); return }
+    if (cached) { setTranslatedText(cached); setTranslating(false); return }
 
     setTranslating(true)
     try {
-      const translated = await askClaude('translate', { lang, text: article.text })
-      setTranslatedText(translated)
+      const translated = await translateArticle(article.text, lang)
       localStorage.setItem(cacheKey, translated)
+      if (request !== translationRequest.current) return
+      setTranslatedText(translated)
     } catch (err) {
       console.error('Translation error:', err)
+      if (request !== translationRequest.current) return
       setTranslatedText(
         lang === 'pt' ? '⚠️ Não foi possível traduzir agora. Tente novamente mais tarde.'
         : lang === 'es' ? '⚠️ No se pudo traducir ahora. Inténtalo de nuevo más tarde.'
@@ -174,7 +182,7 @@ export default function ArticleViewPage() {
         lang,
         number: article.number,
         title: article.title,
-        text: article.text.slice(0, 800),
+        text: article.text,
       })
       setExplanation(text)
       localStorage.setItem(cacheKey, text)

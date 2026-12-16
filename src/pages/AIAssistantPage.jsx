@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { useParams, useSearchParams, useNavigate } from 'react-router-dom'
-import { loadCode } from '../utils/searchEngine'
-import { findArticles, hasSearchTerms } from '../utils/articleFinder'
+import { loadCode, findArticle } from '../utils/searchEngine'
+import { findArticles, hasSearchTerms, EXCLUDED_CODES } from '../utils/articleFinder'
 import FormattedText from '../components/ui/FormattedText'
 import { askClaude } from '../utils/claude'
 import countries from '../data/countries.json'
@@ -68,6 +68,8 @@ const PREFIX_TO_CODE = {
   t49: 'title49Transportation',
 }
 
+const EXCLUDED_MESSAGE = "The assistant can't use this code yet: the library's copy of it is incomplete. You can ask about other laws."
+
 const NOT_FOUND = {
   pt: 'Não encontrei nenhum artigo sobre isso na biblioteca. Tente reformular a pergunta ou usar o número do artigo (ex: artigo 157).',
   es: 'No encontré ningún artículo sobre esto en la biblioteca. Intenta reformular la pregunta o usar el número del artículo (ej.: artículo 38).',
@@ -80,12 +82,12 @@ const notFoundMessage = country =>
 // last answer so a follow-up keeps its context. Sized to the server's limits.
 function pickArticles(found, previous) {
   const unique = new Map()
-  for (const a of [...found.slice(0, previous.length ? 5 : 8), ...previous, ...found]) {
+  for (const a of [...found, ...previous.slice(0, 4)]) {
     unique.set(`${a.codeName}:${a.number}:${a.text}`, a)
   }
   let total = 0
-  return [...unique.values()].slice(0, 8).filter(a => {
-    if (total + a.text.length > 100000) return false
+  return [...unique.values()].slice(0, 12).filter(a => {
+    if (total + a.text.length > 150000) return false
     total += a.text.length
     return true
   })
@@ -126,7 +128,11 @@ export default function AIAssistantPage() {
   const preloadArticleId = searchParams.get('article')
 
   const country = countries.find(c => c.code === countryCode)
-  const [messages, setMessages] = useState([])
+  // "Ask follow-up" on a title the assistant can't use says so from the start
+  const [messages, setMessages] = useState(() =>
+    EXCLUDED_CODES.includes(getCodeKeyFromId(preloadArticleId))
+      ? [{ role: 'assistant', content: EXCLUDED_MESSAGE, skip: true }]
+      : [])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
   const [preloadedArticle, setPreloadedArticle] = useState(null)
@@ -138,8 +144,9 @@ export default function AIAssistantPage() {
     if (!preloadArticleId) return
     const codeKey = getCodeKeyFromId(preloadArticleId)
     if (!codeKey) return
+    if (EXCLUDED_CODES.includes(codeKey)) return
     loadCode(codeKey).then(data => {
-      const found = data?.articles?.find(a => a.id === preloadArticleId)
+      const found = findArticle(data, preloadArticleId)
       if (found) {
         setPreloadedArticle(found)
         const meta = CODE_META[codeKey]
