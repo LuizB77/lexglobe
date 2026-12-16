@@ -1,3 +1,4 @@
+// Brazil is left out: its data comes only from scripts/import-brazil.mjs
 import { readFileSync, writeFileSync } from 'fs'
 import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
@@ -79,21 +80,6 @@ const title8 = [
 ]
 
 // ============================================================
-// BRAZIL — Top 50 key articles (supplement existing)
-// ============================================================
-const brazilConstituicao = [
-  { id: 'cf_150', number: '150', title: 'Limitações ao Poder de Tributar', text: 'Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios: I - exigir ou aumentar tributo sem lei que o estabeleça; II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente; III - cobrar tributos em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído; IV - utilizar tributo com efeito de confisco; V - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou intermunicipais.', tags: ['tributo', 'imposto', 'tributação', 'contribuinte', 'fiscal'], relatedArticles: ['cf_145', 'cf_153'] },
-  { id: 'cf_37', number: '37', title: 'Administração Pública', text: 'A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência. II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos. IV - durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira.', tags: ['administração pública', 'concurso público', 'legalidade', 'moralidade', 'servidor'], relatedArticles: ['cf_5', 'cf_41'] },
-  { id: 'cf_144', number: '144', title: 'Segurança Pública', text: 'A segurança pública, dever do Estado e de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos: I - polícia federal; II - polícia rodoviária federal; III - polícia ferroviária federal; IV - polícias civis; V - polícias militares e corpos de bombeiros militares; VI - polícias penais federal, estaduais e distrital.', tags: ['segurança pública', 'polícia', 'ordem pública', 'estado'], relatedArticles: ['cf_5', 'cf_37'] },
-]
-
-const brazilCodigoPenal = [
-  { id: 'cp_155', number: '155', title: 'Furto', text: 'Subtrair, para si ou para outrem, coisa alheia móvel: Pena - reclusão, de um a quatro anos, e multa. § 1º - A pena aumenta-se de um terço, se o crime é praticado durante o repouso noturno. § 4º - A pena é de reclusão de dois a oito anos, e multa, se o furto é cometido: I - com destruição ou rompimento de obstáculo; II - com abuso de confiança, ou mediante fraude, escalada ou destreza; III - com emprego de chave falsa; IV - mediante concurso de duas ou mais pessoas.', tags: ['furto', 'subtração', 'coisa', 'reclusão', 'crime contra patrimônio'], relatedArticles: ['cp_157', 'cp_171'] },
-  { id: 'cp_217a', number: '217-A', title: 'Estupro de Vulnerável', text: 'Ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 anos: Pena - reclusão, de 8 a 15 anos. § 1º Incorre na mesma pena quem pratica as ações descritas no caput com alguém que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, ou que, por qualquer outra causa, não pode oferecer resistência. § 3º Se da conduta resulta lesão corporal de natureza grave: Pena - reclusão, de 10 a 20 anos. § 4º Se da conduta resulta morte: Pena - reclusão, de 12 a 30 anos.', tags: ['estupro', 'vulnerável', 'menor', 'crime sexual', 'proteção'], relatedArticles: ['cp_213', 'eca_217'] },
-  { id: 'cp_302', number: '302', title: 'Homicídio Culposo na Direção de Veículo', text: 'Praticar homicídio culposo na direção de veículo automotor: Penas - detenção ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor. § 1o No homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de um terço à metade, se o agente: I - não possuir Permissão para Dirigir ou Carteira de Habilitação; II - praticá-lo em faixa de pedestres ou na calçada; III - deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do acidente.', tags: ['homicídio culposo', 'trânsito', 'direção', 'veículo', 'acidente'], relatedArticles: ['cp_121', 'cp_303'] },
-]
-
-// ============================================================
 // PORTUGAL — Top 50 key articles
 // ============================================================
 const portugalConstituicao = [
@@ -146,10 +132,6 @@ mergeArticles(join(BASE, 'usa', 'usConstitution.json'), usConstitution)
 mergeArticles(join(BASE, 'usa', 'title18Criminal.json'), title18)
 mergeArticles(join(BASE, 'usa', 'title42CivilRights.json'), title42)
 mergeArticles(join(BASE, 'usa', 'title8Immigration.json'), title8)
-
-console.log('\n🇧🇷 Brazil:')
-mergeArticles(join(BASE, 'brazil', 'constituicao.json'), brazilConstituicao)
-mergeArticles(join(BASE, 'brazil', 'codigoPenal.json'), brazilCodigoPenal)
 
 console.log('\n🇵🇹 Portugal:')
 mergeArticles(join(BASE, 'portugal', 'constituicaoPT.json'), portugalConstituicao)

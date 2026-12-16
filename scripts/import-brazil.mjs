@@ -113,6 +113,38 @@ const isRubric = line => !line.row && !isStructural(line)
 
 const plain = number => Number(number.replace(/\./g, ''))
 // Sorts 359 < 359-A < 359-M < 359-M-A < 359-N
+// The chapter and section each article sits under, e.g. "Das Férias Anuais"
+const LEVELS = ['parte', 'livro', 'titulo', 'capitulo', 'secao', 'subsecao']
+const CHAPTER = LEVELS.indexOf('capitulo')
+const levelOf = text => LEVELS.indexOf(text.match(/^\p{L}+/u)?.[0].normalize('NFD').replace(/\p{M}/gu, '').toLowerCase())
+
+function trackHeadings() {
+  let open = [] // divisions we are inside, outermost first
+  let naming = null // the division whose name lines are still coming
+  return {
+    reset() { open = []; naming = null },
+    read(line) {
+      const level = isStructural(line) ? levelOf(line.text) : -1
+      if (level >= 0) {
+        naming = { level, names: [] }
+        open = [...open.filter(d => d.level < level), naming]
+        // "CAPÍTULO IV - DAS FÉRIAS" carries its name on the same line
+        const rest = withoutNotes(line.text.replace(/^\p{L}+\s*([IVXLC]+(-[A-Z])?\b|[ÚU]nic[oa])?[\s\-–—.]*/iu, ''))
+        if (rest) naming.names.push(rest)
+      } else if (naming && isStructural(line)) {
+        if (withoutNotes(line.text) && !isNote(line.text)) naming.names.push(withoutNotes(line.text))
+      } else naming = null
+    },
+    current() {
+      const name = list => list.flatMap(d => d.names).join(' - ')
+      return {
+        chapter: name(open.filter(d => d.level === CHAPTER)),
+        section: name(open.filter(d => d.level > CHAPTER)),
+      }
+    },
+  }
+}
+
 const order = (base, suffix = '') => {
   const [a = 0, b = 0] = suffix.split('-').filter(Boolean).map(letter => letter.charCodeAt(0) - 64)
   return base * 10_000 + a * 100 + b
@@ -126,6 +158,7 @@ export function parseArticles(lines, log = () => {}) {
   let pending = [] // lines that may be the next article's heading, or part of this one
   let ended = false
   let last = 0
+  const headings = trackHeadings()
 
   const keepPending = () => {
     if (current) current.lines.push(...pending.map(l => l.text))
@@ -138,7 +171,7 @@ export function parseArticles(lines, log = () => {}) {
   const start = (base, suffix, firstLine) => {
     const rubric = pending.map(l => l.text).filter(t => !isNote(t))
     pending = []
-    current = { base, suffix, number: suffix ? `${base}-${suffix}` : String(base), rubric: rubric.join(' '), lines: [firstLine] }
+    current = { base, suffix, number: suffix ? `${base}-${suffix}` : String(base), rubric: rubric.join(' '), lines: [firstLine], ...headings.current() }
     section.push(current)
     last = order(base, suffix)
   }
@@ -149,10 +182,12 @@ export function parseArticles(lines, log = () => {}) {
       close()
       section = adct
       ended = false
+      headings.reset()
       last = 0
       continue
     }
     if (ended) continue
+    headings.read(line)
 
     const range = text.match(RANGE)
     if (range && order(plain(range[1])) > last && /Revogad/i.test(text)) {
@@ -258,6 +293,8 @@ export function toEntry(article, id, number) {
     text,
     tags: tagsFor(text),
     relatedArticles: [],
+    ...(article.chapter && { chapter: article.chapter }),
+    ...(article.section && { section: article.section }),
     ...(status && /revogad|suprimid/i.test(status) && { revoked: true }),
     ...(status && /vetad/i.test(status) && { vetoed: true }),
   }
