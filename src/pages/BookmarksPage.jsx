@@ -6,6 +6,8 @@ import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
 
 const CODE_META = {
+  constituicaoSP: { label: 'Constituição SP', spine: '#FFD700', color: '#5B8DB8' },
+  constituicaoRJ: { label: 'Constituição RJ', spine: '#FFD700', color: '#66BB6A' },
   constituicao: { label: 'Constituição Federal', spine: '#FFD700', color: '#FFD700' },
   codigoPenal:  { label: 'Código Penal', spine: '#E53E3E', color: '#ff6b6b' },
   codigoCivil:  { label: 'Código Civil', spine: '#7F77DD', color: '#a89fe8' },
@@ -27,6 +29,7 @@ const CODE_META = {
 }
 
 const PREFIX_TO_CODE = {
+  csp: 'constituicaoSP', crj: 'constituicaoRJ',
   cf: 'constituicao', cp: 'codigoPenal', cc: 'codigoCivil',
   clt: 'clt', eca: 'eca', cdc: 'cdc',
   cfpt: 'constituicaoPT', cppt: 'codigoPenalPT', ccpt: 'codigoCivilPT',
