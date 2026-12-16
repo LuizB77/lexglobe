@@ -1,8 +1,8 @@
 const COUNTRIES = [
-  { code: 'BR', label: '🇧🇷 Brazil' },
-  { code: 'PT', label: '🇵🇹 Portugal' },
-  { code: 'ES', label: '🇪🇸 Spain' },
-  { code: 'US', label: '🇺🇸 US' },
+  { code: 'BR', name: 'Brazil', label: '🇧🇷 Brazil' },
+  { code: 'PT', name: 'Portugal', label: '🇵🇹 Portugal' },
+  { code: 'ES', name: 'Spain', label: '🇪🇸 Spain' },
+  { code: 'US', name: 'US', label: '🇺🇸 US' },
 ]
 
 function CountrySelect({ label, value, taken, onChange }) {
@@ -29,10 +29,14 @@ function CountrySelect({ label, value, taken, onChange }) {
   )
 }
 
-export default function RoutePicker({ from, to, onChange }) {
+export default function RoutePicker({ from, to, onChange, showAction = false, onOpenPacket }) {
+  const fromName = COUNTRIES.find(c => c.code === from)?.name
+  const toName = COUNTRIES.find(c => c.code === to)?.name
+  const canOpenPacket = Boolean(showAction && fromName && toName && from !== to)
+
   return (
     // Wrapper ignores pointer events so the globe stays draggable around the card
-    <div className="absolute top-16 left-0 right-0 z-10 flex justify-center px-2 sm:px-3 pointer-events-none">
+    <div className="absolute top-16 left-0 right-0 z-10 flex flex-col items-center gap-2 px-2 sm:px-3 pointer-events-none">
       <div
         role="group"
         aria-label="Plan a route"
@@ -59,6 +63,23 @@ export default function RoutePicker({ from, to, onChange }) {
           </button>
         )}
       </div>
+
+      {canOpenPacket && (
+        <button
+          type="button"
+          onClick={onOpenPacket}
+          className="pointer-events-auto px-4 py-2 rounded-full text-xs sm:text-sm font-semibold
+            text-[#6B8CAE] border border-[#6B8CAE] transition-colors"
+          style={{
+            background: 'rgba(5,10,20,0.82)',
+            backdropFilter: 'blur(20px)',
+          }}
+          onMouseEnter={e => (e.currentTarget.style.background = 'rgba(107,140,174,0.22)')}
+          onMouseLeave={e => (e.currentTarget.style.background = 'rgba(5,10,20,0.82)')}
+        >
+          See what you need: {fromName} → {toName}
+        </button>
+      )}
     </div>
   )
 }

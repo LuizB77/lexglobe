@@ -85,12 +85,12 @@ const keepPosition = () => {}
 
 // Flies the camera along the picked route and returns the arc props for <Globe>.
 // `route` must be a new object every time the selection changes.
-export default function useRouteArc(globeRef, route, ready, paused) {
+export default function useRouteArc(globeRef, route, ready, paused, onLandedChange) {
   const [progress, setProgress] = useState({ route: null, drawn: false })
   const drawnRef = useRef(null)
 
   const scene = useMemo(() => {
-    if (!route?.from || !route?.to) return null
+    if (!route?.from || !route?.to || route.from === route.to) return null
     const arc = describeArc(route.from, route.to)
     // Lines, dots, and plane are sized for how far away the camera will end up
     const zoom = Math.min(1.1, Math.max(0.4, frame(arc).view.altitude / 1.8))
@@ -137,6 +137,10 @@ export default function useRouteArc(globeRef, route, ready, paused) {
 
   const started = scene !== null && progress.route === route
   const drawn = started && progress.drawn
+
+  useEffect(() => {
+    onLandedChange?.(drawn)
+  }, [drawn, onLandedChange])
 
   // Fly the small white airplane once along the active arc, or place it at destination on reduced motion
   useEffect(() => {

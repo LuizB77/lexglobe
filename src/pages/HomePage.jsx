@@ -130,6 +130,7 @@ export default function HomePage() {
   const [usaHovered, setUsaHovered] = useState(false)
   const [authModal, setAuthModal] = useState(null) // { country, globeInstance }
   const [route, setRoute] = useState({ from: '', to: '' })
+  const [routeLanded, setRouteLanded] = useState(false)
   const [showHero, setShowHero] = useState(() => {
     const lastVisit = localStorage.getItem('lexglobe_last_visit')
     if (!lastVisit) return true
@@ -215,6 +216,7 @@ export default function HomePage() {
         globeRef={globeRef}
         route={route}
         zooming={isZooming}
+        onRouteLandedChange={setRouteLanded}
         onMobileCountryTap={(country) => {
           if (country?.code === 'BR') {
             setBrazilHovered(true)
@@ -263,7 +265,16 @@ export default function HomePage() {
 
       {/* Hidden under the hero, auth modal and coming-soon panel */}
       {!showHero && !authModal && !comingSoonCountry && (
-        <RoutePicker from={route.from} to={route.to} onChange={setRoute} />
+        <RoutePicker
+          from={route.from}
+          to={route.to}
+          showAction={routeLanded}
+          onChange={nextRoute => {
+            setRouteLanded(false)
+            setRoute(nextRoute)
+          }}
+          onOpenPacket={() => navigate(`/travel/${route.from}/${route.to}`)}
+        />
       )}
 
       <CountryHoverPanel

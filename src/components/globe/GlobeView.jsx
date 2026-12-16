@@ -78,7 +78,7 @@ function sunPosAt(dt) {
   return [longitude - solar.equationOfTime(t) / 4, solar.declination(t)]
 }
 
-export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming }) {
+export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming, onRouteLandedChange }) {
   const internalRef = useRef()
   const globeRef = externalRef || internalRef
   const [globeData, setGlobeData] = useState([])
@@ -160,7 +160,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   // Route arc. While a route is active nothing else may move or spin the camera.
   const [globeReady, setGlobeReady] = useState(false)
   const handleGlobeReady = useCallback(() => setGlobeReady(true), [])
-  const routeActive = Boolean(route?.from && route?.to)
+  const routeActive = Boolean(route?.from && route?.to && route.from !== route.to)
   const routeActiveRef = useRef(routeActive)
   const introTimerRef = useRef()
 
@@ -169,6 +169,9 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     routeActiveRef.current = routeActive
     if (routeActive) {
       clearTimeout(introTimerRef.current)
+      if (globeRef.current) {
+        globeRef.current.controls().autoRotate = false
+      }
     } else if (wasActive && globeRef.current) {
       // Route cleared: resume spinning at the normal distance. This also overrides
       // any route camera move that is still running.
@@ -178,7 +181,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     }
   }, [routeActive, globeRef])
 
-  const arcProps = useRouteArc(globeRef, route, globeReady, zooming)
+  const arcProps = useRouteArc(globeRef, route, globeReady, zooming, onRouteLandedChange)
 
   // Globe controls
   useEffect(() => {
