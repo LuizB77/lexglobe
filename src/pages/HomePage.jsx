@@ -5,6 +5,7 @@ import GlobeView from '../components/globe/GlobeView'
 import ComingSoonPanel from '../components/panels/ComingSoonPanel'
 import AuthModal from '../components/ui/AuthModal'
 import HeroOverlay from '../components/ui/HeroOverlay'
+import RoutePicker from '../components/globe/RoutePicker'
 import { useAuth } from '../context/AuthContext'
 
 const COUNTRY_PANEL_DATA = {
@@ -128,6 +129,8 @@ export default function HomePage() {
   const [spainHovered, setSpainHovered] = useState(false)
   const [usaHovered, setUsaHovered] = useState(false)
   const [authModal, setAuthModal] = useState(null) // { country, globeInstance }
+  const [route, setRoute] = useState({ from: '', to: '' })
+  const [routeLanded, setRouteLanded] = useState(false)
   const [showHero, setShowHero] = useState(() => {
     const lastVisit = localStorage.getItem('lexglobe_last_visit')
     if (!lastVisit) return true
@@ -211,6 +214,9 @@ export default function HomePage() {
           setUsaHovered(country?.code === 'US')
         }}
         globeRef={globeRef}
+        route={route}
+        zooming={isZooming}
+        onRouteLandedChange={setRouteLanded}
         onMobileCountryTap={(country) => {
           if (country?.code === 'BR') {
             setBrazilHovered(true)
@@ -255,6 +261,20 @@ export default function HomePage() {
 
       {showHero && (
         <HeroOverlay onDismiss={handleHeroDismiss} />
+      )}
+
+      {/* Hidden under the hero, auth modal and coming-soon panel */}
+      {!showHero && !authModal && !comingSoonCountry && (
+        <RoutePicker
+          from={route.from}
+          to={route.to}
+          showAction={routeLanded}
+          onChange={nextRoute => {
+            setRouteLanded(false)
+            setRoute(nextRoute)
+          }}
+          onOpenPacket={() => navigate(`/travel/${route.from}/${route.to}`)}
+        />
       )}
 
       <CountryHoverPanel
