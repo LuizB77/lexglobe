@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { loadCode } from '../utils/searchEngine'
+import { askClaude } from '../utils/claude'
 import BookmarkButton from '../components/ui/BookmarkButton'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
@@ -136,43 +137,11 @@ export default function ArticleViewPage() {
     const cached = localStorage.getItem(cacheKey)
     if (cached) { setTranslatedText(cached); return }
 
-    const apiKey = import.meta.env.VITE_CLAUDE_API_KEY
-    if (!apiKey || apiKey === 'your_key_here') {
-      setTranslatedText(
-        lang === 'pt' ? '🔐 Tradução em breve — esta funcionalidade requer uma conta ativa.'
-        : lang === 'es' ? '🔐 Traducción próximamente — esta función requiere una cuenta activa.'
-        : '🔐 Translation coming soon — this feature requires an active account.'
-      )
-      return
-    }
-
     setTranslating(true)
     try {
-      const langNames = { en: 'English', pt: 'Brazilian Portuguese', es: 'Spanish' }
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-          'anthropic-dangerous-direct-browser-access': 'true',
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-4-6',
-          max_tokens: 1500,
-          messages: [{
-            role: 'user',
-            content: `Translate the following legal article text to ${langNames[lang]}. Keep legal terminology accurate. Keep article numbers and section references exactly as they appear. Return only the translated text, nothing else.\n\nArticle: ${article.text}`,
-          }],
-        }),
-      })
-      if (!response.ok) throw new Error(`API error: ${response.status}`)
-      const data = await response.json()
-      const translated = data?.content?.[0]?.text?.trim()
-      if (translated) {
-        setTranslatedText(translated)
-        localStorage.setItem(cacheKey, translated)
-      } else throw new Error('No translation returned')
+      const translated = await askClaude('translate', { lang, text: article.text })
+      setTranslatedText(translated)
+      localStorage.setItem(cacheKey, translated)
     } catch (err) {
       console.error('Translation error:', err)
       setTranslatedText(
@@ -195,42 +164,20 @@ export default function ArticleViewPage() {
     if (cached) { setExplanation(cached); setLoadingExplanation(false); return }
 
     try {
-      const apiKey = import.meta.env.VITE_CLAUDE_API_KEY
-      if (!apiKey || apiKey === 'your_key_here') {
-        setExplanation('🔐 Add your API key to enable AI explanations.')
-        setLoadingExplanation(false)
-        return
-      }
-      const prompt = lang === 'pt'
-        ? `Explique o Art. ${article.number} (${article.title}) de forma clara e simples, como se estivesse explicando para alguém sem formação jurídica. Use linguagem do dia a dia, dê um exemplo prático se possível. Máximo 3 parágrafos curtos.\n\nTexto do artigo: ${article.text.slice(0, 800)}`
-        : `Explain Art. ${article.number} (${article.title}) in plain English, as if explaining to someone with no legal background. Use everyday language and give a practical example if possible. Maximum 3 short paragraphs.\n\nArticle text: ${article.text.slice(0, 800)}`
-
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-          'anthropic-dangerous-direct-browser-access': 'true',
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-4-6',
-          max_tokens: 400,
-          messages: [{ role: 'user', content: prompt }],
-        }),
+      const text = await askClaude('explain', {
+        lang,
+        number: article.number,
+        title: article.title,
+        text: article.text.slice(0, 800),
       })
-      if (!response.ok) throw new Error(`API error: ${response.status}`)
-      const data = await response.json()
-      const text = data?.content?.[0]?.text?.trim()
-      if (text) {
-        setExplanation(text)
-        localStorage.setItem(cacheKey, text)
-      } else {
-        setExplanation('Could not generate explanation. Check your API key.')
-      }
+      setExplanation(text)
+      localStorage.setItem(cacheKey, text)
     } catch (err) {
       console.error('Explain error:', err)
-      setExplanation('Error connecting to AI assistant. Please try again.')
+      setExplanation(
+        lang === 'pt' ? '⚠️ A explicação por IA está indisponível agora. Tente novamente mais tarde.'
+        : '⚠️ AI explanations are unavailable right now. Please try again later.'
+      )
     }
     setLoadingExplanation(false)
   }

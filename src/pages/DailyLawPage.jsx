@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { getDailyLaw } from '../utils/dailyLawPicker'
+import { askClaude } from '../utils/claude'
 import PageBackground from '../components/ui/PageBackground'
 import GlassCard from '../components/ui/GlassCard'
 
@@ -51,31 +52,11 @@ export default function DailyLawPage() {
       }
       setLoadingExplanation(true)
       try {
-        const apiKey = import.meta.env.VITE_CLAUDE_API_KEY
-        if (!apiKey || apiKey === 'your_key_here') {
-          setLoadingExplanation(false)
-          return
-        }
-        const response = await fetch('https://api.anthropic.com/v1/messages', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'x-api-key': apiKey,
-            'anthropic-version': '2023-06-01',
-            'anthropic-dangerous-direct-browser-access': 'true',
-          },
-          body: JSON.stringify({
-            model: 'claude-sonnet-4-6',
-            max_tokens: 1000,
-            messages: [{
-              role: 'user',
-              content: `Explique este artigo de lei de forma clara para estudantes e imigrantes. Use linguagem simples, dê um exemplo prático. Máximo 3 parágrafos curtos. Responda em português.\n\nArtigo: Art. ${law.number} - ${law.title}\nTexto: ${law.text}`,
-            }],
-          }),
+        const text = await askClaude('daily', {
+          number: law.number,
+          title: law.title,
+          text: law.text,
         })
-        if (!response.ok) throw new Error(`API error: ${response.status}`)
-        const data = await response.json()
-        const text = data?.content?.[0]?.text || ''
         const CACHE_KEY = 'lexglobe_daily'
         const todayKey = new Date().toISOString().split('T')[0]
         try {
@@ -177,7 +158,7 @@ export default function DailyLawPage() {
             <p className="text-sm text-white/80 leading-relaxed">{explanation}</p>
           ) : (
             <p className="text-sm text-white/40">
-              Add your API key to enable AI explanations.
+              AI explanations are unavailable right now. Please try again later.
             </p>
           )}
         </GlassCard>

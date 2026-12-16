@@ -1,0 +1,179 @@
+/* global process */
+// The only place that talks to Claude. The browser sends a task name and its
+// inputs; the model, prompts and token limits are decided here.
+import Anthropic from '@anthropic-ai/sdk'
+
+const MODEL = 'claude-sonnet-4-6'
+const MAX_BODY_BYTES = 300_000
+const MAX_ARTICLE = 20_000 // the longest article in the library is about 18,400
+const MAX_ARTICLES_TOTAL = 100_000
+const MAX_QUESTION = 2_000
+const MAX_HISTORY_ITEMS = 20
+const MAX_HISTORY_ITEM = 8_000
+const MAX_HISTORY_TOTAL = 30_000
+
+const LANGUAGES = { en: 'English', pt: 'Brazilian Portuguese', es: 'Spanish' }
+
+const ASSISTANT_SYSTEM = "Você é um assistente jurídico especializado em direito brasileiro. Use apenas os artigos fornecidos como contexto. Sempre cite o número do artigo e o código (ex: Art. 157 do Código Penal). Responda em português se a pergunta for em português, em inglês se for em inglês. Seja claro, objetivo e educativo. Sempre inclua ao final: 'Esta informação é apenas para fins educativos e não substitui aconselhamento jurídico profissional.'"
+
+class BadInput extends Error {
+  constructor(status, code) {
+    super(code)
+    this.status = status
+  }
+}
+
+function text(value, max, { optional = false } = {}) {
+  if (optional && (value === undefined || value === null || value === '')) return ''
+  if (typeof value !== 'string' || !value.trim()) throw new BadInput(400, 'invalid_input')
+  if (value.length > max) throw new BadInput(413, 'input_too_long')
+  return value
+}
+
+function list(value, maxItems) {
+  if (!Array.isArray(value)) throw new BadInput(400, 'invalid_input')
+  if (value.length > maxItems) throw new BadInput(413, 'input_too_long')
+  return value
+}
+
+function article(input) {
+  return {
+    number: text(input?.number, 40, { optional: true }),
+    title: text(input?.title, 500, { optional: true }),
+    text: text(input?.text, MAX_ARTICLE),
+  }
+}
+
+const user = content => [{ role: 'user', content }]
+
+// Each task turns checked inputs into the parts of a Claude request
+const TASKS = {
+  translate(inputs) {
+    const language = Object.hasOwn(LANGUAGES, inputs.lang) && LANGUAGES[inputs.lang]
+    if (!language) throw new BadInput(400, 'invalid_input')
+    return {
+      max_tokens: 1500,
+      messages: user(`Translate the following legal article text to ${language}. Keep legal terminology accurate. Keep article numbers and section references exactly as they appear. Return only the translated text, nothing else.\n\nArticle: ${text(inputs.text, MAX_ARTICLE)}`),
+    }
+  },
+
+  explain(inputs) {
+    if (inputs.lang !== 'pt' && inputs.lang !== 'en') throw new BadInput(400, 'invalid_input')
+    const { number, title, text: body } = article(inputs)
+    const excerpt = body.slice(0, 800)
+    return {
+      max_tokens: 400,
+      messages: user(inputs.lang === 'pt'
+        ? `Explique o Art. ${number} (${title}) de forma clara e simples, como se estivesse explicando para alguém sem formação jurídica. Use linguagem do dia a dia, dê um exemplo prático se possível. Máximo 3 parágrafos curtos.\n\nTexto do artigo: ${excerpt}`
+        : `Explain Art. ${number} (${title}) in plain English, as if explaining to someone with no legal background. Use everyday language and give a practical example if possible. Maximum 3 short paragraphs.\n\nArticle text: ${excerpt}`),
+    }
+  },
+
+  daily(inputs) {
+    const { number, title, text: body } = article(inputs)
+    return {
+      max_tokens: 1000,
+      messages: user(`Explique este artigo de lei de forma clara para estudantes e imigrantes. Use linguagem simples, dê um exemplo prático. Máximo 3 parágrafos curtos. Responda em português.\n\nArtigo: Art. ${number} - ${title}\nTexto: ${body}`),
+    }
+  },
+
+  assistant(inputs) {
+    const question = text(inputs.question, MAX_QUESTION)
+
+    let historyLength = 0
+    const history = list(inputs.history ?? [], MAX_HISTORY_ITEMS).map(m => {
+      if (m?.role !== 'user' && m?.role !== 'assistant') throw new BadInput(400, 'invalid_input')
+      const content = text(m.content, MAX_HISTORY_ITEM)
+      historyLength += content.length
+      return { role: m.role, content }
+    })
+    if (historyLength > MAX_HISTORY_TOTAL) throw new BadInput(413, 'input_too_long')
+    // a conversation has to open with the user
+    while (history[0]?.role === 'assistant') history.shift()
+
+    let articlesLength = 0
+    const context = list(inputs.articles ?? [], 8).map(a => {
+      const { number, title, text: body } = article(a)
+      articlesLength += body.length
+      return `[${text(a.codeName, 200, { optional: true })} - Art. ${number} - ${title}]\n${body}`
+    }).join('\n\n---\n\n')
+    if (articlesLength > MAX_ARTICLES_TOTAL) throw new BadInput(413, 'input_too_long')
+
+    // The article the reader came from, if any
+    let viewing = ''
+    if (inputs.viewing) {
+      const { number, title, text: body } = article(inputs.viewing)
+      viewing = `O usuário está visualizando especificamente: Art. ${number} - ${title} (${text(inputs.viewing.codeName, 200, { optional: true })}): ${body}\n\n`
+    }
+
+    return {
+      max_tokens: 1000,
+      system: ASSISTANT_SYSTEM,
+      messages: [
+        ...history,
+        ...user(`${viewing}Contexto dos artigos relevantes:\n\n${context}\n\nPergunta: ${question}`),
+      ],
+    }
+  },
+}
+
+function reply(status, body, headers = {}) {
+  return Response.json(body, { status, headers: { 'Cache-Control': 'no-store', ...headers } })
+}
+
+// Browsers always send Origin on a POST. This stops other websites from using
+// the endpoint; it can't stop a script that fakes the header.
+function fromThisSite(request) {
+  const origin = request.headers.get('origin')
+  const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host')
+  const fetchSite = request.headers.get('sec-fetch-site')
+  if (!origin || !host || (fetchSite && fetchSite !== 'same-origin')) return false
+  try {
+    return new URL(origin).host === host
+  } catch {
+    return false
+  }
+}
+
+async function handle(request) {
+  if (request.method !== 'POST') return reply(405, { error: 'method_not_allowed' }, { Allow: 'POST' })
+  if (!fromThisSite(request)) return reply(403, { error: 'forbidden' })
+
+  let params
+  try {
+    if (Number(request.headers.get('content-length')) > MAX_BODY_BYTES) throw new BadInput(413, 'input_too_long')
+    const raw = await request.text()
+    if (new TextEncoder().encode(raw).length > MAX_BODY_BYTES) throw new BadInput(413, 'input_too_long')
+    let body
+    try {
+      body = JSON.parse(raw)
+    } catch {
+      throw new BadInput(400, 'invalid_input')
+    }
+    if (!Object.hasOwn(TASKS, body?.task)) throw new BadInput(400, 'unknown_task')
+    params = TASKS[body.task](body.inputs ?? {})
+  } catch (err) {
+    if (err instanceof BadInput) return reply(err.status, { error: err.message })
+    throw err
+  }
+
+  const apiKey = process.env.CLAUDE_API_KEY
+  if (!apiKey) {
+    console.error('CLAUDE_API_KEY is not set')
+    return reply(503, { error: 'unavailable' })
+  }
+
+  try {
+    const client = new Anthropic({ apiKey, maxRetries: 1, timeout: 60_000 })
+    const message = await client.messages.create({ model: MODEL, ...params })
+    const answer = message.content.find(block => block.type === 'text')?.text?.trim()
+    if (!answer) return reply(502, { error: 'unavailable' })
+    return reply(200, { text: answer })
+  } catch (err) {
+    // Status and type only: nothing from the request or the key goes to the logs
+    console.error('Claude request failed:', err?.status ?? '', err?.name ?? '')
+    return reply(err?.status === 429 ? 429 : 502, { error: 'unavailable' })
+  }
+}
+
+export default { fetch: handle }

@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { useParams, useSearchParams, useNavigate } from 'react-router-dom'
 import { search, loadCode } from '../utils/searchEngine'
+import { askClaude } from '../utils/claude'
 import countries from '../data/countries.json'
 
 const CODE_META = {
@@ -63,6 +64,20 @@ const PREFIX_TO_CODE = {
   t20: 'title20Education',
   t31: 'title31Finance',
   t49: 'title49Transportation',
+}
+
+// The server limits how much conversation it accepts, so send the latest part
+function recentHistory(messages) {
+  const recent = []
+  let length = 0
+  for (const m of [...messages].reverse()) {
+    if (m.unavailable || (m.role !== 'user' && m.role !== 'assistant')) continue
+    const content = m.content.slice(0, 8000)
+    length += content.length
+    if (recent.length === 20 || length > 30000) break
+    recent.unshift({ role: m.role, content })
+  }
+  return recent
 }
 
 function getCodeKeyFromId(id) {
@@ -131,68 +146,33 @@ export default function AIAssistantPage() {
     setMessages(prev => [...prev, userMsg])
 
     try {
-      const apiKey = import.meta.env.VITE_CLAUDE_API_KEY
-      if (!apiKey || apiKey === 'your_key_here') {
-        setMessages(prev => [...prev, {
-          role: 'assistant',
-          content: '🔐 API key not configured. Please add your Claude API key to enable the AI assistant.',
-        }])
-        setLoading(false)
-        return
-      }
-
       // 1. Fuse.js search for relevant articles
       const relevant = await search(q, countryCode)
       const topArticles = relevant.slice(0, 8)
 
-      // 2. Build context string
-      const context = topArticles.map(a =>
-        `[${a.codeName} - Art. ${a.number} - ${a.title}]\n${a.text}`
-      ).join('\n\n---\n\n')
+      // 2. Send the question with those articles as context
+      const forServer = a => ({ codeName: a.codeName, number: a.number, title: a.title, text: a.text })
 
-      // 3. Include preloaded article if present
-      let systemExtra = ''
+      let viewing
       if (preloadedArticle) {
         const ck = getCodeKeyFromId(preloadedArticle.id)
-        const m = CODE_META[ck]
-        systemExtra = `\n\nO usuário está visualizando especificamente: Art. ${preloadedArticle.number} - ${preloadedArticle.title} (${m?.label || ck}): ${preloadedArticle.text}`
+        viewing = { ...forServer(preloadedArticle), codeName: CODE_META[ck]?.label || ck }
       }
 
-      const systemPrompt = `Você é um assistente jurídico especializado em direito brasileiro. Use apenas os artigos fornecidos como contexto. Sempre cite o número do artigo e o código (ex: Art. 157 do Código Penal). Responda em português se a pergunta for em português, em inglês se for em inglês. Seja claro, objetivo e educativo. Sempre inclua ao final: 'Esta informação é apenas para fins educativos e não substitui aconselhamento jurídico profissional.'${systemExtra}`
-
-      // 4. Call Claude API
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-          'anthropic-dangerous-direct-browser-access': 'true',
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
-          max_tokens: 1000,
-          system: systemPrompt,
-          messages: [
-            ...messages.filter(m => m.role === 'user' || m.role === 'assistant').map(m => ({
-              role: m.role,
-              content: m.content,
-            })),
-            { role: 'user', content: `Contexto dos artigos relevantes:\n\n${context}\n\nPergunta: ${q}` }
-          ],
-        }),
+      const reply = await askClaude('assistant', {
+        question: q,
+        history: recentHistory(messages),
+        articles: topArticles.map(forServer),
+        viewing,
       })
-
-      if (!response.ok) throw new Error(`API error: ${response.status}`)
-      const data = await response.json()
-      const reply = data?.content?.[0]?.text || 'Não foi possível gerar uma resposta. Tente novamente.'
 
       setMessages(prev => [...prev, { role: 'assistant', content: reply }])
     } catch (err) {
       console.error('AI error:', err)
       setMessages(prev => [...prev, {
         role: 'assistant',
-        content: 'Ocorreu um erro ao conectar com o assistente. Verifique sua chave de API e tente novamente.',
+        content: '⚠️ O assistente de IA está indisponível no momento. Tente novamente mais tarde.\n\nThe AI assistant is unavailable right now. Please try again later.',
+        unavailable: true,
       }])
     }
 
@@ -315,6 +295,7 @@ export default function AIAssistantPage() {
           <textarea
             ref={inputRef}
             value={input}
+            maxLength={2000}
             onChange={e => setInput(e.target.value)}
             onKeyDown={handleKeyDown}
             placeholder="Ask about any law... (Enter to send)"
