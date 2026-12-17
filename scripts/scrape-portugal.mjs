@@ -1,4 +1,4 @@
-import { writeFileSync, mkdirSync } from 'fs'
+import { writeFileSync, mkdirSync, readFileSync } from 'fs'
 import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
 
@@ -89,12 +89,10 @@ function extractArticlesFromPage(html, prefix, seen) {
 
     if (!bodyMatch) continue
 
-    let bodyText = cleanText(bodyMatch[1])
+    const bodyText = cleanText(bodyMatch[1])
     if (bodyText.length < 10) continue   // skip revoked/empty stubs
 
     seen.add(number)
-
-    if (bodyText.length > 1500) bodyText = bodyText.slice(0, 1500) + '...'
 
     // ── Step 4: derive title from the header text ──
     // Header looks like: "Artigo 1.º Princípio da legalidade"
@@ -133,7 +131,7 @@ function extractArticlesFromPage(html, prefix, seen) {
       id: `${prefix}_${number}`,
       number,
       title,
-      text: fullText.length > 1500 ? fullText.slice(0, 1500) + '...' : fullText,
+      text: fullText,
       tags,
       relatedArticles: [],
     })
@@ -213,7 +211,35 @@ async function scrapeCode(code) {
   return allArticles
 }
 
+// --fix-truncated: re-fetch only articles whose stored text was cut at 1500 chars
+// (ends in "...") and replace their text. Ids, titles, tags and all other articles are untouched.
+async function fixTruncated() {
+  const dir = join(__dirname, '..', 'src', 'data', 'portugal')
+  const failed = []
+  let fixed = 0
+  for (const code of CODES) {
+    const path = join(dir, `${code.key}.json`)
+    const data = JSON.parse(readFileSync(path, 'utf8'))
+    const todo = data.articles.filter(a => a.text.endsWith('...'))
+    if (todo.length === 0) continue
+    const fresh = new Map((await scrapeCode(code)).map(a => [a.id, a]))
+    for (const a of todo) {
+      const f = fresh.get(a.id)
+      if (f && f.text.length > a.text.length && f.text.startsWith(a.text.slice(0, -3).slice(0, 200))) {
+        a.text = f.text
+        fixed++
+      } else {
+        failed.push(a.id)
+      }
+    }
+    writeFileSync(path, JSON.stringify(data, null, 2), 'utf8')
+    await new Promise(r => setTimeout(r, 1500))
+  }
+  console.log(`\nFixed ${fixed}; could not fetch ${failed.length}: ${failed.join(', ')}`)
+}
+
 async function main() {
+  if (process.argv[2] === '--fix-truncated') return fixTruncated()
   const targetKey = process.argv[2] ?? null
   const codesToRun = targetKey ? CODES.filter(c => c.key === targetKey) : CODES
 
