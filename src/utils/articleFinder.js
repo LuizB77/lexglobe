@@ -128,6 +128,60 @@ function stem(word) {
   return w
 }
 
+// Everyday wording rarely matches a statute's wording ("demitido" vs
+// "rescisão", "landlord" vs "locador"), and the library is in Portuguese, so
+// a question in English finds nothing. Each topic lists what people say (in
+// Portuguese or English, accents removed) and the words the law uses instead.
+// Written for Brazil; other countries' questions are left as they are.
+const TOPICS = [
+  [['ferias', 'vacation', 'holiday', 'paid leave'], ['ferias', 'direito', 'duracao', 'proporcao', 'empregado']],
+  [['demitid', 'demissao', 'demitir', 'despedid', 'mandado embora', 'mandou embora', 'fired', 'dismiss', 'laid off', 'layoff', 'terminat', 'quit', 'resign', 'pedir demissao', 'rescisao'],
+    ['rescisao', 'contrato', 'trabalho', 'aviso', 'previo', 'empregado']],
+  [['aviso previo', 'notice period', 'notice', 'sem justa causa', 'without just cause', 'without cause'], ['aviso', 'previo', 'justo', 'motivo', 'antecedencia', 'rescindir']],
+  [['pagar a rescisao', 'pagamento da rescisao', 'receber a rescisao', 'verbas rescisorias', 'acerto', 'final pay', 'severance', 'pay out'], ['verbas', 'rescisorias', 'pagamento', 'prazo', 'extincao', 'contrato']],
+  [['justa causa', 'just cause', 'for cause'], ['justa', 'causa', 'rescisao', 'empregado']],
+  [['hora extra', 'horas extras', 'overtime', 'extra hour'], ['hora', 'extra', 'remuneracao', 'jornada', 'trabalho']],
+  [['salario', 'wage', 'salary', 'pay slip', 'paycheck'], ['salario', 'remuneracao', 'empregado']],
+  [['maternidade', 'maternity', 'gestante', 'pregnan', 'gravida'], ['maternidade', 'gestante', 'licenca', 'empregada']],
+  [['patrao', 'chefe', 'empregador', 'boss', 'employer', 'employee', 'empregado', 'trabalho', 'trabalhar', 'work', 'job', 'emprego', 'worker'], ['empregado', 'empregador', 'trabalho']],
+  [['noite', 'noturno', 'night shift', 'at night'], ['noturno', 'adicional', 'hora', 'trabalho']],
+  [['aluguel', 'alugad', 'alugar', 'inquilin', 'locador', 'locatario', 'landlord', 'tenant', 'lease', 'rent', 'renting', 'locacao', 'senhorio'],
+    ['locacao', 'locador', 'locatario', 'aluguel', 'coisa', 'alugada']],
+  [['vendeu', 'vendido', 'sold', 'sale of'], ['alienada', 'adquirente', 'locacao']],
+  [['antes do fim do contrato', 'antes do vencimento', 'before the lease', 'break the lease', 'multa'], ['prazo', 'vencimento', 'multa', 'locacao']],
+  [['fim do contrato', 'lease ended', 'lease expire', 'kept living', 'continuar morando', 'continua morando'], ['prazo', 'prorrogada', 'locatario', 'posse', 'locacao']],
+  [['nao paga', 'nao pagou', 'unpaid', 'not paying', 'does not pay', 'doesn t pay', 'inadimpl', 'atrasa'], ['pagar', 'pontualmente', 'obrigado', 'inadimplente']],
+  [['consumidor', 'consumer', 'comprei', 'comprar', 'compra', 'bought', 'buy', 'purchase', 'loja', 'store', 'shop', 'customer', 'cliente'], ['consumidor', 'fornecedor', 'produto', 'servico']],
+  [['internet', 'online', 'telefone', 'phone order', 'over the phone', 'a distancia', 'delivery', 'entrega'], ['fora', 'estabelecimento', 'comercial', 'telefone', 'domicilio']],
+  [['desistir', 'devolver', 'devolucao', 'arrepend', 'cancel', 'return', 'refund', 'reembolso', 'withdraw'], ['desistir', 'prazo', 'contrato', 'devolvidos', 'valores']],
+  [['defeito', 'defeituoso', 'quebrou', 'defect', 'broken', 'faulty', 'vicio', 'garantia', 'warranty'], ['vicio', 'produto', 'responde', 'reclamar', 'prazo', 'fornecedor']],
+  [['cobranca', 'cobrado', 'cobrada', 'cobrar', 'debt collect', 'collector', 'charged twice', 'overcharg', 'charged more'], ['cobranca', 'debitos', 'consumidor', 'indebito', 'dobro', 'constrangimento']],
+  [['anunciou', 'anuncio', 'oferta', 'propaganda', 'advertis', 'advertised', 'publicidade', 'promocao', 'promotion'], ['oferta', 'publicidade', 'cumprimento', 'fornecedor']],
+  [['abusiv', 'unfair clause', 'abusive'], ['abusivas', 'clausulas', 'nulas', 'consumidor']],
+  [['policia', 'policial', 'police', 'cop', 'officer', 'delegacia', 'agente'], ['policia', 'funcionario', 'publico', 'prisao', 'autoridade']],
+  [['mandado', 'warrant', 'sem mandado'], ['mandado', 'judicial', 'casa', 'domicilio', 'inviolavel', 'flagrante', 'determinacao']],
+  [['minha casa', 'my home', 'my house', 'entrar na', 'enter my', 'invade', 'busca'], ['casa', 'asilo', 'inviolavel', 'domicilio', 'consentimento', 'morador']],
+  [['preso', 'prisao', 'prender', 'arrest', 'detain', 'detido', 'flagrante', 'custody'], ['preso', 'prisao', 'flagrante', 'delito', 'silencio', 'advogado', 'familia', 'identificacao']],
+  [['silencio', 'silent', 'remain silent', 'calado'], ['silencio', 'preso', 'assistencia', 'familia', 'advogado']],
+  [['desacat', 'insult', 'offend', 'disrespect', 'ofender', 'xingar', 'contempt'], ['desacatar', 'funcionario', 'publico', 'funcao']],
+  [['resistir', 'resist', 'resisting'], ['opor', 'execucao', 'ato', 'legal', 'violencia', 'funcionario']],
+  [['ameaca', 'ameacar', 'ameacou', 'threat', 'threaten'], ['ameacar', 'alguem', 'mal', 'injusto', 'grave']],
+  [['estrangeir', 'foreign', 'imigrante', 'immigra', 'expat', 'gringo', 'visa', 'visto'], ['estrangeiros', 'residentes', 'pais', 'brasileiros']],
+  [['cidadania', 'citizen', 'nacionalidade', 'naturaliz', 'brasileiro nato', 'become brazilian', 'nasceu no brasil', 'born in brazil', 'nascido no brasil'], ['brasileiros', 'natos', 'naturalizados', 'nascidos', 'nacionalidade', 'naturalizacao']],
+  [['expuls', 'deport', 'banish', 'deportado'], ['estrangeiro', 'expulso', 'reingresso']],
+  [['extradi'], ['extradicao', 'estrangeiro', 'brasileiro']],
+]
+
+// A trigger matches the start of a word, so "demitid" covers "demitido"
+function expandTerms(text) {
+  const padded = ` ${text.replace(/[^\p{L}\p{N}]+/gu, ' ')} `
+  const extra = []
+  for (const [triggers, legal] of TOPICS) {
+    if (triggers.some(t => padded.includes(` ${t}`))) extra.push(...legal)
+  }
+  return extra.map(stem)
+}
+
 const words = value => normalize(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean)
 
 function queryTerms(question) {
@@ -166,13 +220,13 @@ const amountsOf = (text, term) =>
 
 // BM25: every matched word adds to the score, rare words and titles count for
 // more, and very long articles don't win just by being long
-function rankByWords(terms, entries, asksAmount) {
+function rankByWords(terms, entries, asksAmount, own = new Set(terms)) {
   if (!terms.length) return []
   const docs = entries.map(entry => ({ ...entry, ...indexed(entry.source) }))
   const average = docs.reduce((sum, d) => sum + d.length, 0) / docs.length
   const weight = new Map(terms.map(term => {
     const n = docs.filter(d => d.counts.has(term) || d.title.has(term) || d.heading.has(term)).length
-    return [term, Math.log(1 + (docs.length - n + 0.5) / (n + 0.5))]
+    return [term, Math.log(1 + (docs.length - n + 0.5) / (n + 0.5)) * (own.has(term) ? 1 : 0.5)]
   }))
 
   return docs
@@ -229,11 +283,15 @@ export function findInCodes(question, country, codes) {
       .map(e => e.article)
   }
 
-  const terms = queryTerms(rest)
+  const asked = queryTerms(rest)
+  const terms = [...new Set([...asked, ...(country === 'BR' ? expandTerms(` ${normalize(rest)} `) : [])])]
+  const own = new Set(asked)
   const inForce = list => list.filter(e => !e.source.revoked && !e.source.vetoed)
   const asksAmount = ASKS_AMOUNT.test(text)
-  let ranked = rankByWords(terms, inForce(keys.length ? inNamed : entries), asksAmount)
-  if (!ranked.length && keys.length) ranked = rankByWords(terms, inForce(entries), asksAmount)
+  const federal = entries.filter(e => !STATE_CODES.includes(e.article.codeKey))
+  let ranked = rankByWords(terms, inForce(keys.length ? inNamed : federal), asksAmount, own)
+  if (!ranked.length && keys.length) ranked = rankByWords(terms, inForce(federal), asksAmount, own)
+  if (!ranked.length) ranked = rankByWords(terms, inForce(entries), asksAmount, own)
   if (!ranked.length) return []
   // With several words, an article sharing only one of them is noise once
   // others share more
