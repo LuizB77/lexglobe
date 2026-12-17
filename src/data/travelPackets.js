@@ -289,6 +289,8 @@ export const travelPackets = {
         body: [
           'In an emergency in Portugal, call 112, the single European emergency number (calls are free). Source: ',
           { text: 'gov.pt, emergency contacts in Portugal', href: 'https://www.gov.pt/guias/contactos-de-emergencia-em-portugal' },
+          '. Brazilian consulate in Lisbon, emergencies only: +351 962 520 581 (Lisbon consular district; Porto and Faro have their own consulates). Source: ',
+          { text: 'Consulado do Brasil em Lisboa, situações de emergência', href: 'https://www.gov.br/mre/pt-br/consulado-lisboa/situacoes-de-emergencia-plantao-consular-1' },
           '.',
         ],
       },
