@@ -1,0 +1,25 @@
+.globe-slider {
+  height: 44px;
+  margin: 0;
+  background: transparent;
+  accent-color: #6B8CAE;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.globe-slider-vertical {
+  writing-mode: vertical-lr;
+  direction: rtl; /* highest value at the top */
+  width: 44px;
+  height: min(130px, 22vh);
+}
+
+.globe-slider:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.globe-slider:focus-visible {
+  outline: 2px solid #6B8CAE;
+  border-radius: 999px;
+}

@@ -22,12 +22,12 @@ function CountryHoverPanel({ visible, countryCode, onEnter }) {
   const accent = COUNTRY_ACCENTS[countryCode]
   return (
     <div
-      className="absolute bottom-6 left-4 z-20 transition-all duration-300"
+      className="absolute bottom-[68px] lg:bottom-6 left-4 z-20 transition-all duration-300"
       style={{
         opacity: visible ? 1 : 0,
         transform: visible ? 'translateY(0)' : 'translateY(12px)',
         pointerEvents: visible ? 'auto' : 'none',
-        width: 'min(260px, calc(100vw - 32px))',
+        width: 'min(260px, calc(100vw - 72px))', // leaves room for the zoom slider
       }}
     >
       <div
@@ -232,6 +232,7 @@ export default function HomePage() {
         }}
         globeRef={globeRef}
         selectedCodes={selectedCodes}
+        showControls={!showHero && !authModal && !comingSoonCountry}
         route={route}
         zooming={isZooming}
         onRouteLandedChange={setRouteLanded}
