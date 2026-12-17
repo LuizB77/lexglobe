@@ -9,17 +9,17 @@ import FormattedText from '../components/ui/FormattedText'
 const CODE_META = {
   constituicao:    { label: 'Constituição Federal', spine: '#FFD700', color: '#FFD700' },
   codigoPenal:     { label: 'Código Penal',          spine: '#E53E3E', color: '#ff6b6b' },
-  codigoCivil:     { label: 'Código Civil',           spine: '#7F77DD', color: '#a89fe8' },
+  codigoCivil:     { label: 'Código Civil',           spine: '#6B8CAE', color: '#6B8CAE' },
   clt:             { label: 'CLT',                    spine: '#1D9E75', color: '#4ecba4' },
   eca:             { label: 'ECA',                    spine: '#F6AD55', color: '#f6ad55' },
   cdc:             { label: 'CDC',                    spine: '#63B3ED', color: '#63b3ed' },
   constituicaoPT:  { label: 'Constituição da República', spine: '#FFD700', color: '#FFD700' },
   codigoPenalPT:   { label: 'Código Penal PT',        spine: '#E53E3E', color: '#ff6b6b' },
-  codigoCivilPT:   { label: 'Código Civil PT',        spine: '#7F77DD', color: '#a89fe8' },
+  codigoCivilPT:   { label: 'Código Civil PT',        spine: '#6B8CAE', color: '#6B8CAE' },
   codigoTrabalho:  { label: 'Código do Trabalho',     spine: '#1D9E75', color: '#4ecba4' },
   constitucionES:  { label: 'Constitución Española',  spine: '#C8A000', color: '#f0c420' },
   codigoPenalES:   { label: 'Código Penal ES',        spine: '#C53030', color: '#ff6b6b' },
-  codigoCivilES:   { label: 'Código Civil ES',        spine: '#553C9A', color: '#a89fe8' },
+  codigoCivilES:   { label: 'Código Civil ES',        spine: '#6B8CAE', color: '#6B8CAE' },
   estatutoTrabajadores: { label: 'Estatuto Trabajadores', spine: '#276749', color: '#4ecba4' },
   usConstitution:  { label: 'U.S. Constitution',      spine: '#B7791F', color: '#f0c420' },
   title18Criminal: { label: 'Title 18 — Crimes',      spine: '#C53030', color: '#ff6b6b' },
@@ -36,7 +36,7 @@ export default function DailyLawPage() {
   const [entered, setEntered] = useState(false)
 
   const meta = article
-    ? (CODE_META[article.codeKey] || { label: article.codeName, spine: '#7F77DD', color: '#a89fe8' })
+    ? (CODE_META[article.codeKey] || { label: article.codeName, spine: '#6B8CAE', color: '#6B8CAE' })
     : null
 
   const today = new Date().toLocaleDateString('pt-BR', {

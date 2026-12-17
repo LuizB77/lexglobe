@@ -19,7 +19,7 @@ const spanVariants = {
 
 const transition = { delay: 0.1, type: 'spring', bounce: 0, duration: 0.6 }
 
-export function ExpandableTabs({ tabs, activeColor = '#7F77DD', onChange, isGlobe = false }) {
+export function ExpandableTabs({ tabs, activeColor = '#6B8CAE', onChange, isGlobe = false }) {
   const [selected, setSelected] = React.useState(null)
   const outsideClickRef = React.useRef(null)
 

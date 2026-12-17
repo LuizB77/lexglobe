@@ -96,7 +96,7 @@ const CODE_META = {
   },
   codigoCivil: {
     label: 'Código Civil', shortLabel: 'Código Civil', year: '2002',
-    color: '#4C3494', spine: '#7F77DD',
+    color: '#6B8CAE', spine: '#6B8CAE',
     desc: 'Relações civis, contratos, família e propriedade',
     fallbackGradient: 'linear-gradient(to bottom, #1a4a2a, #0d2d18)',
   },
@@ -104,7 +104,7 @@ const CODE_META = {
     label: 'CLT', shortLabel: 'CLT', year: '1943',
     color: '#145A3A', spine: '#1D9E75',
     desc: 'Consolidação das Leis do Trabalho',
-    fallbackGradient: 'linear-gradient(to bottom, #3a2a5c, #1f1637)',
+    fallbackGradient: '#6B8CAE',
   },
   eca: {
     label: 'ECA', shortLabel: 'ECA', year: '1990',
@@ -133,7 +133,7 @@ const CODE_META = {
   },
   codigoCivilPT: {
     label: 'Código Civil', shortLabel: 'Código Civil', year: '1966',
-    color: '#4C3494', spine: '#7F77DD',
+    color: '#6B8CAE', spine: '#6B8CAE',
     desc: 'Relações civis, contratos e família',
     fallbackGradient: 'linear-gradient(to bottom, #1a4a2a, #0d2d18)',
   },
@@ -141,7 +141,7 @@ const CODE_META = {
     label: 'Código do Trabalho', shortLabel: 'Cód. Trabalho', year: '2003',
     color: '#145A3A', spine: '#1D9E75',
     desc: 'Lei laboral portuguesa',
-    fallbackGradient: 'linear-gradient(to bottom, #3a2a5c, #1f1637)',
+    fallbackGradient: '#6B8CAE',
   },
   codigoProcessoPenal: {
     label: 'Código de Processo Penal', shortLabel: 'Proc. Penal', year: '1987',
@@ -165,7 +165,7 @@ const CODE_META = {
     label: 'Código da Estrada', shortLabel: 'Cód. Estrada', year: '1994',
     color: '#7B341E', spine: '#C05621',
     desc: 'Regulação do trânsito e condução',
-    fallbackGradient: 'linear-gradient(to bottom, #2a1a4a, #160d2d)',
+    fallbackGradient: '#6B8CAE',
   },
   // ── SPAIN ──
   constitucionES: {
@@ -182,7 +182,7 @@ const CODE_META = {
   },
   codigoCivilES: {
     label: 'Código Civil', shortLabel: 'Código Civil', year: '1889',
-    color: '#44337A', spine: '#553C9A',
+    color: '#6B8CAE', spine: '#6B8CAE',
     desc: 'Relaciones civiles, contratos y familia',
     fallbackGradient: 'linear-gradient(to bottom, #1a4a2a, #0d2d18)',
   },
@@ -225,7 +225,7 @@ const CODE_META = {
   },
   title15Commerce: {
     label: 'Title 15 — Commerce', shortLabel: 'Commerce', year: '1890',
-    color: '#44337A', spine: '#553C9A',
+    color: '#6B8CAE', spine: '#6B8CAE',
     desc: 'Commerce, trade and consumer protection',
     fallbackGradient: 'linear-gradient(to bottom, #1a4a4a, #0d2d2d)',
   },
@@ -251,7 +251,7 @@ const CODE_META = {
     label: 'Title 49 — Transportation', shortLabel: 'Transportation', year: '1994',
     color: '#2D3748', spine: '#4A5568',
     desc: 'Federal transportation law and safety',
-    fallbackGradient: 'linear-gradient(to bottom, #3a2a5c, #1f1637)',
+    fallbackGradient: '#6B8CAE',
   },
 }
 

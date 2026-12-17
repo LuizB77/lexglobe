@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 const CODE_COLORS = {
   constituicao: '#FFD700',
   codigoPenal: '#E53E3E',
-  codigoCivil: '#7F77DD',
+  codigoCivil: '#6B8CAE',
   clt: '#1D9E75',
   eca: '#F6AD55',
   cdc: '#63B3ED',
