@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { loadCode, findArticle } from '../utils/searchEngine'
 import { askClaude } from '../utils/claude'
 import { translateArticle } from '../utils/translate'
+import { ARTICLE_NOTES } from '../utils/articleNotes'
 import FormattedText from '../components/ui/FormattedText'
 import BookmarkButton from '../components/ui/BookmarkButton'
 import PageBackground from '../components/ui/PageBackground'
@@ -356,6 +357,11 @@ export default function ArticleViewPage() {
                 <p className="text-white/80 leading-relaxed text-sm whitespace-pre-line">
                   {translatedText || article.text}
                 </p>
+                {ARTICLE_NOTES[article.id] && (
+                  <p className="text-xs text-white/60 mt-4 pt-3 break-words" style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+                    <span className="font-semibold">Note:</span> {ARTICLE_NOTES[article.id]}
+                  </p>
+                )}
                 {translatedText && (
                   <p className="text-xs text-white/30 mt-4 pt-3" style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
                     ✦ Translated by LexGlobe AI ·{' '}
