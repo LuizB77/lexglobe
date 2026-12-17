@@ -9,13 +9,13 @@ import countries from '../data/countries.json'
 const CODE_META = {
   constituicao:    { label: 'Constituição Federal',      spine: '#FFD700', color: '#6B8CAE' },
   codigoPenal:     { label: 'Código Penal',              spine: '#E53E3E', color: '#9B1C1C' },
-  codigoCivil:     { label: 'Código Civil',              spine: '#7F77DD', color: '#4C3494' },
+  codigoCivil:     { label: 'Código Civil',              spine: '#6B8CAE', color: '#6B8CAE' },
   clt:             { label: 'CLT',                       spine: '#1D9E75', color: '#145A3A' },
   eca:             { label: 'ECA',                       spine: '#F6AD55', color: '#923B05' },
   cdc:             { label: 'CDC',                       spine: '#63B3ED', color: '#1a4a7a' },
   constituicaoPT:      { label: 'Constituição da República',   spine: '#FFD700', color: '#6B8CAE' },
   codigoPenalPT:       { label: 'Código Penal (PT)',           spine: '#E53E3E', color: '#9B1C1C' },
-  codigoCivilPT:       { label: 'Código Civil (PT)',           spine: '#7F77DD', color: '#4C3494' },
+  codigoCivilPT:       { label: 'Código Civil (PT)',           spine: '#6B8CAE', color: '#6B8CAE' },
   codigoTrabalho:      { label: 'Código do Trabalho',          spine: '#1D9E75', color: '#145A3A' },
   codigoProcessoPenal: { label: 'Código de Processo Penal',    spine: '#C53030', color: '#9B1C1C' },
   codigoProcessoCivil: { label: 'Código de Processo Civil',    spine: '#2B6CB0', color: '#1a365d' },
@@ -23,14 +23,14 @@ const CODE_META = {
   codigoEstrada:       { label: 'Código da Estrada',           spine: '#C05621', color: '#7B341E' },
   constitucionES:      { label: 'Constitución Española',       spine: '#C8A000', color: '#8B6914' },
   codigoPenalES:       { label: 'Código Penal (ES)',           spine: '#C53030', color: '#9B1C1C' },
-  codigoCivilES:       { label: 'Código Civil (ES)',           spine: '#553C9A', color: '#44337A' },
+  codigoCivilES:       { label: 'Código Civil (ES)',           spine: '#6B8CAE', color: '#6B8CAE' },
   estatutoTrabajadores:{ label: 'Estatuto de los Trabajadores',spine: '#276749', color: '#1C4532' },
   usConstitution:      { label: 'U.S. Constitution',           spine: '#B7791F', color: '#8B6914' },
   title18Criminal:     { label: 'Title 18 — Crimes',          spine: '#C53030', color: '#9B1C1C' },
   title42CivilRights:  { label: 'Title 42 — Civil Rights',    spine: '#2B6CB0', color: '#1a365d' },
   title29Labor:        { label: 'Title 29 — Labor',           spine: '#276749', color: '#1C4532' },
   title26Tax:          { label: 'Title 26 — Internal Revenue',spine: '#D69E2E', color: '#744210' },
-  title15Commerce:     { label: 'Title 15 — Commerce',        spine: '#553C9A', color: '#44337A' },
+  title15Commerce:     { label: 'Title 15 — Commerce',        spine: '#6B8CAE', color: '#6B8CAE' },
   title8Immigration:   { label: 'Title 8 — Immigration',      spine: '#2C7A7B', color: '#1D4044' },
   title20Education:    { label: 'Title 20 — Education',       spine: '#C05621', color: '#7B341E' },
   title31Finance:      { label: 'Title 31 — Finance',         spine: '#2B6CB0', color: '#1A365D' },
@@ -112,11 +112,11 @@ function getCodeKeyFromId(id) {
 }
 
 function citedArticles(text) {
-  // Highlight "Art. X do/da CODE" patterns in purple
+  // Highlight "Art. X do/da CODE" patterns in slate blue
   const parts = text.split(/(Art\.\s*\d+[^\s,;.]*(?:\s+d[ao]\s+[\wÀ-ú\s]+?)?(?=\s|,|;|\.|$))/gi)
   return parts.map((part, i) =>
     /^Art\.\s*\d+/i.test(part)
-      ? <span key={i} className="font-semibold" style={{ color: '#7F77DD' }}>{part}</span>
+      ? <span key={i} className="font-semibold" style={{ color: '#6B8CAE' }}>{part}</span>
       : part
   )
 }
@@ -294,7 +294,7 @@ export default function AIAssistantPage() {
             {msg.role === 'assistant' && (
               <div className="w-7 h-7 rounded-full bg-brand/20 border border-brand/30
                 flex items-center justify-center text-xs mr-2 mt-1 flex-shrink-0"
-                style={{ color: '#7F77DD' }}>
+                style={{ color: '#6B8CAE' }}>
                 ✦
               </div>
             )}
@@ -304,7 +304,7 @@ export default function AIAssistantPage() {
                   ? 'bg-brand/20 text-white border border-brand/20 rounded-tr-sm'
                   : 'bg-white/8 text-white/90 border border-white/10 rounded-tl-sm'
               }`}
-              style={msg.role === 'user' ? { backgroundColor: 'rgba(127,119,221,0.2)' } : { backgroundColor: 'rgba(255,255,255,0.06)' }}
+              style={msg.role === 'user' ? { backgroundColor: 'rgba(107,140,174,0.2)' } : { backgroundColor: 'rgba(255,255,255,0.06)' }}
             >
               {msg.role === 'user'
                 ? <span>{citedArticles(msg.content)}</span>
@@ -317,7 +317,7 @@ export default function AIAssistantPage() {
           <div className="flex justify-start">
             <div className="w-7 h-7 rounded-full bg-brand/20 border border-brand/30
               flex items-center justify-center text-xs mr-2 mt-1 flex-shrink-0"
-              style={{ color: '#7F77DD' }}>
+              style={{ color: '#6B8CAE' }}>
               ✦
             </div>
             <div className="px-4 py-3 rounded-2xl bg-white/6 border border-white/10"
@@ -362,7 +362,7 @@ export default function AIAssistantPage() {
             className="w-11 h-11 rounded-2xl flex items-center justify-center
               transition-all duration-200 flex-shrink-0"
             style={{
-              backgroundColor: input.trim() && !loading ? '#7F77DD' : 'rgba(255,255,255,0.08)',
+              backgroundColor: input.trim() && !loading ? '#6B8CAE' : 'rgba(255,255,255,0.08)',
               color: input.trim() && !loading ? 'white' : 'rgba(255,255,255,0.3)',
             }}
           >
