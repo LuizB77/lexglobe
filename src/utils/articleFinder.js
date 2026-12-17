@@ -138,13 +138,17 @@ const TOPICS = [
   [['demitid', 'demissao', 'demitir', 'despedid', 'mandado embora', 'mandou embora', 'fired', 'dismiss', 'laid off', 'layoff', 'terminat', 'quit', 'resign', 'pedir demissao', 'rescisao'],
     ['rescisao', 'contrato', 'trabalho', 'aviso', 'previo', 'empregado']],
   [['aviso previo', 'notice period', 'notice', 'sem justa causa', 'without just cause', 'without cause'], ['aviso', 'previo', 'justo', 'motivo', 'antecedencia', 'rescindir']],
+  // The 40% FGTS penalty for dismissal without cause is set by the transitional
+  // provisions of the Constitution (ADCT art. 10), which never say "multa"
+  [['demitid', 'demissao', 'despedid', 'dispensa', 'mandado embora', 'mandou embora', 'fired', 'laid off', 'sem justa causa', 'without just cause', 'without cause', 'sem motivo'],
+    ['dispensa', 'arbitraria', 'complementar']],
   [['pagar a rescisao', 'pagamento da rescisao', 'receber a rescisao', 'verbas rescisorias', 'acerto', 'final pay', 'severance', 'pay out'], ['verbas', 'rescisorias', 'pagamento', 'prazo', 'extincao', 'contrato']],
   [['justa causa', 'just cause', 'for cause'], ['justa', 'causa', 'rescisao', 'empregado']],
   [['hora extra', 'horas extras', 'overtime', 'extra hour'], ['hora', 'extra', 'remuneracao', 'jornada', 'trabalho']],
   [['salario', 'wage', 'salary', 'pay slip', 'paycheck'], ['salario', 'remuneracao', 'empregado']],
   [['maternidade', 'maternity', 'gestante', 'pregnan', 'gravida'], ['maternidade', 'gestante', 'licenca', 'empregada']],
   [['patrao', 'chefe', 'empregador', 'boss', 'employer', 'employee', 'empregado', 'trabalho', 'trabalhar', 'work', 'job', 'emprego', 'worker'], ['empregado', 'empregador', 'trabalho']],
-  [['noite', 'noturno', 'night shift', 'at night'], ['noturno', 'adicional', 'hora', 'trabalho']],
+  [['noite', 'noturno', 'night shift', 'at night'], ['noturno', 'adicional', 'acrescimo', 'remuneracao', 'diurno', 'hora', 'trabalho']],
   [['aluguel', 'alugad', 'alugar', 'inquilin', 'locador', 'locatario', 'landlord', 'tenant', 'lease', 'rent', 'renting', 'locacao', 'senhorio'],
     ['locacao', 'locador', 'locatario', 'aluguel', 'coisa', 'alugada']],
   [['vendeu', 'vendido', 'sold', 'sale of'], ['alienada', 'adquirente', 'locacao']],

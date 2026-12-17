@@ -22,6 +22,7 @@ const TUNING = [
   { q: 'Fui demitido sem justa causa, preciso receber aviso prévio?', expect: ['clt_487'] },
   { q: 'My boss makes me work overtime. How much extra must he pay per hour?', expect: ['clt_59'] },
   { q: 'Quanto tempo dura a licença maternidade?', expect: ['clt_392'] },
+  { q: 'Fui demitido sem justa causa. Tenho direito a alguma multa ou indenização?', expect: ['cf_t_10'] },
   { q: 'Em quanto tempo a empresa tem que pagar a rescisão quando saio do emprego?', expect: ['clt_477'] },
   { q: 'Quais motivos permitem demissão por justa causa?', expect: ['clt_482'] },
   // renting
