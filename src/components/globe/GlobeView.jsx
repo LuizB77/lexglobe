@@ -9,8 +9,8 @@ const ACTIVE_CODES = new Set(
   countries.filter(c => c.active).map(c => c.code)
 )
 
-const EARTH_DAY_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-blue-marble.jpg'
-const EARTH_NIGHT_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-night.jpg'
+// NASA Blue Marble (day) and Black Marble 2016 (night), served from public/
+const earthTextureUrls = size => [`/textures/earth-day-${size}.jpg`, `/textures/earth-night-${size}.jpg`]
 const EARTH_BUMP_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-topology.png'
 
 const VELOCITY = 0 // 0 = use real current time only, no fast-forward
@@ -65,7 +65,7 @@ const dayNightShader = {
       float intensity = dot(normalize(vNormal), normalize(rotatedSunDirection));
       vec4 dayColor = texture2D(dayTexture, vUv);
       vec4 nightColor = texture2D(nightTexture, vUv);
-      float blendFactor = smoothstep(-0.1, 0.1, intensity);
+      float blendFactor = smoothstep(-0.25, 0.25, intensity);
       gl_FragColor = mix(nightColor, dayColor, blendFactor);
     }
   `
@@ -167,15 +167,20 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     return () => clearInterval(interval)
   }, [])
 
-  // Load day/night textures and build shader material once
+  // Build the shader material from low-res textures, then swap in the sharp ones
   useEffect(() => {
     const loader = new THREE.TextureLoader()
-    loader.crossOrigin = 'anonymous'
-    Promise.all([
-      loader.loadAsync(EARTH_DAY_TEXTURE),
-      loader.loadAsync(EARTH_NIGHT_TEXTURE),
-    ]).then(([dayTexture, nightTexture]) => {
-      const material = new THREE.ShaderMaterial({
+    let cancelled = false
+    let material = null
+    const loadPair = size => Promise.all(earthTextureUrls(size).map(async url => {
+      const texture = await loader.loadAsync(url)
+      texture.anisotropy = 16 // three.js caps this at what the GPU supports
+      return texture
+    }))
+
+    loadPair('low').then(([dayTexture, nightTexture]) => {
+      if (cancelled) return
+      material = new THREE.ShaderMaterial({
         uniforms: {
           dayTexture: { value: dayTexture },
           nightTexture: { value: nightTexture },
@@ -186,7 +191,17 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         fragmentShader: dayNightShader.fragmentShader,
       })
       setGlobeMaterial(material)
-    })
+
+      return loadPair(window.innerWidth < 768 ? '4k' : '8k').then(([day, night]) => {
+        if (cancelled) return
+        material.uniforms.dayTexture.value = day
+        material.uniforms.nightTexture.value = night
+        dayTexture.dispose()
+        nightTexture.dispose()
+      })
+    }).catch(err => console.error('Earth textures failed to load:', err))
+
+    return () => { cancelled = true }
   }, [])
 
   // Update sun position uniform every frame tick
@@ -434,8 +449,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         bumpImageUrl={EARTH_BUMP_TEXTURE}
         showGraticules={false}
         showAtmosphere={true}
-        atmosphereColor="#6ba8d8"
-        atmosphereAltitude={0.15}
+        atmosphereColor="#4da3ff"
+        atmosphereAltitude={0.1}
         polygonsData={globeData}
         polygonGeoJsonGeometry={getPolygonGeometry}
         polygonCapMaterial={polygonCapMaterial}
