@@ -132,7 +132,8 @@ function stem(word) {
 // "rescisão", "landlord" vs "locador"), and the library is in Portuguese, so
 // a question in English finds nothing. Each topic lists what people say (in
 // Portuguese or English, accents removed) and the words the law uses instead.
-// Written for Brazil; other countries' questions are left as they are.
+// TOPICS is written for Brazil and US_TOPICS for US immigration; other
+// countries' questions are left as they are.
 const TOPICS = [
   [['ferias', 'vacation', 'holiday', 'paid leave'], ['ferias', 'direito', 'duracao', 'proporcao', 'empregado']],
   [['demitid', 'demissao', 'demitir', 'despedid', 'mandado embora', 'mandou embora', 'fired', 'dismiss', 'laid off', 'layoff', 'terminat', 'quit', 'resign', 'pedir demissao', 'rescisao'],
@@ -176,11 +177,40 @@ const TOPICS = [
   [['extradi'], ['extradicao', 'estrangeiro', 'brasileiro']],
 ]
 
+// The same for questions about US immigration (Title 8), asked in English,
+// Portuguese or Spanish. Title 8 says "alien", "removed", "deportable",
+// "naturalized", "unlawfully present" and "nonimmigrant", which people don't.
+const US_TOPICS = [
+  [['deport', 'expuls', 'expulsion', 'removal', 'be removed', 'removed from', 'removido', 'removidos'],
+    ['deportable', 'removed', 'alien', 'classes']],
+  [['naturaliz', 'naturalis', 'citizenship', 'cidadania', 'ciudadania', 'become a citizen', 'become a us citizen', 'become american',
+    'tornar cidadao', 'tornar me cidadao', 'ser cidadao', 'hacerme ciudadano', 'hacerse ciudadano', 'cidadao americano', 'ciudadano americano', 'ciudadano estadounidense'],
+    ['naturalization', 'naturalized', 'residence', 'applicant', 'physically', 'requirements']],
+  [['asylum', 'asilo', 'refugee', 'refugiad', 'persecution', 'persegui', 'persecucion'],
+    ['asylum', 'refugee', 'persecution', 'alien']],
+  [['student visa', 'visa de estudiante', 'visa estudiantil', 'visto de estudante', 'visto estudantil', 'estudante', 'estudiante', 'student', 'f 1 visa'],
+    ['bona', 'fide', 'student', 'course', 'study', 'nonimmigrant', 'academic']],
+  [['work permit', 'work authorization', 'employment authorization', 'permissao de trabalho', 'autorizacao de trabalho', 'permiso de trabajo', 'autorizacion de trabajo',
+    'trabalhar nos', 'trabalhar nos eua', 'trabajar en estados', 'work in the us', 'work in the united states', 'allowed to work', 'work legally'],
+    ['employment', 'authorized', 'unauthorized', 'alien', 'employed']],
+  [['green card', 'greencard', 'residencia permanente', 'residente permanente', 'permanent resident', 'permanent residence'],
+    ['permanent', 'residence', 'lawfully', 'admitted', 'alien']],
+  [['overstay', 'overstayed', 'alem do prazo', 'passou do prazo', 'vencido', 'vencida', 'expired visa', 'visa expired', 'visa expirada', 'visto expirado',
+    'mas tiempo del permitido', 'mas tiempo que', 'quedarme mas', 'ficar mais tempo', 'stay longer', 'stayed longer'],
+    ['unlawfully', 'present', 'nonimmigrant', 'status', 'maintain', 'deportable', 'alien']],
+  [['marry', 'married', 'marriage', 'spouse', 'wife', 'husband', 'casar', 'casad', 'casamento', 'conjuge', 'esposa', 'esposo', 'matrimonio', 'cony'],
+    ['spouse', 'spouses', 'citizen', 'immediate', 'relatives', 'conditional']],
+  [['estrangeir', 'foreigner', 'imigrante', 'inmigrante', 'immigrant', 'extranjero', 'visa ', 'visto '],
+    ['alien', 'aliens']],
+]
+
+const TOPICS_BY_COUNTRY = { BR: TOPICS, US: US_TOPICS }
+
 // A trigger matches the start of a word, so "demitid" covers "demitido"
-function expandTerms(text) {
+function expandTerms(text, topics) {
   const padded = ` ${text.replace(/[^\p{L}\p{N}]+/gu, ' ')} `
   const extra = []
-  for (const [triggers, legal] of TOPICS) {
+  for (const [triggers, legal] of topics) {
     if (triggers.some(t => padded.includes(` ${t}`))) extra.push(...legal)
   }
   return extra.map(stem)
@@ -288,7 +318,7 @@ export function findInCodes(question, country, codes) {
   }
 
   const asked = queryTerms(rest)
-  const terms = [...new Set([...asked, ...(country === 'BR' ? expandTerms(` ${normalize(rest)} `) : [])])]
+  const terms = [...new Set([...asked, ...expandTerms(` ${normalize(rest)} `, TOPICS_BY_COUNTRY[country] || [])])]
   const own = new Set(asked)
   const inForce = list => list.filter(e => !e.source.revoked && !e.source.vetoed)
   const asksAmount = ASKS_AMOUNT.test(text)

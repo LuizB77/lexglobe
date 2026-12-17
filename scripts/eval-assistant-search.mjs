@@ -2,6 +2,8 @@
 // No AI or API calls: it runs the same findInCodes() the assistant page uses.
 //   node scripts/eval-assistant-search.mjs            tuning set
 //   node scripts/eval-assistant-search.mjs holdout    questions not used while tuning
+//   node scripts/eval-assistant-search.mjs us         US immigration set (Title 8), in English, Portuguese, Spanish
+//   node scripts/eval-assistant-search.mjs us holdout
 import fs from 'node:fs'
 import { findInCodes, assistantCodes } from '../src/utils/articleFinder.js'
 
@@ -58,15 +60,54 @@ const HOLDOUT = [
   { q: 'I work nights on a weekly rotating shift in Brazil. Do I get the night premium?', expect: ['clt_73'] },
 ]
 
-const set = process.argv[2] === 'holdout' ? HOLDOUT : TUNING
+// US immigration questions. Each expected section was read in
+// src/data/usa/title8Immigration.json before being listed: 1227 (deportable
+// aliens, incl. (C) failure to maintain nonimmigrant status), 1427
+// (requirements of naturalization), 1158 (asylum), 1101 (definitions; (F) is
+// the student visa), 1324a (unauthorized alien = not authorized to be
+// employed), 1151 (immediate relatives incl. spouses of citizens), 1186a
+// (conditional residence for spouses), 1182 part 2 ((B) unlawfully present).
+const US_FILES = ['usConstitution', 'title18Criminal', 'title42CivilRights', 'title29Labor', 'title26Tax', 'title15Commerce',
+  'title8Immigration', 'title20Education', 'title31Finance', 'title49Transportation']
+const US_TUNING = [
+  { q: 'Which immigrants can be deported from the United States?', expect: ['t8_1227'] },
+  { q: 'Quais estrangeiros podem ser deportados dos Estados Unidos?', expect: ['t8_1227'] },
+  { q: '¿Qué hace que un inmigrante sea deportable en Estados Unidos?', expect: ['t8_1227'] },
+  { q: 'What are the requirements to become a naturalized US citizen?', expect: ['t8_1427'] },
+  { q: 'Quais os requisitos para me naturalizar cidadão americano?', expect: ['t8_1427'] },
+  { q: '¿Qué requisitos necesito para naturalizarme como ciudadano estadounidense?', expect: ['t8_1427'] },
+  { q: 'Who is eligible to apply for asylum in the US?', expect: ['t8_1158'] },
+  { q: 'Como pedir asilo nos Estados Unidos?', expect: ['t8_1158'] },
+  { q: 'What happens if I overstay my visa in the US?', expect: ['t8_1227', 't8_1182_p2'] },
+  { q: '¿Qué es una visa de estudiante y quién puede obtenerla en Estados Unidos?', expect: ['t8_1101'] },
+  { q: 'Preciso de permissão de trabalho para um estrangeiro trabalhar nos EUA?', expect: ['t8_1324a_p2', 't8_1324a'] },
+  { q: 'Can I get a green card if I marry a US citizen?', expect: ['t8_1151', 't8_1186a'] },
+]
+// Written before tuning started and run only to report; never used to change the search
+const US_HOLDOUT = [
+  { q: 'Fiquei além do prazo do meu visto, posso ser impedido de voltar aos EUA?', expect: ['t8_1182_p2', 't8_1227'] },
+  { q: '¿Cómo consigo la green card si me caso con un ciudadano americano?', expect: ['t8_1151', 't8_1186a'] },
+  { q: 'How long must I have lived in the country before I can apply for citizenship?', expect: ['t8_1427'] },
+  { q: 'Um imigrante pode ser deportado por cometer um crime?', expect: ['t8_1227'] },
+]
+
+const isUS = process.argv.slice(2).includes('us')
+const isHoldout = process.argv.slice(2).includes('holdout')
+const country = isUS ? 'US' : 'BR'
+const HOLD = isUS ? US_HOLDOUT : HOLDOUT
+const set = isHoldout ? HOLD : isUS ? US_TUNING : TUNING
+if (isUS) {
+  for (const key of Object.keys(codes)) delete codes[key]
+  for (const f of US_FILES) codes[f] = JSON.parse(fs.readFileSync(new URL(`../src/data/usa/${f}.json`, import.meta.url)))
+}
 const all = assistantCodes(codes)
 let top1 = 0
 let top8 = 0
 for (const { q, expect } of set) {
-  const found = findInCodes(q, 'BR', all)
+  const found = findInCodes(q, country, all)
   const rank = found.findIndex(a => expect.includes(a.id)) + 1
   if (rank === 1) top1++
   if (rank > 0) top8++
   console.log(`${rank ? (rank === 1 ? 'TOP ' : `#${rank}  `) : 'MISS'}  ${q}\n      want ${expect.join('/')}  got ${found.slice(0, 8).map(a => a.id).join(' ') || '(nothing)'}`)
 }
-console.log(`\n${set === HOLDOUT ? 'holdout' : 'tuning'}: ${top8}/${set.length} within the 8 sent to the AI, ${top1}/${set.length} ranked first`)
+console.log(`\n${isUS ? 'US ' : ''}${isHoldout ? 'holdout' : 'tuning'}: ${top8}/${set.length} within the 8 sent to the AI, ${top1}/${set.length} ranked first`)
