@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { label: 'Globe', shortLabel: 'Globe', path: '/' },
   { label: 'Daily Law', shortLabel: 'Daily', path: '/daily' },
   { label: 'Search', shortLabel: 'Search', path: '/search' },
+  { label: 'Ask AI', shortLabel: 'Ask AI', path: '/assistant/BR', match: '/assistant' },
   { label: 'Travel', shortLabel: 'Travel', path: '/travel' },
   { label: 'Saved', shortLabel: 'Saved', path: '/bookmarks' },
 ]
@@ -28,8 +29,10 @@ function Tab({ children, setPosition, onClick, isActive, isGlobe }) {
         text-xs font-semibold sm:uppercase sm:tracking-wide
         select-none whitespace-nowrap"
       style={{
-        color: 'rgba(255,255,255,0.80)',
-        transition: 'color 0.2s',
+        color: isActive ? '#fff' : 'rgba(255,255,255,0.80)',
+        backgroundColor: isActive ? 'rgba(255,255,255,0.18)' : 'transparent',
+        borderRadius: 9999,
+        transition: 'color 0.2s, background-color 0.2s',
         fontWeight: 600,
       }}
     >
@@ -101,8 +104,9 @@ export default function NavBar() {
             key={item.path}
             setPosition={setPosition}
             onClick={() => navigate(item.path)}
-            isActive={location.pathname === item.path ||
-              (item.path !== '/' && location.pathname.startsWith(item.path))}
+            isActive={item.path === '/'
+              ? location.pathname === '/'
+              : location.pathname.startsWith(item.match || item.path)}
             isGlobe={isGlobe}
           >
             <span className="sm:hidden">{item.shortLabel}</span>
