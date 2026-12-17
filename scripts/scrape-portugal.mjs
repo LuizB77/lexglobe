@@ -31,6 +31,9 @@ function cleanText(raw) {
     .trim()
 }
 
+// "Artigo 368.º-A", but some headers drop the ordinal: "Artigo 112-A" (CP).
+const ARTICLE_NUM_RX = /Artigo\s+(\d+)\s*(?:\.?\s*º)?(?:\s*-\s*([A-Z]))?(?![\wÀ-ÿ])/i
+
 // Extract all article objects from one page of HTML.
 // `seen` is a shared Set across pages so duplicates are skipped.
 function extractArticlesFromPage(html, prefix, seen) {
@@ -45,7 +48,7 @@ function extractArticlesFromPage(html, prefix, seen) {
   while ((m = HEADER_RX.exec(html)) !== null) {
     const headerText = cleanText(m[1])
     // Match "Artigo N.º" with optional sub-letter suffix: "Artigo 368.º-A"
-    const nm = headerText.match(/Artigo\s+(\d+)\.º(?:-([A-Z]))?/i)
+    const nm = headerText.match(ARTICLE_NUM_RX)
     if (!nm) continue
     headers.push({
       headerEnd: m.index + m[0].length,  // position of </td> end
@@ -97,12 +100,7 @@ function extractArticlesFromPage(html, prefix, seen) {
     // ── Step 4: derive title from the header text ──
     // Header looks like: "Artigo 1.º Princípio da legalidade"
     //                 or: "Artigo 2.º (Estado de direito democrático)"
-    const articleLabel = numSub ? `Artigo ${numBase}.º-${numSub}` : `Artigo ${numBase}.º`
-    const labelIdx = headerText.toLowerCase().indexOf(articleLabel.toLowerCase())
-    let titleRest = (labelIdx >= 0
-      ? headerText.slice(labelIdx + articleLabel.length)
-      : headerText.replace(/Artigo\s+\d+\.º(?:-[A-Z])?\s*/i, '')
-    ).replace(/^[.\s–—]+/, '').trim()
+    let titleRest = headerText.slice(headerText.search(ARTICLE_NUM_RX) + headerText.match(ARTICLE_NUM_RX)[0].length).replace(/^[.\s–—]+/, '').trim()
 
     // Strip surrounding parentheses used by the Constitution format
     if (titleRest.startsWith('(') && titleRest.endsWith(')')) {
@@ -146,15 +144,25 @@ function countArticleHeaders(html) {
   let count = 0
   let m
   while ((m = RX.exec(html)) !== null) {
-    if (cleanText(m[1]).match(/Artigo\s+\d+\.º/i)) count++
+    if (ARTICLE_NUM_RX.test(cleanText(m[1]))) count++
   }
   return count
+}
+
+// fetch with retries: pgdlisboa.pt occasionally resets connections.
+async function fetchRetry(url, opts) {
+  for (let i = 0; ; i++) {
+    try { return await fetch(url, opts) } catch (err) {
+      if (i >= 4) throw err
+      await new Promise(r => setTimeout(r, 2000 * (i + 1)))
+    }
+  }
 }
 
 async function fetchPage(nid, ficha, pageNum) {
   const url = `https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php` +
     `?nid=${nid}&ficha=${ficha}&pagina=${pageNum}&tabela=leis&nversao=&so_miolo=`
-  const res = await fetch(url, {
+  const res = await fetchRetry(url, {
     headers: {
       'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
       'Accept': 'text/html,application/xhtml+xml',
@@ -191,7 +199,9 @@ async function scrapeCode(code) {
     console.log(`    → ${pageArticles.length} articles extracted`)
     allArticles.push(...pageArticles)
 
-    if (headerCount < 100) break   // last page has fewer than 100 articles
+    // Don't stop on headerCount < 100 (a full page can parse to 99 headers); keep going until
+    // a page yields no new articles or has no headers at all.
+    if (pageArticles.length === 0) break
 
     ficha += 100
     pageNum++
@@ -211,11 +221,44 @@ async function scrapeCode(code) {
   return allArticles
 }
 
+// Normalise for comparing texts across versions (case, punctuation, whitespace).
+const norm = t => cleanText(t).toLowerCase().replace(/[^a-z0-9áéíóúâêôãõç]/g, '')
+// Text after the "Title. " prefix, so a changed title does not hide a matching body.
+const bodyHead = t => norm(t.replace(/^.*?\.\s+1\s+-\s+/, '1-')).slice(0, 150)
+
+// Previous versions of an article are published by the site at lei_busca_art_velho.php.
+// Returns the raw text of every earlier version (empty if the article was never amended).
+async function fetchPriorVersions(nid, number) {
+  const [base, sub] = number.split('-')
+  const artigonum = `${nid}A${base.padStart(4, '0')}${sub || ''}`
+  const versions = []
+  let misses = 0
+  // version numbers can have gaps (e.g. 2,3,5,6), so tolerate a few missing ones
+  for (let v = 1; v < 40 && misses < 4; v++) {
+    const res = await fetchRetry(
+      `https://www.pgdlisboa.pt/leis/lei_busca_art_velho.php?nid=${nid}&artigonum=${artigonum}&n_versao=${v}&so_miolo=`,
+      { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' } })
+    const html = res.ok ? new TextDecoder('iso-8859-1').decode(await res.arrayBuffer()) : ''
+    if (!/Artigo\s+\d+/.test(cleanText(html))) { misses++; continue }
+    misses = 0
+    versions.push(html)
+    await new Promise(r => setTimeout(r, 400))
+  }
+  return versions
+}
+
 // --fix-truncated: re-fetch only articles whose stored text was cut at 1500 chars
-// (ends in "...") and replace their text. Ids, titles, tags and all other articles are untouched.
+// (ends in "...") and replace their text. Ids, tags and all other articles are untouched.
+// A fresh text is accepted when:
+//   (a) it starts with the stored text (minus "...") and is at least as long, or
+//   (b) it differs, but the stored text is a verified earlier version of the SAME article
+//       (found in the site's own "versões anteriores" list), i.e. the article was amended
+//       and the freshly scraped text is the current official version.
+// Anything else is left as is and reported.
 async function fixTruncated() {
   const dir = join(__dirname, '..', 'src', 'data', 'portugal')
   const failed = []
+  const amended = []
   let fixed = 0
   for (const code of CODES) {
     const path = join(dir, `${code.key}.json`)
@@ -225,17 +268,29 @@ async function fixTruncated() {
     const fresh = new Map((await scrapeCode(code)).map(a => [a.id, a]))
     for (const a of todo) {
       const f = fresh.get(a.id)
-      if (f && f.text.length > a.text.length && f.text.startsWith(a.text.slice(0, -3).slice(0, 200))) {
+      const old = a.text.slice(0, -3)
+      if (!f || f.number !== a.number || f.text.endsWith('...')) { failed.push(`${a.id} (not found)`); continue }
+      if (f.text.length >= old.length && f.text.startsWith(old)) {
         a.text = f.text
         fixed++
+        continue
+      }
+      const head = bodyHead(old)
+      const prior = await fetchPriorVersions(code.nid, a.number)
+      if (f.text.length > old.length - 10 && head.length >= 50 && prior.some(v => norm(v).includes(head))) {
+        amended.push(`${a.id}: ${a.title} -> ${f.title}`)
+        a.text = f.text
+        a.title = f.title
+        fixed++
       } else {
-        failed.push(a.id)
+        failed.push(`${a.id} (text differs, stored text not found among prior versions)`)
       }
     }
     writeFileSync(path, JSON.stringify(data, null, 2), 'utf8')
     await new Promise(r => setTimeout(r, 1500))
   }
-  console.log(`\nFixed ${fixed}; could not fetch ${failed.length}: ${failed.join(', ')}`)
+  console.log(`\nFixed ${fixed}; left unchanged ${failed.length}: ${failed.join(', ')}`)
+  console.log(`Replaced by an amended version (${amended.length}):\n  ${amended.join('\n  ')}`)
 }
 
 async function main() {
