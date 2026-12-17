@@ -9,8 +9,8 @@ const ACTIVE_CODES = new Set(
   countries.filter(c => c.active).map(c => c.code)
 )
 
-const EARTH_DAY_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-blue-marble.jpg'
-const EARTH_NIGHT_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-night.jpg'
+// NASA Blue Marble (day) and Black Marble 2016 (night), served from public/
+const earthTextureUrls = size => [`/textures/earth-day-${size}.jpg`, `/textures/earth-night-${size}.jpg`]
 const EARTH_BUMP_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-topology.png'
 
 const VELOCITY = 0 // 0 = use real current time only, no fast-forward
@@ -65,7 +65,13 @@ const dayNightShader = {
       float intensity = dot(normalize(vNormal), normalize(rotatedSunDirection));
       vec4 dayColor = texture2D(dayTexture, vUv);
       vec4 nightColor = texture2D(nightTexture, vUv);
-      float blendFactor = smoothstep(-0.1, 0.1, intensity);
+      // Black Marble paints unlit land violet-gray: make it neutral, leave the
+      // darker ocean alone, and warm up the city lights
+      float luma = dot(nightColor.rgb, vec3(0.2126, 0.7152, 0.0722));
+      vec3 unlit = mix(nightColor.rgb, vec3(luma), smoothstep(0.07, 0.12, nightColor.b));
+      vec3 cityLight = nightColor.rgb * vec3(1.0, 0.88, 0.66);
+      nightColor.rgb = mix(unlit, cityLight, smoothstep(0.18, 0.45, nightColor.r));
+      float blendFactor = smoothstep(-0.25, 0.25, intensity);
       gl_FragColor = mix(nightColor, dayColor, blendFactor);
     }
   `
@@ -167,15 +173,20 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     return () => clearInterval(interval)
   }, [])
 
-  // Load day/night textures and build shader material once
+  // Build the shader material from low-res textures, then swap in the sharp ones
   useEffect(() => {
     const loader = new THREE.TextureLoader()
-    loader.crossOrigin = 'anonymous'
-    Promise.all([
-      loader.loadAsync(EARTH_DAY_TEXTURE),
-      loader.loadAsync(EARTH_NIGHT_TEXTURE),
-    ]).then(([dayTexture, nightTexture]) => {
-      const material = new THREE.ShaderMaterial({
+    let cancelled = false
+    let material = null
+    const loadPair = size => Promise.all(earthTextureUrls(size).map(async url => {
+      const texture = await loader.loadAsync(url)
+      texture.anisotropy = 16 // three.js caps this at what the GPU supports
+      return texture
+    }))
+
+    loadPair('low').then(([dayTexture, nightTexture]) => {
+      if (cancelled) return
+      material = new THREE.ShaderMaterial({
         uniforms: {
           dayTexture: { value: dayTexture },
           nightTexture: { value: nightTexture },
@@ -186,7 +197,17 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         fragmentShader: dayNightShader.fragmentShader,
       })
       setGlobeMaterial(material)
-    })
+
+      return loadPair(window.innerWidth < 768 ? '4k' : '8k').then(([day, night]) => {
+        if (cancelled) return
+        material.uniforms.dayTexture.value = day
+        material.uniforms.nightTexture.value = night
+        dayTexture.dispose()
+        nightTexture.dispose()
+      })
+    }).catch(err => console.error('Earth textures failed to load:', err))
+
+    return () => { cancelled = true }
   }, [])
 
   // Update sun position uniform every frame tick
@@ -269,23 +290,23 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   // Globe controls
   useEffect(() => {
     const globe = globeRef.current
-    if (!globe || globeData.length === 0) return
+    if (!globeReady || !globe || globeData.length === 0) return
     globe.controls().autoRotate = !routeActiveRef.current
     globe.controls().autoRotateSpeed = 0.35
     globe.controls().enableZoom = true
     globe.controls().minDistance = 150
     globe.controls().maxDistance = 550
-  }, [globeData])
+  }, [globeReady, globeData, globeRef])
 
   // Initial camera
   useEffect(() => {
     const globe = globeRef.current
-    if (!globe || globeData.length === 0 || routeActiveRef.current) return
+    if (!globeReady || !globe || globeData.length === 0 || routeActiveRef.current) return
     introTimerRef.current = setTimeout(() => {
       globe.pointOfView({ lat: -14.2, lng: -51.9, altitude: 1.8 }, 1500)
     }, 600)
     return () => clearTimeout(introTimerRef.current)
-  }, [globeData])
+  }, [globeReady, globeData, globeRef])
 
   // Update globeRotation uniform whenever camera moves
   const handleZoom = useCallback(({ lng, lat }) => {
@@ -434,8 +455,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         bumpImageUrl={EARTH_BUMP_TEXTURE}
         showGraticules={false}
         showAtmosphere={true}
-        atmosphereColor="#6ba8d8"
-        atmosphereAltitude={0.15}
+        atmosphereColor="#4da3ff"
+        atmosphereAltitude={0.1}
         polygonsData={globeData}
         polygonGeoJsonGeometry={getPolygonGeometry}
         polygonCapMaterial={polygonCapMaterial}
