@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import GlobeView from '../components/globe/GlobeView'
+import { COUNTRY_ACCENTS, withAlpha } from '../components/globe/countryAccents'
 import ComingSoonPanel from '../components/panels/ComingSoonPanel'
 import AuthModal from '../components/ui/AuthModal'
 import HeroOverlay from '../components/ui/HeroOverlay'
@@ -18,6 +19,7 @@ const COUNTRY_PANEL_DATA = {
 function CountryHoverPanel({ visible, countryCode, onEnter }) {
   const data = COUNTRY_PANEL_DATA[countryCode]
   if (!data) return null
+  const accent = COUNTRY_ACCENTS[countryCode]
   return (
     <div
       className="absolute bottom-6 left-4 z-20 transition-all duration-300"
@@ -57,9 +59,9 @@ function CountryHoverPanel({ visible, countryCode, onEnter }) {
             <span
               className="ml-auto text-xs px-2.5 py-0.5 rounded-full font-medium"
               style={{
-                background: 'rgba(107,140,174,0.20)',
-                border: '1px solid rgba(107,140,174,0.40)',
-                color: '#6B8CAE',
+                background: withAlpha(accent, 0.2),
+                border: `1px solid ${accent}`,
+                color: '#fff',
               }}
             >
               Available
@@ -70,12 +72,12 @@ function CountryHoverPanel({ visible, countryCode, onEnter }) {
             onClick={onEnter}
             className="w-full py-2.5 rounded-xl text-sm font-semibold transition-all min-h-[44px]"
             style={{
-              border: '1px solid rgba(107,140,174,0.60)',
-              background: 'rgba(107,140,174,0.15)',
-              color: '#6B8CAE',
+              border: `1px solid ${accent}`,
+              background: withAlpha(accent, 0.15),
+              color: '#fff',
             }}
-            onMouseEnter={e => e.currentTarget.style.background = 'rgba(107,140,174,0.25)'}
-            onMouseLeave={e => e.currentTarget.style.background = 'rgba(107,140,174,0.15)'}
+            onMouseEnter={e => e.currentTarget.style.background = withAlpha(accent, 0.3)}
+            onMouseLeave={e => e.currentTarget.style.background = withAlpha(accent, 0.15)}
           >
             {data.cta}
           </button>
@@ -129,6 +131,7 @@ export default function HomePage() {
   const [spainHovered, setSpainHovered] = useState(false)
   const [usaHovered, setUsaHovered] = useState(false)
   const [authModal, setAuthModal] = useState(null) // { country, globeInstance }
+  const [enteringCode, setEnteringCode] = useState(null)
   const [route, setRoute] = useState({ from: '', to: '' })
   const [routeLanded, setRouteLanded] = useState(false)
   const [showHero, setShowHero] = useState(() => {
@@ -163,6 +166,7 @@ export default function HomePage() {
       }, 1800)
     }
     setIsZooming(true)
+    setEnteringCode(country.code)
     // Fade-to-black begins at 1400ms so camera move is fully visible first
     setTimeout(() => setTransitioning(true), 1400)
     setTimeout(() => navigate(`/library/${country.code}`), 1800)
@@ -200,6 +204,19 @@ export default function HomePage() {
       'codigoProcessoPenal', 'codigoProcessoCivil', 'codigoComercial', 'codigoEstrada']
   }
 
+  // Countries that keep their flag without a hover: tapped, being signed in to
+  // or entered, or picked as a route end
+  const selectedCodes = [
+    isMobile && brazilHovered && 'BR',
+    isMobile && portugalHovered && 'PT',
+    isMobile && spainHovered && 'ES',
+    isMobile && usaHovered && 'US',
+    authModal?.country?.code,
+    enteringCode,
+    route.from,
+    route.to,
+  ].filter(Boolean).join(',')
+
   return (
     <div className="relative w-screen h-screen overflow-hidden"
       style={{ background: '#f5f5f0' }}>
@@ -214,6 +231,7 @@ export default function HomePage() {
           setUsaHovered(country?.code === 'US')
         }}
         globeRef={globeRef}
+        selectedCodes={selectedCodes}
         route={route}
         zooming={isZooming}
         onRouteLandedChange={setRouteLanded}

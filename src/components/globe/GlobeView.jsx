@@ -4,6 +4,8 @@ import * as THREE from 'three'
 import * as solar from 'solar-calculator'
 import countries from '../../data/countries.json'
 import useRouteArc from './useRouteArc'
+import { COUNTRY_ACCENTS, withAlpha } from './countryAccents'
+import { getFlagMaterial } from './flagMaterials'
 
 const ACTIVE_CODES = new Set(
   countries.filter(c => c.active).map(c => c.code)
@@ -81,12 +83,6 @@ const getPolygonGeometry = feat => feat.geometry
 const getPolygonSideColor = () => null
 
 const INVISIBLE_CAP_MATERIAL = new THREE.MeshBasicMaterial({ visible: false })
-const HOVER_ACTIVE_CAP_MATERIAL = new THREE.MeshBasicMaterial({
-  color: 0xb4e6c8,
-  transparent: true,
-  opacity: 0.35,
-  side: THREE.DoubleSide,
-})
 const HOVER_INACTIVE_CAP_MATERIAL = new THREE.MeshBasicMaterial({
   color: 0xffffff,
   transparent: true,
@@ -150,7 +146,7 @@ function sunPosAt(dt) {
   return [longitude - solar.equationOfTime(t) / 4, solar.declination(t)]
 }
 
-export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming, onRouteLandedChange }) {
+export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming, onRouteLandedChange, selectedCodes = '' }) {
   const internalRef = useRef()
   const globeRef = externalRef || internalRef
   const [globeData, setGlobeData] = useState([])
@@ -363,23 +359,24 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     const code = getCountryCode(feat)
     const isHovered = feat.id === hoveredId
     const isActive = code ? ACTIVE_CODES.has(code) : false
-    if (isHovered && isActive) return HOVER_ACTIVE_CAP_MATERIAL
+    if (isActive && (isHovered || selectedCodes.includes(code))) {
+      return getFlagMaterial(code, feat.geometry)
+    }
     if (isHovered && !isActive) return HOVER_INACTIVE_CAP_MATERIAL
     return INVISIBLE_CAP_MATERIAL
-  }, [hoveredId, getCountryCode])
+  }, [hoveredId, selectedCodes, getCountryCode])
 
   const polygonStroke = useCallback((feat) => {
     const code = getCountryCode(feat)
     const isHovered = feat.id === hoveredId
     const isActive = code ? ACTIVE_CODES.has(code) : false
     if (isActive) {
-      return isHovered
-        ? 'rgba(180, 230, 200, 0.9)'
-        : 'rgba(150, 200, 255, 0.75)'
+      const highlighted = isHovered || selectedCodes.includes(code)
+      return withAlpha(COUNTRY_ACCENTS[code], highlighted ? 1 : 0.75)
     }
     // Non-hovered inactive borders are rendered in one batched LineSegments object
     return isHovered ? 'rgba(255,255,255,0.3)' : null
-  }, [getCountryCode, hoveredId])
+  }, [getCountryCode, hoveredId, selectedCodes])
 
   const polygonAltitude = useCallback((feat) => {
     const isHovered = feat.id === hoveredId
@@ -418,18 +415,21 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   const polygonLabel = useCallback(feat => {
     const data = getCountryData(feat)
     if (!data) return ''
-    const dotColor = data.active ? '#60a5fa' : '#666'
-    const label = data.active ? '● Law library available' : 'Coming soon'
+    const accent = COUNTRY_ACCENTS[data.code]
+    const dotColor = data.active ? accent : '#666'
+    const textColor = data.active ? '#e5e7eb' : '#666'
+    const label = data.active ? 'Law library available' : 'Coming soon'
+    const dot = data.active ? `<span style="color:${dotColor}">● </span>` : ''
     return `<div style="
       background:rgba(5,13,26,0.92);
-      border:1px solid rgba(96,165,250,0.4);
+      border:1px solid ${accent || 'rgba(96,165,250,0.4)'};
       border-radius:10px;padding:8px 14px;
       color:white;font-family:system-ui;font-size:13px;
       pointer-events:none;backdrop-filter:blur(8px)
     ">
       <span style="font-size:18px">${data.flag || ''}</span>
       <strong style="margin-left:8px">${data.name}</strong>
-      <div style="color:${dotColor};font-size:11px;margin-top:3px">${label}</div>
+      <div style="color:${textColor};font-size:11px;margin-top:3px">${dot}${label}</div>
     </div>`
   }, [getCountryData])
 
