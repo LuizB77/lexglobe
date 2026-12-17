@@ -216,7 +216,7 @@ export const travelPackets = {
         body: [
           'As a tourist, you can generally drive with your valid licence, but you may also need an International Driving Permit. Check with ',
           { text: 'DGT', href: 'https://www.dgt.es' },
-          ' before you travel. Once you become a resident of Spain, your US licence is valid for up to six months. After that, you may need to get a Spanish licence. Check the rules with DGT. An IDP is strongly recommended alongside your US license for rental agencies and traffic stops. Autopistas (toll highways) are common — have a card ready or get a peaje (toll payment) tag from your rental car company.',
+          ' before you travel. Once you become a resident of Spain, your US licence is valid for up to six months. After that, you may need to get a Spanish licence. Autopistas (toll highways) are common — have a card ready or get a peaje (toll payment) tag from your rental car company.',
         ],
       },
       {
@@ -256,39 +256,52 @@ export const travelPackets = {
         icon: '🚗',
         label: 'Driving',
         body: [
-          'A valid Brazilian CNH can generally be used in Portugal without exchanging it, but conditions apply, including age and when it was issued. Check the current rules with ',
-          { text: 'IMT', href: 'https://www.imt-ip.pt' },
-          '. Tolls are common on Portuguese highways; rent a car with a transponder or use the Toll Service Point option at rental agencies.',
+          'You can drive in Portugal on a Brazilian CNH, even after becoming a resident, if it is valid, was issued or last renewed less than 15 years ago, you are under 60, you meet Portugal\'s minimum age for that vehicle category, and it is not suspended, seized or revoked. To drive for ride-hailing apps (TVDE) or add categories, you must exchange it for a Portuguese licence. Source: ',
+          { text: 'IMT, foreign driving licence', href: 'https://www.imt-ip.pt/condutores/informacoes-gerais/quero-ser-condutor/tenho-carta-de-conducao-estrangeira/' },
+          '.',
         ],
-      },
-      {
-        icon: '🍺',
-        label: 'Drinking Age',
-        body: 'Portugal\'s drinking age is 18, same as Brazil. Wine and beer are cheap and available everywhere. There\'s no public drinking ban in most areas. Drunk driving limit is 0.5g/L, and enforcement is active.',
       },
       {
         icon: '💵',
         label: 'Customs / Money',
-        body: 'Portugal uses the euro; Brazil uses the real. You can bring up to €10,000 in cash without declaration. Multibanco ATMs work well with Brazilian Mastercard and Visa cards (Nubank and Itaú are commonly used). PIX does not work abroad — use international transfers or cards. The cost of living in Portugal is lower than most of Western Europe, though Lisbon prices have risen significantly.',
+        body: [
+          'Anyone entering or leaving the EU with EUR 10,000 or more in cash must complete a cash declaration. Source: ',
+          { text: 'European Commission, EU cash controls', href: 'https://taxation-customs.ec.europa.eu/customs/prohibitions-restrictions/eu-cash-controls_en' },
+          '.',
+        ],
       },
       {
         icon: '🏠',
         label: 'Renting',
-        body: 'Brazilians are among the top nationalities renting in Portugal. You\'ll need a NIF (tax number — obtainable at a Finanças office with your passport), Portuguese bank account, and proof of income. Landlords may ask for 2 months deposit and references. Due to high demand, start your search 2–3 months before arrival. Platforms: Idealista, Imovirtual, OLX.',
+        body: [
+          'To get a NIF (Portuguese tax number), foreign citizens can apply in person at a Finanças office or Loja do Cidadão (appointment required) with a passport and proof of address abroad. A non-resident does not need a tax representative just to obtain a NIF. Source: ',
+          { text: 'Portal das Finanças, Apply for your NIF', href: 'https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/tax-identification-number/apply-for-your-nif' },
+          ' and ',
+          { text: 'Appoint a tax representative', href: 'https://info.portaldasfinancas.gov.pt/en/tax-information/getting-started-in-portugal/tax-identification-number/appoint-a-tax-representative' },
+          '.',
+        ],
       },
       {
         icon: '✈️',
         label: 'Visa / Work',
         body: [
-          'Brazilians can enter Portugal visa-free for up to 90 days in a 180-day period. To live or work in Portugal, expect to need the right visa from a Portuguese consulate before you travel. This includes CPLP residency. Check the current rules with ',
+          'Brazil is on Portugal\'s list of nationalities exempt from the Schengen visa requirement. Source: ',
+          { text: 'vistos.mne.gov.pt, who needs a visa', href: 'https://vistos.mne.gov.pt/pt/vistos-schengen/informacao-geral/quem-precisa-de-visto' },
+          '. For stays beyond a short visit, or to work, check the national visa and residence rules with the Portuguese consulate and ',
           { text: 'AIMA', href: 'https://aima.gov.pt' },
-          '.',
+          ' before you travel.',
         ],
       },
       {
         icon: '🚨',
         label: 'Emergency Numbers',
-        body: 'Emergency (EU-wide): 112. Police (PSP): 112. Medical emergency: 112. Brazilian Embassy in Lisbon: +351 21 724 8510. Brazilian Consulate in Lisbon: +351 21 724 8510. 112 is the single number for all emergencies in Portugal.',
+        body: [
+          'In an emergency in Portugal, call 112, the single European emergency number (calls are free). Source: ',
+          { text: 'gov.pt, emergency contacts in Portugal', href: 'https://www.gov.pt/guias/contactos-de-emergencia-em-portugal' },
+          '. Brazilian consulate in Lisbon, emergencies only: +351 962 520 581 (Lisbon consular district; Porto and Faro have their own consulates). Source: ',
+          { text: 'Consulado do Brasil em Lisboa, situações de emergência', href: 'https://www.gov.br/mre/pt-br/consulado-lisboa/situacoes-de-emergencia-plantao-consular-1' },
+          '.',
+        ],
       },
     ],
   },
@@ -342,7 +355,7 @@ export const travelPackets = {
         body: [
           'As a tourist, you can generally drive with your valid licence, but you may also need an International Driving Permit. Check with ',
           { text: 'DGT', href: 'https://www.dgt.es' },
-          ' before you travel. Once you become a resident of Spain, your CNH is valid for up to six months. Brazil and Spain have an exchange agreement, so you can usually swap it for a Spanish licence if you got it before becoming a resident. Check the rules with DGT. An IDP (Permissão Internacional para Dirigir) is recommended. Autopistas (toll highways) are widespread; have a card ready.',
+          ' before you travel. Once you become a resident of Spain, your CNH is valid for up to six months. Brazil and Spain have an exchange agreement, so you can usually swap it for a Spanish licence if you got it before becoming a resident. Autopistas (toll highways) are widespread; have a card ready.',
         ],
       },
       {
