@@ -1,4 +1,4 @@
-import { writeFileSync, mkdirSync } from 'fs'
+import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'fs'
 import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
 
@@ -43,6 +43,7 @@ function cleanText(text) {
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#\d+;/g, ' ')
+    .replace(/<\/?(?:a|em|strong|span|sup|sub|i|b|u)\b[^>]*>/gi, '') // inline tags: keep text, no extra space
     .replace(/<[^>]+>/g, ' ')
     .replace(/ /g, ' ')
     .replace(/\s+/g, ' ')
@@ -99,8 +100,8 @@ function extractArticles(html, prefix) {
     if (seen.has(divId)) continue
     seen.add(divId)
 
-    let text = cleanText(`${headerRaw}. ${body}`)
-    if (text.length > 1500) text = text.slice(0, 1500) + '...'
+    // Never truncate: the old 1500-char cut left 212 articles ending in "...".
+    const text = cleanText(`${headerRaw}. ${body}`)
 
     // Title: strip the full article identifier from the header, keep whatever follows.
     const articleLabel = `Artículo ${numMatch[1]}`  // e.g. "Artículo 127 bis"
@@ -135,6 +136,27 @@ function extractArticles(html, prefix) {
   return articles
 }
 
+// --patch-truncated: keep the existing file as is and replace ONLY articles whose
+// stored text ends with "..." (the old 1500-char cut), by id, with the BOE text.
+const PATCH_TRUNCATED = process.argv.includes('--patch-truncated')
+function patchTruncated(code, fresh) {
+  const file = join(__dirname, '..', 'src', 'data', 'spain', `${code.key}.json`)
+  if (!existsSync(file)) { console.error('  ✗ no existing file to patch'); return null }
+  const data = JSON.parse(readFileSync(file, 'utf8'))
+  const byId = new Map(fresh.map(a => [a.id, a]))
+  let fixed = 0, missing = 0, amended = 0
+  for (const a of data.articles) {
+    if (!a.text.endsWith('...')) continue
+    const f = byId.get(a.id)
+    if (!f || !f.text || f.text.endsWith('...')) { missing++; console.warn(`  ! not recovered: ${a.id}`); continue }
+    if (!f.text.startsWith(a.text.slice(0, -3))) amended++
+    a.text = f.text
+    fixed++
+  }
+  console.log(`  ✓ patched ${fixed} truncated (${amended} differ from old prefix = amended in BOE), ${missing} not recovered`)
+  return data.articles
+}
+
 async function scrapeCode(code) {
   console.log(`\nFetching ${code.displayName}...`)
   try {
@@ -149,8 +171,10 @@ async function scrapeCode(code) {
     const buffer = await res.arrayBuffer()
     const html = new TextDecoder('utf-8').decode(buffer)
     console.log(`  ✓ Fetched ${Math.round(html.length / 1024)}KB`)
-    const articles = extractArticles(html, code.prefix)
+    let articles = extractArticles(html, code.prefix)
     console.log(`  ✓ Extracted ${articles.length} articles`)
+    if (PATCH_TRUNCATED) articles = patchTruncated(code, articles)
+    if (!articles) return null
     return {
       country: 'ES',
       code: code.key,
@@ -170,7 +194,7 @@ async function main() {
   const outputDir = join(__dirname, '..', 'src', 'data', 'spain')
   mkdirSync(outputDir, { recursive: true })
   const results = []
-  const targetKey = process.argv[2] ?? null
+  const targetKey = process.argv.slice(2).find(a => !a.startsWith('--')) ?? null
   const codesToRun = targetKey ? CODES.filter(c => c.key === targetKey) : CODES
   if (targetKey && codesToRun.length === 0) {
     console.error(`Unknown code key: ${targetKey}`)
