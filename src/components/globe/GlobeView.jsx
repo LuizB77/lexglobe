@@ -6,6 +6,7 @@ import countries from '../../data/countries.json'
 import useRouteArc from './useRouteArc'
 import { COUNTRY_ACCENTS, withAlpha } from './countryAccents'
 import { getFlagMaterial } from './flagMaterials'
+import GlobeControls from './GlobeControls'
 
 const ACTIVE_CODES = new Set(
   countries.filter(c => c.active).map(c => c.code)
@@ -146,7 +147,7 @@ function sunPosAt(dt) {
   return [longitude - solar.equationOfTime(t) / 4, solar.declination(t)]
 }
 
-export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming, onRouteLandedChange, selectedCodes = '' }) {
+export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming, onRouteLandedChange, selectedCodes = '', showControls = false }) {
   const internalRef = useRef()
   const globeRef = externalRef || internalRef
   const [globeData, setGlobeData] = useState([])
@@ -253,6 +254,18 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   const routeActiveRef = useRef(routeActive)
   const introTimerRef = useRef()
 
+  // While a slider is in use nothing else may restart auto-rotate
+  const sliderHeldRef = useRef(false)
+  const hoveringRef = useRef(false)
+  function handleSliderUse() {
+    clearTimeout(introTimerRef.current)
+    globeRef.current.controls().autoRotate = false
+  }
+  function handleSliderRelease() {
+    if (!globeRef.current) return
+    globeRef.current.controls().autoRotate = !routeActiveRef.current && !hoveringRef.current
+  }
+
   useEffect(() => {
     if (!globeReady || !globeRef.current) return
     globeRef.current.renderer()?.setPixelRatio(Math.min(1.5, window.devicePixelRatio || 1))
@@ -260,6 +273,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   useEffect(() => {
     if (!isFlightAnimating) return
+    hoveringRef.current = false
     setHoveredFeat(null)
     document.body.style.cursor = 'default'
   }, [isFlightAnimating])
@@ -387,7 +401,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   const handleHover = useCallback((feat) => {
     const globe = globeRef.current
-    if (globe) globe.controls().autoRotate = !feat && !routeActiveRef.current
+    hoveringRef.current = Boolean(feat)
+    if (globe) globe.controls().autoRotate = !feat && !routeActiveRef.current && !sliderHeldRef.current
     setHoveredFeat(feat || null)
     document.body.style.cursor = feat ? 'pointer' : 'default'
     if (onCountryHover) {
@@ -403,7 +418,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     const data = getCountryData(feat)
     if (!data) return
     setTimeout(() => {
-      if (globeRef.current && !routeActiveRef.current) globeRef.current.controls().autoRotate = true
+      if (globeRef.current && !routeActiveRef.current && !sliderHeldRef.current) globeRef.current.controls().autoRotate = true
     }, 100)
     if (isMobile && onMobileCountryTap) {
       onMobileCountryTap(data)
@@ -471,6 +486,15 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         onZoom={handleZoom}
         polygonLabel={polygonLabel}
       />
+      {showControls && globeReady && (
+        <GlobeControls
+          globeRef={globeRef}
+          heldRef={sliderHeldRef}
+          onUse={handleSliderUse}
+          onRelease={handleSliderRelease}
+          disabled={isFlightAnimating || zooming}
+        />
+      )}
     </div>
   )
 }
