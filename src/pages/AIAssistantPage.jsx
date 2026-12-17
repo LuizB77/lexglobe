@@ -121,13 +121,64 @@ function citedArticles(text) {
   )
 }
 
+// What the assistant page shows for each country it supports
+const ASSISTANT_COUNTRIES = {
+  BR: {
+    title: 'Brazilian Law Assistant',
+    intro: 'Ask any question about Brazilian law in Portuguese or English.',
+    suggestions: [
+      'Qual a pena por roubo?',
+      'Quais são meus direitos como trabalhador?',
+      'O que é devido processo legal?',
+      'Quais são os direitos do consumidor?',
+      'What are the fundamental rights in Brazil?',
+    ],
+  },
+  PT: {
+    title: 'Portuguese Law Assistant',
+    intro: 'Ask any question about Portuguese law in Portuguese or English.',
+    suggestions: [
+      'Qual a pena por furto?',
+      'Quantos dias de férias tem um trabalhador?',
+      'O que diz a Constituição sobre a liberdade de expressão?',
+      'Como funciona o arrendamento de uma casa?',
+    ],
+  },
+  ES: {
+    title: 'Spanish Law Assistant',
+    intro: 'Ask any question about Spanish law in Spanish or English.',
+    suggestions: [
+      '¿Cuántos días de vacaciones tiene un trabajador?',
+      '¿Qué pena tiene el robo?',
+      '¿Qué dice la Constitución sobre la libertad de expresión?',
+      'What are the fundamental rights in Spain?',
+    ],
+  },
+  US: {
+    title: 'U.S. Law Assistant',
+    intro: 'Ask any question about U.S. federal law in English.',
+    suggestions: [
+      'What does the First Amendment protect?',
+      'What is the punishment for robbery under federal law?',
+      'What rights does the Fourth Amendment give me?',
+      'What does the Constitution say about voting?',
+    ],
+  },
+}
+const COUNTRY_OPTIONS = ['BR', 'PT', 'ES', 'US']
+
+// Keyed by country so that switching starts a fresh conversation: the chat, the
+// input, the preloaded article and any reply still loading are all dropped
 export default function AIAssistantPage() {
   const { countryCode } = useParams()
+  return <Assistant key={countryCode} countryCode={countryCode} />
+}
+
+function Assistant({ countryCode }) {
   const [searchParams] = useSearchParams()
   const navigate = useNavigate()
   const preloadArticleId = searchParams.get('article')
 
-  const country = countries.find(c => c.code === countryCode)
   // "Ask follow-up" on a title the assistant can't use says so from the start
   const [messages, setMessages] = useState(() =>
     EXCLUDED_CODES.includes(getCodeKeyFromId(preloadArticleId))
@@ -176,7 +227,7 @@ export default function AIAssistantPage() {
     try {
       // 1. Find the articles that answer this question
       const country = ['PT', 'ES', 'US'].includes(countryCode) ? countryCode : 'BR'
-      const forServer = a => ({ codeName: a.codeName, number: a.number, title: a.title, text: a.text })
+      const forServer = a => ({ id: a.id, codeName: a.codeName, number: a.number, title: a.title, text: a.text })
       const found = (await findArticles(q, country)).map(forServer)
 
       // A follow-up with nothing to look up reuses the last answer's articles
@@ -231,13 +282,8 @@ export default function AIAssistantPage() {
     }
   }
 
-  const suggestions = [
-    'Qual a pena por roubo?',
-    'Quais são meus direitos como trabalhador?',
-    'O que é devido processo legal?',
-    'Quais são os direitos do consumidor?',
-    'What are the fundamental rights in Brazil?',
-  ]
+  const shown = ASSISTANT_COUNTRIES[countryCode] ? countryCode : 'BR'
+  const { title, intro, suggestions } = ASSISTANT_COUNTRIES[shown]
 
   return (
     <div className="flex flex-col pt-14 min-h-screen" style={{ background: '#0f0f1a' }}>
@@ -250,14 +296,26 @@ export default function AIAssistantPage() {
         >
           ←
         </button>
-        <div className="flex items-center gap-2">
-          <span className="text-lg">{country?.flag}</span>
-          <span className="text-white font-semibold text-sm">AI Legal Assistant</span>
-          <span className="text-white/30 text-xs">— {country?.nameLocal || country?.name}</span>
+        <div className="flex items-center gap-2 min-w-0">
+          <span className="text-lg flex-shrink-0">{countries.find(c => c.code === shown)?.flag}</span>
+          <span className="text-white font-semibold text-sm truncate">AI Legal Assistant</span>
         </div>
-        <div className="ml-auto flex items-center gap-1.5">
+        <select
+          value={shown}
+          onChange={e => navigate(`/assistant/${e.target.value}`)}
+          aria-label="Country"
+          className="ml-auto flex-shrink-0 rounded-lg border border-white/20 bg-white/10
+            text-white text-xs font-semibold px-2 py-1.5 cursor-pointer"
+        >
+          {COUNTRY_OPTIONS.map(code => (
+            <option key={code} value={code} style={{ color: '#000' }}>
+              {countries.find(c => c.code === code)?.name}
+            </option>
+          ))}
+        </select>
+        <div className="flex items-center gap-1.5 flex-shrink-0">
           <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-xs text-white/40">AI</span>
+          <span className="text-xs text-white/40 hidden sm:inline">AI</span>
         </div>
       </div>
 
@@ -267,9 +325,9 @@ export default function AIAssistantPage() {
           <div className="flex flex-col items-center justify-center flex-1 gap-6 py-12">
             <div className="text-5xl">⚖️</div>
             <div className="text-center">
-              <h2 className="text-white font-bold text-lg mb-1">Brazilian Law Assistant</h2>
+              <h2 className="text-white font-bold text-lg mb-1">{title}</h2>
               <p className="text-white/40 text-sm max-w-xs">
-                Ask any question about Brazilian law in Portuguese or English.
+                {intro}{' '}
                 I'll find the relevant articles and explain them clearly.
               </p>
             </div>
