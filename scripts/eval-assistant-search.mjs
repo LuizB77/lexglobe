@@ -9,7 +9,7 @@ import { findInCodes, assistantCodes } from '../src/utils/articleFinder.js'
 
 const FILES = {
   constituicao: 'brazil/constituicao', codigoPenal: 'brazil/codigoPenal', codigoCivil: 'brazil/codigoCivil',
-  clt: 'brazil/clt', eca: 'brazil/eca', cdc: 'brazil/cdc',
+  clt: 'brazil/clt', eca: 'brazil/eca', cdc: 'brazil/cdc', leiInquilinato: 'brazil/leiInquilinato',
   constituicaoSP: 'brazil-states/sao-paulo/constituicaoSP', constituicaoRJ: 'brazil-states/rio-de-janeiro/constituicaoRJ',
 }
 const codes = Object.fromEntries(Object.entries(FILES).map(([key, file]) =>
@@ -32,6 +32,13 @@ const TUNING = [
   { q: 'The landlord sold the apartment I rent. Do I have to leave?', expect: ['cc_576'] },
   { q: 'Posso sair do apartamento alugado antes do fim do contrato? Tem multa?', expect: ['cc_571'] },
   { q: 'My lease ended but I kept living in the house. What happens now?', expect: ['cc_574', 'cc_573'] },
+  // Lei do Inquilinato (Lei 8.245/1991). Each expected article was read in src/data/brazil/leiInquilinato.json:
+  // 46 (30-month leases end without notice), 38 (cash deposit up to three months), 27 (tenant's right of
+  // first refusal), 4 (returning the property early, proportional penalty)
+  { q: 'Meu contrato de aluguel residencial tem 30 meses. Quando o prazo acaba, o locador precisa me avisar para eu sair?', expect: ['li_46'] },
+  { q: 'Quanto o locador pode exigir de caução em dinheiro no aluguel?', expect: ['li_38'] },
+  { q: 'My landlord wants to sell the apartment I rent. Do I have the right to buy it first?', expect: ['li_27'] },
+  { q: 'O locatário paga multa se devolver o imóvel antes de acabar o contrato de locação?', expect: ['li_4'] },
   // consumer
   { q: 'Comprei um produto pela internet e quero devolver. Tenho quantos dias para desistir?', expect: ['cdc_49'] },
   { q: 'The phone I bought has a defect. Who is responsible and how long do I have to complain?', expect: ['cdc_18', 'cdc_26'] },
@@ -58,6 +65,10 @@ const HOLDOUT = [
   { q: 'Will I be arrested if I threaten someone?', expect: ['cp_147'] },
   { q: 'Um estrangeiro expulso do país pode voltar?', expect: ['cp_338'] },
   { q: 'I work nights on a weekly rotating shift in Brazil. Do I get the night premium?', expect: ['clt_73'] },
+  // Lei do Inquilinato: 13 (lending or subletting needs the landlord's prior written consent), 63 (30 days to
+  // leave after an eviction judgment). Worded to avoid the trigger phrases; never used to change the search.
+  { q: 'Posso emprestar para um amigo o apartamento que eu alugo?', expect: ['li_13'] },
+  { q: 'The judge ruled in favor of my landlord. How many days do I have to move out?', expect: ['li_63', 'li_62'] },
 ]
 
 // US immigration questions. Each expected section was read in

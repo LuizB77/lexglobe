@@ -67,6 +67,7 @@ export async function getDailyLaw(countryCode = 'BR') {
       import('../data/brazil/clt.json'),
       import('../data/brazil/eca.json'),
       import('../data/brazil/cdc.json'),
+      import('../data/brazil/leiInquilinato.json'),
     ])
   }
 

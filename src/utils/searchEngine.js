@@ -9,6 +9,7 @@ const CODE_MAP = {
   clt:          () => import('../data/brazil/clt.json'),
   eca:          () => import('../data/brazil/eca.json'),
   cdc:          () => import('../data/brazil/cdc.json'),
+  leiInquilinato: () => import('../data/brazil/leiInquilinato.json'),
   constituicaoPT:      () => import('../data/portugal/constituicaoPT.json'),
   codigoPenalPT:       () => import('../data/portugal/codigoPenalPT.json'),
   codigoCivilPT:       () => import('../data/portugal/codigoCivilPT.json'),
@@ -34,7 +35,7 @@ const CODE_MAP = {
 }
 
 const COUNTRY_CODES = {
-  BR: ['constituicao', 'codigoPenal', 'codigoCivil', 'clt', 'eca', 'cdc', 'constituicaoSP', 'constituicaoRJ'],
+  BR: ['constituicao', 'codigoPenal', 'codigoCivil', 'clt', 'eca', 'cdc', 'leiInquilinato', 'constituicaoSP', 'constituicaoRJ'],
   PT: [
     'constituicaoPT', 'codigoPenalPT', 'codigoCivilPT', 'codigoTrabalho',
     'codigoProcessoPenal', 'codigoProcessoCivil', 'codigoComercial',

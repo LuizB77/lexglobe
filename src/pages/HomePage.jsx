@@ -196,7 +196,7 @@ export default function HomePage() {
 
   const brazilCountry = {
     code: 'BR', name: 'Brazil', nameLocal: 'Brasil', flag: '🇧🇷', active: true,
-    codes: ['constituicao', 'codigoPenal', 'codigoCivil', 'clt', 'eca', 'cdc']
+    codes: ['constituicao', 'codigoPenal', 'codigoCivil', 'clt', 'eca', 'cdc', 'leiInquilinato']
   }
   const portugalCountry = {
     code: 'PT', name: 'Portugal', nameLocal: 'Portugal', flag: '🇵🇹', active: true,

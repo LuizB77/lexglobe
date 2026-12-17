@@ -13,6 +13,7 @@ const CODE_META = {
   clt:             { label: 'CLT',                    spine: '#1D9E75', color: '#4ecba4' },
   eca:             { label: 'ECA',                    spine: '#F6AD55', color: '#f6ad55' },
   cdc:             { label: 'CDC',                    spine: '#63B3ED', color: '#63b3ed' },
+  leiInquilinato:  { label: 'Lei do Inquilinato',     spine: '#D69E2E', color: '#D69E2E' },
   constituicaoPT:  { label: 'Constituição da República', spine: '#FFD700', color: '#FFD700' },
   codigoPenalPT:   { label: 'Código Penal PT',        spine: '#E53E3E', color: '#ff6b6b' },
   codigoCivilPT:   { label: 'Código Civil PT',        spine: '#6B8CAE', color: '#6B8CAE' },

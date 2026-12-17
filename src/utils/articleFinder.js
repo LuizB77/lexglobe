@@ -8,6 +8,11 @@ function normalize(value) {
   return (value || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim()
 }
 
+// "Lei 8.245/91", "lei nº 8245" and "law 8.245" name the Lei do Inquilinato.
+// Written out, so the number isn't mistaken for an article number.
+const INQUILINATO_NUMBER = /(?<![\p{L}\p{N}])(?:lei|law)\s*(?:n[º°o.]*\s*)?8\.?245(?:\s*\/\s*(?:19)?91)?(?![\p{N}])/gu
+const canonical = text => text.replace(INQUILINATO_NUMBER, ' lei do inquilinato ')
+
 // Names people use for each code. Matched against the normalized question.
 const ALIASES = {
   BR: {
@@ -19,6 +24,8 @@ const ALIASES = {
     clt: ['clt', 'consolidacao das leis do trabalho'],
     eca: ['eca', 'estatuto da crianca'],
     cdc: ['cdc', 'codigo de defesa do consumidor', 'codigo do consumidor', 'consumer code'],
+    // "lei 8.245" and "lei 8245" are rewritten to the first name by canonical()
+    leiInquilinato: ['lei do inquilinato', 'lei de locacao', 'lei de locacoes', 'lei do inquilino', 'lei 8.245', 'lei 8245', 'law 8.245', 'tenant law', 'tenancy law', 'rent law', 'brazilian tenancy law'],
   },
   PT: {
     constituicaoPT: ['constituicao', 'crp', 'constitution'],
@@ -153,6 +160,27 @@ const TOPICS = [
   [['aluguel', 'alugad', 'alugar', 'inquilin', 'locador', 'locatario', 'landlord', 'tenant', 'lease', 'rent', 'renting', 'locacao', 'senhorio'],
     ['locacao', 'locador', 'locatario', 'aluguel', 'coisa', 'alugada']],
   [['vendeu', 'vendido', 'sold', 'sale of'], ['alienada', 'adquirente', 'locacao']],
+  // Lei do Inquilinato (Lei 8.245/1991) wording
+  [['fiador', 'fianca', 'guarantor', 'co signer', 'cosigner', 'garantia do aluguel', 'seguro fianca', 'garantia locaticia'],
+    ['garantia', 'fianca', 'fiador', 'locaticia', 'modalidades', 'locacao']],
+  [['security deposit', 'deposito', 'caucao'],
+    ['caucao', 'dinheiro', 'exceder', 'equivalente', 'meses', 'aluguel', 'poupanca']],
+  [['despejo', 'despejar', 'despejado', 'evict', 'eviction', 'evicted', 'kicked out', 'tirar o inquilino', 'desocupar', 'desocupacao', 'leave the property', 'leave the apartment', 'leave the house'],
+    ['despejo', 'desocupacao', 'locatario', 'prazo', 'mandado', 'locacao']],
+  [['sublocar', 'sublocacao', 'sublet', 'subletting', 'sublease', 'emprestar o imovel', 'ceder o aluguel', 'passar o contrato'],
+    ['sublocacao', 'cessao', 'locacao', 'consentimento', 'previo', 'escrito', 'locador']],
+  [['direito de preferencia', 'right of first refusal', 'first refusal', 'buy it first', 'comprar o imovel', 'preferencia para comprar', 'preferencia na compra', 'right to buy'],
+    ['preferencia', 'locatario', 'adquirir', 'imovel', 'locado', 'venda']],
+  [['reajuste', 'rent increase', 'raise the rent', 'raising the rent', 'aumento do aluguel', 'aumentar o aluguel', 'valor do aluguel', 'revisao do aluguel', 'rent review', 'readjust', 'reajustar'],
+    ['aluguel', 'reajuste', 'revisao', 'valor', 'clausula', 'mercado', 'locacao']],
+  [['benfeitoria', 'reforma', 'improvement', 'renovation', 'repairs', 'conserto', 'obras no imovel', 'pintura'],
+    ['benfeitorias', 'indenizaveis', 'necessarias', 'locatario', 'retencao', 'locador']],
+  [['renovar', 'renovacao', 'renew', 'renewal', 'ponto comercial', 'shop lease', 'commercial lease', 'locacao comercial', 'non residential', 'nao residencial'],
+    ['renovatoria', 'nao', 'residencial', 'locacao', 'prazo', 'contrato']],
+  [['trinta meses', '30 meses', '30 months', 'thirty months', 'contrato de 30', 'prazo de 30'],
+    ['trinta', 'meses', 'locacao', 'residencial', 'prorrogada', 'prazo', 'denunciar']],
+  [['multa proporcional', 'rescisao do aluguel', 'break the lease', 'sair antes', 'devolver o imovel', 'devolver o apartamento', 'devolver a casa', 'return the property', 'move out early', 'leave early', 'terminate the lease', 'end the lease early'],
+    ['devolve', 'multa', 'proporcional', 'periodo', 'prazo', 'locatario', 'locacao']],
   [['antes do fim do contrato', 'antes do vencimento', 'before the lease', 'break the lease', 'multa'], ['prazo', 'vencimento', 'multa', 'locacao']],
   [['fim do contrato', 'lease ended', 'lease expire', 'kept living', 'continuar morando', 'continua morando'], ['prazo', 'prorrogada', 'locatario', 'posse', 'locacao']],
   [['nao paga', 'nao pagou', 'unpaid', 'not paying', 'does not pay', 'doesn t pay', 'inadimpl', 'atrasa'], ['pagar', 'pontualmente', 'obrigado', 'inadimplente']],
@@ -293,13 +321,13 @@ function rankByWords(terms, entries, asksAmount, own = new Set(terms)) {
 // False for something like "pode explicar melhor?", which only makes sense as a
 // follow-up to the previous answer
 export function hasSearchTerms(question, country) {
-  const text = normalize(question)
+  const text = canonical(normalize(question))
   return articleNumbers(text).length > 0 || queryTerms(namedCodes(text, country).rest).length > 0
 }
 
 // codes: { codeKey: { displayName, color, articles } }, federal codes first
 export function findInCodes(question, country, codes) {
-  const text = normalize(question)
+  const text = canonical(normalize(question))
   const { keys, rest } = namedCodes(text, country)
   const entries = Object.entries(codes).flatMap(([key, data]) => (data.articles || []).map(source => ({
     source,
