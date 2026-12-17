@@ -148,7 +148,7 @@ const TOPICS = [
   [['salario', 'wage', 'salary', 'pay slip', 'paycheck'], ['salario', 'remuneracao', 'empregado']],
   [['maternidade', 'maternity', 'gestante', 'pregnan', 'gravida'], ['maternidade', 'gestante', 'licenca', 'empregada']],
   [['patrao', 'chefe', 'empregador', 'boss', 'employer', 'employee', 'empregado', 'trabalho', 'trabalhar', 'work', 'job', 'emprego', 'worker'], ['empregado', 'empregador', 'trabalho']],
-  [['noite', 'noturno', 'night shift', 'at night'], ['noturno', 'adicional', 'acrescimo', 'remuneracao', 'diurno', 'hora', 'trabalho']],
+  [['noite', 'noturno', 'night', 'nights', 'turno', 'revezamento', 'night shift', 'at night'], ['noturno', 'adicional', 'acrescimo', 'remuneracao', 'diurno', 'hora', 'trabalho']],
   [['aluguel', 'alugad', 'alugar', 'inquilin', 'locador', 'locatario', 'landlord', 'tenant', 'lease', 'rent', 'renting', 'locacao', 'senhorio'],
     ['locacao', 'locador', 'locatario', 'aluguel', 'coisa', 'alugada']],
   [['vendeu', 'vendido', 'sold', 'sale of'], ['alienada', 'adquirente', 'locacao']],

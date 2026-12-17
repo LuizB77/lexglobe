@@ -55,6 +55,7 @@ const HOLDOUT = [
   { q: 'O locador pode retomar o imóvel antes do fim do contrato?', expect: ['cc_571'] },
   { q: 'Will I be arrested if I threaten someone?', expect: ['cp_147'] },
   { q: 'Um estrangeiro expulso do país pode voltar?', expect: ['cp_338'] },
+  { q: 'I work nights on a weekly rotating shift in Brazil. Do I get the night premium?', expect: ['clt_73'] },
 ]
 
 const set = process.argv[2] === 'holdout' ? HOLDOUT : TUNING
