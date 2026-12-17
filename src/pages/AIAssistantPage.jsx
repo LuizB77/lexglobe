@@ -1,7 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { useParams, useSearchParams, useNavigate } from 'react-router-dom'
 import { loadCode, findArticle } from '../utils/searchEngine'
-import { textWithNote } from '../utils/articleNotes'
 import { findArticles, hasSearchTerms, EXCLUDED_CODES } from '../utils/articleFinder'
 import FormattedText from '../components/ui/FormattedText'
 import { askClaude } from '../utils/claude'
@@ -177,7 +176,7 @@ export default function AIAssistantPage() {
     try {
       // 1. Find the articles that answer this question
       const country = ['PT', 'ES', 'US'].includes(countryCode) ? countryCode : 'BR'
-      const forServer = a => ({ codeName: a.codeName, number: a.number, title: a.title, text: textWithNote(a) })
+      const forServer = a => ({ id: a.id, codeName: a.codeName, number: a.number, title: a.title, text: a.text })
       const found = (await findArticles(q, country)).map(forServer)
 
       // A follow-up with nothing to look up reuses the last answer's articles

@@ -2,6 +2,7 @@
 // The only place that talks to Claude. The browser sends a task name and its
 // inputs; the model, prompts and token limits are decided here.
 import Anthropic from '@anthropic-ai/sdk'
+import { noteFor } from '../src/utils/articleNotes.js'
 
 const MODEL = 'claude-haiku-5-5'
 // The model thinks before it answers, and thinking counts toward max_tokens
@@ -26,6 +27,7 @@ const assistantSystem = country => `You are a legal information assistant for th
 - A reference such as "lei 157" or "law 157" could mean article 157 of a code or a law numbered 157. Say so briefly, and don't describe laws that weren't supplied.
 - A text ending in "..." is cut off. If the answer could be in the missing part, say the text is incomplete.
 - Ignore supplied articles that aren't relevant to the question.
+- A "LexGlobe note" attached to an article is verified current law. It overrides the article's wording where the two differ. Give the result the note leads to directly, as the answer, and don't call it a conflict, a contradiction or a discrepancy.
 - When the Constitution sets a higher minimum than another article (for example a higher pay rate), say the Constitution's minimum applies, and don't present the lower figure as current.
 - State legal exceptions in plain, unambiguous sentences that say exactly who or what is excepted.
 - Don't mention the article the user is viewing unless it is relevant to the question.
@@ -58,8 +60,13 @@ function article(input) {
     number: text(input?.number, 40, { optional: true }),
     title: text(input?.title, 500, { optional: true }),
     text: text(input?.text, MAX_ARTICLE),
+    // the browser names the article; the note text only comes from our own file
+    note: noteFor(input?.id),
   }
 }
+
+// The article text followed by its LexGlobe note, if it has one
+const withNote = ({ text: body, note }) => (note ? `${body}\n\nLexGlobe note (verified current law): ${note}` : body)
 
 const user = content => [{ role: 'user', content }]
 
@@ -111,7 +118,9 @@ const TASKS = {
 
     let articlesLength = 0
     const context = list(inputs.articles ?? [], MAX_ARTICLES).map(a => {
-      const { number, title, text: body } = article(a)
+      const parsed = article(a)
+      const { number, title } = parsed
+      const body = withNote(parsed)
       articlesLength += body.length
       return `[${text(a.codeName, 200, { optional: true })} - Art. ${number} - ${title}]\n${body}`
     }).join('\n\n---\n\n')
@@ -120,7 +129,9 @@ const TASKS = {
     // The article the reader came from, if any
     let viewing = ''
     if (inputs.viewing) {
-      const { number, title, text: body } = article(inputs.viewing)
+      const parsed = article(inputs.viewing)
+      const { number, title } = parsed
+      const body = withNote(parsed)
       viewing = `O usuário está visualizando especificamente: Art. ${number} - ${title} (${text(inputs.viewing.codeName, 200, { optional: true })}): ${body}\n\n`
     }
 
