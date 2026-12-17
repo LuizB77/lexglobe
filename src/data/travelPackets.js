@@ -253,6 +253,15 @@ export const travelPackets = {
     flagTo: '🇵🇹',
     sections: [
       {
+        icon: '🚗',
+        label: 'Driving',
+        body: [
+          'You can drive in Portugal on a Brazilian CNH, even after becoming a resident, if it is valid, was issued or last renewed less than 15 years ago, you are under 60, you meet Portugal\'s minimum age for that vehicle category, and it is not suspended, seized or revoked. To drive for ride-hailing apps (TVDE) or add categories, you must exchange it for a Portuguese licence. Source: ',
+          { text: 'IMT, foreign driving licence', href: 'https://www.imt-ip.pt/condutores/informacoes-gerais/quero-ser-condutor/tenho-carta-de-conducao-estrangeira/' },
+          '.',
+        ],
+      },
+      {
         icon: '💵',
         label: 'Customs / Money',
         body: [
