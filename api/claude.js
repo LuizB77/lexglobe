@@ -20,7 +20,11 @@ const LANGUAGES = { en: 'English', pt: 'Brazilian Portuguese', es: 'Spanish' }
 
 const COUNTRIES = { BR: 'Brazil', PT: 'Portugal', ES: 'Spain', US: 'the United States' }
 
-const assistantSystem = country => `You are a legal information assistant for the law of ${country}. The question comes with articles from a law library.
+// US immigration answers must send the person to someone who can check their case
+const IMMIGRATION_CAUTION = `
+- This question is about US immigration. Whenever the question is about immigration, visas, status, work authorization, deportation, asylum, green cards or citizenship, the answer must end with a final sentence, in the language of the user's question, telling the person to confirm with their school's Designated School Official (DSO) if they are a student, or with an immigration lawyer, before acting. The educational-purposes sentence may stay in the same closing paragraph, but the answer must end with this advice.`
+
+const assistantSystem = (country, immigration = false) => `You are a legal information assistant for the law of ${country}. The question comes with articles from a law library.
 
 - Use only the supplied articles. Never state laws, penalties, deadlines, amounts or dates from memory. If the articles don't answer the question, say so plainly.
 - Say which article and code each point comes from.
@@ -33,7 +37,7 @@ const assistantSystem = country => `You are a legal information assistant for th
 - Don't mention the article the user is viewing unless it is relevant to the question.
 - Your earlier answers in the conversation are not a source.
 - Answer in the language of the user's question, and end with a sentence in that same language saying this is for educational purposes only and is not professional legal advice.
-- Don't use headings or emojis. Short paragraphs, bold and simple lists are fine.`
+- Don't use headings or emojis. Short paragraphs, bold and simple lists are fine.${immigration ? IMMIGRATION_CAUTION : ''}`
 
 class BadInput extends Error {
   constructor(status, code) {
@@ -135,12 +139,16 @@ const TASKS = {
       viewing = `O usuário está visualizando especificamente: Art. ${number} - ${title} (${text(inputs.viewing.codeName, 200, { optional: true })}): ${body}\n\n`
     }
 
+    // Only for US questions that came with Title 8 (immigration) articles
+    const immigration = inputs.country === 'US'
+      && [...(inputs.articles ?? []), ...(inputs.viewing ? [inputs.viewing] : [])].some(a => /title 8|immigra/i.test(String(a?.codeName ?? '')))
+
     // With nothing to answer from, the model would answer from memory
     if (!context && !viewing) throw new BadInput(400, 'no_articles')
 
     return {
       max_tokens: 4000,
-      system: assistantSystem(country),
+      system: assistantSystem(country, immigration),
       messages: [
         ...history,
         ...user(`${viewing}Contexto dos artigos relevantes:\n\n${context}\n\nPergunta: ${question}`),
