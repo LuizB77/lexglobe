@@ -65,6 +65,12 @@ const dayNightShader = {
       float intensity = dot(normalize(vNormal), normalize(rotatedSunDirection));
       vec4 dayColor = texture2D(dayTexture, vUv);
       vec4 nightColor = texture2D(nightTexture, vUv);
+      // Black Marble paints unlit land violet-gray: make it neutral, leave the
+      // darker ocean alone, and warm up the city lights
+      float luma = dot(nightColor.rgb, vec3(0.2126, 0.7152, 0.0722));
+      vec3 unlit = mix(nightColor.rgb, vec3(luma), smoothstep(0.07, 0.12, nightColor.b));
+      vec3 cityLight = nightColor.rgb * vec3(1.0, 0.88, 0.66);
+      nightColor.rgb = mix(unlit, cityLight, smoothstep(0.18, 0.45, nightColor.r));
       float blendFactor = smoothstep(-0.25, 0.25, intensity);
       gl_FragColor = mix(nightColor, dayColor, blendFactor);
     }
@@ -284,23 +290,23 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   // Globe controls
   useEffect(() => {
     const globe = globeRef.current
-    if (!globe || globeData.length === 0) return
+    if (!globeReady || !globe || globeData.length === 0) return
     globe.controls().autoRotate = !routeActiveRef.current
     globe.controls().autoRotateSpeed = 0.35
     globe.controls().enableZoom = true
     globe.controls().minDistance = 150
     globe.controls().maxDistance = 550
-  }, [globeData])
+  }, [globeReady, globeData, globeRef])
 
   // Initial camera
   useEffect(() => {
     const globe = globeRef.current
-    if (!globe || globeData.length === 0 || routeActiveRef.current) return
+    if (!globeReady || !globe || globeData.length === 0 || routeActiveRef.current) return
     introTimerRef.current = setTimeout(() => {
       globe.pointOfView({ lat: -14.2, lng: -51.9, altitude: 1.8 }, 1500)
     }, 600)
     return () => clearTimeout(introTimerRef.current)
-  }, [globeData])
+  }, [globeReady, globeData, globeRef])
 
   // Update globeRotation uniform whenever camera moves
   const handleZoom = useCallback(({ lng, lat }) => {
