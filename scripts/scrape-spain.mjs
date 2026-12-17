@@ -43,6 +43,7 @@ function cleanText(text) {
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#\d+;/g, ' ')
+    .replace(/<\/?(?:a|em|strong|span|sup|sub|i|b|u)\b[^>]*>/gi, '') // inline tags: keep text, no extra space
     .replace(/<[^>]+>/g, ' ')
     .replace(/ /g, ' ')
     .replace(/\s+/g, ' ')
