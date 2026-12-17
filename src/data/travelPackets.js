@@ -253,6 +253,15 @@ export const travelPackets = {
     flagTo: '🇵🇹',
     sections: [
       {
+        icon: '💵',
+        label: 'Customs / Money',
+        body: [
+          'Anyone entering or leaving the EU with EUR 10,000 or more in cash must complete a cash declaration. Source: ',
+          { text: 'European Commission, EU cash controls', href: 'https://taxation-customs.ec.europa.eu/customs/prohibitions-restrictions/eu-cash-controls_en' },
+          '.',
+        ],
+      },
+      {
         icon: '🏠',
         label: 'Renting',
         body: [
@@ -272,6 +281,15 @@ export const travelPackets = {
           '. For stays beyond a short visit, or to work, check the national visa and residence rules with the Portuguese consulate and ',
           { text: 'AIMA', href: 'https://aima.gov.pt' },
           ' before you travel.',
+        ],
+      },
+      {
+        icon: '🚨',
+        label: 'Emergency Numbers',
+        body: [
+          'In an emergency in Portugal, call 112, the single European emergency number (calls are free). Source: ',
+          { text: 'gov.pt, emergency contacts in Portugal', href: 'https://www.gov.pt/guias/contactos-de-emergencia-em-portugal' },
+          '.',
         ],
       },
     ],
