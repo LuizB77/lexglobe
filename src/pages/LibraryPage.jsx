@@ -45,7 +45,7 @@ const CODE_ILLUSTRATIONS = {
 }
 
 const CODE_ORDER_BY_COUNTRY = {
-  BR: ['constituicao', 'codigoPenal', 'codigoCivil', 'clt', 'eca', 'cdc'],
+  BR: ['constituicao', 'codigoPenal', 'codigoCivil', 'clt', 'eca', 'cdc', 'leiInquilinato'],
   PT: [
     'constituicaoPT', 'codigoPenalPT', 'codigoCivilPT', 'codigoTrabalho',
     'codigoProcessoPenal', 'codigoProcessoCivil', 'codigoComercial',
@@ -117,6 +117,12 @@ const CODE_META = {
     color: '#1a4a7a', spine: '#63B3ED',
     desc: 'Código de Defesa do Consumidor',
     fallbackGradient: 'linear-gradient(to bottom, #1a4a4a, #0d2d2d)',
+  },
+  leiInquilinato: {
+    label: 'Lei do Inquilinato', shortLabel: 'Inquilinato', year: '1991',
+    color: '#744210', spine: '#D69E2E',
+    desc: 'Locação de imóveis urbanos (Lei 8.245)',
+    fallbackGradient: 'linear-gradient(to bottom, #5c4a1a, #3a2d10)',
   },
   // ── PORTUGAL ──
   constituicaoPT: {

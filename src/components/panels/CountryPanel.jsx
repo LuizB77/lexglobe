@@ -7,6 +7,7 @@ const CODE_COLORS = {
   clt: '#1D9E75',
   eca: '#F6AD55',
   cdc: '#63B3ED',
+  leiInquilinato: '#D69E2E',
 }
 
 const CODE_LABELS = {
@@ -16,6 +17,7 @@ const CODE_LABELS = {
   clt: 'CLT',
   eca: 'ECA',
   cdc: 'CDC',
+  leiInquilinato: 'Lei do Inquilinato',
 }
 
 export default function CountryPanel({ country, onClose, onEnterLibrary }) {
