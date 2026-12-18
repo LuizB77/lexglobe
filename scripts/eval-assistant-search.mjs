@@ -39,6 +39,10 @@ const TUNING = [
   { q: 'Quanto o locador pode exigir de caução em dinheiro no aluguel?', expect: ['li_38'] },
   { q: 'My landlord wants to sell the apartment I rent. Do I have the right to buy it first?', expect: ['li_27'] },
   { q: 'O locatário paga multa se devolver o imóvel antes de acabar o contrato de locação?', expect: ['li_4'] },
+  // Were the first holdout pair; now tuned on (article 13: lending or subletting needs the landlord's prior
+  // written consent; article 63: 30 days to leave after an eviction judgment)
+  { q: 'Posso emprestar para um amigo o apartamento que eu alugo?', expect: ['li_13'] },
+  { q: 'The judge ruled in favor of my landlord. How many days do I have to move out?', expect: ['li_63', 'li_62'] },
   // consumer
   { q: 'Comprei um produto pela internet e quero devolver. Tenho quantos dias para desistir?', expect: ['cdc_49'] },
   { q: 'The phone I bought has a defect. Who is responsible and how long do I have to complain?', expect: ['cdc_18', 'cdc_26'] },
@@ -65,10 +69,10 @@ const HOLDOUT = [
   { q: 'Will I be arrested if I threaten someone?', expect: ['cp_147'] },
   { q: 'Um estrangeiro expulso do país pode voltar?', expect: ['cp_338'] },
   { q: 'I work nights on a weekly rotating shift in Brazil. Do I get the night premium?', expect: ['clt_73'] },
-  // Lei do Inquilinato: 13 (lending or subletting needs the landlord's prior written consent), 63 (30 days to
-  // leave after an eviction judgment). Worded to avoid the trigger phrases; never used to change the search.
-  { q: 'Posso emprestar para um amigo o apartamento que eu alugo?', expect: ['li_13'] },
-  { q: 'The judge ruled in favor of my landlord. How many days do I have to move out?', expect: ['li_63', 'li_62'] },
+  // Lei do Inquilinato: 20 (the landlord may not demand rent paid in advance), 6 (a tenant ends an open-ended
+  // lease with 30 days' written notice). Written after the last rent wording change; never used to change the search.
+  { q: 'Can a landlord in Brazil demand that I pay several months of rent in advance?', expect: ['li_20'] },
+  { q: 'Quanto tempo de aviso preciso dar para encerrar um aluguel sem prazo determinado?', expect: ['li_6'] },
 ]
 
 // US immigration questions. Each expected section was read in
