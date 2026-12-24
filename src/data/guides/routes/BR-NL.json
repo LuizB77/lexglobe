@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit the Netherlands and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Highly skilled migrant",
+        "who": "People hired by an employer the government recognises",
+        "text": "From January 1, 2027 the job must pay at least €6,168 a month before holiday pay, or €4,523 if you are under 30.",
+        "url": "https://www.everaert.nl/en/new-salary-thresholds-2027/"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "The 2027 minimum is €6,168 a month. If you finished your degree in the last 3 years, it is €4,935.",
+        "url": "https://www.everaert.nl/en/new-salary-thresholds-2027/"
+      },
+      {
+        "name": "Recent graduates",
+        "who": "Graduates of Dutch or top foreign universities",
+        "text": "You can be hired as a highly skilled migrant from €3,241 a month in 2027.",
+        "url": "https://www.everaert.nl/en/new-salary-thresholds-2027/"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students at a college or university",
+        "text": "You must show €1,130.77 for each month of study in 2026. The amount changes with time, so check it before you apply.",
+        "url": "https://ind.nl/en/pages/required-amounts-income-requirement.aspx"
+      },
+      {
+        "name": "Family permit",
+        "who": "Partners and children of residents",
+        "text": "In late 2026 the person you join must earn at least €2,337 a month before holiday pay. Single parents need €1,635.90.",
+        "url": "https://ind.nl/en/pages/required-amounts-income-requirement.aspx"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Confirm your salary meets the 2027 minimum",
+      "text": "The figures change every January 1 and do not count holiday pay.",
+      "url": "https://www.everaert.nl/en/new-salary-thresholds-2027/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your entry visa (MVV) in São Paulo",
+      "text": "If your approval letter from the IND says you need one, apply at the consulate within 3 months of the letter. It can take 10 working days.",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-brazil"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Book your town hall appointment",
+      "text": "Waiting times can be long, so book before you travel.",
+      "url": "https://netherlandsworldwide.nl/checklist-relocating-netherlands-immigration"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address within 5 days",
+      "text": "Everyone moving with you has to come in person. Bring ID and proof of address, such as the rental contract.",
+      "url": "https://netherlandsworldwide.nl/checklist-relocating-netherlands-immigration"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Receive your citizen number (BSN)",
+      "text": "It arrives within a few weeks of registering. You need it for health insurance and a bank account.",
+      "url": "https://netherlandsworldwide.nl/checklist-relocating-netherlands-immigration"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Take out health insurance",
+      "text": "If you must be insured in the Netherlands, the limit is 4 months after you arrive.",
+      "url": "https://netherlandsworldwide.nl/checklist-relocating-netherlands-immigration"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your deposit and contract",
+      "text": "Do not pay more than two months of basic rent as a deposit.",
+      "url": "https://www.volkshuisvestingnederland.nl/binaries/volkshuisvestingnederland/documenten/publicaties/2024/02/09/huurders/WGV_TG_Brochure_huurders_digitaal_BZK_ENG.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Check your driving licence with the RDW",
+      "text": "Find out how long your CNH is valid and whether you have to take Dutch tests.",
+      "url": "https://netherlandsworldwide.nl/checklist-relocating-netherlands-immigration"
+    }
+  ]
+}

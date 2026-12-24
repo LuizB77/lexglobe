@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage is €14.15 an hour if you are 20 or older. It is due to rise to €14.94 on January 1, 2027.",
+      "url": "https://yourincomecalculator.com/ie/blog/minimum-wage-ireland-2027-14-94-take-home-pay"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "You can be asked for at most one month's rent in advance plus one month's deposit. Rent can go up once a year, by 2% or inflation, whichever is lower.",
+      "url": "https://settle.ie/guides/renting-in-ireland/"
+    },
+    {
+      "topic": "Leaving a rental",
+      "text": "The notice you must give depends on how long you have lived there: 28 days in the first 6 months, 35 days up to a year, and more after that.",
+      "url": "https://settle.ie/guides/renting-in-ireland/"
+    },
+    {
+      "topic": "Driving",
+      "text": "Brazil is not on the list of countries whose licences can be exchanged. A visitor can drive on a valid foreign licence for up to a year, but a resident has to apply for an Irish one.",
+      "url": "https://www.ndls.ie/holders-of-foreign-licences.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Dublin",
+        "studio": null,
+        "one": 1966,
+        "three": 3551,
+        "pay": null
+      },
+      {
+        "name": "Cork",
+        "studio": null,
+        "one": 1806,
+        "three": 2416,
+        "pay": null
+      },
+      {
+        "name": "Galway",
+        "studio": null,
+        "one": 1547,
+        "three": 2530,
+        "pay": null
+      },
+      {
+        "name": "Limerick",
+        "studio": null,
+        "one": 1800,
+        "three": 2760,
+        "pay": null
+      }
+    ],
+    "food": 205,
+    "utilities": null,
+    "transport": 48,
+    "transport_label": "Travel, young adult fare",
+    "per_usd": 0.934,
+    "note": "Rents are average asking prices for flats in early 2026, and the Dublin figure is for the city centre. Food and travel are a Dublin university’s estimate for a student. Travel uses the capped fare for young adults, so older adults pay more.",
+    "sources": [
+      {
+        "what": "Rents by city, early 2026",
+        "url": "https://www.rte.ie/documents/news/2026/05/daft.ie-rental-report-2026q1.pdf"
+      },
+      {
+        "what": "Food and travel for a student, 2026",
+        "url": "https://www.tudublin.ie/media/website/for-students/documents/TU-Dublin-Cost-of-Living-Guide-2026.pdf"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

@@ -29,6 +29,12 @@
         "who": "Students admitted to a German university",
         "text": "You need proof of admission and of money for living costs, usually in a blocked account. You can work 140 full days or 280 half days a year.",
         "url": "https://www.make-it-in-germany.com/en/visa-residence/types/studying/print"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husbands and wives of residents",
+        "text": "You must be 18 or older, and your spouse needs a residence permit, health insurance and enough money for the family. Once your permit is issued, you can take any job.",
+        "url": "https://www.make-it-in-germany.com/en/visa-residence/family-reunification/spouses-joining-citizens-non-eu/print"
       }
     ]
   },

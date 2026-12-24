@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "Each province sets its own minimum wage. In Ontario it has been $17.95 an hour since October 1, 2026.",
+      "url": "https://iccimmigration.ca/10-important-ontario-laws-rules-and-changes-in-october-2026/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Rules differ by province. In Ontario the deposit can be at most one month's rent, and it can only be used for your last month, not for damage.",
+      "url": "https://www.ontario.ca/page/getting-settled-ontario"
+    },
+    {
+      "topic": "Health care",
+      "text": "Each province runs its own public plan. In Ontario it is called OHIP and is free for residents who qualify, but you have to apply for a health card.",
+      "url": "https://www.ontario.ca/page/getting-settled-ontario"
+    },
+    {
+      "topic": "Driving",
+      "text": "Rules differ by province. In Ontario you can use a Brazilian licence for 60 days after moving, and then need an Ontario one.",
+      "url": "https://www.ontario.ca/page/getting-settled-ontario"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Toronto",
+        "studio": null,
+        "one": 1976,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Montreal",
+        "studio": null,
+        "one": 1593,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Vancouver",
+        "studio": null,
+        "one": 2095,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Calgary",
+        "studio": null,
+        "one": 1454,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 400,
+    "utilities": 155,
+    "transport": 135,
+    "transport_label": "Monthly transit, at most",
+    "per_usd": 1.444,
+    "note": "Rents are average asking prices for an unfurnished one-bedroom in November 2026. The Vancouver figure covers the whole metro area. Food, electricity, internet and transit are the estimate of a Toronto university, using the middle of its range for food and utilities.",
+    "sources": [
+      {
+        "what": "Rents by city, November 2026",
+        "url": "https://liv.rent/blog/renters/average-rent-in-canada/"
+      },
+      {
+        "what": "Food, utilities and transit in Toronto, 2026",
+        "url": "https://www.yorku.ca/gradstudies/students/cost-of-living/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage has been €1,823.03 a month before tax since January 2026.",
+      "url": "https://gpa.net/blogs/emea-1/france-smic-increase-impacts-2026-talent-passport-salary-thresholds"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is at most one month's rent for an unfurnished home and two for a furnished one. You get it back within one month of returning the keys, or two if there is damage.",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269?origin=serp_auto"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You are a tax resident if your home, your main work or your main investments are in France, or if you stay more than 183 days a year. Residents declare income from anywhere in the world.",
+      "url": "https://www.integrationfrance.fr/articles/premiere-declaration-impots-france-etranger-2026"
+    },
+    {
+      "topic": "Health care",
+      "text": "If you work, public health cover starts right away with no minimum hours. If you do not work, you can apply after 3 months of stable, legal residence.",
+      "url": "https://www.cleiss.fr/particuliers/venir/travailler"
+    },
+    {
+      "topic": "Driving",
+      "text": "A Brazilian licence can be exchanged for a French one without new tests, but you must ask within a year of getting your first residence permit. Digital licences are not accepted.",
+      "url": "https://www.diplomatie.gouv.fr/files/files/liste-reciprocite-hors-ue-et-eee-au-1er-mai-2026.pdf"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Paris",
+        "studio": 1080,
+        "one": 1751,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Lyon",
+        "studio": 749,
+        "one": 1021,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Marseille",
+        "studio": 709,
+        "one": 911,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Lille",
+        "studio": 580,
+        "one": 812,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 250,
+    "utilities": null,
+    "transport": 86,
+    "transport_label": "Paris transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are averages in October 2026 for a one-room and a two-room flat, with building charges included but not electricity. Food is an estimate for a student. Outside Paris the pass is cheaper: €42 in Lyon, €45 in Marseille and €35 in Lille.",
+    "sources": [
+      {
+        "what": "Rents by city, October 2026",
+        "url": "https://www.123loger.com/blog/barometre-des-loyers-123-loger-octobre-2026/"
+      },
+      {
+        "what": "Food and transit passes, 2026",
+        "url": "https://meridiane.fr/compare/cities_cost"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

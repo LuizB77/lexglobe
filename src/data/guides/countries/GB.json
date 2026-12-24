@@ -3,8 +3,13 @@
   "rules": [
     {
       "topic": "Working hours and pay",
-      "text": "The minimum wage is £12.71 an hour if you are 21 or older. It rises to £13.21 in April 2027.",
+      "text": "The minimum wage is £12.71 an hour if you are 21 or older, rising to £13.21 in April 2027.",
       "url": "https://www.gov.uk/national-minimum-wage-rates"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The weekly limit is 48 hours, unless you have signed an agreement to opt out.",
+      "url": "https://www.acas.org.uk/the-maximum-hours-an-employee-can-work"
     },
     {
       "topic": "Renting a home",

@@ -1,0 +1,90 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Renting a home",
+      "text": "A home contract runs for at least 2 years. There is no legal limit on the deposit, and you and the landlord agree how often the rent goes up, so read that clause carefully.",
+      "url": "https://roomix.ai/blog/alquilar-en-argentina-guia-general"
+    },
+    {
+      "topic": "Health care",
+      "text": "Emergencies are always treated. Beyond that, public hospitals are only free for permanent residents, and others need insurance or have to pay.",
+      "url": "https://argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+      "topic": "Driving",
+      "text": "A Brazilian CNH is accepted on tourist stays of up to 90 days. It must be the physical card. No reliable source was found for residents, so ask your city’s licence office.",
+      "url": "https://dicasargentina.com/argentina/como-dirigir-na-argentina/"
+    },
+    {
+      "topic": "Studying",
+      "text": "Public universities are only guaranteed free for Argentines and permanent residents. Others can be charged. Primary and secondary school is open to everyone.",
+      "url": "https://argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+      "topic": "Becoming a citizen",
+      "text": "You can apply after 2 years of legal, continuous residence. Since 2025 that means no trips abroad during those 2 years.",
+      "url": "https://argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Buenos Aires",
+        "studio": 650000,
+        "one": 800000,
+        "three": 1970000,
+        "pay": null
+      },
+      {
+        "name": "Córdoba",
+        "studio": null,
+        "one": 705000,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Rosario",
+        "studio": null,
+        "one": 624000,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Mendoza",
+        "studio": null,
+        "one": 762000,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 246000,
+    "utilities": 163000,
+    "transport": 163000,
+    "transport_label": "Monthly travel",
+    "per_usd": 1628,
+    "note": "Prices rise fast here, so treat these as a rough guide. Rents are asking prices without building fees: August 2026 in Buenos Aires, April 2026 elsewhere. Food is the official minimum basket for one adult. Utilities and travel are an estimate for a foreigner, converted from dollars.",
+    "sources": [
+      {
+        "what": "Rents in Buenos Aires, August 2026",
+        "url": "https://www.perfil.com/noticias/sociedad/alquilar-en-buenos-aires-ya-cuesta-hasta-2-millones-de-cuanto-es-la-brecha-segun-la-cantidad-de-ambientes.phtml"
+      },
+      {
+        "what": "Rents in other cities, April 2026",
+        "url": "https://www.lanacion.com.ar/propiedades/casas-y-departamentos/cual-es-la-ciudad-argentina-con-los-alquileres-mas-baratos-en-abril-2026-nid30042026/"
+      },
+      {
+        "what": "Official food basket, October 2026",
+        "url": "https://hacecuentas.com/blog/costo-de-vida-argentina-2026"
+      },
+      {
+        "what": "Utilities and travel, September 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-buenos-aires-expats-2026/"
+      },
+      {
+        "what": "Exchange rate, December 22, 2026",
+        "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-22-diciembre-n6358419/amp"
+      }
+    ]
+  }
+}

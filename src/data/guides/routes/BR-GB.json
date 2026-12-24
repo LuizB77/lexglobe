@@ -52,6 +52,18 @@
       "url": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs"
     },
     {
+      "stage": "Before you leave",
+      "title": "Skip the tuberculosis test",
+      "text": "Some visa applicants need one, but Brazil is not on the list. Check again if you have recently lived in another country.",
+      "url": "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register with a doctor (GP)",
+      "text": "Choose a practice near your home and fill in its form with the same details as your visa. Visits are free, but being registered does not by itself give you free hospital care.",
+      "url": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/how-to-access-nhs-services-in-england-if-you-are-visiting-from-abroad/"
+    },
+    {
       "stage": "First 90 days",
       "title": "Apply for your National Insurance number",
       "text": "You can only apply once you are in the UK. It can take up to 4 weeks, but you can start work before it arrives.",

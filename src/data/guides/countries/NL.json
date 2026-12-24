@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage is €14.99 an hour if you are 21 or older. It rises to €15.29 on January 1, 2027.",
+      "url": "https://business.gov.nl/amendments/statutory-minimum-wage-up-january-2027/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be at most two months' basic rent.",
+      "url": "https://www.volkshuisvestingnederland.nl/binaries/volkshuisvestingnederland/documenten/publicaties/2024/02/09/huurders/WGV_TG_Brochure_huurders_digitaal_BZK_ENG.pdf"
+    },
+    {
+      "topic": "Your rental contract",
+      "text": "The contract must be in writing, and the landlord must tell you how the deposit will be returned. If you cannot agree, you can go to the rent tribunal.",
+      "url": "https://www.government.nl/topics/housing/rented-housing/step-by-step-plan-for-tenants"
+    },
+    {
+      "topic": "Health care",
+      "text": "If you have to take out Dutch basic health insurance, do it within 4 months of arriving, even if you are insured elsewhere. Being late can bring a fine.",
+      "url": "https://netherlandsworldwide.nl/checklist-relocating-netherlands-immigration"
+    },
+    {
+      "topic": "Driving",
+      "text": "How long you can drive on your CNH, and whether it can be exchanged, depends on the country that issued it. Check the RDW website before you drive.",
+      "url": "https://netherlandsworldwide.nl/checklist-relocating-netherlands-immigration"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Amsterdam",
+        "studio": null,
+        "one": 1430,
+        "three": 2570,
+        "pay": null
+      },
+      {
+        "name": "Rotterdam",
+        "studio": null,
+        "one": 1145,
+        "three": 2065,
+        "pay": null
+      },
+      {
+        "name": "The Hague",
+        "studio": null,
+        "one": 1150,
+        "three": 2065,
+        "pay": null
+      },
+      {
+        "name": "Utrecht",
+        "studio": null,
+        "one": 1145,
+        "three": 2060,
+        "pay": null
+      }
+    ],
+    "food": 244,
+    "utilities": null,
+    "transport": 67,
+    "transport_label": "Monthly travel",
+    "per_usd": 0.934,
+    "note": "Rents are our estimate: the price per square metre for new leases in autumn 2026, for a 50 m² one-bedroom and a 90 m² three-bedroom. Small flats often cost more per square metre. Food and travel are student averages from 2024. Health insurance adds about €169 a month.",
+    "sources": [
+      {
+        "what": "Rent per square metre by city, 2026",
+        "url": "https://www.pararius.com/expat-guide/cost-of-living-netherlands"
+      },
+      {
+        "what": "Food and travel for a student, 2024",
+        "url": "https://studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

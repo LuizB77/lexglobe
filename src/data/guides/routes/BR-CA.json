@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians usually need a visitor visa. If you had a Canadian visa in the last 10 years, or hold a valid US visa, you can fly in with a simpler online permit called an eTA.",
+      "url": "https://canxglobal.com/brazil-to-canada-immigration/"
+    },
+    "paths": [
+      {
+        "name": "Express Entry",
+        "who": "Skilled workers who want permanent residence",
+        "text": "You are ranked by points. Without a Canadian job offer you generally need savings of $15,263 for one person or $28,362 for a family of four. Strong French adds points.",
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html"
+      },
+      {
+        "name": "Provincial nominee programs",
+        "who": "People a province wants to keep",
+        "text": "Each province picks its own candidates. Many programs ask for a job offer or a link to the province.",
+        "url": "https://canxglobal.com/brazil-to-canada-immigration/"
+      },
+      {
+        "name": "Work permit with an employer",
+        "who": "People with a job offer in Canada",
+        "text": "The employer usually needs a government assessment of the job (LMIA) first. Some cases, such as company transfers, are exempt.",
+        "url": "https://canxglobal.com/brazil-to-canada-immigration/"
+      },
+      {
+        "name": "Study permit",
+        "who": "Students accepted by a Canadian school",
+        "text": "Outside Quebec, show your first-year tuition plus at least $23,448. Most programs also need a letter from the province, which the school requests for you.",
+        "url": "https://www.gofarglobal.com/study-canada/study-canada-from-brazil-complete-2026-guide"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check if you can use an eTA",
+      "text": "A valid US visitor visa or an older Canadian visa can save you the full visa application when you fly in.",
+      "url": "https://canxglobal.com/brazil-to-canada-immigration/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Build up your proof of funds",
+      "text": "Students should have at least 6 months of bank statements. Large recent deposits have to be explained.",
+      "url": "https://www.gofarglobal.com/study-canada/study-canada-from-brazil-complete-2026-guide"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask your school for the provincial letter",
+      "text": "Allow up to 2 months. Master’s and doctoral students at public schools have not needed it since January 1, 2026.",
+      "url": "https://www.gofarglobal.com/study-canada/study-canada-from-brazil-complete-2026-guide"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check the conditions on your permit",
+      "text": "To get a Social Insurance Number, a study permit must say that you may work.",
+      "url": "https://www.torontomu.ca/international/student-support/working/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply for your Social Insurance Number (SIN)",
+      "text": "You need it to work. Keep the number somewhere safe and do not carry it with you.",
+      "url": "https://www.torontomu.ca/international/student-support/working/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your health card",
+      "text": "Apply to the plan of your province. In Ontario that is OHIP.",
+      "url": "https://www.ontario.ca/page/getting-settled-ontario"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Switch your driving licence",
+      "text": "In Ontario you have 60 days. Other provinces set their own limits.",
+      "url": "https://www.ontario.ca/page/getting-settled-ontario"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Students: watch your hours",
+      "text": "You can work up to 24 hours a week off campus during term, and full time in scheduled breaks.",
+      "url": "https://www.torontomu.ca/international/student-support/working/"
+    }
+  ]
+}
