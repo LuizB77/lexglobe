@@ -1,0 +1,141 @@
+[
+  {
+    "name": "EU free movement",
+    "visaFree": true,
+    "from": ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"],
+    "to": ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"],
+    "text": "As an EU citizen you can move here to live, work, study or retire without a visa. After 3 months you may need to register your residence.",
+    "url": "https://europa.eu/youreurope/citizens/residence/residence-rights/"
+  },
+  {
+    "name": "European Economic Area",
+    "visaFree": true,
+    "from": ["IS","LI","NO"],
+    "to": ["IS","LI","NO","AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"],
+    "text": "Free movement of people covers the EU, Iceland, Liechtenstein and Norway, so you do not need a work visa. Register locally for a long stay. Liechtenstein has its own limits, so check there first.",
+    "url": "https://www.efta.int/EEA"
+  },
+  {
+    "name": "European Economic Area",
+    "visaFree": true,
+    "from": ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"],
+    "to": ["IS","LI","NO"],
+    "text": "Free movement of people covers the EU, Iceland, Liechtenstein and Norway, so you do not need a work visa. Register locally for a long stay. Liechtenstein has its own limits, so check there first.",
+    "url": "https://www.efta.int/EEA"
+  },
+  {
+    "name": "Swiss free movement agreement",
+    "visaFree": true,
+    "from": ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO"],
+    "to": ["CH"],
+    "text": "EU and EFTA citizens can live and work in Switzerland. For more than three months, register with your commune within 14 days of arriving, and before you start work.",
+    "url": "https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/eu-efta_buerger_schweiz/faq.html"
+  },
+  {
+    "name": "Swiss free movement agreement",
+    "visaFree": true,
+    "from": ["CH"],
+    "to": ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO"],
+    "text": "Swiss citizens can live and work in EU and EFTA countries, on certain conditions. For more than 90 days, register locally and get a residence permit.",
+    "url": "https://www.eda.admin.ch/en/country-dossier-eu-efta-entry-and-stay"
+  },
+  {
+    "name": "Common Travel Area",
+    "visaFree": true,
+    "from": ["GB","IE"],
+    "to": ["GB","IE"],
+    "text": "British and Irish citizens can live, work and study in each other's country without a visa or a permit, and use health care there.",
+    "url": "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance"
+  },
+  {
+    "name": "Australian Resident Visa",
+    "from": ["AU"],
+    "to": ["NZ"],
+    "text": "Australian citizens can live, work and study in New Zealand for as long as they like. The visa is free and given on arrival. You must meet the good character rules.",
+    "url": "https://immigration.govt.nz/visas/australian-resident-visa"
+  },
+  {
+    "name": "Special Category Visa",
+    "from": ["NZ"],
+    "to": ["AU"],
+    "text": "New Zealand citizens can live, study and work in Australia indefinitely on this visa. You apply when you arrive, and must meet health and character rules.",
+    "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/new-zealand-citizens/overview"
+  },
+  {
+    "name": "Mercosur residence",
+    "from": ["UY","BR","PY","BO","CL","PE","EC","CO","VE","GY","SR"],
+    "to": ["AR"],
+    "text": "Citizens by birth can get a two-year residence permit, which can be extended, without needing a job offer. You need a clean criminal record and proof of address.",
+    "url": "https://www.argentina.gob.ar/node/160224"
+  },
+  {
+    "name": "Mercosur residence",
+    "from": ["AR","BO","CL","CO","EC","PY","PE","UY"],
+    "to": ["BR"],
+    "text": "Your nationality can ask the Federal Police for residence under the Mercosur agreement. It is open to you without a job offer.",
+    "url": "https://www.gov.br/pf/pt-br/assuntos/imigracao/pt/nacionalidade/objetivo/servico"
+  },
+  {
+    "name": "Mercosur residence",
+    "from": ["AR","BO","BR","PY","UY"],
+    "to": ["CL"],
+    "text": "You can apply from outside Chile for a residence permit of up to 2 years that lets you work. You need a recent criminal record certificate.",
+    "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/international-reciprocity/"
+  },
+  {
+    "name": "Mercosur residence",
+    "from": ["AR","BO","BR","CL","PY","UY"],
+    "to": ["BO","PY","UY"],
+    "text": "The Mercosur agreement offers citizens temporary residence of up to two years, with the right to work. Ask the consulate how this country applies it.",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6975.htm"
+  },
+  {
+    "name": "ECOWAS free movement",
+    "from": ["BJ","CV","CI","GM","GH","GN","GW","LR","NG","SN","SL","TG"],
+    "to": ["BJ","CV","CI","GM","GH","GN","GW","LR","NG","SN","SL","TG"],
+    "text": "ECOWAS citizens can enter without a visa for up to 90 days with a valid travel document and health certificate. To stay longer, ask the authorities there for permission.",
+    "url": "https://ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf"
+  },
+  {
+    "name": "CARICOM full free movement",
+    "from": ["BB","BZ","DM","VC"],
+    "to": ["BB","BZ","DM","VC"],
+    "text": "Since October 1, 2025, citizens of Barbados, Belize, Dominica and Saint Vincent can live and work in all four, with no work permit and no time limit. Register after you arrive.",
+    "url": "https://foreign.gov.vc/foreign/index.php/csme-free-movement"
+  },
+  {
+    "name": "Eurasian Economic Union",
+    "from": ["AM","BY","KZ","KG","RU"],
+    "to": ["AM","BY","KZ","KG","RU"],
+    "text": "You can work here without a work permit. Your stay lasts as long as your work contract. After 30 days you may need to register.",
+    "url": "https://eec.eaeunion.org/en/comission/department/migration/faq/work_migration.php"
+  },
+  {
+    "name": "Compact of Free Association",
+    "from": ["FM","MH","PW"],
+    "to": ["US"],
+    "text": "Citizens of Micronesia, the Marshall Islands and Palau may be admitted to live and work in the United States, with no time limit on work.",
+    "url": "https://www.doi.gov/oia/COFAinUS"
+  },
+  {
+    "name": "Gulf Common Market",
+    "from": ["BH","KW","OM","QA","SA","AE"],
+    "to": ["BH","KW","OM","QA","SA","AE"],
+    "text": "The GCC agreement gives citizens of member countries the same treatment as locals for movement, residence and work. Ask the authorities there how to register.",
+    "url": "https://zatca.gov.sa/en/RulesRegulations/Agreements/Documents/GCC-Economic-Agreement.pdf"
+  },
+  {
+    "name": "CPLP mobility agreement",
+    "from": ["AO","BR","CV","GW","GQ","MZ","PT","ST","TL"],
+    "to": ["AO","BR","CV","GW","GQ","MZ","PT","ST","TL"],
+    "text": "The Portuguese-speaking countries agreed on easier short stays, temporary stays and residence. Each country chooses which parts it applies, so ask the consulate what is open to you.",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11156.htm"
+  },
+  {
+    "name": "India and Nepal treaty",
+    "from": ["NP"],
+    "to": ["IN"],
+    "text": "Under the 1950 treaty, Nepali citizens have opportunities on par with Indian citizens. Millions already live and work in India.",
+    "url": "https://indembkathmandu.gov.in/page/about-india-nepal-relations"
+  }
+]

@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "check:guides": "node scripts/check-guides.mjs",
+    "build:basics": "node scripts/build-basics.mjs",
     "build:flags": "node scripts/build-flag-textures.mjs"
   },
   "dependencies": {

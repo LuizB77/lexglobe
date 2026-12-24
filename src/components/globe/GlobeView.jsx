@@ -5,7 +5,7 @@ import * as solar from 'solar-calculator'
 import useRouteArc from './useRouteArc'
 import { COUNTRY_ACCENTS, withAlpha } from './countryAccents'
 import { countryCoords } from './routeGeometry'
-import { LIBRARY_CODES, WORLD, getCountry, hasGuide } from '../../utils/guides'
+import { LEVELS, LIBRARY_CODES, WORLD, getCountry, levelOf } from '../../utils/guides'
 import GlobeControls from './GlobeControls'
 
 const ACTIVE_CODES = new Set(LIBRARY_CODES)
@@ -41,6 +41,7 @@ const FLAGS_TEXTURE = '/textures/flags-4k.webp'
 const EARTH_BUMP_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-topology.png'
 
 const FLAG_OPACITY = 0.6
+const FULL_GUIDE_ACCENT = '#7FD4FF'
 const VELOCITY = 0 // 0 = use real current time only, no fast-forward
 
 const dayNightShader = {
@@ -422,6 +423,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     const code = getCountryCode(feat)
     const highlighted = isHighlighted(feat)
     if (ACTIVE_CODES.has(code)) return withAlpha(COUNTRY_ACCENTS[code], highlighted ? 1 : 0.75)
+    if (code && levelOf(code) === 'full') return withAlpha(FULL_GUIDE_ACCENT, highlighted ? 1 : 0.9)
     // Other borders are rendered in one batched LineSegments object
     return highlighted ? 'rgba(255,255,255,0.85)' : null
   }, [isHighlighted])
@@ -471,11 +473,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   const polygonLabel = useCallback(feat => {
     const country = getCountry(getCountryCode(feat))
     if (!country) return ''
-    const library = ACTIVE_CODES.has(country.code)
-    const ready = library || hasGuide(country.code)
-    const accent = COUNTRY_ACCENTS[country.code] || '#6B8CAE'
-    const label = library ? 'Law library available' : ready ? 'Moving guide ready' : 'Guide not written yet'
-    const dot = ready ? `<span style="color:${accent}">● </span>` : ''
+    const level = levelOf(country.code)
+    const accent = COUNTRY_ACCENTS[country.code] || (level === 'full' ? FULL_GUIDE_ACCENT : '#6B8CAE')
     return `<div style="
       background:rgba(5,13,26,0.92);
       border:1px solid ${accent};
@@ -484,7 +483,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
       pointer-events:none;backdrop-filter:blur(8px)
     ">
       <strong>${country.name}</strong>
-      <div style="color:${ready ? '#e5e7eb' : '#9ca3af'};font-size:11px;margin-top:3px">${dot}${label}</div>
+      <div style="color:#e5e7eb;font-size:11px;margin-top:3px"><span style="color:${accent}">● </span>${LEVELS[level]}</div>
     </div>`
   }, [])
 

@@ -1,22 +1,19 @@
-import { GUIDE_COUNTRIES, LIBRARY_CODES, WORLD, hasGuide } from '../../utils/guides'
+import { LEVELS, WORLD, levelOf } from '../../utils/guides'
 
-const LIBRARY = WORLD.filter(c => LIBRARY_CODES.includes(c.code))
-const GUIDES = GUIDE_COUNTRIES.filter(c => !LIBRARY_CODES.includes(c.code))
-const OTHERS = WORLD.filter(c => !LIBRARY_CODES.includes(c.code) && !hasGuide(c.code))
+function Options({ list, taken }) {
+  return list.map(c => (
+    <option key={c.code} value={c.code} disabled={c.code === taken} className="bg-[#0d1117]">
+      {c.flag} {c.name}
+    </option>
+  ))
+}
 
-// The <option>s of a country <select>: all 199, the ones with content first
-export default function CountryOptions({ taken }) {
-  return [
-    ['Law library', LIBRARY],
-    ['Guide ready', GUIDES],
-    ['All countries', OTHERS],
-  ].filter(([, list]) => list.length > 0).map(([label, list]) => (
-    <optgroup key={label} label={label} className="bg-[#0d1117]">
-      {list.map(c => (
-        <option key={c.code} value={c.code} disabled={c.code === taken} className="bg-[#0d1117]">
-          {c.flag} {c.name}
-        </option>
-      ))}
+// The <option>s of a country <select>: all 199 from A to Z, or grouped by how much detail each one has
+export default function CountryOptions({ taken, byLevel = false }) {
+  if (!byLevel) return <Options list={WORLD} taken={taken} />
+  return Object.entries(LEVELS).map(([level, label]) => (
+    <optgroup key={level} label={label} className="bg-[#0d1117]">
+      <Options list={WORLD.filter(c => levelOf(c.code) === level)} taken={taken} />
     </optgroup>
   ))
 }

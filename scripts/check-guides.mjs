@@ -87,8 +87,25 @@ for (const [folder, check] of [['countries', checkCountry], ['routes', checkRout
   }
 }
 
+// Basic guides are built from these two files, for every pair of countries
+file = 'basics.json'
+const basics = JSON.parse(readFileSync(new URL(file, root)))
+for (const code of codes) {
+  expect(basics[code], `has no entry for ${code}`)
+  expect(filled(basics[code]?.dial), `${code} has no dialling code`)
+}
+
+file = 'agreements.json'
+for (const [i, agreement] of JSON.parse(readFileSync(new URL(file, root))).entries()) {
+  const where = `[${i}] ${agreement.name ?? ''}`
+  checkText(agreement, where, ['name', 'text'])
+  for (const side of ['from', 'to']) {
+    expect(agreement[side]?.length > 0 && agreement[side].every(c => codes.has(c)), `${where} "${side}" must list country codes from world.json`)
+  }
+}
+
 if (problems.length) {
   console.error(problems.join('\n'))
   process.exit(1)
 }
-console.log(`${counts.countries} country guides and ${counts.routes} routes are valid.`)
+console.log(`${counts.countries} country guides and ${counts.routes} routes are valid. All ${codes.size} countries have a basic guide.`)

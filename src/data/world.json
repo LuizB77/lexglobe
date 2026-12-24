@@ -142,7 +142,7 @@
   {"code": "PH", "id": "608", "name": "Philippines", "flag": "🇵🇭", "capital": "Manila", "currency": "PHP", "currencyName": "Philippine peso", "languages": ["English", "Filipino"], "lat": 13, "lng": 122},
   {"code": "PK", "id": "586", "name": "Pakistan", "flag": "🇵🇰", "capital": "Islamabad", "currency": "PKR", "currencyName": "Pakistani rupee", "languages": ["English", "Urdu"], "lat": 30, "lng": 70},
   {"code": "PL", "id": "616", "name": "Poland", "flag": "🇵🇱", "capital": "Warsaw", "currency": "PLN", "currencyName": "Polish złoty", "languages": ["Polish"], "lat": 52, "lng": 20},
-  {"code": "PS", "id": "275", "name": "Palestine", "flag": "🇵🇸", "capital": "Ramallah", "currency": "EGP", "currencyName": "Egyptian pound", "languages": ["Arabic"], "lat": 31.9, "lng": 35.2},
+  {"code": "PS", "id": "275", "name": "Palestine", "flag": "🇵🇸", "capital": "Ramallah", "currency": "ILS", "currencyName": "Israeli new shekel", "languages": ["Arabic"], "lat": 31.9, "lng": 35.2},
   {"code": "PT", "id": "620", "name": "Portugal", "flag": "🇵🇹", "capital": "Lisbon", "currency": "EUR", "currencyName": "Euro", "languages": ["Portuguese"], "lat": 39.5, "lng": -8},
   {"code": "PW", "id": "585", "name": "Palau", "flag": "🇵🇼", "capital": "Ngerulmud", "currency": "USD", "currencyName": "United States dollar", "languages": ["English", "Palauan"], "lat": 7.5, "lng": 134.5, "small": true},
   {"code": "PY", "id": "600", "name": "Paraguay", "flag": "🇵🇾", "capital": "Asunción", "currency": "PYG", "currencyName": "Paraguayan guaraní", "languages": ["Guaraní", "Spanish"], "lat": -23, "lng": -58},
@@ -197,5 +197,5 @@
   {"code": "YE", "id": "887", "name": "Yemen", "flag": "🇾🇪", "capital": "Sana'a", "currency": "YER", "currencyName": "Yemeni rial", "languages": ["Arabic"], "lat": 15, "lng": 48},
   {"code": "ZA", "id": "710", "name": "South Africa", "flag": "🇿🇦", "capital": "Pretoria", "currency": "ZAR", "currencyName": "South African rand", "languages": ["Afrikaans", "English", "Southern Ndebele", "Northern Sotho", "Southern Sotho", "Swazi", "Tswana", "Tsonga", "Venda", "Xhosa", "Zulu"], "lat": -29, "lng": 24},
   {"code": "ZM", "id": "894", "name": "Zambia", "flag": "🇿🇲", "capital": "Lusaka", "currency": "ZMW", "currencyName": "Zambian kwacha", "languages": ["English"], "lat": -15, "lng": 30},
-  {"code": "ZW", "id": "716", "name": "Zimbabwe", "flag": "🇿🇼", "capital": "Harare", "currency": "BWP", "currencyName": "Botswana pula", "languages": ["Chibarwe", "English", "Kalanga", "Khoisan", "Ndau", "Northern Ndebele", "Chewa", "Shona", "Sotho", "Tonga", "Tswana", "Tsonga", "Venda", "Xhosa", "Zimbabwean Sign Language"], "lat": -20, "lng": 30}
+  {"code": "ZW", "id": "716", "name": "Zimbabwe", "flag": "🇿🇼", "capital": "Harare", "currency": "ZWG", "currencyName": "Zimbabwe Gold", "languages": ["Chibarwe", "English", "Kalanga", "Khoisan", "Ndau", "Northern Ndebele", "Chewa", "Shona", "Sotho", "Tonga", "Tswana", "Tsonga", "Venda", "Xhosa", "Zimbabwean Sign Language"], "lat": -20, "lng": 30}
 ]

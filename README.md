@@ -4,14 +4,21 @@ React + Vite. Run `npm install`, then `npm run dev`.
 
 ## Country guides
 
-Every country on the globe opens a guide panel. Guides are plain data files, so writing one needs no API key:
+Every country on the globe opens a guide, for any passport. There are two levels:
+
+- **Full guide:** researched on the web for that country and passport, and saved as data files.
+- **Basic guide:** built in the browser from public data (`src/utils/basicGuide.js`) wherever a full one is missing, so no country is ever empty. It covers free-movement agreements, document rules, prices, the legal system and links to official sources.
+
+Full guides are plain data files, so writing one needs no API key:
 
 - `src/data/guides/countries/PT.json`: everyday rules and living costs in Portugal
 - `src/data/guides/routes/BR-PT.json`: visas and steps for a Brazilian moving to Portugal
 
-To add one, open this repository in Claude Code and run `/build-guide Germany from Brazil`. It researches the guide on the web, saves the files and checks them. `npm run check:guides` checks every guide by hand. A country without a file still shows its flag and basic facts.
+To add one, open this repository in Claude Code and run `/build-guide Germany from Brazil`. It researches the guide on the web, saves the files and checks them. Run `npm run check:guides` yourself at any time. The country then moves to "Full guide" in the menus by itself.
 
-Guides are AI drafts, not legal advice, and the panel says so. Read a new guide and open its sources before you merge it.
+To refresh the public data, clone [factbook/factbook.json](https://github.com/factbook/factbook.json) and run `npm run build:basics -- <that folder>`. The apostille list and driving sides are in `scripts/build-basics.mjs`, and the agreements between countries are in `src/data/agreements.json`.
+
+Full guides are AI drafts, not legal advice, and the panel says so. Read a new guide and open its sources before you merge it.
 
 ## Flags
 
@@ -20,6 +27,7 @@ Guides are AI drafts, not legal advice, and the panel says so. Read a new guide 
 ## Data credits
 
 - Country facts in `src/data/world.json`: [mledoze/countries](https://github.com/mledoze/countries), Open Database License (ODbL) 1.0. The file is an edited subset and stays under the same license.
+- Basic guides: [The World Factbook](https://github.com/factbook/factbook.json) (public domain, closed in February 2026) and World Bank purchasing power parities through [datasets/ppp](https://github.com/datasets/ppp) (World Bank data, CC BY 4.0).
 - Borders: [world-atlas](https://github.com/topojson/world-atlas), from Natural Earth (public domain).
 - Flags: [flag-icons](https://github.com/lipis/flag-icons), MIT.
 

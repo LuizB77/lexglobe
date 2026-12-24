@@ -186,7 +186,7 @@ export default function HomePage() {
 
   // The four library routes have their own travel packet; every other pair opens the guide
   function openRoute({ from, to }) {
-    if (travelPackets[`${from}-${to}`]) navigate(`/travel/${from}/${to}`)
+    if (from && travelPackets[`${from}-${to}`]) navigate(`/travel/${from}/${to}`)
     else openGuide(to, from)
   }
 
@@ -333,6 +333,7 @@ export default function HomePage() {
             setRoute(nextRoute)
           }}
           onOpenRoute={() => openRoute(route)}
+          onOpenGuide={code => openGuide(code)}
         />
       )}
 
@@ -396,7 +397,6 @@ export default function HomePage() {
           code={guideCode}
           from={guideFrom}
           onFromChange={handlePassportChange}
-          onCountryChange={code => openGuide(code)}
           onClose={closeGuide}
         />
       )}

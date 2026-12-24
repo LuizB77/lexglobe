@@ -4,7 +4,8 @@ import { X } from 'lucide-react'
 import Flag from '../ui/Flag'
 import CountryOptions from '../ui/CountryOptions'
 import GuideCosts from './GuideCosts'
-import { GUIDE_COUNTRIES, LIBRARY_CODES, getCountry, loadGuide, passportsFor } from '../../utils/guides'
+import BasicCosts from './BasicCosts'
+import { LEVELS, LIBRARY_CODES, getCountry, levelOf, loadGuide, passportsFor } from '../../utils/guides'
 
 const STAGES = ['Before you leave', 'On arrival', 'First 90 days', 'Ongoing']
 const TABS = ['Visas', 'Steps', 'Rules', 'Costs']
@@ -35,13 +36,13 @@ export function Source({ url, label }) {
   )
 }
 
-function Item({ title, who, text, url }) {
+function Item({ title, who, text, url, source }) {
   return (
     <li className="py-3 border-b border-white/10 last:border-0">
       <h4 className="text-sm font-semibold text-white">{title}</h4>
       {who && <p className="text-xs text-white/60 mt-0.5">For: {who}</p>}
       <p className="text-sm text-white/80 leading-relaxed mt-1">{text}</p>
-      <Source url={url} />
+      {url && <Source url={url} label={source} />}
     </li>
   )
 }
@@ -75,7 +76,7 @@ function Steps({ steps, storageKey }) {
               </label>
               <div className="pl-8">
                 <p className="text-sm text-white/80 leading-relaxed mt-1">{step.text}</p>
-                <Source url={step.url} />
+                {step.url && <Source url={step.url} />}
               </div>
             </li>
           ))}
@@ -99,43 +100,43 @@ function CountryButton({ country, onClick }) {
   )
 }
 
-// Shown when a tab has nothing for this pair, with a way on to what does exist
-function NotWritten({ country, routeOnly, onFromChange, onCountryChange }) {
-  const passports = routeOnly ? passportsFor(country.code) : []
-  const ready = GUIDE_COUNTRIES.filter(c => c.code !== country.code)
+const BADGES = {
+  library: 'border-white/40 text-white',
+  full: 'border-[#7FD4FF]/60 text-[#7FD4FF]',
+  basic: 'border-white/20 text-white/70',
+}
+
+// Says what a tab is based on. A basic one points to the full version when another passport has it.
+function TabNotice({ basic, perPassport, country, onFromChange }) {
+  if (!basic) {
+    return (
+      <p className="mt-4 rounded-xl border border-amber-400/40 bg-amber-400/10 px-3 py-2 text-xs text-amber-200">
+        <strong>AI draft, not legal advice.</strong> No lawyer has checked it. Open the source before you act.
+      </p>
+    )
+  }
+  const passports = perPassport ? passportsFor(country.code) : []
   return (
-    <div className="py-5">
-      <p className="text-sm text-white/80 leading-relaxed">
-        {routeOnly
-          ? `Visas and steps depend on your passport, and they are not written yet for this one.`
-          : `The ${country.name} guide is not written yet.`}
+    <div className="mt-4 rounded-xl border border-white/15 bg-white/[0.05] px-3 py-2 text-xs text-white/80">
+      <p>
+        <strong>Basic guide, not legal advice.</strong> Built from public data. Open the source before you act.
       </p>
       {passports.length > 0 && (
-        <>
-          <p className="text-xs text-white/60 mt-4 mb-2">Ready for {country.name} with a passport from</p>
-          <div className="flex flex-wrap gap-2">
-            {passports.map(c => <CountryButton key={c.code} country={c} onClick={() => onFromChange(c.code)} />)}
-          </div>
-        </>
-      )}
-      {!routeOnly && ready.length > 0 && (
-        <>
-          <p className="text-xs text-white/60 mt-4 mb-2">Guides you can read now</p>
-          <div className="flex flex-wrap gap-2">
-            {ready.map(c => <CountryButton key={c.code} country={c} onClick={() => onCountryChange(c.code)} />)}
-          </div>
-        </>
+        <div className="mt-2 flex flex-wrap items-center gap-2">
+          <span>Full version for a passport from</span>
+          {passports.map(c => <CountryButton key={c.code} country={c} onClick={() => onFromChange(c.code)} />)}
+        </div>
       )}
     </div>
   )
 }
 
-export default function CountryGuidePanel({ code, from, onFromChange, onCountryChange, onClose }) {
+export default function CountryGuidePanel({ code, from, onFromChange, onClose }) {
   const navigate = useNavigate()
   const country = getCountry(code)
   const pair = `${from}-${code}`
   const [loaded, setLoaded] = useState({ pair: null })
-  const [chosenTab, setTab] = useState(null)
+  const [tab, setTab] = useState('Visas')
 
   useEffect(() => {
     let cancelled = false
@@ -152,24 +153,19 @@ export default function CountryGuidePanel({ code, from, onFromChange, onCountryC
   }, [onClose])
 
   const loading = loaded.pair !== pair
-  const { country: guide, route, failed } = loading ? {} : loaded
-  const written = Boolean(guide || route)
-  const tab = chosenTab ?? (route ? 'Visas' : 'Rules')
+  const { country: guide, route, basic, failed } = loading ? {} : loaded
+  const level = levelOf(code)
   const facts = [
     ['Capital', country.capital],
     ['Money', `${country.currencyName} (${country.currency})`],
     ['Languages', country.languages.join(', ')],
   ].filter(([, value]) => value)
 
-  const updated = tab === 'Visas' || tab === 'Steps' ? route?.updated : guide?.updated
-  const missing = routeOnly => (
-    <NotWritten
-      country={country}
-      routeOnly={routeOnly}
-      onFromChange={onFromChange}
-      onCountryChange={onCountryChange}
-    />
-  )
+  const perPassport = tab === 'Visas' || tab === 'Steps'
+  const file = perPassport ? route : guide
+  // A researched file can leave a section out; public data fills it
+  const researched = file?.[{ Visas: 'visa', Steps: 'steps', Rules: 'rules', Costs: 'costs' }[tab]]
+  const visa = route?.visa ?? basic?.visa
 
   return (
     <aside
@@ -180,7 +176,12 @@ export default function CountryGuidePanel({ code, from, onFromChange, onCountryC
       <header className="p-5 border-b border-white/10">
         <div className="flex items-start gap-4">
           <Flag code={code} width={64} className="ring-1 ring-white/15" />
-          <h2 className="flex-1 min-w-0 text-xl font-bold text-white leading-tight self-center">{country.name}</h2>
+          <div className="flex-1 min-w-0 self-center">
+            <h2 className="text-xl font-bold text-white leading-tight">{country.name}</h2>
+            <span className={`inline-block mt-1.5 px-2 py-0.5 rounded-full border text-xs ${BADGES[level]}`}>
+              {LEVELS[level]}
+            </span>
+          </div>
           <button
             type="button"
             onClick={onClose}
@@ -225,12 +226,8 @@ export default function CountryGuidePanel({ code, from, onFromChange, onCountryC
       <div className="flex-1 overflow-y-auto px-5 pb-8">
         {loading && <p className="py-5 text-sm text-white/60">Loading the guide…</p>}
         {failed && <p className="py-5 text-sm text-white/80">The guide did not load. Close it and try again.</p>}
-        {!loading && !failed && !written && missing(false)}
-        {written && (
+        {basic && (
           <>
-            <p className="mt-4 rounded-xl border border-amber-400/40 bg-amber-400/10 px-3 py-2 text-xs text-amber-200">
-              <strong>AI draft, not legal advice.</strong> No lawyer has checked it. Open the source before you act.
-            </p>
             <div role="tablist" aria-label="Guide sections" className="flex mt-3 border-b border-white/10">
               {TABS.map(name => (
                 <button
@@ -249,23 +246,25 @@ export default function CountryGuidePanel({ code, from, onFromChange, onCountryC
             </div>
 
             <div role="tabpanel" aria-label={tab}>
-              {tab === 'Visas' && (route?.visa ? (
+              <TabNotice basic={!researched} perPassport={perPassport} country={country} onFromChange={onFromChange} />
+              {tab === 'Visas' && (
                 <ul>
-                  <Item title="Visiting first" {...route.visa.entry} />
-                  {route.visa.paths.map(p => <Item key={p.name} title={p.name} {...p} />)}
+                  {visa.agreements?.map(a => <Item key={a.name + a.url} title={a.name} {...a} />)}
+                  <Item title="Visiting first" {...visa.entry} />
+                  {visa.paths.map(p => <Item key={p.name} title={p.name} {...p} />)}
                 </ul>
-              ) : missing(true))}
-              {tab === 'Steps' && (route?.steps
-                ? <Steps key={pair} steps={route.steps} storageKey={`lexglobe_steps_${pair}`} />
-                : missing(true))}
-              {tab === 'Rules' && (guide?.rules ? (
-                <ul>{guide.rules.map(r => <Item key={r.topic} title={r.topic} {...r} />)}</ul>
-              ) : missing(false))}
+              )}
+              {tab === 'Steps' && (
+                <Steps key={pair} steps={route?.steps ?? basic.steps} storageKey={`lexglobe_steps_${pair}`} />
+              )}
+              {tab === 'Rules' && (
+                <ul>{(guide?.rules ?? basic.rules).map(r => <Item key={r.topic} title={r.topic} {...r} />)}</ul>
+              )}
               {tab === 'Costs' && (guide?.costs
                 ? <GuideCosts key={code} costs={guide.costs} country={country} />
-                : missing(false))}
+                : <BasicCosts key={pair} costs={basic.costs} country={country} />)}
             </div>
-            {updated && <p className="mt-4 text-xs text-white/60">Written {formatDate(updated)}</p>}
+            {researched && file.updated && <p className="mt-4 text-xs text-white/60">Written {formatDate(file.updated)}</p>}
           </>
         )}
         <p className="mt-6 text-xs text-white/50 leading-relaxed">
