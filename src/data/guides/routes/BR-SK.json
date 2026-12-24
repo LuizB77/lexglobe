@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Slovakia and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Single permit",
+        "who": "People with a job offer in Slovakia",
+        "text": "You need a salary of at least 1,815 euros a month before tax since April 2026. The office first checks if a local worker is available.",
+        "url": "https://www.atozserwisplus.com/blog/slovakia-work-permit-types-in-2026"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "People with a degree or strong technology skills",
+        "text": "You need about 2,723 euros a month, or 2,178 for jobs in shortage. It lasts up to 5 years.",
+        "url": "https://www.atozserwisplus.com/blog/slovakia-work-permit-types-in-2026"
+      },
+      {
+        "name": "Study permit",
+        "who": "People accepted by a Slovak university",
+        "text": "You need the admission decision, proof of enrolment and a clean criminal record. The police have 90 days to decide.",
+        "url": "https://euraxesspoint.sav.sk/wp-content/uploads/2026/07/CHECKLIST-TRP-PERMIT-PURPOSE-STUDY.pdf"
+      },
+      {
+        "name": "Family reunion",
+        "who": "Close family of someone who lives there legally",
+        "text": "The permit can last up to 5 years. You can apply through a Slovak embassy.",
+        "url": "https://www.mzv.sk/web/rim-en/services/residence"
+      },
+      {
+        "name": "Seasonal work",
+        "who": "People hired for a short season",
+        "text": "This covers work of up to 90 days.",
+        "url": "https://www.atozserwisplus.com/blog/slovakia-work-permit-types-in-2026"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Compare your salary with the limit",
+      "text": "A job offer that pays less than the limit will not get you a single permit.",
+      "url": "https://www.atozserwisplus.com/blog/slovakia-work-permit-types-in-2026"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your criminal record papers",
+      "text": "For a study permit, you need one from each country where you lived more than 90 days in the last 3 years, with an apostille and a Slovak translation.",
+      "url": "https://euraxesspoint.sav.sk/wp-content/uploads/2026/07/CHECKLIST-TRP-PERMIT-PURPOSE-STUDY.pdf"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the date on every paper",
+      "text": "For a study permit, most documents cannot be more than 90 days old when you hand them in.",
+      "url": "https://euraxesspoint.sav.sk/wp-content/uploads/2026/07/CHECKLIST-TRP-PERMIT-PURPOSE-STUDY.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Report to the Foreign Police",
+      "text": "Report your address within 3 working days of entering Slovakia.",
+      "url": "https://euraxesspoint.sav.sk/wp-content/uploads/2026/07/CHECKLIST-TRP-PERMIT-PURPOSE-STUDY.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "See the flat before you sign",
+      "text": "Check who owns it in the property register, and be careful with offers that look too good.",
+      "url": "https://www.mic.iom.sk/en/social-issues/housing/863-private-long-term-accommodation-how-to-search-for-it-what-are-the-rules-and-what-to-be-cautious-about.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Keep your original lease",
+      "text": "Give the police a certified copy, not the original.",
+      "url": "https://www.mic.iom.sk/en/social-issues/housing/863-private-long-term-accommodation-how-to-search-for-it-what-are-the-rules-and-what-to-be-cautious-about.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Collect your residence card",
+      "text": "It is issued within 30 days and costs 10 euros. Paying 39 euros gets it in 2 days.",
+      "url": "https://euraxesspoint.sav.sk/wp-content/uploads/2026/07/CHECKLIST-TRP-PERMIT-PURPOSE-STUDY.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report a new address",
+      "text": "Tell the Foreign Police within 5 business days if you move, and warn them if you will be away for more than 30 days.",
+      "url": "https://www.mic.iom.sk/en/social-issues/housing/863-private-long-term-accommodation-how-to-search-for-it-what-are-the-rules-and-what-to-be-cautious-about.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for permanent residence",
+      "text": "You can apply after 5 years.",
+      "url": "https://www.atozserwisplus.com/blog/slovakia-work-permit-types-in-2026"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Bulgaria and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Single permit",
+        "who": "People with a job offer in Bulgaria",
+        "text": "Your employer files first and must show it looked for local workers. Foreign staff cannot pass 20% of the team, or 35% in smaller companies.",
+        "url": "https://www.innovires.com/en/blog/work-permit-bulgaria.html"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "You need about 2,071 euros a month before tax. The limit on foreign staff does not apply.",
+        "url": "https://www.innovires.com/en/blog/work-permit-bulgaria.html"
+      },
+      {
+        "name": "Digital nomad permit",
+        "who": "People who work online for a company abroad",
+        "text": "You need about 27,533 euros a year for a 2026 application. It lasts 1 year and can be renewed once.",
+        "url": "https://www.innovires.com/en/blog/digital-nomad-visa-bulgaria.html"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted for full-time study",
+        "text": "You get a residence permit for up to 1 year at a time.",
+        "url": "https://www.innovires.com/en/blog/viza-d-bulgaria.html"
+      },
+      {
+        "name": "Family reunification",
+        "who": "Close family of someone who lives there legally",
+        "text": "Your relative usually needs 1 year of legal residence first. Blue Card holders and Bulgarian citizens do not have to wait.",
+        "url": "https://innovires.com/tax-residency/blog/bulgaria-family-reunification-2026.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the type D visa",
+      "text": "You need this long-stay visa before you move. It usually costs 100 euros.",
+      "url": "https://www.innovires.com/en/blog/viza-d-bulgaria.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy travel medical insurance",
+      "text": "For the visa, it must cover at least 30,000 euros.",
+      "url": "https://www.innovires.com/en/blog/viza-d-bulgaria.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Move fast after work approval",
+      "text": "Once your employer gets the positive answer, you have 20 days to ask for the visa.",
+      "url": "https://www.innovires.com/en/blog/work-permit-bulgaria.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your address",
+      "text": "Do it in writing within 3 days of entering the country.",
+      "url": "https://www.innovires.com/en/blog/viza-d-bulgaria.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Go to the migration office",
+      "text": "For a single permit, you and your employer go together within 14 days of your arrival.",
+      "url": "https://www.innovires.com/en/blog/work-permit-bulgaria.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get the lease in a language you read",
+      "text": "Contracts can be in two languages, but the Bulgarian text usually wins in a dispute.",
+      "url": "https://www.expatfocus.com/bulgaria/guide/bulgaria-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check the notice period",
+      "text": "Make sure the lease lets you leave with 1 month’s notice without paying the rest of the rent.",
+      "url": "https://www.expatfocus.com/bulgaria/guide/bulgaria-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Exchange your driving licence",
+      "text": "Your Brazilian licence is valid for 1 year from the date on your residence document. Do it before then.",
+      "url": "https://innovires.com/tax-residency/blog/bulgarian-drivers-license-foreigners.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not count on the nomad permit forever",
+      "text": "It ends after 2 years at most and does not lead to permanent residence.",
+      "url": "https://www.innovires.com/en/blog/digital-nomad-visa-bulgaria.html"
+    }
+  ]
+}

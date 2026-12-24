@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It goes up from 620.20 to 660 euros a month on January 1, 2027.",
+      "url": "https://arlettipartners.com/bulgaria-increases-minimum-wage-to-660-from-1-january-2027/"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get at least 20 working days of paid holiday a year.",
+      "url": "https://www.expatfocus.com/bulgaria/guide/bulgaria-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Overtime",
+      "text": "It pays 50% more on normal days, 75% more on weekends and double on public holidays.",
+      "url": "https://www.expatfocus.com/bulgaria/guide/bulgaria-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Tax on your salary",
+      "text": "Income tax is a flat 10%. Social insurance takes another 13.78% from your pay, up to a monthly limit.",
+      "url": "https://www.expatfocus.com/bulgaria/guide/bulgaria-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Most landlords ask for 1 month’s rent as a deposit. No public scheme protects it, so get a receipt.",
+      "url": "https://www.expatfocus.com/bulgaria/guide/bulgaria-lease-agreements"
+    },
+    {
+      "topic": "Driving",
+      "text": "Brazilian licences can be exchanged without a test. You need to have lived in Bulgaria for more than 185 days.",
+      "url": "https://innovires.com/tax-residency/blog/bulgarian-drivers-license-foreigners.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Sofia",
+        "studio": null,
+        "one": 697,
+        "three": 1377,
+        "pay": null
+      },
+      {
+        "name": "Varna",
+        "studio": null,
+        "one": 495,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Plovdiv",
+        "studio": null,
+        "one": 460,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 230,
+    "utilities": 155,
+    "transport": 25,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.934,
+    "note": "Bulgaria changed to the euro in January 2026. Rents are for central areas. Sofia is from October 2026, and the other cities are the middle of a range. Utilities include internet, but winter heating can push them higher.",
+    "sources": [
+      {
+        "what": "Sofia rents and bills, October 2026",
+        "url": "https://www.expatarrivals.com/europe/bulgaria/cost-living-bulgaria"
+      },
+      {
+        "what": "Other cities, food and transit pass, 2026",
+        "url": "https://freenance.io/cost-of-living/cost-of-living-bulgaria-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

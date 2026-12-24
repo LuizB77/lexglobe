@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Croatia and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Stay and work permit",
+        "who": "People with a job offer in Croatia",
+        "text": "Your employer files for you and usually first checks if a local worker is available.",
+        "url": "https://gov.hr/en/registration-of-temporary-residence-for-third-country-nationals/1210"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "You need a contract of at least 1 year and pay of about 3,024 euros a month in 2026. It lasts 48 months.",
+        "url": "https://zagdim.com/croatia-eu-blue-card/"
+      },
+      {
+        "name": "Digital nomad stay",
+        "who": "People who work online for a company abroad",
+        "text": "You need 3,622.50 euros a month, or savings of 43,470 euros for 12 months. It lasts up to 18 months, and you cannot work for Croatian companies.",
+        "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833"
+      },
+      {
+        "name": "Student stay",
+        "who": "People accepted at a school or university",
+        "text": "Studying is one of the accepted reasons for a temporary stay. Students may apply at the local police.",
+        "url": "https://mvep.gov.hr/consular-information-131770/stay-of-aliens-in-croatia-180374/180374"
+      },
+      {
+        "name": "Family reunification",
+        "who": "Close family of a Croatian or a legal resident",
+        "text": "The permit is normally for 1 year, or 2 years for family of Croatians.",
+        "url": "https://gov.hr/en/registration-of-temporary-residence-for-third-country-nationals/1210"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your documents",
+      "text": "You need a criminal record certificate, health insurance and proof of money, with certified Croatian translations.",
+      "url": "https://gov.hr/en/registration-of-temporary-residence-for-third-country-nationals/1210"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Count your nomad income",
+      "text": "The limit goes up by 10% for each family member who comes with you.",
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "For the digital nomad stay, you have 3 days to do this at the police.",
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply before your 90 days end",
+      "text": "People who enter without a visa can apply at the police station where they will live. If you apply in time, you may stay until the decision.",
+      "url": "https://gov.hr/en/registration-of-temporary-residence-for-third-country-nationals/1210"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your OIB number",
+      "text": "This is your personal tax number. You need it for most official things.",
+      "url": "https://www.expatfocus.com/?p=23109"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Put the lease in writing",
+      "text": "This is required for leases longer than one year. Also write down how and when the rent can go up.",
+      "url": "https://www.globalpropertyguide.com/europe/croatia/landlord-and-tenant"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Start Croatian classes",
+      "text": "The new exam for renewals comes in June 2027, so do not leave it for the last month.",
+      "url": "https://investcroatia.gov.hr/en/investment-guide/stay-and-work-permits-and-visas/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan your next step as a nomad",
+      "text": "You can extend for up to 6 months. After that, you need to wait 6 months before a new application.",
+      "url": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for long-term residence",
+      "text": "You can apply after 5 years, and you need to know Croatian.",
+      "url": "https://gov.hr/en/registration-of-temporary-residence-for-third-country-nationals/1210"
+    }
+  ]
+}

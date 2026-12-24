@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It goes from 915 to 972 euros a month before tax in 2027.",
+      "url": "https://www.thestar.com.my/news/world/2026/08/25/minimum-wage-in-slovakia-to-rise-to-972-euros-per-month-in-2027"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours, with an average limit of 48. Overtime pays at least 25% more.",
+      "url": "https://www.expatfocus.com/slovakia/guide/slovakia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 4 weeks a year, and 5 weeks from age 33 or if you are raising a child.",
+      "url": "https://www.expatfocus.com/slovakia/guide/slovakia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Trial period",
+      "text": "A new job can have a trial period of up to 3 months.",
+      "url": "https://www.expatfocus.com/slovakia/guide/slovakia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Never pay rent or a deposit before you have a signed contract. Pay by bank transfer, not cash.",
+      "url": "https://www.mic.iom.sk/en/social-issues/housing/863-private-long-term-accommodation-how-to-search-for-it-what-are-the-rules-and-what-to-be-cautious-about.html"
+    },
+    {
+      "topic": "Ending a lease",
+      "text": "On an open-ended lease, the landlord needs a legal reason and must give at least 3 months’ notice.",
+      "url": "https://www.mic.iom.sk/en/social-issues/housing/863-private-long-term-accommodation-how-to-search-for-it-what-are-the-rules-and-what-to-be-cautious-about.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bratislava",
+        "studio": null,
+        "one": 800,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Košice",
+        "studio": null,
+        "one": 500,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 300,
+    "utilities": 160,
+    "transport": 31,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are for central areas in 2026. All the amounts are the middle of a range. Internet is not included in the utilities.",
+    "sources": [
+      {
+        "what": "Rents, food, bills and transit pass, 2026",
+        "url": "https://freenance.io/cost-of-living/cost-of-living-slovakia-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

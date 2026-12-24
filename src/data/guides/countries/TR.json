@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "In 2027 it is 42,966 lira a month before tax, or 36,521 after tax. That is 30% more than in 2026.",
+      "url": "https://www.alomaliye.com/2026/12/22/2027-yili-asgari-ucreti-aciklandi/"
+    },
+    {
+      "topic": "Pay for foreign workers",
+      "text": "For a work permit, skilled jobs must pay at least 2 times the minimum wage, managers 3 times, and engineers and architects 4 times.",
+      "url": "https://vialtopartners.com/regional-alerts/turkiye-immigration-update-on-minimum-wage-and-salary-criteria-for-foreign-employees-in-2026"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The limit is 45 hours a week. You get 14 days of paid holiday a year after your first year.",
+      "url": "https://www.expatfocus.com/?p=23004"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit cannot be more than 3 months’ rent, and it must be kept in a separate bank account.",
+      "url": "https://www.expatfocus.com/?p=24205"
+    },
+    {
+      "topic": "Rent increases",
+      "text": "On renewal, the rent can rise by the average inflation of the last 12 months. Plan for a big increase.",
+      "url": "https://www.expatfocus.com/?p=24205"
+    },
+    {
+      "topic": "Closed neighbourhoods",
+      "text": "Some areas with many foreigners do not accept new registrations. Check the district before you rent or buy.",
+      "url": "https://dda-realestate.com/turkey/posts/types-of-residence-permits-in-turkey-and-how-to-obtain-them-in-2026-a-complete-guide-for-foreigners"
+    },
+    {
+      "topic": "Driving",
+      "text": "Brazil appears on one list of countries that can exchange a licence without a test. Confirm this with the Turkish registry office.",
+      "url": "https://autoviatest.com/en-AR/expat-license/turkey"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Istanbul",
+        "studio": null,
+        "one": 48500,
+        "three": 97000,
+        "pay": null
+      },
+      {
+        "name": "Ankara",
+        "studio": null,
+        "one": 39200,
+        "three": 57300,
+        "pay": null
+      }
+    ],
+    "food": 13000,
+    "utilities": 5300,
+    "transport": 3269,
+    "transport_label": "Istanbul monthly transit pass",
+    "per_usd": 51.42,
+    "note": "Prices in Turkey rise fast, so check them again before you move. Rents are for central areas in November and December 2026. Food is converted from about US$253 a month for one person in Istanbul. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Istanbul rents and bills, November 2026",
+        "url": "https://expatarrivals.com/europe/turkey/istanbul/cost-living-istanbul"
+      },
+      {
+        "what": "Ankara rents, food and transit pass, December 2026",
+        "url": "https://citycost.org/compare/ankara-vs-istanbul/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

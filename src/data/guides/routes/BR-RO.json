@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Romania and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Skilled work visa",
+        "who": "People hired for a skilled or highly qualified job",
+        "text": "Any employer can file for you under the system that began in April 2026.",
+        "url": "https://www.ey.com/en_ro/technical/tax-alerts/ey-tax-alert-30-april-2026"
+      },
+      {
+        "name": "Other work visa",
+        "who": "People hired for permanent, seasonal or cross-border work",
+        "text": "Only approved agencies and authorised employers can file. Ask the company for proof of its authorisation.",
+        "url": "https://www.ey.com/en_ro/technical/tax-alerts/ey-tax-alert-30-april-2026"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for a company abroad",
+        "text": "You need an income of 3 times the average Romanian salary, about 3,700 euros a month as of 2025. It lasts 12 months.",
+        "url": "https://www.expatfocus.com/romania/guide/romania-visas"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a Romanian school or university",
+        "text": "The visa covers up to 90 days. You then get a one-year residence permit.",
+        "url": "https://www.expatfocus.com/romania/guide/romania-visas"
+      },
+      {
+        "name": "Family visa",
+        "who": "Close family of someone with a permit of at least 1 year",
+        "text": "Your relative applies to the immigration office first. After approval, you have 60 days to ask for the visa.",
+        "url": "https://www.expatfocus.com/romania/guide/romania-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check who is filing your papers",
+      "text": "Ask if your job falls under the skilled visa or the other one, because each has different rules about who may apply.",
+      "url": "https://www.ey.com/en_ro/technical/tax-alerts/ey-tax-alert-30-april-2026"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Keep an eye on the 180 days",
+      "text": "You must ask for the visa within 180 days of the work authorisation. The long-stay visa costs 300 euros.",
+      "url": "https://www.ey.com/en_ro/technical/tax-alerts/ey-tax-alert-30-april-2026"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Read a contract you understand",
+      "text": "Contracts must be in two languages. Compare the pay and hours with what you were promised.",
+      "url": "https://www.ey.com/en_ro/technical/tax-alerts/ey-tax-alert-30-april-2026"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Sign your work contract",
+      "text": "You have 15 working days to do this.",
+      "url": "https://www.expatfocus.com/romania/guide/romania-residency"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "Do this within 30 days.",
+      "url": "https://www.expatfocus.com/romania/guide/romania-residency"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence permit",
+      "text": "Apply at least 30 days before your visa runs out. The permit lasts 1 or 2 years.",
+      "url": "https://www.expatfocus.com/romania/guide/romania-residency"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Make sure the lease is registered",
+      "text": "The landlord has to register the contract with the tax authority, called ANAF.",
+      "url": "https://www.expatfocus.com/?p=24192"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Exchange your driving licence",
+      "text": "You need the original, a legalised translation, a medical certificate and proof that you live in Romania.",
+      "url": "https://dailydriven.ro/lista-tarilor-din-care-permisele-auto-pot-fi-preschimbate-in-romania-fara-examen-157813"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for permanent residence",
+      "text": "You can apply after 5 years. Time as a student counts as half.",
+      "url": "https://www.expatfocus.com/romania/guide/romania-residency"
+    }
+  ]
+}
