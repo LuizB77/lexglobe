@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Czechia and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Employee Card",
+        "who": "People with a job offer in Czechia",
+        "text": "One card for living and working. The job must be at least 15 hours a week and paid at least the minimum wage. It lasts up to 2 years and can be extended.",
+        "url": "https://arws.cz/en/news-at-arrows/schengen-work-visa-for-the-czech-republic"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "The job must pay at least 73,823 korunas a month. The amount goes up every May.",
+        "url": "https://expats.cz/czech-news/article/a-new-salary-threshold-is-changing-who-can-qualify-for-the-czech-blue-card"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted at a Czech school or university",
+        "text": "Show about 115,810 korunas for a year. In an accredited degree you can work without a work permit.",
+        "url": "https://www.study-abroad.org/blog/cz-student-visa-guide/"
+      },
+      {
+        "name": "Digital nomad programme",
+        "who": "Skilled people who work remotely",
+        "text": "There is a yearly limit of 5,000 applications, so ask the embassy if your nationality and job qualify.",
+        "url": "https://www.expats.cz/czech-news/article/czechia-s-2026-visa-changes-what-non-eu-workers-need-to-know"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply from your home country",
+      "text": "Work permit applications go through the Czech embassy there.",
+      "url": "https://www.expats.cz/czech-news/article/czechia-s-2026-visa-changes-what-non-eu-workers-need-to-know"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Allow 4 to 6 months",
+      "text": "That is how long the Employee Card often takes in practice, counting from when the employer reports the job.",
+      "url": "https://arws.cz/en/news-at-arrows/schengen-work-visa-for-the-czech-republic"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your papers",
+      "text": "For a student visa, foreign documents usually need an official Czech translation and an apostille. This includes your criminal record.",
+      "url": "https://www.study-abroad.org/blog/cz-student-visa-guide/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with the Foreign Police",
+      "text": "You have 3 working days after you arrive. Hotels and dormitories do it for you.",
+      "url": "https://ipc.gov.cz/en/obligations-for-foreigners/registration-after-arrival/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry proof of health insurance",
+      "text": "You need to show it when you register.",
+      "url": "https://ipc.gov.cz/en/obligations-for-foreigners/registration-after-arrival/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Exchange your driving licence",
+      "text": "You only have 3 months. Some licences need a check at a driving school and a medical certificate.",
+      "url": "https://en.brno.cz/w/driving-licence"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get pets into the contract",
+      "text": "If you have one, it must be written in the lease. A spoken promise does not count.",
+      "url": "https://www.expatfocus.com/czech-republic/guide/czech-republic-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask before you change jobs",
+      "text": "With an Employee Card, the Ministry of the Interior must agree to the change first.",
+      "url": "https://arws.cz/en/news-at-arrows/schengen-work-visa-for-the-czech-republic"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Act fast if you lose your job",
+      "text": "You have 60 days to find new work and tell the Ministry, or you can lose the card.",
+      "url": "https://arws.cz/en/news-at-arrows/schengen-work-visa-for-the-czech-republic"
+    }
+  ]
+}

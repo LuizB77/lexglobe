@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Greece and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job offer in Greece",
+        "text": "Your employer first gets approval in Greece. Then you ask for the visa at the Greek consulate.",
+        "url": "https://www.expatfocus.com/greece/guide/greece-work-permits-and-working-legally"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "You need a degree or 5 years of experience, and pay of about 32,000 euros a year. Ask for the current amount, because that figure is from 2025.",
+        "url": "https://www.expatfocus.com/greece/guide/greece-work-permits-and-working-legally"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for companies abroad",
+        "text": "You need 3,500 euros a month after tax. A partner adds 20% and each child 15%. The visa can lead to a 2-year residence permit.",
+        "url": "https://greekcitytimes.com/2026/11/07/greece-digital-nomad-rules-2026-tourist-entry/"
+      },
+      {
+        "name": "Talent visa",
+        "who": "People with a master’s degree or higher",
+        "text": "It is new in 2026 and gives you 12 months to look for a job. You cannot work until you change to a work permit.",
+        "url": "https://www.fragomen.com/insights/greece-significant-immigration-reforms-include-tech-and-talent-visa-liberalizing-eu-blue-card.html"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted on a course in Greece",
+        "text": "You need to show funds, typically 400 to 500 euros a month.",
+        "url": "https://www.savoryandpartners.com/blog/types-residence-permits-greece"
+      },
+      {
+        "name": "Golden visa",
+        "who": "Property investors",
+        "text": "You need to invest at least 800,000 euros in the most popular areas, or 400,000 in most others.",
+        "url": "https://www.savoryandpartners.com/blog/types-residence-permits-greece"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the visa before you fly",
+      "text": "Since February 2026, remote workers can no longer enter as tourists and ask for the residence permit inside Greece.",
+      "url": "https://greekcitytimes.com/2026/11/07/greece-digital-nomad-rules-2026-tourist-entry/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get health insurance",
+      "text": "You need valid cover for the visa and again when you renew your permit.",
+      "url": "https://www.jarniascyril.com/expatriation/guide-moving-to-greece-expat/administrative-procedures-living-greece/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your tax number",
+      "text": "It is called the AFM. You need it to rent a home or open a bank account. Bring your passport and proof of address to the tax office.",
+      "url": "https://www.jarniascyril.com/expatriation/guide-moving-to-greece-expat/administrative-procedures-living-greece/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence permit",
+      "text": "With a work visa, you have 30 days from the day you enter Greece.",
+      "url": "https://www.expatfocus.com/greece/guide/greece-work-permits-and-working-legally"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your social security number",
+      "text": "It is called the AMKA. You need it for health care and legal work.",
+      "url": "https://www.expatfocus.com/greece/guide/greece-work-permits-and-working-legally"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Accept your lease online",
+      "text": "The landlord must declare it on the tax website within 30 days, and you must accept it there.",
+      "url": "https://www.expatfocus.com/greece/guide/greece-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read the Greek contract",
+      "text": "Only the Greek version of a lease is legally valid, so have someone translate it for you.",
+      "url": "https://www.expatfocus.com/greece/guide/greece-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit early",
+      "text": "File at least 2 months before it ends. The process can take several months.",
+      "url": "https://www.jarniascyril.com/expatriation/guide-moving-to-greece-expat/administrative-procedures-living-greece/"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Poland and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Poland",
+        "text": "Your employer applies for it. The pay cannot be below the minimum wage or below what similar workers earn. It takes about 2 to 4 months.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/poland/law-and-practice"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "The job must pay at least 13,355.34 zloty a month for 2026 applications. The amount for 2027 should be known in February.",
+        "url": "https://www.atozserwisplus.com/blog/eu-blue-card-in-poland-requirements-for-2027"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted at a Polish school or university",
+        "text": "Show more than 1,010 zloty a month after housing, plus 2,500 for the trip home. Full-time students at approved schools can work without a permit.",
+        "url": "https://www.study-abroad.org/blog/pl-student-visa-guide"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husband, wife or minor children of a legal resident",
+        "text": "People with this permit can work without a separate work permit.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/poland/law-and-practice"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get a visa for work",
+      "text": "You need both the right to stay and the right to work. Waiting for a consulate appointment can take weeks or months.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/poland/law-and-practice"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Have your contract checked",
+      "text": "If there is a dispute, the Polish version decides. Ask for a translation before you sign.",
+      "url": "https://www.expatfocus.com/poland/guide/poland-employment-terms-and-conditions"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Make sure the contract is uploaded",
+      "text": "Your employer must send the signed contract to the official website before your first day.",
+      "url": "https://www.careersinpoland.com/article/news/new-regulations-for-foreign-workers-in-poland-in-2026"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "Do it at the city office if you stay more than 30 days. Bring your passport, visa and lease. It is free. Wrocław asks for it by your fourth day.",
+      "url": "https://www.wroclaw.pl/en/pesel-personal-id-number"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your PESEL number",
+      "text": "You get this ID number automatically when you register your address for more than 30 days.",
+      "url": "https://www.gov.pl/web/gov/uzyskaj-numer-pesel--usluga-dla-cudzoziemcow-en"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Understand the special lease",
+      "text": "Some landlords want a lease called najem okazjonalny. You sign at a notary and must name another home in Poland you could move to.",
+      "url": "https://www.expatfocus.com/poland/guide/poland-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Never work without papers",
+      "text": "Workers caught without the right documents face a fine of at least 1,000 zloty.",
+      "url": "https://www.careersinpoland.com/article/news/new-regulations-for-foreign-workers-in-poland-in-2026"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Start your residence card early",
+      "text": "A residence permit can take from several months to a year.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/poland/law-and-practice"
+    }
+  ]
+}

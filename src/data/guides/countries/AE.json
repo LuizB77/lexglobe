@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK government warned in late 2026 that tension with Iran could rise suddenly and disrupt flights. Read the latest advice before you book or sign anything.",
+      "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/warnings-and-insurance"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Foreign workers pay no income tax on their salary.",
+      "url": "https://www.hrstacks.com/uae/"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no minimum wage for foreigners, so the salary in your contract is what protects you.",
+      "url": "https://www.hrstacks.com/uae/"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The limit is 8 hours a day or 48 a week. After a year you get 30 calendar days of holiday.",
+      "url": "https://www.zoho.com/en-ae/payroll/academy/payroll-compliance/uae-labour-laws.html"
+    },
+    {
+      "topic": "Leaving a job",
+      "text": "After a year you get a final payment based on your basic salary. It is 21 days of pay for each of the first 5 years, then 30 days for each year after.",
+      "url": "https://www.zoho.com/en-ae/payroll/academy/payroll-compliance/uae-labour-laws.html"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "In Dubai the deposit is up to 5% of the yearly rent, or 10% if furnished. The agent may also charge up to 5%.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-lease-agreements"
+    },
+    {
+      "topic": "Driving",
+      "text": "Brazil is not on Dubai’s list for exchanging licences. You need lessons at a driving school, a theory test and a road test.",
+      "url": "https://thelawreporters.com/dubai-driving-licence-exchange-eligible-countries-2026"
+    },
+    {
+      "topic": "Health insurance",
+      "text": "Every resident must have it. Employers usually pay for their workers. If you sponsor yourself, you buy your own.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-residency"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Dubai",
+        "studio": null,
+        "one": 9000,
+        "three": 17000,
+        "pay": null
+      },
+      {
+        "name": "Abu Dhabi",
+        "studio": null,
+        "one": 6000,
+        "three": 13500,
+        "pay": null
+      }
+    ],
+    "food": 1050,
+    "utilities": 1270,
+    "transport": 350,
+    "transport_label": "Dubai 30-day transit pass",
+    "per_usd": 3.6725,
+    "note": "Rents are for central areas in February 2026. There has been conflict in the region this year, so check current listings. Food is the middle of a wide range for one person. Utilities are for an average Dubai home with internet.",
+    "sources": [
+      {
+        "what": "Dubai rents and bills, February 2026",
+        "url": "https://expatarrivals.com/dubai/cost-of-living-in-dubai"
+      },
+      {
+        "what": "Abu Dhabi rents, February 2026",
+        "url": "https://www.expatarrivals.com/middle-east/united-arab-emirates/abu-dhabi/cost-living-abu-dhabi"
+      },
+      {
+        "what": "Food and transit pass, 2026",
+        "url": "https://dubaimoneymatters.com/dubai-monthly-budget-2026/"
+      },
+      {
+        "what": "Fixed exchange rate to the dollar",
+        "url": "https://www.thenationalnews.com/lifestyle/2024/11/22/uae-dirham-dollar-peg/"
+      }
+    ]
+  }
+}

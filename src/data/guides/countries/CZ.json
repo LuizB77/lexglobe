@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It rises to 24,900 korunas a month on January 1, 2027, or 148.30 an hour.",
+      "url": "https://mpsv.gov.cz/minimalni-mzda-v-roce-2027-vzroste-na-24-900-korun"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get at least 20 working days of holiday a year, plus 13 public holidays.",
+      "url": "https://www.expatfocus.com/czech-republic/guide/czech-republic-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Overtime",
+      "text": "Your boss can order up to 8 extra hours a week and 150 a year. Some contracts say your salary already includes this, so read yours.",
+      "url": "https://www.expatfocus.com/czech-republic/guide/czech-republic-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit cannot be more than 3 months’ rent. You need to give 3 months’ written notice to leave.",
+      "url": "https://www.expatfocus.com/czech-republic/guide/czech-republic-lease-agreements"
+    },
+    {
+      "topic": "Small repairs",
+      "text": "Tenants pay for small repairs, but only up to 1,500 korunas for each one.",
+      "url": "https://blog.foreigners.cz/czechia-2026-law-changes-foreigners/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Most people pay 15%, and 23% on income above a high limit. After more than 183 days a year you pay tax on income from everywhere.",
+      "url": "https://www.expatfocus.com/czech-republic/guide/czech-republic-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Driving",
+      "text": "You must apply to exchange your licence within 3 months of becoming a resident for more than a year. Ask the town office how the rules apply to a Brazilian licence.",
+      "url": "https://en.brno.cz/w/driving-licence"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Prague",
+        "studio": null,
+        "one": 26000,
+        "three": 52000,
+        "pay": null
+      },
+      {
+        "name": "Brno",
+        "studio": null,
+        "one": 21900,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 5840,
+    "utilities": 7830,
+    "transport": 553,
+    "transport_label": "Prague monthly pass",
+    "per_usd": 22.89,
+    "note": "Rents are for central areas. Outside the centre of Prague a one-bedroom costs about 22,000 korunas. Utilities are for a standard household with internet, so a small flat may cost less.",
+    "sources": [
+      {
+        "what": "Prague rents and bills, April 2026",
+        "url": "https://www.expatarrivals.com/europe/czech-republic/prague/cost-living-prague"
+      },
+      {
+        "what": "Brno rent, food and passes, December 2026",
+        "url": "https://citycost.org/compare/prague-vs-brno/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

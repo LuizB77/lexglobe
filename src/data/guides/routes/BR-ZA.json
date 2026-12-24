@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need an international yellow fever certificate, with the vaccine taken at least 10 days before you travel.",
+      "url": "https://mundialvistos.com.br/guia_vistos/africa-do-sul/"
+    },
+    "paths": [
+      {
+        "name": "Critical skills visa",
+        "who": "People whose job is on the shortage list",
+        "text": "The system asks for 100 points, and a job on the official critical skills list gives you all 100.",
+        "url": "https://www.riotimesonline.com/working-in-south-africa-foreigners-2026/"
+      },
+      {
+        "name": "General work visa",
+        "who": "People with another kind of job offer",
+        "text": "You also need 100 points. They come from your degree, salary, experience, language and employer. A salary above 976,194 rand a year gives 50.",
+        "url": "https://www.riotimesonline.com/working-in-south-africa-foreigners-2026/"
+      },
+      {
+        "name": "Remote work visa",
+        "who": "People who work online for a company abroad",
+        "text": "You need an income of about 650,976 rand a year. You cannot take a South African job.",
+        "url": "https://www.riotimesonline.com/working-in-south-africa-foreigners-2026/"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted at a school or university",
+        "text": "You need medical cover from a South African scheme for the whole stay, a medical report and police certificates.",
+        "url": "https://www.saembassy.org/wp-content/uploads/2026/04/Study-Visa-updated-as-of-2-April-2026-1.pdf"
+      },
+      {
+        "name": "Relatives visa",
+        "who": "Close family of a citizen or permanent resident",
+        "text": "It lasts up to 2 years. Your relative must show 8,500 rand a month for each person who applies.",
+        "url": "https://www.riotimesonline.com/south-africa-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Do it at least 10 days before the flight and get the international certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/africa-do-sul/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Count your points",
+      "text": "Do this before you accept a job, and ask if the employer is in the Trusted Employer Scheme. That adds 30 points and makes the visa faster.",
+      "url": "https://www.riotimesonline.com/working-in-south-africa-foreigners-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Have your diploma evaluated",
+      "text": "For work visas, an agency called SAQA must evaluate your qualifications before you can book the visa appointment.",
+      "url": "https://www.riotimesonline.com/south-africa-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get police and medical papers",
+      "text": "They must be less than 6 months old when you apply.",
+      "url": "https://www.riotimesonline.com/south-africa-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Rent for a short time first",
+      "text": "Get to know the area before you sign for 12 months. Safety can change from one street to the next.",
+      "url": "https://www.riotimesonline.com/moving-to-south-africa-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Bring your passport, visa, proof of address and tax details. Ask which account your visa allows.",
+      "url": "https://www.riotimesonline.com/moving-to-south-africa-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Inspect the home with the landlord",
+      "text": "Write down any damage when you move in and again when you leave. This protects your deposit.",
+      "url": "https://www.riotimesonline.com/renting-in-south-africa-foreigners-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Choose a medical aid plan",
+      "text": "Compare two or three. The price depends on your age, the plan and your family.",
+      "url": "https://www.riotimesonline.com/moving-to-south-africa-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "File your taxes",
+      "text": "The tax year runs from March to February, and the filing season opens in July.",
+      "url": "https://www.expatfocus.com/south-africa/guide/south-africa-taxation"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Think about permanent residence",
+      "text": "You can apply after 5 years in a row on the same type of work visa.",
+      "url": "https://www.riotimesonline.com/south-africa-visa-residency/"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Hungary and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "The job must pay at least 1,001,048 forints a month in 2026, or 800,838 for some shortage jobs. You need a contract of 6 months or more.",
+        "url": "https://oif.gov.hu/factsheets/eu-blue-card"
+      },
+      {
+        "name": "White Card",
+        "who": "People who work online for a company abroad",
+        "text": "You need at least 3,000 euros a month after tax. It lasts one year, can be extended once, and does not let you bring your family.",
+        "url": "https://oif.gov.hu/factsheets/white-card-residency-for-digital-nomads"
+      },
+      {
+        "name": "Employment permit",
+        "who": "People with another kind of job offer",
+        "text": "Hungary still gives residence permits for employment. The rules are being reviewed, so ask the employer which permit they would use.",
+        "url": "https://cms.law/en/hun/legal-updates/hungary-stops-guest-worker-residence-permits-what-does-this-mean-for-employers"
+      },
+      {
+        "name": "Guest worker permit (closed)",
+        "who": "Nobody new since June 6, 2026",
+        "text": "Hungary stopped new applications from all countries. Be careful with anyone who still sells you this route.",
+        "url": "https://oif.gov.hu/news/the-legislation-on-residence-permits-for-guest-workers-has-been-amended"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Avoid old advice about guest workers",
+      "text": "Many websites still say Brazilians can use this permit. It has been closed to new people since June 2026.",
+      "url": "https://oif.gov.hu/news/the-legislation-on-residence-permits-for-guest-workers-has-been-amended"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Think twice about the White Card",
+      "text": "While you have it, you cannot switch to a different kind of residence permit.",
+      "url": "https://oif.gov.hu/factsheets/white-card-residency-for-digital-nomads"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Agree on the address first",
+      "text": "Get the landlord’s signed consent to register your address before you pay a deposit.",
+      "url": "https://hungaryunlocked.com/moving-to-hungary-checklist/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Report where you are staying",
+      "text": "You do this online with the immigration authority. If you rent privately, it is your job and not the landlord’s.",
+      "url": "https://hungaryunlocked.com/moving-to-hungary-checklist/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your tax number",
+      "text": "It takes about 15 days and the first card is free. Your employer needs it before your first pay.",
+      "url": "https://hungaryunlocked.com/moving-to-hungary-checklist/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your address card",
+      "text": "It costs 3,700 forints, or 5,700 if they post it.",
+      "url": "https://hungaryunlocked.com/moving-to-hungary-checklist/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Understand the notary paper",
+      "text": "Many landlords want one that makes it faster to evict you if you do not pay. Read it with a lawyer first.",
+      "url": "https://www.expatfocus.com/?p=23604"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Stay in the same job at first",
+      "text": "For the first year, an EU Blue Card only covers the job it was approved for.",
+      "url": "https://oif.gov.hu/factsheets/eu-blue-card"
+    }
+  ]
+}

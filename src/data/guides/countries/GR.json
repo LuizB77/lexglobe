@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The minimum is 920 euros a month since April 1, 2026.",
+      "url": "https://www.jdsupra.com/legalnews/greece-minimum-wage-rises-in-april-2026-7948107/"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get 20 working days of holiday a year, plus 12 public holidays.",
+      "url": "https://www.expatfocus.com/greece/guide/greece-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Extra pay",
+      "text": "Employees get 14 payments a year. You get a full month extra at Christmas and half a month at Easter and in the summer.",
+      "url": "https://www.expatfocus.com/greece/guide/greece-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 to 2 months’ rent. A lease for your main home lasts at least 3 years, so ask for a clause that lets you leave early.",
+      "url": "https://www.expatfocus.com/greece/guide/greece-lease-agreements"
+    },
+    {
+      "topic": "Health care",
+      "text": "If you work and register with the social insurance office, EFKA, you can use the public system.",
+      "url": "https://www.jarniascyril.com/expatriation/guide-moving-to-greece-expat/administrative-procedures-living-greece/"
+    },
+    {
+      "topic": "Driving",
+      "text": "If you settle in Greece, you must exchange your licence within 185 days. Check with the transport office how this works for a Brazilian licence.",
+      "url": "https://www.jarniascyril.com/expatriation/guide-moving-to-greece-expat/administrative-procedures-living-greece/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Athens",
+        "studio": null,
+        "one": 655,
+        "three": 1149,
+        "pay": null
+      },
+      {
+        "name": "Thessaloniki",
+        "studio": null,
+        "one": 551,
+        "three": 1002,
+        "pay": null
+      }
+    ],
+    "food": 280,
+    "utilities": 210,
+    "transport": 27,
+    "transport_label": "Athens monthly pass",
+    "per_usd": 0.934,
+    "note": "Rents are averages for central areas. Another guide puts a central one-bedroom in Athens at 750 euros. Utilities are for a standard Athens household with internet.",
+    "sources": [
+      {
+        "what": "Rents, food and passes, December 2026",
+        "url": "https://citycost.org/compare/athens-vs-thessaloniki/"
+      },
+      {
+        "what": "Athens bills, April 2026",
+        "url": "https://www.expatarrivals.com/europe/greece/cost-living-greece"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}
