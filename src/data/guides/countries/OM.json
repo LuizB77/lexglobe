@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Tension in the region is high, and flights can be cancelled with little notice. Check the news before you travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman"
+    },
+    {
+      "topic": "Couples",
+      "text": "It is illegal to live with or share a hotel room with a partner of the opposite sex if you are not married. Same-sex activity is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "You can drink in licensed hotels and restaurants from age 21, but not in public. Even traces of drugs bring heavy penalties.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Cover the tops of your arms, and your legs to below the knee. This also applies in malls.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The OMR 325 minimum is only for Omani citizens. Foreigners have none, so check your contract.",
+      "url": "https://www.playroll.com/global-hiring-guides/oman"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra day hours pay at least 25% more. You get 30 paid days off a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/oman"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There is no personal income tax now. The guide we used says this lasts until 2028.",
+      "url": "https://www.playroll.com/global-hiring-guides/oman"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Muscat",
+        "studio": null,
+        "one": 265,
+        "three": 393,
+        "pay": null
+      }
+    ],
+    "food": 111,
+    "utilities": 97,
+    "transport": 30,
+    "transport_label": "Muscat transit pass",
+    "per_usd": 0.385,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about OMR 206 and three about OMR 354. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Muscat prices and exchange rate, December 2026",
+        "url": "https://citycost.org/muscat/"
+      }
+    ]
+  }
+}

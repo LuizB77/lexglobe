@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 14 days without a visa. For up to 30 days, apply online before you travel.",
+      "url": "https://www.visarequirements.info/countries/brazil/oman/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job offer from an employer in Oman",
+        "text": "Your employer applies for you. It lasts 2 years and can be renewed.",
+        "url": "https://remotepeople.com/countries/oman/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest at least OMR 200,000",
+        "text": "It lasts 10 years and can be renewed. You do not need a sponsor.",
+        "url": "https://visaatlas.org/visas/oman"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husbands, wives and children under 21 of residents",
+        "text": "It lasts 2 years. One official rule asks the worker to earn OMR 600 a month, so confirm first.",
+        "url": "https://visaatlas.org/visas/oman/family-residence"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a school in Oman",
+        "text": "The school applies for you. You must enter within 6 months.",
+        "url": "https://visaatlas.org/visas/oman"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the right visa first",
+      "text": "You need a visa for work, study or longer stays. Apply online before you travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your medicines",
+      "text": "Some common medicines are illegal. Carry your prescription and check with the health ministry.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do your medical exam",
+      "text": "Workers do it within 30 days of arriving.",
+      "url": "https://remotepeople.com/countries/oman/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your resident card",
+      "text": "You ask the police for it after your medical exam.",
+      "url": "https://remotepeople.com/countries/oman/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your rental contract",
+      "text": "The landlord must register it with the city. Without this, you have no legal protection.",
+      "url": "https://www.expatfocus.com/oman/guide/oman-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Understand your rental contract",
+      "text": "Most last 1 year. Only the Arabic text counts, so get it translated.",
+      "url": "https://www.expatfocus.com/oman/guide/oman-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Give notice in time",
+      "text": "You need 3 months of written notice, or your rental contract renews for another full term.",
+      "url": "https://www.expatfocus.com/oman/guide/oman-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Pay your debts before you leave",
+      "text": "You must pay all debts and traffic fines first. Unpaid bills can mean prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman/safety-and-security"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Tension in the region is high, and attacks can happen with little notice. Flights are reduced. Check the news before you travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "Alcohol is illegal. Having drugs can mean 5 to 10 years in prison, and trafficking can mean death.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/safety-and-security"
+    },
+    {
+      "topic": "Couples",
+      "text": "Unmarried couples cannot live together or share a hotel room. Same-sex activity is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/safety-and-security"
+    },
+    {
+      "topic": "Unpaid bills",
+      "text": "You can be stopped from leaving if you owe fines, phone bills or other debts.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is KWD 75 a month in private companies.",
+      "url": "https://www.playroll.com/global-hiring-guides/kuwait"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 25% more. You get 30 paid days off a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/kuwait"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There is no income tax on salaries.",
+      "url": "https://www.playroll.com/global-hiring-guides/kuwait"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kuwait City",
+        "studio": null,
+        "one": 288,
+        "three": 537,
+        "pay": null
+      }
+    ],
+    "food": 65,
+    "utilities": 33,
+    "transport": 15,
+    "transport_label": "Kuwait City transit pass",
+    "per_usd": 0.31,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about KWD 195 and three about KWD 449. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Kuwait City prices and exchange rate, December 2026",
+        "url": "https://citycost.org/kuwait-city/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. The safest way is to apply online before you travel. The 2-week visa costs about BHD 9.",
+      "url": "https://mundialvistos.com.br/guia_vistos/bahrein/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer from an employer in Bahrain",
+        "text": "Your employer applies for you. It lasts 6 months, 1 year or 2 years.",
+        "url": "https://remotepeople.com/countries/bahrain/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Golden Residency for owners",
+        "who": "People who own property worth at least BHD 130,000",
+        "text": "You pay a fee every 10 years to keep it. You still need a permit to work.",
+        "url": "https://visaatlas.org/visas/bahrain/golden-residency"
+      },
+      {
+        "name": "Golden Residency for workers",
+        "who": "People who worked there for 5 years or more",
+        "text": "Your basic salary must average at least BHD 2,000 a month over 5 years.",
+        "url": "https://visaatlas.org/visas/bahrain/golden-residency"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husbands, wives and children of foreign workers",
+        "text": "The worker must earn at least BHD 400 a month. Family members need approval before they work.",
+        "url": "https://visaatlas.org/visas/bahrain/family-residence"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students at a licensed school in Bahrain",
+        "text": "You need the school to sponsor you. You cannot work on it.",
+        "url": "https://visaatlas.org/visas/bahrain"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your vaccine certificate",
+      "text": "Take the yellow fever vaccine at least 10 days before you travel, and bring the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/bahrein/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your job papers",
+      "text": "You need a contract, a medical certificate and proof of your qualifications.",
+      "url": "https://remotepeople.com/countries/bahrain/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not work on a visit visa",
+      "text": "You need a work permit before you start.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Give your fingerprints",
+      "text": "You do this at a labour office centre or when you arrive.",
+      "url": "https://remotepeople.com/countries/bahrain/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 or 2 years. The deposit is usually 1 month.",
+      "url": "https://www.expatarrivals.com/middle-east/bahrain/accommodation-bahrain"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for a diplomatic clause",
+      "text": "It lets you leave with 1 month of notice if you must leave Bahrain.",
+      "url": "https://www.expatarrivals.com/middle-east/bahrain/accommodation-bahrain"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for the city tax",
+      "text": "It is 7% or 10% of your rent, and it comes with the power bill. Ask if your rent includes it.",
+      "url": "https://www.expatarrivals.com/middle-east/bahrain/accommodation-bahrain"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not overstay",
+      "text": "You can be fined, and your work visa can be cancelled.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/entry-requirements"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Tension in the region is high. In April 2026, the airspace and the road to Saudi Arabia closed at the same time. Check the news before you travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain"
+    },
+    {
+      "topic": "What you post",
+      "text": "Posts that criticise the government, the king or the country can be a crime. So can photos of military sites.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "Alcohol is legal, but being drunk in public is not. Drugs are banned, even in tiny amounts. This includes CBD oil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security"
+    },
+    {
+      "topic": "Photo ID",
+      "text": "You must carry it by law. You can be fined if you do not have it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahrain/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is none for private companies, so check your contract.",
+      "url": "https://www.playroll.com/global-hiring-guides/bahrain"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra day hours pay at least 25% more. You get 30 paid days off after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/bahrain"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There is no income tax on salaries.",
+      "url": "https://www.playroll.com/global-hiring-guides/bahrain"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Manama",
+        "studio": null,
+        "one": 349,
+        "three": 700,
+        "pay": null
+      }
+    ],
+    "food": 107,
+    "utilities": 88,
+    "transport": 14,
+    "transport_label": "Manama transit pass",
+    "per_usd": 0.377,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about BHD 262 and three about BHD 460. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Manama prices and exchange rate, December 2026",
+        "url": "https://citycost.org/manama/"
+      }
+    ]
+  }
+}

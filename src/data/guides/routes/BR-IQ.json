@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an online visa before they travel. Prices differ between sources, so check the official site.",
+      "url": "https://entrybrief.com/br-passport/iq/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer from an approved employer",
+        "text": "It lasts 1 year and can be renewed. Your employer needs approval before you enter the country.",
+        "url": "https://visaatlas.org/visas/iraq/work-permit-linked-entry"
+      },
+      {
+        "name": "Married to an Iraqi",
+        "who": "Husbands and wives of Iraqi citizens",
+        "text": "You can ask for 3 years at a time, for as long as the marriage lasts.",
+        "url": "https://migrationpolicy.unescwa.org/sites/default/files/policies/2017_Iraq_Act_No_76_EN.pdf"
+      },
+      {
+        "name": "Student or family visa",
+        "who": "Students at an Iraqi university, or family joining a resident",
+        "text": "The law gives a 1-year visa that can be renewed.",
+        "url": "https://migrationpolicy.unescwa.org/sites/default/files/policies/2017_Iraq_Act_No_76_EN.pdf"
+      },
+      {
+        "name": "Kurdistan property buyers",
+        "who": "People who buy a home worth at least US$50,000 in an approved project",
+        "text": "The permit lasts 1 to 3 years and can be renewed. It is only for the Kurdistan Region.",
+        "url": "https://www.fragomen.com/insights/IraqiKurdistanNewInvestorVisaPathwaysAnnounced.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Choose the right visa",
+      "text": "A Kurdistan visa is only valid there. It does not let you enter the rest of Iraq.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive, with one blank page.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not start work early",
+      "text": "You need both the work permit and the residence papers first.",
+      "url": "https://globallawexperts.com/news/employing-staff-iraq"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do the blood test",
+      "text": "Unless you hold a visit visa, you need an HIV and hepatitis test within 10 days. You repeat it every 90 days.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Go to the residence office",
+      "text": "If you wait more than 15 days, the fine starts at IQD 100,000 and grows every day.",
+      "url": "https://migrationpolicy.unescwa.org/sites/default/files/policies/2017_Iraq_Act_No_76_EN.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a contract in two languages",
+      "text": "The Arabic text is usually the one that counts. Ask for an English copy too.",
+      "url": "https://globallawexperts.com/news/employing-staff-iraq"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your social security",
+      "text": "You pay 5% of your salary. Your employer must register you.",
+      "url": "https://www.playroll.com/global-hiring-guides/iraq"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your papers",
+      "text": "Start about 60 days before they end.",
+      "url": "https://globallawexperts.com/news/employing-staff-iraq"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Watch your time away",
+      "text": "More than 6 months outside Iraq cancels your residence permit.",
+      "url": "https://migrationpolicy.unescwa.org/sites/default/files/policies/2017_Iraq_Act_No_76_EN.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get an exit visa",
+      "text": "Before you leave for good, you hand in your card. Workers also need a paper from the employer.",
+      "url": "https://migrationpolicy.unescwa.org/sites/default/files/policies/2017_Iraq_Act_No_76_EN.pdf"
+    }
+  ]
+}
