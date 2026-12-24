@@ -1,0 +1,79 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days without a visa. Register online on the EASE site and pay the airport fee, about 31 euros, before you travel.",
+      "url": "https://mundialvistos.com.br/guia_vistos/cabo-verde/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by a company in Cape Verde",
+        "text": "The company supports your request and must explain why it needs a foreign worker.",
+        "url": "https://africarrieres.com/cape-verde/en/guide/actualites/employment-news"
+      },
+      {
+        "name": "Remote work visa",
+        "who": "People who work online for clients or companies outside Cape Verde",
+        "text": "It lasts 6 months and can be renewed once. You need about 1,500 euros as your average bank balance.",
+        "url": "https://www.imidaily.com/cape-verde-digital-nomad-visa/"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People who arrive with a long-stay visa",
+        "text": "You ask the police for it after you arrive. Temporary permits are renewed every year.",
+        "url": "https://www.jarniascyril.com/expatriation/moving-to-cape-verde-expat-complete-guide/administrative-procedures-living-in-cape-verde/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take your yellow fever certificate",
+      "text": "It is on the list for people who travel from Brazil.",
+      "url": "https://mundialvistos.com.br/guia_vistos/cabo-verde/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask if you can get the remote work visa",
+      "text": "There is no official list of nationalities that can apply. Ask before you book.",
+      "url": "https://www.stampednomad.com/visas/cape-verde-remote-working-program"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "The remote work visa asks for a plan that pays to fly you out in an emergency.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-cape-verde-expat-complete-guide/administrative-procedures-living-in-cape-verde/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your tax number (NIF)",
+      "text": "You need it to open a bank account or buy a home. Ask at a Casa do Cidadão office.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-cape-verde-expat-complete-guide/administrative-procedures-living-in-cape-verde/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for your residence permit",
+      "text": "You need a police record, a medical certificate, a registered lease and two photos.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-cape-verde-expat-complete-guide/administrative-procedures-living-in-cape-verde/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a written contract",
+      "text": "Formal jobs must have one, and both you and the employer pay social security.",
+      "url": "https://africarrieres.com/cape-verde/en/guide/actualites/employment-news"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for long waits",
+      "text": "A residence permit can take up to 2 years. Keep proof that you applied.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-cape-verde-expat-complete-guide/administrative-procedures-living-in-cape-verde/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit",
+      "text": "Temporary permits last 1 year. Permanent ones are renewed every 5 years in Praia.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-cape-verde-expat-complete-guide/administrative-procedures-living-in-cape-verde/"
+    }
+  ]
+}

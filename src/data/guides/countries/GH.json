@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all but essential travel to Bawku, in the northeast, because of violence. Ask for local advice before going to the west of the Savannah region.",
+      "url": "https://gov.uk/foreign-travel-advice/ghana/regional-risks"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "In 2026 it is 21.77 cedis a day.",
+      "url": "https://www.niural.com/blog/hiring-in-ghana-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 8 hours a day and 40 a week. Overtime pays at least 1.5 times and needs your agreement.",
+      "url": "https://africarrieres.com/ghana/en/guide/droit-du-travail/working-hours-leave"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 15 working days a year after 12 months of work.",
+      "url": "https://africarrieres.com/ghana/en/guide/droit-du-travail/working-hours-leave"
+    },
+    {
+      "topic": "Pension",
+      "text": "You pay 5.5% of your basic salary and the employer pays 13%.",
+      "url": "https://www.niural.com/blog/hiring-in-ghana-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 0% to 35%. If you are not a resident, you pay a flat 25% on work done in Ghana.",
+      "url": "https://www.niural.com/blog/hiring-in-ghana-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Rent paid in advance",
+      "text": "The law limits it to 6 months. Many owners still ask for 1 or 2 years.",
+      "url": "https://www.riotimesonline.com/cost-of-living-ghana-foreigners-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Accra",
+        "studio": null,
+        "one": 7500,
+        "three": 15500,
+        "pay": null
+      }
+    ],
+    "food": 3200,
+    "utilities": 1200,
+    "transport": 467,
+    "transport_label": "Accra transit pass",
+    "per_usd": 11.95,
+    "note": "Rents are for the centre in February 2026. Outside it, one bedroom costs about 2,700 cedis and three about 5,000. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Accra rents and bills, February 2026",
+        "url": "https://www.expatarrivals.com/ghana/cost-of-living-in-ghana"
+      },
+      {
+        "what": "Food, transit pass and exchange rate, December 2026",
+        "url": "https://citycost.org/accra/"
+      }
+    ]
+  }
+}

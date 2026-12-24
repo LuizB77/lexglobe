@@ -1,0 +1,57 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 the UK advises against all travel to most of Cabo Delgado and to some districts of Nampula and Niassa. Check the latest advice before you book.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mozambique?ta=entryRequirements"
+    },
+    {
+      "topic": "Limit on foreign workers",
+      "text": "Foreigners can be only 5% to 15% of a company’s staff, depending on its size. Above that, the company needs a special permit.",
+      "url": "https://www.aaptaxlaw.com/mozambique/work-permit-dire.html"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 8 hours a day. You must have at least one full day of rest each week.",
+      "url": "https://africarrieres.com/mozambique/en/guide/droit-du-travail/working-hours-leave"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 12 days in your first year and 30 days a year after that.",
+      "url": "https://www.wtwco.com/en-gb/insights/2024/02/mozambique-new-labor-code-comes-into-force"
+    },
+    {
+      "topic": "Rent deposit",
+      "text": "It is usually 1 to 3 months’ rent. Take photos when you move in, because the law gives tenants little protection.",
+      "url": "https://www.expatarrivals.com/africa/mozambique/accommodation-mozambique"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Maputo",
+        "studio": null,
+        "one": 34730,
+        "three": 62253,
+        "pay": null
+      }
+    ],
+    "food": 9500,
+    "utilities": 4488,
+    "transport": 900,
+    "transport_label": "Maputo bus pass",
+    "per_usd": 63.9,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about 24,000 meticais. Utilities do not include internet.",
+    "sources": [
+      {
+        "what": "Maputo prices, December 2026",
+        "url": "https://www.riotimesonline.com/?p=808605"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

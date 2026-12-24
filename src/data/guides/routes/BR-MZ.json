@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You can get an e-visa online or a visa when you arrive, for tourism of up to 30 days. You need a passport valid for at least 6 months and a yellow fever certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/mocambique/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People hired by a company in Mozambique",
+        "text": "The labour authority must approve the job first. The visa takes about 4 to 10 weeks.",
+        "url": "https://remotepeople.com/countries/mozambique/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Short work permit",
+        "who": "People sent for a short job",
+        "text": "It covers work of up to 90 days.",
+        "url": "https://www.polity.org.za/article/navigating-mozambiques-work-visa-process-as-the-country-re-opens-for-investment-2026-04-17"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a recognised school or university",
+        "text": "It usually lasts one school year and can be renewed. It does not allow work.",
+        "url": "https://www.ibn.co.za/mozambique/student-visa/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husband, wife and children of a resident worker",
+        "text": "They can live there as long as the worker does. To work, they need their own permit.",
+        "url": "https://remotepeople.com/countries/mozambique/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check the entry rule for your passport",
+      "text": "Sites disagree about which online form Brazilians need. Confirm it on evisa.gov.mz, and do not pay other sites extra.",
+      "url": "https://safarifind.com/it/blog/mozambique-visa-for-brazilian-citizens-in-2026-what-to-know"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask a doctor about malaria",
+      "text": "The risk exists in the whole country. Ask about medicine before you go.",
+      "url": "https://mundialvistos.com.br/guia_vistos/mocambique/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your papers",
+      "text": "Diplomas, police records and contracts must be certified. Missing papers are a main cause of delay.",
+      "url": "https://www.polity.org.za/article/navigating-mozambiques-work-visa-process-as-the-country-re-opens-for-investment-2026-04-17"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Students should apply early",
+      "text": "The visa usually takes 2 to 3 months, and you cannot get it at the border.",
+      "url": "https://www.ibn.co.za/mozambique/student-visa/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for your residence card",
+      "text": "Workers must apply for the card, called DIRE, within 30 days of arriving.",
+      "url": "https://remotepeople.com/countries/mozambique/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read the lease with care",
+      "text": "Most leases last a year. Water, power and internet are usually not included.",
+      "url": "https://www.expatarrivals.com/africa/mozambique/accommodation-mozambique"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your residence card",
+      "text": "Check the end date on your card. Many need to be renewed every year.",
+      "url": "https://remotepeople.com/countries/mozambique/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Leaving a home early",
+      "text": "Tell the owner in writing. The usual notice is 30 days, unless the lease says something else.",
+      "url": "https://www.expatarrivals.com/africa/mozambique/accommodation-mozambique"
+    }
+  ]
+}

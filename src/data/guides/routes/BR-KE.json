@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an online permit, called eTA, before they fly. It allows a stay of up to 90 days and takes about 3 working days. Your passport must be valid for at least 6 months.",
+      "url": "https://www.visarequirements.info/countries/brazil/kenya/"
+    },
+    "paths": [
+      {
+        "name": "Work permit (Class D)",
+        "who": "People hired by a company in Kenya",
+        "text": "It costs 500,000 shillings a year. The employer must show that it could not find someone local.",
+        "url": "https://www.riotimesonline.com/kenya-work-permit-guide-foreigners-2026/"
+      },
+      {
+        "name": "Remote work permit (Class N)",
+        "who": "People who work online for companies outside Kenya",
+        "text": "It costs US$1,000 a year plus US$200. Sources disagree on the minimum income, and one says US$55,000 a year.",
+        "url": "https://www.riotimesonline.com/kenya-work-permit-guide-foreigners-2026/"
+      },
+      {
+        "name": "Investor permit (Class G)",
+        "who": "People who open a business in Kenya",
+        "text": "You must show at least US$100,000 to invest. It costs 250,000 shillings a year.",
+        "url": "https://www.riotimesonline.com/kenya-work-permit-guide-foreigners-2026/"
+      },
+      {
+        "name": "Independent income permit (Class K)",
+        "who": "People aged 35 or more with a pension or income from abroad",
+        "text": "You need at least US$24,000 a year.",
+        "url": "https://www.riotimesonline.com/kenya-work-permit-guide-foreigners-2026/"
+      },
+      {
+        "name": "Student pass",
+        "who": "People accepted by an approved school or university",
+        "text": "Apply at least 3 months before classes start. It does not allow any work, paid or unpaid.",
+        "url": "https://siso.strathmore.edu/immigration?tab=visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Kenya asks for the certificate from people coming from Brazil. Take the vaccine at least 10 days before you travel.",
+      "url": "https://entrybrief.com/br-passport/ke/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your eTA on the official site",
+      "text": "Use etakenya.go.ke. Other sites list different prices, so check the fee there.",
+      "url": "https://entrybrief.com/br-passport/ke/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the permit early",
+      "text": "Work permits also have a 20,000 shilling fee that you do not get back.",
+      "url": "https://www.riotimesonline.com/kenya-work-permit-guide-foreigners-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring your family the right way",
+      "text": "Husbands, wives and children need a dependant’s pass. It costs 10,000 shillings.",
+      "url": "https://www.riotimesonline.com/kenya-work-permit-guide-foreigners-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register as a foreigner",
+      "text": "If you stay more than 90 days, you must get a foreigner certificate, also called an Alien Card. It costs 1,000 shillings a year.",
+      "url": "https://immigration.go.ke/?p=13931"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Choose your health cover",
+      "text": "You can join the public health scheme or buy a private plan.",
+      "url": "https://www.gov.uk/guidance/living-in-kenya"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your student pass",
+      "text": "It is renewed every 1 or 2 years. You need your grades and a new letter from the school.",
+      "url": "https://siso.strathmore.edu/immigration?tab=visa"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Use your holiday days",
+      "text": "You can keep unused days, but you must take them within 18 months.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/kenya/"
+    }
+  ]
+}

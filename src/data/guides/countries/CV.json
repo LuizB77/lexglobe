@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "In 2026 it is 17,000 escudos a month, or 19,000 in public jobs.",
+      "url": "https://www.teamed.global/country-hiring-guides/cape-verde/hiring-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 8 hours a day and 44 a week. Overtime pays at least 35% more.",
+      "url": "https://www.teamed.global/country-hiring-guides/cape-verde/hiring-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 22 working days a year. You can take the first ones after 6 months of work.",
+      "url": "https://www.teamed.global/country-hiring-guides/cape-verde/hiring-guide"
+    },
+    {
+      "topic": "Trial period",
+      "text": "It is usually 2 months. For complex jobs it can be 6 months, and for managers up to 12.",
+      "url": "https://www.teamed.global/country-hiring-guides/cape-verde/hiring-guide"
+    },
+    {
+      "topic": "Safety",
+      "text": "Crime is generally low, but theft happens, mainly in Praia and on Sal and Boa Vista. Sea currents are strong, so use beaches with lifeguards.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cape-verde/safety-and-security"
+    },
+    {
+      "topic": "Buying a home",
+      "text": "Get advice from an independent lawyer before you buy.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cape-verde/safety-and-security"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Praia",
+        "studio": null,
+        "one": 57600,
+        "three": 88300,
+        "pay": null
+      }
+    ],
+    "food": 34100,
+    "utilities": 23180,
+    "transport": 2894,
+    "transport_label": "Praia transit pass",
+    "per_usd": 103,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about 42,000 escudos and three about 54,000. Mindelo is cheaper. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Praia prices and exchange rate, December 2026",
+        "url": "https://citycost.org/praia/"
+      },
+      {
+        "what": "Praia and Mindelo compared, December 2026",
+        "url": "https://citycost.org/compare/praia-vs-mindelo/"
+      }
+    ]
+  }
+}
