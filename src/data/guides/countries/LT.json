@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Yearly limit on workers",
+      "text": "In 2027 there are 25,500 places for workers from outside the EU. In 2026 they ran out on September 7, so apply early.",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3140236/lithuania-s-government-raises-2027-foreign-worker-quota-to-25-500"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It goes from 1,153 to 1,245 euros a month before tax in 2027, or about 902 euros after tax.",
+      "url": "https://socmin.lrv.lt/en/news/minimum-monthly-wage-to-increase-in-2027-a3P"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get at least 20 working days of paid holiday a year.",
+      "url": "https://investlithuania.com/wp-content/uploads/Key-employment-facts.pdf"
+    },
+    {
+      "topic": "Trial period",
+      "text": "A new job can have a trial period of 3 months.",
+      "url": "https://investlithuania.com/wp-content/uploads/Key-employment-facts.pdf"
+    },
+    {
+      "topic": "Losing your job",
+      "text": "You get 3 to 6 months to find new work, depending on how long you have had the permit. You must tell the Migration Department in time.",
+      "url": "https://ecovis.lt/employing-foreign-nationals-new-rules-2026/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 or 2 months’ rent. The rent can go up once a year, with 3 months’ written notice.",
+      "url": "https://www.globalpropertyguide.com/europe/lithuania/landlord-and-tenant"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Vilnius",
+        "studio": null,
+        "one": 825,
+        "three": 1500,
+        "pay": null
+      },
+      {
+        "name": "Kaunas",
+        "studio": null,
+        "one": 650,
+        "three": 1075,
+        "pay": null
+      }
+    ],
+    "food": 325,
+    "utilities": 197,
+    "transport": 38,
+    "transport_label": "Vilnius 30-day transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are the middle of a range for central areas in 2026. Utilities are for a small flat with internet, and heating costs more in winter.",
+    "sources": [
+      {
+        "what": "Rents, food, bills and transit pass, 2026",
+        "url": "https://finorum.com/cost-of-living-in-lithuania/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. Your passport must be valid for at least 3 months after the day you plan to leave.",
+      "url": "https://mundialvistos.com.br/guia_vistos/chipre/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Cyprus",
+        "text": "Your employer usually needs approval from the labour office. You need at least 1,815 euros a month since April 2026.",
+        "url": "https://www.atozserwisplus.com/blog/cyprus-work-permit-types-in-2026"
+      },
+      {
+        "name": "Key staff of foreign companies",
+        "who": "People hired by an approved international company",
+        "text": "You need at least 2,500 euros a month before tax.",
+        "url": "https://www.atozserwisplus.com/blog/cyprus-work-permit-types-in-2026"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "You need at least 43,632 euros a year and a contract of 6 months or more. Your family can join at once.",
+        "url": "https://www.atozserwisplus.com/blog/cyprus-work-permit-types-in-2026"
+      },
+      {
+        "name": "Digital nomad permit",
+        "who": "People who work online for a company abroad",
+        "text": "You need 3,500 euros a month after tax. It lasts 1 year and can be renewed twice. There is a yearly limit on places.",
+        "url": "https://www.expatden.com/cyprus/cyprus-digital-nomad-visa/"
+      },
+      {
+        "name": "Family reunification",
+        "who": "Husband, wife and children under 18 of a legal resident",
+        "text": "It starts with 1 year. Working needs a separate application.",
+        "url": "https://www.legal500.com/guides/chapter/cyprus-corporate-immigration/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Do the medical tests",
+      "text": "Most permits ask for tests for tuberculosis, hepatitis B and C, HIV and syphilis. The results are usually valid for 4 months.",
+      "url": "https://www.legal500.com/guides/chapter/cyprus-corporate-immigration/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Count your nomad income",
+      "text": "Add 20% for a husband or wife and 15% for each child.",
+      "url": "https://www.expatden.com/cyprus/cyprus-digital-nomad-visa/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your documents",
+      "text": "For the nomad permit, they must be in Greek or English or have an official translation.",
+      "url": "https://www.expatden.com/cyprus/cyprus-digital-nomad-visa/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within 7 days",
+      "text": "Go to the police immigration unit or the Migration Department to give your fingerprints.",
+      "url": "https://www.legal500.com/guides/chapter/cyprus-corporate-immigration/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply for the nomad permit",
+      "text": "You have 3 months after you arrive to do this in Nicosia.",
+      "url": "https://www.expatden.com/cyprus/cyprus-digital-nomad-visa/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Put the notice period in the lease",
+      "text": "It is usually 1 to 3 months, but it must be written in the contract.",
+      "url": "https://www.expatfocus.com/?p=24152"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sort out your driving licence",
+      "text": "The UK guide says foreign licences work for 6 months. Ask the transport office if a Brazilian one can be exchanged.",
+      "url": "https://www.gov.uk/guidance/living-in-cyprus"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew before the last month",
+      "text": "Nomads should file at least 1 month before the permit ends.",
+      "url": "https://www.expatden.com/cyprus/cyprus-digital-nomad-visa/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for permanent residence",
+      "text": "It is generally possible after 5 years in a row, or after 33 months with a Blue Card.",
+      "url": "https://www.atozserwisplus.com/blog/cyprus-work-permit-types-in-2026"
+    }
+  ]
+}

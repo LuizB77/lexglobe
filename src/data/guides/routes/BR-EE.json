@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Estonia and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Residence permit for work",
+        "who": "People with a job offer in Estonia",
+        "text": "It covers living and working for up to 5 years. The yearly limit applies to most jobs, so apply early in the year.",
+        "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+      },
+      {
+        "name": "EU Blue Card or top specialist",
+        "who": "Highly paid professionals",
+        "text": "You need about 3,138 euros a month, or 2,594 for a Blue Card job in shortage. The yearly limit does not apply.",
+        "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+      },
+      {
+        "name": "Start-up worker permit",
+        "who": "People hired by an Estonian start-up",
+        "text": "The pay limit is about 1,674 euros a month, and the yearly limit does not apply.",
+        "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for a company abroad",
+        "text": "You need 4,500 euros a month, averaged over the last 6 months. Try to reach that after tax to avoid problems.",
+        "url": "https://www.jobbatical.com/blog/estonia-digital-nomad-visa-income-requirement-immigration-quota"
+      },
+      {
+        "name": "Study visa or permit",
+        "who": "People accepted for long-term studies",
+        "text": "You can come with a long-stay visa of up to 365 days or with a temporary residence permit.",
+        "url": "https://www.expatfocus.com/estonia/guide/estonia-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask if you fall under the yearly limit",
+      "text": "Your employer should know this before filing, because the places can run out.",
+      "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your documents",
+      "text": "You need a signed contract, criminal record and proof of qualifications, with an apostille and a translation into Estonian or English.",
+      "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Allow enough time",
+      "text": "The decision can take up to 90 days, plus up to 30 days for the card. A long-stay visa may let you start work sooner.",
+      "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "You must do this after you arrive. Ask your city office if you have any problem.",
+      "url": "https://www.gov.uk/guidance/living-in-estonia"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register for health care",
+      "text": "Do this as a resident. You may also need to sign up with the health insurance provider.",
+      "url": "https://www.gov.uk/guidance/living-in-estonia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Bring your family",
+      "text": "Once you have your permit, your husband or wife and young children can apply for their own.",
+      "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read the lease before you sign",
+      "text": "You usually cannot leave a fixed lease early. An open-ended one needs 3 months’ notice.",
+      "url": "https://www.expatfocus.com/?p=24158"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Watch your days as a nomad",
+      "text": "If you spend more than 183 days in Estonia, you become a tax resident there.",
+      "url": "https://www.jobbatical.com/blog/estonia-digital-nomad-visa-income-requirement-immigration-quota"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Tell the police if you change jobs",
+      "text": "You can change employer by registering it with the Police and Border Guard Board.",
+      "url": "https://news.err.ee/1610014480/estonia-relaxes-requirements-for-foreign-labor"
+    }
+  ]
+}

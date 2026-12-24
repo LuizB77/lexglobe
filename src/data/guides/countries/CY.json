@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Schengen area",
+      "text": "Cyprus is not in it yet. The target is July 1, 2027, but all member countries still have to agree. The rules for visitors may change then.",
+      "url": "https://cyprus-mail.com/2026/12/09/cyprus-targets-july-2027-for-full-schengen-membership"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 979 euros a month before tax when you start, and 1,088 after 6 months with the same employer.",
+      "url": "https://index.cy/articles/minimum-wage-in-cyprus-guide/"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get 20 working days of paid holiday a year.",
+      "url": "https://www.expatfocus.com/?p=22951"
+    },
+    {
+      "topic": "13th salary",
+      "text": "Many companies pay one at Christmas, but the law does not require it. Ask for it in your contract.",
+      "url": "https://www.expatfocus.com/?p=22951"
+    },
+    {
+      "topic": "Changing jobs",
+      "text": "Your permit is tied to one employer. A new employer has to file a new application.",
+      "url": "https://www.legal500.com/guides/chapter/cyprus-corporate-immigration/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 or 2 months’ rent. No public scheme protects it, so pay by bank transfer and keep the proof.",
+      "url": "https://www.expatfocus.com/?p=24152"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Nicosia",
+        "studio": null,
+        "one": 700,
+        "three": 1500,
+        "pay": null
+      },
+      {
+        "name": "Limassol",
+        "studio": null,
+        "one": 1050,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 325,
+    "utilities": 215,
+    "transport": null,
+    "transport_label": "Transit pass",
+    "per_usd": 0.934,
+    "note": "Nicosia rents are for the centre in September 2026. The Limassol rent and the food are the middle of a range. Utilities include internet. Buses are limited, so plan for the cost of a car.",
+    "sources": [
+      {
+        "what": "Nicosia rents and bills, September 2026",
+        "url": "https://www.expatarrivals.com/cyprus/cost-of-living-in-cyprus"
+      },
+      {
+        "what": "Limassol rents, 2026",
+        "url": "https://index.cy/articles/minimum-wage-in-cyprus-guide/"
+      },
+      {
+        "what": "Food and transport, 2026",
+        "url": "https://dom.com.cy/en/live/blog/the-cost-of-living-in-cyprus-in-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

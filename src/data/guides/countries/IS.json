@@ -1,0 +1,74 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The law does not set one. Agreements between unions and employers decide the lowest pay for each kind of job.",
+      "url": "https://www.atozserwisplus.com/blog/iceland-work-permit-types-in-2026"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours, and many jobs have 37.5. You get at least 24 days of paid holiday a year.",
+      "url": "https://www.expatfocus.com/iceland/guide/iceland-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from about 31% to 46%, taken from your pay each month.",
+      "url": "https://www.expatfocus.com/iceland/guide/iceland-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be up to 3 months’ rent. It must sit in its own bank account, and the interest is yours.",
+      "url": "https://www.expatfocus.com/iceland/guide/iceland-lease-agreements"
+    },
+    {
+      "topic": "Rent increases",
+      "text": "The rent cannot go up in the first 12 months, and only once a year after that.",
+      "url": "https://www.expatfocus.com/iceland/guide/iceland-lease-agreements"
+    },
+    {
+      "topic": "Health insurance",
+      "text": "You usually wait 6 months before the public system covers you. Until then, you need private insurance.",
+      "url": "https://guidetoiceland.is/history-culture/how-to-move-to-iceland-a-comprehensive-guide"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a foreign licence for up to 6 months. After that, you need an Icelandic one.",
+      "url": "https://guidetoiceland.is/history-culture/how-to-move-to-iceland-a-comprehensive-guide"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Reykjavik",
+        "studio": null,
+        "one": 295000,
+        "three": 475000,
+        "pay": null
+      },
+      {
+        "name": "Akureyri",
+        "studio": null,
+        "one": 195000,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 90000,
+    "utilities": 50000,
+    "transport": 14000,
+    "transport_label": "Monthly bus pass",
+    "per_usd": 127.4,
+    "note": "All the amounts are the middle of a range from 2026. Reykjavik rents are for the centre. Utilities include heating, electricity, internet and phone.",
+    "sources": [
+      {
+        "what": "Rents, food, bills and bus pass, 2026",
+        "url": "https://freenance.io/cost-of-living/cost-of-living-iceland-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

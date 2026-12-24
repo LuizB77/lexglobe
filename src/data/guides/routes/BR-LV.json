@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Latvia and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Latvia",
+        "text": "It is tied to one employer, who usually needs approval from the job office first. The first permit is for 1 year.",
+        "url": "https://advocateabroad.com/latvia/residence-and-work-permits-in-latvia/"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "People with a degree and a well-paid job",
+        "text": "You need 2,723 euros a month, or 2,178 for jobs in shortage.",
+        "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for a company abroad",
+        "text": "You need at least 3,192.50 euros a month. The company must be based in an OECD country, so a Brazilian employer may not be accepted.",
+        "url": "https://digitalnomads.world/news/latvia-digital-nomad-visa/"
+      },
+      {
+        "name": "Business permit",
+        "who": "People who start a registered company",
+        "text": "You get a permit based on the company you open in Latvia.",
+        "url": "https://advocateabroad.com/latvia/residence-and-work-permits-in-latvia/"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husband, wife and young children of a legal resident",
+        "text": "Each adult must show 820 euros a month and each child 246, on top of what the main person needs.",
+        "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Have your degree evaluated",
+      "text": "For the Blue Card, the Academic Information Centre checks foreign degrees. It can take several weeks, so start early.",
+      "url": "https://advocateabroad.com/latvia/the-eu-blue-card-in-latvia-salary-thresholds-and-requirements-for-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your fixed pay",
+      "text": "For the Blue Card, only the guaranteed salary in the contract counts. Bonuses do not.",
+      "url": "https://advocateabroad.com/latvia/the-eu-blue-card-in-latvia-salary-thresholds-and-requirements-for-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check where your client is based",
+      "text": "For the nomad visa, look for the country on the current list of OECD members. You also need at least 6 months with the company.",
+      "url": "https://digitalnomads.world/news/latvia-digital-nomad-visa/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your address",
+      "text": "Do this within 1 month of getting your card or moving.",
+      "url": "https://advocateabroad.com/latvia/residence-and-work-permits-in-latvia/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for a contract you can read",
+      "text": "You and the employer each keep a signed copy.",
+      "url": "https://vdi.gov.lv/en/article/information-employment-requirements-latvia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read how the lease ends",
+      "text": "A fixed lease ends on its date unless you both agree to renew it.",
+      "url": "https://www.globalpropertyguide.com/europe/latvia/landlord-and-tenant"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Watch your days in Latvia",
+      "text": "If you stay more than 183 days in 12 months, you become a tax resident.",
+      "url": "https://advocateabroad.com/latvia/residence-and-work-permits-in-latvia/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for permanent residence",
+      "text": "You may be able to apply after 5 years with a temporary permit.",
+      "url": "https://www.gov.uk/guidance/living-in-latvia"
+    }
+  ]
+}

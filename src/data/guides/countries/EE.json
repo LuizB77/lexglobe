@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Yearly limit on workers",
+      "text": "Only 1,292 places were available for 2026, given to those who applied first. Blue Card, top specialist, technology and start-up workers do not count.",
+      "url": "https://www.jobbatical.com/blog/estonia-temporary-residence-permit-employer-guide"
+    },
+    {
+      "topic": "Salary limit for workers",
+      "text": "Since May 22, 2026, the pay must be at least 80% of the average wage.",
+      "url": "https://news.err.ee/1610014480/estonia-relaxes-requirements-for-foreign-labor"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 946 euros a month before tax in 2026. Check for a new amount in 2027.",
+      "url": "https://www.expatfocus.com/?p=22957"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get at least 28 calendar days of paid holiday a year.",
+      "url": "https://www.expatfocus.com/?p=22957"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There is one rate of 22%, and the first 8,400 euros a year are free of tax.",
+      "url": "https://www.expatfocus.com/?p=22957"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be up to 3 months’ rent. The rent can go up only once a year.",
+      "url": "https://www.expatfocus.com/?p=24158"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tallinn",
+        "studio": null,
+        "one": 850,
+        "three": 1670,
+        "pay": null
+      },
+      {
+        "name": "Tartu",
+        "studio": null,
+        "one": 625,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 325,
+    "utilities": 280,
+    "transport": 0,
+    "transport_label": "Tallinn transport, free for registered residents",
+    "per_usd": 0.934,
+    "note": "Rents are the middle of a range for central areas. The Tallinn three-bedroom rent is from 2025. Utilities include internet and phone, and heating makes winter bills much higher than summer ones.",
+    "sources": [
+      {
+        "what": "Rents, food, bills and transport, 2026",
+        "url": "https://freenance.io/cost-of-living/cost-of-living-estonia-2026/"
+      },
+      {
+        "what": "Tallinn three-bedroom rents, 2025",
+        "url": "https://www.expatfocus.com/estonia/guide/estonia-cost-of-living"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}
