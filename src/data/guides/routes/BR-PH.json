@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 59 days without a visa. Fill in the free eTravel form up to 72 hours before your flight. Carry a yellow fever certificate and a passport valid for at least 6 months.",
+      "url": "https://mundialvistos.com.br/guia_vistos/filipinas"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People hired by a company in the Philippines",
+        "text": "It is called 9(g). You first need a work permit from the labour department. The process takes about 2 to 3 months.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/philippines/law-and-practice"
+      },
+      {
+        "name": "Special zone visa",
+        "who": "People hired by a company in a special economic zone",
+        "text": "It is called the PEZA visa, and it is usually faster, about 1 to 2 months.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/philippines/law-and-practice"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for a company abroad",
+        "text": "It lasts 1 year and can be renewed once. Your country must offer the same to Filipinos, so ask the embassy about Brazil.",
+        "url": "https://www.expatden.com/philippines/philippines-digital-nomad-visa/"
+      },
+      {
+        "name": "Retirement visa",
+        "who": "People aged 40 or more",
+        "text": "It is called SRRV. From age 50, the deposit is US$15,000 with a pension of US$800 a month, or US$30,000 without one.",
+        "url": "https://www.expatfocus.com/philippines/guide/philippines-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Do it at least 10 days before you travel and carry the international certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/filipinas"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask for the right visa before you travel",
+      "text": "Visitors cannot work or study on the 59 days.",
+      "url": "https://mundialvistos.com.br/guia_vistos/filipinas"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police certificate",
+      "text": "Long-term work visas include a criminal record check.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/philippines/law-and-practice"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Have your eTravel code ready",
+      "text": "You show it at the airport when you arrive, and you need a new one when you leave.",
+      "url": "https://mundialvistos.com.br/guia_vistos/filipinas"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Agree on the notice period",
+      "text": "For most homes the law does not fix it. At least 30 days in writing is good practice.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask where your deposit is kept",
+      "text": "The landlord should keep it in a bank account and return it within about a month after you leave.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know your trial period",
+      "text": "It can last up to 6 months. After that you become a regular employee.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-employment-terms-and-conditions"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report every year",
+      "text": "If you have the ACR I-Card for foreigners, go to immigration between January 1 and March 1. It costs about 310 pesos.",
+      "url": "https://www.expatden.com/philippines/bi-annual-report-philippines/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Tell your family about work",
+      "text": "A family visa does not allow a job. They need their own work visa.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/philippines/law-and-practice"
+    }
+  ]
+}

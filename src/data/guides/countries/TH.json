@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It changes by area, from 337 to 400 baht a day. Bangkok and Phuket are at 400.",
+      "url": "https://www.thailawonline.com/employee-rights-in-thailand/"
+    },
+    {
+      "topic": "Pay for foreign workers",
+      "text": "To extend a work stay, people from South America must earn at least 25,000 baht a month.",
+      "url": "https://aniday.com/en/thailand/work-permit"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The limit is 48 hours a week. After a year you get at least 6 days of paid holiday, plus 13 public holidays.",
+      "url": "https://www.thailawonline.com/employee-rights-in-thailand/"
+    },
+    {
+      "topic": "If you are dismissed",
+      "text": "The company usually owes you money. After 1 year of work it is 90 days of pay.",
+      "url": "https://www.thailawonline.com/employee-rights-in-thailand/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The rent cannot go up in the middle of the lease. The contract must be in Thai, so ask for a version you can read too.",
+      "url": "https://www.expatfocus.com/thailand/guide/thailand-property-letting"
+    },
+    {
+      "topic": "Reporting where you live",
+      "text": "The landlord must tell immigration within 24 hours that you moved in. This is the TM30 form.",
+      "url": "https://www.expatfocus.com/thailand/guide/thailand-property-letting"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bangkok",
+        "studio": null,
+        "one": 22800,
+        "three": 72900,
+        "pay": null
+      },
+      {
+        "name": "Chiang Mai",
+        "studio": null,
+        "one": 15550,
+        "three": 31300,
+        "pay": null
+      }
+    ],
+    "food": 8630,
+    "utilities": 4170,
+    "transport": 1208,
+    "transport_label": "Bangkok transit pass",
+    "per_usd": 34.2,
+    "note": "Rents are for central areas in June 2026. Outside the centre of Bangkok, one bedroom costs about 11,500 baht. Food and utilities are for Bangkok. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Bangkok costs, June 2026",
+        "url": "https://www.expatica.com/th/cost-of-living/bangkok/"
+      },
+      {
+        "what": "Chiang Mai rents, June 2026",
+        "url": "https://www.expatica.com/th/cost-of-living/chiang-mai/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

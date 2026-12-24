@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. Thailand cut this to 30 days for many countries in September 2026, but Brazil kept the 90 days because of a treaty.",
+      "url": "https://www.riotimesonline.com/thailand-visa-exemption-latin-america-2026/"
+    },
+    "paths": [
+      {
+        "name": "Work visa and permit",
+        "who": "People with a job offer in Thailand",
+        "text": "You need the Non-B visa and a work permit. The company usually needs 4 Thai workers for each foreigner.",
+        "url": "https://aniday.com/en/thailand/work-permit"
+      },
+      {
+        "name": "DTV visa",
+        "who": "People who work online for a company abroad",
+        "text": "It lasts 5 years, with up to 180 days per visit. You need 500,000 baht in savings. You cannot work for a Thai company.",
+        "url": "https://www.asialifestylemagazine.com/thailand-dtv-visa-changes-31-august-2026/"
+      },
+      {
+        "name": "LTR visa",
+        "who": "High earners who work online or have special skills",
+        "text": "You need about US$80,000 a year, or US$40,000 with a master’s degree. The fee is 50,000 baht for 5 years.",
+        "url": "https://www.imidaily.com/analysis/thailand-dtv-privilege-ltr-retirement-visas-compared/"
+      },
+      {
+        "name": "Retirement visa",
+        "who": "People aged 50 or more",
+        "text": "You need 800,000 baht in a Thai bank or 65,000 baht a month, plus health insurance. It lasts 1 year.",
+        "url": "https://www.imidaily.com/analysis/thailand-dtv-privilege-ltr-retirement-visas-compared/"
+      },
+      {
+        "name": "Thailand Privilege",
+        "who": "People who prefer to pay for a long stay",
+        "text": "You pay a one-time fee from 650,000 baht for 5 years. There is no income test.",
+        "url": "https://www.imidaily.com/analysis/thailand-dtv-privilege-ltr-retirement-visas-compared/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Wait for the company to file first",
+      "text": "The employer needs a first approval before you ask for the work visa outside Thailand.",
+      "url": "https://aniday.com/en/thailand/work-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get a criminal record certificate",
+      "text": "Since August 31, 2026, the DTV asks for one. Papers in Portuguese need an English translation.",
+      "url": "https://www.asialifestylemagazine.com/thailand-dtv-visa-changes-31-august-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply in the right place",
+      "text": "For the DTV, use the Thai embassy for the country of your nationality or permanent home.",
+      "url": "https://www.asialifestylemagazine.com/thailand-dtv-visa-changes-31-august-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not start work too early",
+      "text": "With a work visa, wait until the temporary permit is issued.",
+      "url": "https://aniday.com/en/thailand/work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for proof of the TM30",
+      "text": "Check that your landlord filed it, because it is the landlord’s duty.",
+      "url": "https://www.expatfocus.com/thailand/guide/thailand-property-letting"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Take photos of the home",
+      "text": "Sign a list of its condition and keep it with the lease. It protects your deposit.",
+      "url": "https://www.expatfocus.com/thailand/guide/thailand-property-letting"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Extend your stay",
+      "text": "The work visa gives 90 days. Ask immigration for the longer stay before they end.",
+      "url": "https://aniday.com/en/thailand/work-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report your address every 90 days",
+      "text": "You can do it online. Being late costs 2,000 baht or more.",
+      "url": "https://aniday.com/en/thailand/work-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get a re-entry permit before you travel",
+      "text": "People on a work stay need one. It costs 1,000 baht for one trip or 3,800 for many.",
+      "url": "https://aniday.com/en/thailand/work-permit"
+    }
+  ]
+}

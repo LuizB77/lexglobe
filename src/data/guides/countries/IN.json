@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Pay for foreign workers",
+      "text": "For an employment visa, you must earn more than US$25,000 a year. Language teachers and cooks of foreign food are some of the exceptions.",
+      "url": "https://aniday.com/en/india-employment-visa"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 48 hours a week, but most offices work 40. Overtime pays double, except for managers.",
+      "url": "https://www.expatfocus.com/india/guide/india-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get about 15 days a year after 240 days of work. State laws usually add 6 to 12 days of sick or casual leave.",
+      "url": "https://www.expatfocus.com/india/guide/india-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Tax on your income",
+      "text": "If you spend 182 days or more in India in a tax year, you usually pay tax there on income from everywhere.",
+      "url": "https://www.expatfocus.com/india/guide/india-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Under the model rental law, the deposit is up to 2 months’ rent. Rules change from state to state, so ask about yours.",
+      "url": "https://www.expatfocus.com/india/guide/india-lease-agreements"
+    },
+    {
+      "topic": "Late registration",
+      "text": "Since June 2026, people on short visas who stay longer must register before 180 days have passed. There is no extra time after that.",
+      "url": "https://www.fragomen.com/insights/india-visa-registration-rules-and-employment-visa-categories-revised.html"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use your licence with an international permit for up to 1 year. Get the permit in Brazil before you travel.",
+      "url": "https://www.expatfocus.com/guide/india-driving-licenses"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Delhi",
+        "studio": null,
+        "one": 25000,
+        "three": 65000,
+        "pay": null
+      },
+      {
+        "name": "Mumbai",
+        "studio": null,
+        "one": 52500,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 10000,
+    "utilities": 5150,
+    "transport": 2250,
+    "transport_label": "Delhi transit pass",
+    "per_usd": 92.31,
+    "note": "Delhi rents are for the centre in October 2026. Outside it, one bedroom costs about 15,000 rupees. The Mumbai rent is an estimate from June 2026. Food is for Delhi. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Delhi rents and bills, October 2026",
+        "url": "https://www.expatarrivals.com/india/cost-of-living-in-india"
+      },
+      {
+        "what": "Mumbai rents, food and transit pass, June 2026",
+        "url": "https://affordwhere.com/compare/delhi-vs-mumbai"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}
