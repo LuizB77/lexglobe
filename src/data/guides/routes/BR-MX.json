@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. If you arrive by air as a tourist, you can get an electronic one online for about US$10, for one entry. You are exempt with a valid visa for the US, Canada, Japan, the UK or the Schengen area.",
+      "url": "https://www.essemundoenosso.com.br/visto-mexico-autorizacao-eletronica"
+    },
+    "paths": [
+      {
+        "name": "Temporary resident visa",
+        "who": "People with enough income or savings",
+        "text": "Show about 79,771 pesos of monthly income, or 1,344,373 in savings. Consulates set their own exact figures, often 5 to 10% apart.",
+        "url": "https://mexperience.com/financial-criteria-for-residency-in-mexico/"
+      },
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Mexico",
+        "text": "The permit is tied to your job offer, and the company must be registered with the immigration office.",
+        "url": "https://chambers.com/practice-guides/guides/employment-2026/mexico/law-and-practice"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted on a course in Mexico",
+        "text": "Show about 25,808 pesos a month, or 268,640 in savings.",
+        "url": "https://mexperience.com/financial-criteria-for-residency-in-mexico/"
+      },
+      {
+        "name": "Family visa",
+        "who": "Close family of someone living in Mexico",
+        "text": "Show about 25,808 pesos a month. Your consulate confirms the exact figure for your family.",
+        "url": "https://mexperience.com/financial-criteria-for-residency-in-mexico/"
+      },
+      {
+        "name": "Permanent resident visa",
+        "who": "People with a high income or large savings",
+        "text": "Show about 133,733 pesos a month, or 5,378,664 in savings.",
+        "url": "https://mexperience.com/financial-criteria-for-residency-in-mexico/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply at a Mexican consulate",
+      "text": "Most residence applications start outside Mexico. Ask your consulate for its exact income figures first.",
+      "url": "https://mexperience.com/financial-criteria-for-residency-in-mexico/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not move on the tourist visa",
+      "text": "The electronic visa does not let you do paid work.",
+      "url": "https://www.essemundoenosso.com.br/visto-mexico-autorizacao-eletronica"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "List what you are bringing",
+      "text": "Have the consulate certify a list of your household goods before you fly.",
+      "url": "https://www.riotimesonline.com/moving-to-mexico-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Swap your visa for a resident card",
+      "text": "You have 30 days after you enter. The first temporary card lasts one year and costs about 12,988 pesos in total.",
+      "url": "https://www.riotimesonline.com/mexico-visa-residency-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your CURP in person",
+      "text": "This is your ID number. It now needs a photo, fingerprints and an eye scan, so the number you get automatically is not enough. It is free.",
+      "url": "https://www.riotimesonline.com/moving-to-mexico-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register for tax",
+      "text": "You need an RFC number for work and banking. Bring your passport, resident card, CURP and proof of address.",
+      "url": "https://www.riotimesonline.com/moving-to-mexico-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Bring your passport, resident card and a proof of address less than 3 months old. A current lease works.",
+      "url": "https://www.riotimesonline.com/moving-to-mexico-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your card",
+      "text": "After the first year you can renew for up to 4 years in total. Then you can become a permanent resident without a new income test.",
+      "url": "https://www.riotimesonline.com/mexico-visa-residency-2026/"
+    }
+  ]
+}

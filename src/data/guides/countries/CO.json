@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It rises to 1,927,746 pesos a month on January 1, 2027, up from 1,750,905 in 2026.",
+      "url": "https://riotimesonline.com/colombia-visa-income-tests-rise-2027-minimum-wage"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The full week has been 42 hours since July 2026. You get 15 working days of paid holiday a year.",
+      "url": "https://www.magneto365.com/co/blog/beneficios-laborales-ejemplos"
+    },
+    {
+      "topic": "Extra pay",
+      "text": "Employees get an extra month of pay each year, called the prima. Half comes in June and half in December.",
+      "url": "https://www.magneto365.com/co/blog/beneficios-laborales-ejemplos"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "A landlord cannot legally ask for a cash deposit on a city home. Expect to need a co-signer or rental insurance instead.",
+      "url": "https://colombiamove.com/blog/es/are-security-deposits-legal-colombia-rental-guarantees/"
+    },
+    {
+      "topic": "Health care",
+      "text": "Residents can join the public system with a monthly payment, usually about 12.5% of income, paid by you or your employer.",
+      "url": "https://www.gov.uk/guidance/living-in-colombia"
+    },
+    {
+      "topic": "Driving",
+      "text": "Once you live in Colombia, you must apply for a Colombian licence. Some cities limit which days you can drive, based on your number plate.",
+      "url": "https://www.gov.uk/guidance/living-in-colombia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "After more than 183 days in any 365, you are a tax resident and pay tax on income from everywhere.",
+      "url": "https://www.riotimesonline.com/tax-residency-in-colombia-183-day-rule-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bogotá",
+        "studio": null,
+        "one": 2360833,
+        "three": 4136257,
+        "pay": null
+      },
+      {
+        "name": "Medellín",
+        "studio": null,
+        "one": 3346204,
+        "three": 5989105,
+        "pay": null
+      }
+    ],
+    "food": 1390000,
+    "utilities": 493100,
+    "transport": 156200,
+    "transport_label": "44 Bogotá bus rides",
+    "per_usd": 3475,
+    "note": "Rents are for central areas. Outside the centre of Bogotá a one-bedroom costs about 900,000 to 2,400,000 pesos. Food is the middle of the US$300 to US$500 range for Medellín. Utilities are for a mid-sized flat in Bogotá with internet.",
+    "sources": [
+      {
+        "what": "Rents, bills and bus fares, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-colombia-expats-2026/"
+      },
+      {
+        "what": "Food in Medellín, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-medellin-expats-2026/"
+      },
+      {
+        "what": "Exchange rate, December 23, 2026",
+        "url": "https://www.bcb.gob.bo/librerias/indicadores/otras/ultimo.php"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The minimum is 1,130 soles a month.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/peru/law-and-practice"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The limit is 8 hours a day or 48 a week. You get 30 days of paid holiday a year.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/peru/law-and-practice"
+    },
+    {
+      "topic": "Extra pay",
+      "text": "Employees get an extra month of pay in July and another in December, each with a 9% top-up.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/peru/law-and-practice"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Expect a deposit of 1 to 2 months’ rent. The landlord may ask for a co-signer who lives in Peru. The contract must be in Spanish to count in court.",
+      "url": "https://www.expatfocus.com/peru/guide/peru-property-rental-prices"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You become a tax resident after more than 183 days in any 12 months. Residents pay between 8% and 30%, also on income from abroad.",
+      "url": "https://www.riotimesonline.com/taxes-peru-expats-2026/"
+    },
+    {
+      "topic": "Driving",
+      "text": "Residents are expected to change to a Peruvian licence. You need a medical certificate and proof from the authority that issued your licence. There is usually a knowledge test.",
+      "url": "https://www.riotimesonline.com/moving-to-peru/"
+    },
+    {
+      "topic": "Health care",
+      "text": "Private hospitals can be expensive and may ask you to pay first, so health insurance is a good idea.",
+      "url": "https://www.gov.uk/guidance/living-in-peru"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Lima",
+        "studio": null,
+        "one": 2600,
+        "three": 4300,
+        "pay": null
+      },
+      {
+        "name": "Arequipa",
+        "studio": null,
+        "one": 1218,
+        "three": 2488,
+        "pay": null
+      }
+    ],
+    "food": 1135,
+    "utilities": 325,
+    "transport": 110,
+    "transport_label": "44 Lima bus rides",
+    "per_usd": 3.492,
+    "note": "Rents are for central areas. A one-bedroom outside the centre of Lima costs about 1,200 soles. Food is the middle of the US$250 to US$400 range for Lima. Utilities are for a standard Lima home with internet.",
+    "sources": [
+      {
+        "what": "Lima rents, bills and fares, September 2026",
+        "url": "https://www.expatarrivals.com/americas/peru/cost-living-peru"
+      },
+      {
+        "what": "Arequipa rents, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-arequipa-expats-2026/"
+      },
+      {
+        "what": "Food in Lima, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-lima-peru-expats-2026/"
+      },
+      {
+        "what": "Exchange rate, December 23, 2026",
+        "url": "https://www.bcb.gob.bo/librerias/indicadores/otras/ultimo.php"
+      }
+    ]
+  }
+}

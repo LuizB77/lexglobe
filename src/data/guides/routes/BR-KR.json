@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa, but need an online permit called K-ETA before boarding. It costs about 10,000 won. Apply at least a week before you fly.",
+      "url": "https://www4.mundodosvistos.com.br/p/visto-coreia-do-sul/"
+    },
+    "paths": [
+      {
+        "name": "Skilled worker visa (E-7)",
+        "who": "People with a job offer from a Korean company",
+        "text": "For professional jobs, the pay must be at least 31.12 million won a year in 2026, and the company sponsors you.",
+        "url": "https://seoulstart.com/visa"
+      },
+      {
+        "name": "Student visa (D-2)",
+        "who": "People accepted at a Korean university",
+        "text": "You need to show about 20 million won in savings.",
+        "url": "https://seoulstart.com/visa"
+      },
+      {
+        "name": "Job seeker visa (D-10)",
+        "who": "Skilled people looking for work",
+        "text": "It uses a points test. You can stay up to 3 years in total, one year at a time.",
+        "url": "https://seoulstart.com/visa"
+      },
+      {
+        "name": "Remote worker visa (F-1-D)",
+        "who": "People who work online for a company abroad",
+        "text": "You need a yearly income from abroad of about 52.4 to 105.1 million won. The amount depends on your age and the region.",
+        "url": "https://seoulstart.com/visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the right visa first",
+      "text": "The K-ETA is only for visits. For work or study you need a visa.",
+      "url": "https://www4.mundodosvistos.com.br/p/visto-coreia-do-sul/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Save for the deposit",
+      "text": "Even a home with monthly rent can need 10 to 20 months of rent up front.",
+      "url": "https://seoulstart.com/guides/renting-apartment-korea"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get an international driving permit",
+      "text": "It lasts one year from the day you enter, and you cannot renew it in Korea.",
+      "url": "https://seoulstart.com/guides/korea-drivers-license-guide"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check who owns the home",
+      "text": "Before you pay, look at the property register the same day. The owner’s name must match the person who signs.",
+      "url": "https://seoulstart.com/guides/renting-apartment-korea"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "Do it within 14 days of moving in and ask for the date stamp. Together they protect your deposit.",
+      "url": "https://seoulstart.com/guides/moving-to-korea-checklist"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence card",
+      "text": "You have 90 days from arrival. It costs 35,000 won, and fines for being late start at 100,000.",
+      "url": "https://seoulstart.com/guides/moving-to-korea-checklist"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a full bank account",
+      "text": "Some banks open a limited account with only a passport. You get the full one once you have your residence card.",
+      "url": "https://seoulstart.com/guides/moving-to-korea-checklist"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report every move",
+      "text": "Tell immigration about a new address within 15 days.",
+      "url": "https://seoulstart.com/guides/moving-to-korea-checklist"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do your tax check in February",
+      "text": "Your employer runs a yearly settlement that month. This is when the flat 19% choice matters.",
+      "url": "https://www.expatfocus.com/south-korea/guide/south-korea-employment-terms-and-conditions"
+    }
+  ]
+}

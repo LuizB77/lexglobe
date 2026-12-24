@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Police registration",
+      "text": "You must register your address with the police within 24 hours of arriving. Hotels do it for you. In a private home you do it yourself, often online, and it is free.",
+      "url": "https://www.china-briefing.com/news/temporary-residence-registration-in-china-a-guide-for-foreign-residents-and-visitors/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Overtime pays at least 150%, and 300% on public holidays.",
+      "url": "https://www.expatfocus.com/china/guide/china-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Holidays",
+      "text": "The legal minimum is only 5 days a year until you have worked for 10 years, then 10 days. Try to agree on more in your contract.",
+      "url": "https://www.expatfocus.com/china/guide/china-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 to 3 months’ rent, and many landlords want up to 3 months in advance. Have 4 to 6 months of rent ready.",
+      "url": "https://www.expatfocus.com/china/guide/china-lease-agreements"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You are a tax resident after 183 days in a year. Rates go from 3% to 45%. Income from abroad is only taxed after more than 6 years in a row.",
+      "url": "https://www.china-briefing.com/doing-business-guide/china/taxation-and-accounting/individual-income-tax"
+    },
+    {
+      "topic": "Health insurance",
+      "text": "Foreigners with a work permit normally have to join the social insurance system. You and your employer both pay for pension and medical cover.",
+      "url": "https://www.expatfocus.com/china/guide/china-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Driving",
+      "text": "China does not accept Brazilian licences or international permits. Residents can convert theirs with a theory test of 100 questions, a translation and a medical check.",
+      "url": "https://translayte.com/blog/chinese-drivers-license-for-foreigners"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Shanghai",
+        "studio": null,
+        "one": 7600,
+        "three": 18900,
+        "pay": null
+      },
+      {
+        "name": "Beijing",
+        "studio": null,
+        "one": 7500,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Shenzhen",
+        "studio": null,
+        "one": 7000,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Guangzhou",
+        "studio": null,
+        "one": 6000,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 1150,
+    "utilities": 496,
+    "transport": 275,
+    "transport_label": "Metro and a few taxis",
+    "per_usd": 6.704,
+    "note": "Outside the centre of Shanghai a one-bedroom costs about 3,700 yuan. Beijing, Shenzhen and Guangzhou are the middle of the range for popular central areas. Food is for local markets and simple restaurants in Shanghai. Imported food costs far more.",
+    "sources": [
+      {
+        "what": "Shanghai rents and bills, December 2026",
+        "url": "https://www.expatarrivals.com/china/cost-of-living-in-china"
+      },
+      {
+        "what": "Other cities, food and transport, 2026",
+        "url": "https://www.china-briefing.com/news/cost-of-living-in-china-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

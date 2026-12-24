@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days without a visa for tourism, business or family. This runs until December 31, 2028. You need a visa to work or study.",
+      "url": "https://www.acessa.com/politica/2026/12/amp/345351-china-e-brasil-estendem-isencao-de-vistos-ate-final-de-2028.html"
+    },
+    "paths": [
+      {
+        "name": "Work visa (Z)",
+        "who": "People with a job offer in China",
+        "text": "Your employer first gets a work permit notice. With it you apply for the visa.",
+        "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visaapplication/20260813/a6bbaed65ff446df8c590ff2b965290d.html"
+      },
+      {
+        "name": "Student visa (X1)",
+        "who": "People on a course longer than 180 days",
+        "text": "You need an admission letter and a form from the school, called JW201 or JW202. Part-time work needs approval first.",
+        "url": "https://migaku.com/blog/language-fun/china-x1-student-visa-requirements-and-application-process"
+      },
+      {
+        "name": "Talent visa (K)",
+        "who": "Young science and technology graduates",
+        "text": "You need a degree in science, technology, engineering or maths. No employer or invitation is required.",
+        "url": "https://english.shanghai.gov.cn/en-FAQs-TalentInShanghai/20250912/b76d8eb1f8084cc2b3defa8bdb106518.html"
+      },
+      {
+        "name": "High salary work permit",
+        "who": "People with very well paid jobs",
+        "text": "You can qualify for a work permit on pay alone. The middle category needs 4 times the local average, about 49,736 yuan a month in Shanghai.",
+        "url": "https://www.china-briefing.com/news/foreigners-work-permit-in-china-2026-updates/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get a full work history ready",
+      "text": "Your work permit application cannot have gaps in your history. List every period, also when you were not working.",
+      "url": "https://www.china-briefing.com/news/foreigners-work-permit-in-china-2026-updates/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Wait for the work permit notice",
+      "text": "You cannot apply for the work visa without this letter from your employer’s side.",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visaapplication/20260813/a6bbaed65ff446df8c590ff2b965290d.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask for a contract in two languages",
+      "text": "The Chinese version decides any dispute, so have someone check that both say the same.",
+      "url": "https://www.expatfocus.com/china/guide/china-employment-terms-and-conditions"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with the police",
+      "text": "You have 24 hours. In a serious case the fine can reach 2,000 yuan.",
+      "url": "https://www.china-briefing.com/news/temporary-residence-registration-in-china-a-guide-for-foreign-residents-and-visitors/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence permit",
+      "text": "You have 30 days from the day you enter on a work visa.",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-ImmigrationandVisas-Visaapplication/20260813/a6bbaed65ff446df8c590ff2b965290d.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your lease in writing",
+      "text": "It should say how much the deposit is, when you get it back and what can be taken from it.",
+      "url": "https://www.expatfocus.com/china/guide/china-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Convert your driving licence",
+      "text": "You need 90 out of 100 in the theory test, plus a residence permit.",
+      "url": "https://translayte.com/blog/chinese-drivers-license-for-foreigners"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Register again after every trip",
+      "text": "You must do it each time you come back to China, and when you change address, visa or passport.",
+      "url": "https://www.china-briefing.com/news/temporary-residence-registration-in-china-a-guide-for-foreign-residents-and-visitors/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "File your yearly tax check",
+      "text": "It runs from March 1 to June 30 for the year before.",
+      "url": "https://enghunan.gov.cn/hneng/Services/Work/LaborRights/202505/t20250521_33677846.html"
+    }
+  ]
+}

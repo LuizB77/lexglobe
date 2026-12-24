@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa, with a passport or an RG less than 10 years old. The officer may give you only 30 days, which you can extend. You need a yellow fever certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/bolivia/"
+    },
+    "paths": [
+      {
+        "name": "Mercosur residence",
+        "who": "Most Brazilians moving to Bolivia",
+        "text": "A special route for citizens of Mercosur countries. It gives you temporary residence for up to 2 years.",
+        "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+      },
+      {
+        "name": "Work permit",
+        "who": "People with a job in Bolivia",
+        "text": "Your contract must be approved by the Ministry of Labour. Companies have to give priority to Bolivian workers.",
+        "url": "https://chambers.com/practice-guides/guides/employment-2026/bolivia/law-and-practice"
+      },
+      {
+        "name": "Purpose visa",
+        "who": "People who do not use the Mercosur route",
+        "text": "You get it at a Bolivian consulate first, and then ask for temporary residence in Bolivia.",
+        "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People who have lived there more than 3 years",
+        "text": "You cannot have been away for more than 90 days.",
+        "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get a yellow fever certificate",
+      "text": "You need the international version. Bring it printed if you will cross by land.",
+      "url": "https://mundialvistos.com.br/guia_vistos/bolivia/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apostille your certificates",
+      "text": "You need your birth certificate, and your marriage certificate if you have one. Certified translators must put them into Spanish.",
+      "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring your criminal record",
+      "text": "If you have not lived in Bolivia for the last 12 months, you also need a record from abroad or from Interpol.",
+      "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your Bolivian records",
+      "text": "The Mercosur route asks for two Bolivian certificates, called REJAP and FELCC, even if you just arrived.",
+      "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for temporary residence",
+      "text": "Do this at the immigration office in Bolivia, with your records and translated papers.",
+      "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your foreigner ID card",
+      "text": "It comes from an office called SEGIP once you have residence. You need it for a licence and most bank accounts.",
+      "url": "https://www.riotimesonline.com/moving-to-bolivia-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Bring your ID card, passport and proof of address. Expect to deposit 50 to 200 bolivianos.",
+      "url": "https://www.riotimesonline.com/moving-to-bolivia-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Limit your time abroad",
+      "text": "More than 90 days away can cost you the right to permanent residence.",
+      "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+    }
+  ]
+}
