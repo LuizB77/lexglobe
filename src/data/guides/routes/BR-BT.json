@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa before they travel. It costs US$40, and adult tourists also pay US$100 for each night.",
+      "url": "https://mundialvistos.com.br/guia_vistos/butao/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Bhutan",
+        "text": "Your employer needs approval from the labour department before you arrive. The permit follows your approved work period.",
+        "url": "https://visaatlas.org/visas/bhutan/work-permit"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a school in Bhutan",
+        "text": "The school applies for you, at least 15 working days before you arrive. You do not pay the nightly tourist fee.",
+        "url": "https://visaatlas.org/visas/bhutan/student-visa"
+      },
+      {
+        "name": "Family of a worker",
+        "who": "Husbands, wives and children of skilled workers",
+        "text": "The main worker needs a job of at least 90 days. Your stay ends when theirs does.",
+        "url": "https://visaatlas.org/visas/bhutan/dependent-permit"
+      },
+      {
+        "name": "Married to a Bhutanese",
+        "who": "People married to a Bhutanese citizen",
+        "text": "You need a marriage certificate from the Royal Court. You must ask for approval before you work.",
+        "url": "https://visaatlas.org/visas/bhutan/residence-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get a sponsor first",
+      "text": "You cannot move on your own. An employer, school or family member must support you.",
+      "url": "https://visaatlas.org/visas/bhutan/residence-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your job papers",
+      "text": "You need your contract, a medical certificate and proof of your qualifications.",
+      "url": "https://remotepeople.com/countries/bhutan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you plan to leave Bhutan.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "Declare US$10,000 or more. You can carry up to BTN 30,000 in or out.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Open a bank account",
+      "text": "Since May 2026, foreigners who work there for more than 30 days must have a Bhutanese account.",
+      "url": "https://www.doi.gov.bt/wp-content/uploads/2026/05/Notification_FW.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your rental deal in writing",
+      "text": "Many contracts are informal. The deposit is usually 1 to 2 months of rent.",
+      "url": "https://www.jarniascyril.com/expatriation/how-to-move-to-bhutan-as-an-expat-complete-guide/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Free public care is for citizens. Choose cover that includes medical flights.",
+      "url": "https://www.jarniascyril.com/expatriation/how-to-move-to-bhutan-as-an-expat-complete-guide/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew early",
+      "text": "Some permits need a request at least 14 days before they end. Ask your employer which rule applies to you.",
+      "url": "https://visaatlas.org/visas/bhutan/work-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not count on staying forever",
+      "text": "There is no standard path to permanent residence.",
+      "url": "https://remotepeople.com/countries/bhutan/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

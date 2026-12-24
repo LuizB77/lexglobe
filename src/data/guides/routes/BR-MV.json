@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians get a free 30-day tourist visa on arrival. Fill in the IMUGA form online within 96 hours before your flight.",
+      "url": "https://entrybrief.com/br-passport/mv/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job offer in the Maldives",
+        "text": "Your employer gets the work permit and entry pass before you travel. The visa follows your permit.",
+        "url": "https://visaatlas.org/visas/maldives/work-visa"
+      },
+      {
+        "name": "Family of a worker",
+        "who": "Husbands, wives, children under 18 and parents of skilled workers",
+        "text": "It costs MVR 750 for each 3 months. You need separate permission to work.",
+        "url": "https://visaatlas.org/visas/maldives/dependent-visa"
+      },
+      {
+        "name": "Married to a Maldivian",
+        "who": "People legally married to a Maldivian citizen",
+        "text": "You get 1 year at first. Renewals can last up to 5 years.",
+        "url": "https://visaatlas.org/visas/maldives/marriage-visa"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who put at least US$250,000 in a bank deposit or approved property",
+        "text": "You must stay at least 183 days a year. Investing in a business takes US$1 million.",
+        "url": "https://www.imidaily.com/maldives-corporate-resident-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Wait for your entry pass",
+      "text": "Do not travel to work as a tourist. Use the same passport that is on the pass.",
+      "url": "https://visaatlas.org/visas/maldives/work-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your vaccine certificate",
+      "text": "You need a yellow fever certificate when you arrive from Brazil.",
+      "url": "https://entrybrief.com/br-passport/mv/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "Sources disagree on 1 or 6 months of validity. Have at least 6 months to be safe.",
+      "url": "https://entrybrief.com/br-passport/mv/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your work visa within 15 days",
+      "text": "Your employer applies online after you arrive. Then you download it.",
+      "url": "https://visaatlas.org/visas/maldives/work-visa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Do your medical check",
+      "text": "Workers need one within 30 days of arriving. Your employer also arranges health insurance.",
+      "url": "https://visaatlas.org/visas/maldives/work-visa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about housing",
+      "text": "Employers must provide housing for staff with a work permit. Confirm this in your contract.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-the-maldives-as-an-expat-complete-guide/administrative-procedures-living-in-maldives-visas-work-housing-taxation/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "You need ID, proof of address and a tax number. It takes about 3 to 7 working days.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-the-maldives-as-an-expat-complete-guide/administrative-procedures-living-in-maldives-visas-work-housing-taxation/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Check that your fees are paid",
+      "text": "Your employer pays MVR 350 a month for your permit. If it is not paid, your visa stops being valid.",
+      "url": "https://visaatlas.org/visas/maldives/work-visa"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Citizenship is limited",
+      "text": "Only Muslims can become citizens, and only after 12 years.",
+      "url": "https://www.imidaily.com/maldives-corporate-resident-visa"
+    }
+  ]
+}

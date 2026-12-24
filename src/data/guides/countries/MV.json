@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Religion",
+      "text": "It is an Islamic country. Showing any other religion in public is illegal, and you cannot bring in Bibles or idols.",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives/entry-requirements"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "It is only legal on resort islands. Drinking elsewhere can lead to arrest and deportation.",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal. The penalty can be a fine or a long prison sentence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Even small amounts lead to arrest. Sentences are long, and the worst cases can mean death.",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives/safety-and-security"
+    },
+    {
+      "topic": "Safety",
+      "text": "Gang crime with knives happens in Malé and Hulhumalé. Strong sea currents cause drownings, so swim in marked areas.",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives/safety-and-security"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 25% more. You get 30 paid days off a year.",
+      "url": "https://www.remofirst.com/country-guide/maldives"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay nothing on the first MVR 720,000 a year. After that, rates go from 5.5% to 15%.",
+      "url": "https://www.remofirst.com/country-guide/maldives"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Malé",
+        "studio": null,
+        "one": 13700,
+        "three": 30700,
+        "pay": null
+      }
+    ],
+    "food": 3760,
+    "utilities": 3090,
+    "transport": 450,
+    "transport_label": "Malé transit pass",
+    "per_usd": 15.42,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about MVR 10,200 and three about MVR 22,900. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Malé prices and exchange rate, December 2026",
+        "url": "https://citycost.org/male/"
+      }
+    ]
+  }
+}

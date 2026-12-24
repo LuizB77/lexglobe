@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa before they travel. Tourist visas usually allow 30 days. Prices differ between sources, so check with the embassy.",
+      "url": "https://entrybrief.com/br-passport/bd/"
+    },
+    "paths": [
+      {
+        "name": "Work visa (E2 or E3)",
+        "who": "People with a job offer in Bangladesh",
+        "text": "Your employer asks for a recommendation first. The visa starts at up to 6 months and can be extended with your work permit.",
+        "url": "https://remotepeople.com/countries/bangladesh/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Business visa (B)",
+        "who": "People going to meetings, trade fairs or talks",
+        "text": "It can last up to 1 year, with 90 days each visit. You cannot take a job.",
+        "url": "https://remotepeople.com/countries/bangladesh/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Investor visa (PI)",
+        "who": "People who own part of a company there",
+        "text": "Foreign-owned companies and joint ventures must show at least US$50,000 brought into the country.",
+        "url": "https://taxsummaries.pwc.com/bangladesh/individual/other-issues"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a university",
+        "text": "Apply at the embassy. You must renew it every year. Courses are taught in English.",
+        "url": "https://www.timeshighereducation.com/counsellor/admissions-processes-and-funding/studying-bangladesh-how-navigate-admissions-process"
+      },
+      {
+        "name": "Family of a work visa holder",
+        "who": "Husbands, wives and dependants of people with a work or investor visa",
+        "text": "It cannot last longer than the main visa. You cannot work on it.",
+        "url": "https://remotepeople.com/countries/bangladesh/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa first",
+      "text": "Your employer or school starts the papers. You then apply at a Bangladesh embassy.",
+      "url": "https://remotepeople.com/countries/bangladesh/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport and vaccines",
+      "text": "Your passport must be valid for 6 months. You may need a yellow fever certificate, so ask the embassy about travel from Brazil.",
+      "url": "https://entrybrief.com/br-passport/bd/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Fill in the arrival card",
+      "text": "You may need to complete an online card before you enter, and another before you leave.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply for your work permit",
+      "text": "Your employer must apply within 15 working days of your first entry.",
+      "url": "https://remotepeople.com/countries/bangladesh/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 2 to 3 months of rent.",
+      "url": "https://expatexchange.com/article/18256/Renting-in-Bangladesh-How-to-Rent-a-Home-in-Bangladesh"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Have your papers ready to rent",
+      "text": "Landlords ask for your passport, visa and work permit. Some want a letter from your employer.",
+      "url": "https://expatexchange.com/article/18256/Renting-in-Bangladesh-How-to-Rent-a-Home-in-Bangladesh"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew early",
+      "text": "Ask to extend at least 15 days before your visa ends. You need a tax number and tax papers.",
+      "url": "https://remotepeople.com/countries/bangladesh/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not overstay",
+      "text": "Fines start at BDT 1,000 a day and go up to 3,000 a day.",
+      "url": "https://remotepeople.com/countries/bangladesh/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get a tax certificate before leaving",
+      "text": "If you lived there for work, you need a paper that shows you do not owe tax.",
+      "url": "https://taxsummaries.pwc.com/bangladesh/individual/other-issues"
+    }
+  ]
+}

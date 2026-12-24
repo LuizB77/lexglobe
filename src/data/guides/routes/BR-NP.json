@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a tourist visa on arrival for 15, 30 or 90 days. It costs about US$30, US$50 or US$125, but sources differ. Bring cash.",
+      "url": "https://entrybrief.com/br-passport/np/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job offer in Nepal",
+        "text": "Your employer needs a labour permit first. It usually lasts up to 1 year and can be renewed.",
+        "url": "https://notarynepal.com/blog/non-tourist-visa-in-nepal"
+      },
+      {
+        "name": "Business visa",
+        "who": "People who invest in a company in Nepal",
+        "text": "You need approval as a foreign investor. It can last from 1 month to 5 years.",
+        "url": "https://notarynepal.com/blog/non-tourist-visa-in-nepal"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a school in Nepal",
+        "text": "You need a recommendation from the Ministry of Education and a bank statement. Each visa lasts up to 1 year.",
+        "url": "https://notarynepal.com/blog/non-tourist-visa-in-nepal"
+      },
+      {
+        "name": "Married to a Nepali",
+        "who": "Husbands and wives of Nepali citizens",
+        "text": "You need a registered marriage, and your partner must come with you. It costs US$15 a month.",
+        "url": "https://notarynepal.com/blog/non-tourist-visa-in-nepal"
+      },
+      {
+        "name": "Residential visa",
+        "who": "Retirees aged 60 or more, or people who invest US$100,000",
+        "text": "Retirees need US$20,000 in the bank and US$20,000 a year. It costs US$1,200 a year.",
+        "url": "https://notarynepal.com/blog/non-tourist-visa-in-nepal"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Do not plan to switch from a tourist visa",
+      "text": "You usually cannot change it to a work visa inside Nepal.",
+      "url": "https://remotepeople.com/countries/nepal/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Start your work papers early",
+      "text": "The process takes 3 to 8 weeks. Start at least 3 months before the job.",
+      "url": "https://remotepeople.com/countries/nepal/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring a yellow fever certificate",
+      "text": "Officers may ask people coming from Brazil for it.",
+      "url": "https://mundialvistos.com.br/guia_vistos/nepal/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "You must declare more than US$5,000 in banknotes.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nepal/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "Workers register at the local Ward Office within 15 days.",
+      "url": "https://remotepeople.com/countries/nepal/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually about 3 months of rent.",
+      "url": "https://expatexchange.com/article/18337/Renting-in-Nepal-How-to-Rent-a-Home-in-Nepal"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join the social security fund",
+      "text": "Your employer must sign you up before your first day. You pay 11% of your basic salary.",
+      "url": "https://remotepeople.com/countries/nepal/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Tourists can stay 150 days a year",
+      "text": "You can extend a tourist visa online. Overstaying can mean fines or prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nepal/entry-requirements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit",
+      "text": "Start at least 30 days before it ends. A new employer means a new permit.",
+      "url": "https://remotepeople.com/countries/nepal/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

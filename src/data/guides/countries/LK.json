@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Bank card fraud is common. Use cash machines inside banks. Women report harassment in crowded places and in tuk-tuks at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security"
+    },
+    {
+      "topic": "Respect for Buddhism",
+      "text": "A visible Buddha tattoo can get you refused or deported. Disrespect to Buddha images is a serious crime.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Penalties are severe, with long prison sentences. This also applies if you only change planes there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been LKR 30,000 a month since January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/sri-lanka"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 45 hours. Extra hours pay 50% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/sri-lanka"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 14 days for each full year, plus 7 casual days. There are also about 25 public holidays.",
+      "url": "https://www.playroll.com/global-hiring-guides/sri-lanka"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay nothing on the first LKR 1.8 million a year. After that, rates go from 6% to 36%.",
+      "url": "https://www.aaptaxlaw.com/sri-lanka/income-tax-rates-2026.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Colombo",
+        "studio": null,
+        "one": 210300,
+        "three": 588200,
+        "pay": null
+      }
+    ],
+    "food": 86200,
+    "utilities": 33100,
+    "transport": 2786,
+    "transport_label": "Colombo transit pass",
+    "per_usd": 333,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about LKR 101,700 and three about LKR 209,900. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Colombo prices and exchange rate, December 2026",
+        "url": "https://citycost.org/colombo/"
+      }
+    ]
+  }
+}
