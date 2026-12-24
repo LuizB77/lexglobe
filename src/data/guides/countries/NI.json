@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Politics",
+      "text": "Do not join any protest or political event, and be careful with the flag. Foreigners can be arrested or deported for this.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nicaragua/print"
+    },
+    {
+      "topic": "Safety",
+      "text": "Violent crime affects foreigners. Avoid public transport after dark, keep car doors locked and use taxis called by radio.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nicaragua/print"
+    },
+    {
+      "topic": "Drones",
+      "text": "They are banned. Do not bring one.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nicaragua/print"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 48 hours a week by day and 42 by night. Extra hours are paid at double.",
+      "url": "https://www.niural.com/blog/hiring-in-nicaragua-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Holiday and extra pay",
+      "text": "You get 15 days of paid holiday every 6 months, and an extra month’s pay in December.",
+      "url": "https://www.niural.com/blog/hiring-in-nicaragua-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It depends on the type of work, from about 6,188 to 13,848 córdobas a month.",
+      "url": "https://www.niural.com/blog/hiring-in-nicaragua-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The law does not set the deposit. One month is normal and 2 months is the usual maximum.",
+      "url": "https://www.globalpropertyguide.com/Latin-America/Nicaragua/Landlord-and-Tenant"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Managua",
+        "studio": null,
+        "one": 8520,
+        "three": 15510,
+        "pay": null
+      }
+    ],
+    "food": 12590,
+    "utilities": 3810,
+    "transport": 220,
+    "transport_label": "Managua transit pass",
+    "per_usd": 36.4,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about 6,410 córdobas and three about 11,360. Prices were converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Managua prices",
+        "url": "https://livingcost.org/cost/managua/san-salvador"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

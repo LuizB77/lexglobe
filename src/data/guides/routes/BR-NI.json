@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. Your passport must be valid for at least 6 months. You pay a small tourist fee when you arrive.",
+      "url": "https://mundialvistos.com.br/guia_vistos/nicaragua/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People with a job in Nicaragua",
+        "text": "You need approval from the labour authority.",
+        "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "People with a pension",
+        "text": "There is no official amount. One law firm suggests about US$1,200 a month. The old US$600 rule was cancelled in 2024.",
+        "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+      },
+      {
+        "name": "Fixed income residence",
+        "who": "People with income from outside Nicaragua",
+        "text": "You must prove where the money comes from and how much it is. The rules set no fixed amount.",
+        "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+      },
+      {
+        "name": "Family residence",
+        "who": "People married to a Nicaraguan or with close family there",
+        "text": "It lasts 5 years. The marriage must be at least 2 years old.",
+        "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest in the country",
+        "text": "Guides suggest about US$30,000. Confirm it with a local lawyer.",
+        "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Think about the risks",
+      "text": "There is no independent court to protect you or your property. The United States also warns that its citizens can be wrongly detained.",
+      "url": "https://www.riotimesonline.com/moving-to-nicaragua-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Sources disagree about the rule for Brazilians, so carry the certificate.",
+      "url": "https://entrybrief.com/br-passport/ni/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need a birth certificate and a health certificate, both apostilled, and a police record. Translate them into Spanish.",
+      "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring US$10 in cash",
+      "text": "You pay it at the border when you enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nicaragua/print"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Count your days across 4 countries",
+      "text": "The 90 days are shared with Guatemala, El Salvador and Honduras.",
+      "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply in person",
+      "text": "You ask for residence at a migration office. It usually takes 6 to 8 months.",
+      "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Put the lease in writing",
+      "text": "The contract decides the notice you must give to leave early. It is usually 30 or 60 days.",
+      "url": "https://www.globalpropertyguide.com/Latin-America/Nicaragua/Landlord-and-Tenant"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your residence",
+      "text": "Retirees now get temporary residence, which lawyers say must be renewed every year.",
+      "url": "https://www.riotimesonline.com/moving-to-nicaragua-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Tax",
+      "text": "Nicaragua taxes only income earned there. Some work done abroad may still count, so ask an accountant.",
+      "url": "https://www.riotimesonline.com/moving-to-nicaragua-2026/"
+    }
+  ]
+}

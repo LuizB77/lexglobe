@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Violent crime is high, including shootings and robberies. Avoid parts of downtown Port of Spain, do not walk alone at night, and be careful with dating apps.",
+      "url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/safety-and-security"
+    },
+    {
+      "topic": "Camouflage clothes",
+      "text": "They are illegal, so leave them at home.",
+      "url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is TT$20.50 an hour.",
+      "url": "https://www.niural.com/blog/hiring-in-trinidad-and-tobago-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. The first 4 extra hours in a day are paid 50% more, and the next 4 are paid at double.",
+      "url": "https://www.niural.com/blog/hiring-in-trinidad-and-tobago-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Holiday and sick leave",
+      "text": "Workers on the minimum wage get 2 weeks of holiday after a year, and 14 days of paid sick leave.",
+      "url": "https://www.niural.com/blog/hiring-in-trinidad-and-tobago-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first TT$90,000 a year is tax-free. After that you pay 25%, and 30% above TT$1 million.",
+      "url": "https://www.niural.com/blog/hiring-in-trinidad-and-tobago-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Most leases last 12 months and the deposit is 1 or 2 months’ rent. They do not renew by themselves.",
+      "url": "https://www.expatfocus.com/trinidad-and-tobago/guide/trinidad-and-tobago-finding-property-to-rent"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Port of Spain",
+        "studio": null,
+        "one": 5770,
+        "three": 10330,
+        "pay": null
+      }
+    ],
+    "food": 3310,
+    "utilities": 686,
+    "transport": 674,
+    "transport_label": "Port of Spain transit pass",
+    "per_usd": 6.76,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about TT$2,950 and three about TT$5,430. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Port of Spain prices",
+        "url": "https://livingcost.org/cost/kingston/port-of-spain"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}
