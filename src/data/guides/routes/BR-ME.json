@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. Plan for a passport valid for 6 months.",
+      "url": "https://entrybrief.com/br-passport/me/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in Montenegro",
+        "text": "One permit covers residence and work. The answer takes about 15 days.",
+        "url": "https://www.expat.com/en/guide/europe/montenegro/39545-montenegro-visa-and-permit-requirements.html"
+      },
+      {
+        "name": "Digital nomad",
+        "who": "People who work online for clients or employers abroad",
+        "text": "It lasts up to 2 years and can be renewed for 2 more. You must earn at least 3 times the minimum wage.",
+        "url": "https://www.expat.com/en/guide/europe/montenegro/39545-montenegro-visa-and-permit-requirements.html"
+      },
+      {
+        "name": "Property owner",
+        "who": "People who own a home there",
+        "text": "Since January 2026, the home must be worth at least 150,000 euros by the tax office’s own value.",
+        "url": "https://bdkadvokati.com/montenegro-adopts-amendments-to-the-foreigners-act"
+      },
+      {
+        "name": "Company owner",
+        "who": "People who open a business",
+        "text": "To renew, a company you mostly own must have paid at least 5,000 euros in taxes and contributions the year before.",
+        "url": "https://bdkadvokati.com/montenegro-adopts-amendments-to-the-foreigners-act"
+      },
+      {
+        "name": "Family residence",
+        "who": "Family and partners of residents or citizens",
+        "text": "Same-sex partners count too. The permit does not always let you work.",
+        "url": "https://www.expat.com/en/guide/europe/montenegro/39545-montenegro-visa-and-permit-requirements.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check that your guide is up to date",
+      "text": "The law changed on January 17, 2026. Older websites may give wrong rules, above all for homes and companies.",
+      "url": "https://bdkadvokati.com/montenegro-adopts-amendments-to-the-foreigners-act"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your papers ready",
+      "text": "Work routes ask for a job offer, proof of skills and proof of good health. Ask the consulate which need an apostille.",
+      "url": "https://www.expat.com/en/guide/europe/montenegro/39545-montenegro-visa-and-permit-requirements.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address in 24 hours",
+      "text": "A hotel or registered host does it for you. If you rent privately, you do it at the police or tourist office.",
+      "url": "https://www.expat.com/en/guide/europe/montenegro/39517-renting-a-home-in-montenegro.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Give your fingerprints",
+      "text": "For a work permit, go to the Interior Ministry within 10 days of getting your receipt.",
+      "url": "https://www.expat.com/en/guide/europe/montenegro/39545-montenegro-visa-and-permit-requirements.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign the lease at a notary",
+      "text": "A rental contract that is not certified by a notary is not valid. The deposit is usually 1 or 2 months.",
+      "url": "https://www.expat.com/en/guide/europe/montenegro/39517-renting-a-home-in-montenegro.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "Ask between 60 and 30 days before your permit ends.",
+      "url": "https://bdkadvokati.com/montenegro-adopts-amendments-to-the-foreigners-act"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after 5 years in a row. You need a language test, and digital nomad years do not count.",
+      "url": "https://montenegrodigitalnomad.com/residency-in-montenegro/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Students, plan for longer",
+      "text": "Only half of your study time counts towards the 5 years.",
+      "url": "https://www.expat.com/en/guide/europe/montenegro/39545-montenegro-visa-and-permit-requirements.html"
+    }
+  ]
+}

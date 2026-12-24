@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. Your passport should be valid for at least 6 months.",
+      "url": "https://entrybrief.com/br-passport/mk/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by an employer in North Macedonia",
+        "text": "The employment agency must agree first. The process usually takes 30 to 60 days.",
+        "url": "https://globallawexperts.com/news/residence-permit-north-macedonia"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students, including language students",
+        "text": "The permit covers the time your studies need, and is renewed for up to 1 year at a time.",
+        "url": "https://www.refworld.org/sites/default/files/2024-05/5_law_on_foreigners_2023_consolidated_eng.pdf"
+      },
+      {
+        "name": "Family residence",
+        "who": "Close family of a citizen or resident",
+        "text": "You need birth or marriage certificates with an apostille and a translation.",
+        "url": "https://globallawexperts.com/news/residence-permit-north-macedonia"
+      },
+      {
+        "name": "Business and investor residence",
+        "who": "People who open or invest in a company",
+        "text": "You must show the company papers or proof of the investment.",
+        "url": "https://globallawexperts.com/news/residence-permit-north-macedonia"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your papers certified",
+      "text": "You need a police record. Most papers from abroad need an apostille and a certified Macedonian translation.",
+      "url": "https://globallawexperts.com/news/residence-permit-north-macedonia"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buying a home will not be enough",
+      "text": "The law gives property residence to citizens of EU and OECD countries. Brazil is not an OECD member, so ask before you buy.",
+      "url": "https://www.refworld.org/sites/default/files/2024-05/5_law_on_foreigners_2023_consolidated_eng.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within 48 hours",
+      "text": "Hotels do it at check-in. In a private home, it must be done with the local police.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for temporary residence",
+      "text": "Bring your passport, photos, proof of address, health insurance and proof of money.",
+      "url": "https://globallawexperts.com/news/residence-permit-north-macedonia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about the simpler work rules",
+      "text": "The papers and deadlines for work residence changed in September 2025.",
+      "url": "https://www.ey.com/en_gl/technical/tax-alerts/north-macedonia-simplifies-temporary-residence-permit-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year, and the deposit is usually 1 month.",
+      "url": "https://expatexchange.com/article/18325/Renting-in-Macedonia-How-to-Rent-a-Home-in-Macedonia"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew before it ends",
+      "text": "Ask during the last 30 days of your permit.",
+      "url": "https://www.refworld.org/sites/default/files/2024-05/5_law_on_foreigners_2023_consolidated_eng.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after at least 5 years of temporary residence in a row.",
+      "url": "https://www.refworld.org/sites/default/files/2024-05/5_law_on_foreigners_2023_consolidated_eng.pdf"
+    }
+  ]
+}

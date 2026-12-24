@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Kosovo is mostly calm. Stay away from protests, above all in the north, where things can change fast.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
+    },
+    {
+      "topic": "Landmines",
+      "text": "Some remain near the Albanian border, in the Dulje Pass and in the mountains near Montenegro. Stay on main roads there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 500 euros a month before tax since July 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/kosovo"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid about 30% more, and 50% more at weekends.",
+      "url": "https://www.playroll.com/global-hiring-guides/kosovo"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 20 working days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/kosovo"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first 3,000 euros a year are tax-free. Then you pay 8%, and 10% above 5,400 euros.",
+      "url": "https://taxsummaries.pwc.com/kosovo/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Pristina",
+        "studio": null,
+        "one": 349,
+        "three": 618,
+        "pay": null
+      }
+    ],
+    "food": 180,
+    "utilities": 109,
+    "transport": 14,
+    "transport_label": "Pristina transit pass",
+    "per_usd": 0.935,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 261 euros and three about 452. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Pristina prices and exchange rate, December 2026",
+        "url": "https://citycost.org/pristina/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. Plan for a passport valid for 6 months.",
+      "url": "https://entrybrief.com/br-passport/xk/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired in Kosovo, or who own a business there",
+        "text": "You need a work contract, or your company papers, and proof of money. It costs 50 euros.",
+        "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+      },
+      {
+        "name": "Study residence",
+        "who": "University students and researchers",
+        "text": "You need proof of enrolment, money and a place to live. It costs 10 euros.",
+        "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands, wives, children and partners",
+        "text": "Unmarried partners must prove 3 years together or a child. It costs 30 euros.",
+        "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People with 5 years of residence in a row",
+        "text": "Couples can ask after 3 years. There is a written test about the language and society.",
+        "url": "https://visaatlas.org/visas/kosovo/permanent-residence-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport dates",
+      "text": "For residence, it must be valid for 3 months longer than the permit you ask for.",
+      "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police record",
+      "text": "Residence asks for proof that you have no convictions or open cases.",
+      "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "Every type of residence asks for it.",
+      "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry your passport",
+      "text": "You must have it with you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bringing a car?",
+      "text": "The European green card insurance does not work there. You need local insurance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year, and the deposit is usually 1 month.",
+      "url": "https://www.expatexchange.com/article/18313/Renting-in-Kosovo-How-to-Rent-a-Home-in-Kosovo"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "Ask during the last 30 days of your permit.",
+      "url": "https://mpb.rks-gov.net/f/45/Temporary-residence-permit-for-foreigners"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Watch your time away",
+      "text": "For permanent residence, stay away less than 6 months at a time and 10 months in total. Study years count half.",
+      "url": "https://visaatlas.org/visas/kosovo/permanent-residence-permit"
+    }
+  ]
+}

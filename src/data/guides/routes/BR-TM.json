@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa and an invitation. Most tourists must travel with an approved agency.",
+      "url": "https://mundialvistos.com.br/guia_vistos/turcomenistao/"
+    },
+    "paths": [
+      {
+        "name": "Tourist e-visa",
+        "who": "Tourists and people going to an event",
+        "text": "It started in October 2026. You cannot ask for it yourself: your travel agency or event does it.",
+        "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+      },
+      {
+        "name": "Work visa and permit",
+        "who": "People hired by an employer in Turkmenistan",
+        "text": "The employer needs a licence and a quota place. The permit lasts 1 year and is tied to that job.",
+        "url": "https://remotepeople.com/countries/turkmenistan/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People married to a Turkmen, with close family there, or who invest US$500,000",
+        "text": "It lasts up to 5 years. You usually need 2 years of living there first.",
+        "url": "https://visaatlas.org/visas/turkmenistan/residence-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your invitation first",
+      "text": "It must be approved before you ask for the visa. Your passport needs at least 6 months left.",
+      "url": "https://mundialvistos.com.br/guia_vistos/turcomenistao/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Start the work process early",
+      "text": "It can take from 4 to 14 weeks. You need a police record and a medical exam.",
+      "url": "https://remotepeople.com/countries/turkmenistan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your phone",
+      "text": "Tell your family that WhatsApp will not work, and agree on another way to talk.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your medicines",
+      "text": "Carry the prescription. Strong painkillers can lead to prosecution if you do not declare them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/health"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring cash for the health test",
+      "text": "Everyone takes a COVID-19 test on arrival. It costs US$31 in cash.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within 3 days",
+      "text": "You must do it if you stay more than 3 working days. Your hotel or sponsor usually does it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Drink safe water",
+      "text": "Use only bottled water, or water that was boiled and filtered. Medical care is poor.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/health"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Budget for the deposit",
+      "text": "It is usually 1 to 3 months of rent.",
+      "url": "https://expatexchange.com/article/18371/Renting-in-Turkmenistan-How-to-Rent-a-Home-in-Turkmenistan"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew every year",
+      "text": "Ask at least 30 days before your work permit and visa end.",
+      "url": "https://remotepeople.com/countries/turkmenistan/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Internet",
+      "text": "YouTube, WhatsApp, Facebook and X are blocked. VPNs are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security"
+    },
+    {
+      "topic": "What you post or photograph",
+      "text": "Negative comments about the government can be a crime. Photos of airports, police stations and government buildings are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security"
+    },
+    {
+      "topic": "Relationships",
+      "text": "Sex between men is a crime with prison. A Turkmen woman may not have a sexual relationship with a foreigner.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and smoking",
+      "text": "Drinking in parks, stations and other shared places is illegal. Smoke only where it is allowed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkmenistan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 1,410 manats a month.",
+      "url": "https://mercans.com/employer-of-record-payroll-peo/turkmenistan/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. The first 2 extra hours pay 1.5 times, and later ones pay double.",
+      "url": "https://asanify.com/global-employer-of-record/turkmenistan/employment-laws/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "Sources say 24 or 30 calendar days a year. Check your contract.",
+      "url": "https://mercans.com/employer-of-record-payroll-peo/turkmenistan/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 10%.",
+      "url": "https://mercans.com/employer-of-record-payroll-peo/turkmenistan/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Ashgabat",
+        "studio": null,
+        "one": 4760,
+        "three": 7800,
+        "pay": null
+      }
+    ],
+    "food": 2210,
+    "utilities": null,
+    "transport": 33,
+    "transport_label": "Ashgabat transit pass",
+    "per_usd": 3.36,
+    "note": "These are rough numbers. They use the official exchange rate, and few people report prices there. Rents are for the centre. Outside it, one bedroom costs about 3,390 manats and three about 6,370.",
+    "sources": [
+      {
+        "what": "Ashgabat prices and exchange rate, December 2026",
+        "url": "https://citycost.org/ashgabat/"
+      }
+    ]
+  }
+}
