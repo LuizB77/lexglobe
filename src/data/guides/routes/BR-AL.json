@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. A passport valid for 6 months is advised.",
+      "url": "https://entrybrief.com/br-passport/al/"
+    },
+    "paths": [
+      {
+        "name": "Work (Unique Permit)",
+        "who": "People hired by an employer in Albania",
+        "text": "One permit covers residence and work. Jobs need an approval first.",
+        "url": "https://www.fragomen.com/insights/albania-new-single-permit-available-for-digital-nomads-and-others.html"
+      },
+      {
+        "name": "Digital nomad",
+        "who": "People who work online for clients abroad",
+        "text": "It lasts 1 year and can be renewed, up to 5 years in total. Sources give different income minimums, so ask first.",
+        "url": "https://www.imidaily.com/albania-digital-nomad-visa/"
+      },
+      {
+        "name": "Retired people",
+        "who": "People with a pension",
+        "text": "The Unique Permit covers them. You show steady income, such as pension papers.",
+        "url": "https://himara.net/ru/blog/albania-residence-permit-2026"
+      },
+      {
+        "name": "Study",
+        "who": "Students",
+        "text": "The permit lasts as long as your course.",
+        "url": "https://globallawexperts.com/news/albania-residency-permit"
+      },
+      {
+        "name": "Property owners and investors",
+        "who": "People who buy a home or invest",
+        "text": "They can also ask for the Unique Permit.",
+        "url": "https://www.fragomen.com/insights/albania-new-single-permit-available-for-digital-nomads-and-others.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get a police record with apostille",
+      "text": "The digital nomad route asks for it.",
+      "url": "https://www.imidaily.com/albania-digital-nomad-visa/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "Digital nomads need cover of at least 30,000 euros.",
+      "url": "https://www.imidaily.com/albania-digital-nomad-visa/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get an International Driving Permit",
+      "text": "If you plan to drive, get it before you travel.",
+      "url": "https://gov.uk/foreign-travel-advice/albania/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check your passport dates",
+      "text": "Count your 90 days from the day you enter.",
+      "url": "https://entrybrief.com/br-passport/al/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for the Unique Permit",
+      "text": "It usually takes 4 to 12 weeks.",
+      "url": "https://www.fragomen.com/insights/albania-new-single-permit-available-for-digital-nomads-and-others.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Give your fingerprints",
+      "text": "The migration office of the State Police takes your photo and fingerprints.",
+      "url": "https://globallawexperts.com/news/albania-residency-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 or 2 months, and notice is 1 to 3 months.",
+      "url": "https://www.expatexchange.com/ctryguide/18244/363/Albania/Renting-in-Albania-How-to-Rent-a-Home-in-Albania"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit",
+      "text": "The first one usually lasts 1 year, so start early.",
+      "url": "https://www.fragomen.com/insights/albania-new-single-permit-available-for-digital-nomads-and-others.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after 5 years of legal residence in a row.",
+      "url": "https://himara.net/ru/blog/albania-residence-permit-2026"
+    }
+  ]
+}

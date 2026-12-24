@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Ukraine is at war. The UK advises against all travel to most regions, and against all but essential travel to some in the west. The airspace is closed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+    },
+    {
+      "topic": "Attacks and power cuts",
+      "text": "Missiles and drones hit places across the country. When the power goes out, cash machines can stop working.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security"
+    },
+    {
+      "topic": "Curfew",
+      "text": "Martial law is in force. Learn the curfew hours for the place where you are.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 8,647 hryvnias a month.",
+      "url": "https://www.niural.com/blog/hiring-in-ukraine-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid double.",
+      "url": "https://www.niural.com/blog/hiring-in-ukraine-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 24 calendar days a year.",
+      "url": "https://www.niural.com/blog/hiring-in-ukraine-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 18%, plus a 5% military tax.",
+      "url": "https://www.niural.com/blog/hiring-in-ukraine-minimum-wage-and-employment-guide"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kyiv",
+        "studio": null,
+        "one": 23200,
+        "three": 42600,
+        "pay": null
+      }
+    ],
+    "food": 12200,
+    "utilities": 2990,
+    "transport": 630,
+    "transport_label": "Kyiv transit pass",
+    "per_usd": 45.3,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about 14,900 hryvnias and three about 26,400. Prices were converted from US dollars and can change fast in wartime. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Kyiv prices",
+        "url": "https://livingcost.org/cost/belgrade/kiev"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

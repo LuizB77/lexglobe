@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Do not go to South Ossetia or Abkhazia. The UK advises against all travel there, and old bombs remain in some areas.",
+      "url": "https://gov.uk/foreign-travel-advice/georgia/regional-risks"
+    },
+    {
+      "topic": "Protests",
+      "text": "There have been protests in central Tbilisi since November 2024. Stay away from them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
+    },
+    {
+      "topic": "Work permit is new",
+      "text": "Since March 2026, foreigners need a permit to work, even if they are self-employed or own the company.",
+      "url": "https://oc-media.org/explainer-what-foreign-nationals-need-to-know-about-georgias-new-labour-laws"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours.",
+      "url": "https://www.atlashxm.com/countries/georgia.md"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 24 paid days a year, usually after 11 months of work.",
+      "url": "https://www.atlashxm.com/countries/georgia.md"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 20%. Small businesses can pay 1% on sales of up to 500,000 lari a year.",
+      "url": "https://www.atlashxm.com/countries/georgia.md"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tbilisi",
+        "studio": null,
+        "one": 1749,
+        "three": 3382,
+        "pay": null
+      }
+    ],
+    "food": 612,
+    "utilities": 261,
+    "transport": 40,
+    "transport_label": "Tbilisi transit pass",
+    "per_usd": 2.57,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 1,235 lari and three about 2,412. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Tbilisi prices and exchange rate",
+        "url": "https://citycost.org/tbilisi/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. You must also send a request in the RuID app before you travel.",
+      "url": "https://mundialvistos.com.br/guia_vistos/russia/"
+    },
+    "paths": [
+      {
+        "name": "Standard work permit",
+        "who": "People hired by a Russian employer",
+        "text": "The employer asks for it. It takes 30 to 90 days and is tied to your contract.",
+        "url": "https://www.atozserwisplus.com/blog/russia-work-permit-types-in-2026"
+      },
+      {
+        "name": "Highly Qualified Specialist",
+        "who": "People with a high salary offer",
+        "text": "It lasts up to 3 years, has no quota and lets you bring family. Pay must be about 167,000 rubles a month.",
+        "url": "https://www.atozserwisplus.com/blog/russia-work-permit-types-in-2026"
+      },
+      {
+        "name": "Temporary residence for study",
+        "who": "Full-time students at state-accredited universities",
+        "text": "It covers your course plus 180 days. The fee is 1,920 rubles.",
+        "url": "https://www.gw2ru.com/plan-your-trip/246769-temporary-residence-permit-russia-2026"
+      },
+      {
+        "name": "Temporary residence",
+        "who": "People who get a quota place, or who have been married to a Russian for 3 years",
+        "text": "It lasts 3 years and cannot be extended. Only 3,802 quota places exist for 2026. The fee is 15,000 rubles.",
+        "url": "https://www.gw2ru.com/plan-your-trip/246769-temporary-residence-permit-russia-2026"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People with temporary residence",
+        "text": "You can ask after at least 1 year of temporary residence.",
+        "url": "https://www.expatfocus.com/russia/guide/russia-residency"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the travel warning first",
+      "text": "Travel insurance may stop covering you when a government advises against going. Drones can close airports with little notice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/russia"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Use the RuID app",
+      "text": "Send your request at least 72 hours before you enter.",
+      "url": "https://russiable.com/visa-to-russia/from-brazil/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Plan how you will pay",
+      "text": "Foreign Visa and Mastercard cards do not work, so you cannot count on them for daily costs.",
+      "url": "https://www.gov.uk/foreign-travel-advice/russia/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Keep your migration card",
+      "text": "You get it at the border. Keep it safe during your whole stay.",
+      "url": "https://russiable.com/visa-to-russia/from-brazil/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "It must be done within 7 working days. A hotel does it for you. In a home, your host does it.",
+      "url": "https://russiable.com/visa-to-russia/from-brazil/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Prepare for the exam",
+      "text": "Temporary residence asks for a test on Russian language, history and law.",
+      "url": "https://www.gw2ru.com/plan-your-trip/246769-temporary-residence-permit-russia-2026"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "The deposit is usually 1 month. Contracts of 1 year or more must be registered, so many last 364 days.",
+      "url": "https://expatica.com/ru/housing/renting/renting-in-russia-104063"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Move to permanent residence in time",
+      "text": "Temporary residence cannot be extended, so ask before the 3 years end.",
+      "url": "https://www.gw2ru.com/plan-your-trip/246769-temporary-residence-permit-russia-2026"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Citizenship",
+      "text": "You can usually ask 5 years after you get permanent residence.",
+      "url": "https://www.expatfocus.com/russia/guide/russia-residency"
+    }
+  ]
+}
