@@ -1,0 +1,90 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal limit is 8 hours a day and 40 a week. With a five-day week you get 25 days of holiday a year.",
+      "url": "https://www.workinaustria.com/en/employees/your-personal-guide/working-in-austria/exploring-working-conditions-in-austria"
+    },
+    {
+      "topic": "Pay",
+      "text": "There is no minimum wage by law, but union agreements cover about 98% of private-sector workers. Pay often comes in 14 parts, with extra payments around June and November.",
+      "url": "https://www.workinaustria.com/en/employees/your-personal-guide/working-in-austria/exploring-working-conditions-in-austria"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 3 months’ rent, but it can be up to 6. A fixed lease lasts at least 3 years. After the first year you can leave with 3 months’ notice.",
+      "url": "https://housinganywhere.com/blog/housing/tenant-rights-austria"
+    },
+    {
+      "topic": "Income tax",
+      "text": "A required return is due by April 30 of the next year, or June 30 online. If you only want a refund, you have 5 years to ask.",
+      "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+    },
+    {
+      "topic": "Health care",
+      "text": "Health insurance is compulsory. Your employer signs you up, and about 7.65% of your pay goes to it.",
+      "url": "https://housinganywhere.com/Vienna--Austria/moving-to-austria-relocation-checklist"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a Brazilian licence for 6 months after you move. You must convert it in that time, and Brazilians normally have to pass a driving test.",
+      "url": "https://www.oesterreich.gv.at/en/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/3/Seite.040500.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Vienna",
+        "studio": null,
+        "one": 1300,
+        "three": 2150,
+        "pay": null
+      },
+      {
+        "name": "Salzburg",
+        "studio": null,
+        "one": 1200,
+        "three": 1900,
+        "pay": null
+      },
+      {
+        "name": "Innsbruck",
+        "studio": null,
+        "one": 1150,
+        "three": 1800,
+        "pay": null
+      },
+      {
+        "name": "Linz",
+        "studio": null,
+        "one": 950,
+        "three": 1550,
+        "pay": null
+      },
+      {
+        "name": "Graz",
+        "studio": null,
+        "one": 900,
+        "three": 1450,
+        "pay": null
+      }
+    ],
+    "food": 400,
+    "utilities": 150,
+    "transport": 65,
+    "transport_label": "Vienna transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are the middle of the 2026 range for city centres. Outside the centre you save about 25%. Food and utilities are for one person in Vienna and are a little lower in other cities. The pass is the monthly digital ticket.",
+    "sources": [
+      {
+        "what": "Rents, food, utilities and passes, 2026",
+        "url": "https://www.checkeverything.at/en/blog/cost-of-living-austria-2026"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

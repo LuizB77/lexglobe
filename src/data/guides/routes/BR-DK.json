@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Denmark and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Pay Limit Scheme",
+        "who": "People with a well-paid job offer",
+        "text": "From January 1, 2027 the job must pay at least 571,000 kroner a year.",
+        "url": "https://www.envoyglobal.com/news-alert/denmark-announces-2027-work-permit-salary-requirements-and-fees/"
+      },
+      {
+        "name": "Supplementary Pay Limit Scheme",
+        "who": "People whose job offer pays a little less",
+        "text": "From January 1, 2027 the minimum is 462,000 kroner a year.",
+        "url": "https://www.envoyglobal.com/news-alert/denmark-announces-2027-work-permit-salary-requirements-and-fees/"
+      },
+      {
+        "name": "Collective Agreement Scheme",
+        "who": "People hired under a union agreement",
+        "text": "The minimum is reported as 333,000 kroner a year for 2027. Confirm it on the official site before you apply.",
+        "url": "https://www.envoyglobal.com/news-alert/denmark-announces-2027-work-permit-salary-requirements-and-fees/"
+      },
+      {
+        "name": "Positive Lists",
+        "who": "People in jobs Denmark is short of",
+        "text": "The lists of jobs are usually updated on January 1 and July 1, so check whether yours is on the current one.",
+        "url": "https://taxnews.ey.com/news/2026-2673-denmark-updates-pay-limits-fees-and-positive-lists-from-1-january-2027"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted on a higher education course",
+        "text": "Show about 7,426 kroner a month. You can work 90 hours a month from September to May, and full time in the summer.",
+        "url": "https://www.study-abroad.org/blog/dk-student-visa-guide/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check which year’s limits apply",
+      "text": "The pay limits and fees change on January 1, 2027. The work permit fee is reported as 6,395 kroner.",
+      "url": "https://www.envoyglobal.com/news-alert/denmark-announces-2027-work-permit-salary-requirements-and-fees/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Save for the rent upfront",
+      "text": "Deposit and advance rent can add up to 6 months’ rent, on top of your first bills.",
+      "url": "https://ism.ku.dk/contact/brochures-checklists/brochures/Danish_rental_market_080725.pdf"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring your CNH in good condition",
+      "text": "A lost, damaged or very worn licence cannot be exchanged. If it has expired, you have to take a test.",
+      "url": "https://international.kk.dk/artikel/foreign-driving-licences-denmark"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "If you will stay 3 months or more, go in person with your passport and rental contract. You get your CPR number, which you need for almost everything.",
+      "url": "https://lifeindenmark.borger.dk/theme/when-you-arrive"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Report faults in your home",
+      "text": "Send your landlord a list with photos within 14 days of moving in. Otherwise you may be charged for them when you leave.",
+      "url": "https://ism.ku.dk/contact/brochures-checklists/brochures/Danish_rental_market_080725.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get MitID",
+      "text": "This is the login for public services and banking. You need a CPR number first.",
+      "url": "https://lifeindenmark.borger.dk/theme/when-you-arrive"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Set up your tax card",
+      "text": "It is electronic. Keep your expected income up to date, because the tax taken from your pay is based on it.",
+      "url": "https://www.oresunddirekt.se/en/working-in-denmark/working-in-denmark/starting-work-in-denmark-your-checklist/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Exchange your CNH",
+      "text": "Do it within 180 days. You need a medical certificate less than 6 months old, your passport, a photo and your residence permit.",
+      "url": "https://international.kk.dk/artikel/foreign-driving-licences-denmark"
+    }
+  ]
+}

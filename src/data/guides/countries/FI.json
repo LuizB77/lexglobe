@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The usual limit is 8 hours a day and 40 a week. There is no minimum wage by law. The union agreement for your job sets the lowest pay.",
+      "url": "https://inari.fi/en/services/make-inari-your-home/work-in-inari/employment-relationship.html"
+    },
+    {
+      "topic": "Rental deposit",
+      "text": "The deposit can be at most 3 months’ rent, and most are one or two. Do not pay anything before you have signed a written lease.",
+      "url": "https://www.expat-finland.com/housing/renting_in_finland.html"
+    },
+    {
+      "topic": "Leaving a rental",
+      "text": "If your lease has no end date, you can leave with one month’s notice. A lease with an end date normally has to run its full time.",
+      "url": "https://kkv.fi/en/consumer-affairs/housing/rental-apartments/terminating-a-lease"
+    },
+    {
+      "topic": "Health care",
+      "text": "You can use public health care once a town is registered as your home. For that you must plan to live in Finland for at least a year.",
+      "url": "https://uef.fi/en/after-arrival"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a Brazilian licence for up to 2 years after you move. After that it is no longer valid, so exchange it well before.",
+      "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Helsinki",
+        "studio": null,
+        "one": 1050,
+        "three": 1930,
+        "pay": null
+      }
+    ],
+    "food": 300,
+    "utilities": 111,
+    "transport": 64,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are for central Helsinki in May 2026. Outside the centre, a one-bedroom is about €785. Water and heating are often included in the rent. Food and the pass are national averages, and most other cities are cheaper than Helsinki.",
+    "sources": [
+      {
+        "what": "Helsinki rents and utilities, May 2026",
+        "url": "https://www.expatarrivals.com/europe/finland/cost-living-finland"
+      },
+      {
+        "what": "Food and transit pass, December 2026",
+        "url": "https://relocate.me/cost-of-living/finland"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}
