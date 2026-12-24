@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 the UK advises against all travel to Haiti. Kidnapping can happen anywhere in the country at any time. Do not go unless you have no other choice.",
+      "url": "https://gov.uk/foreign-travel-advice/haiti/safety-and-security"
+    },
+    {
+      "topic": "Airports",
+      "text": "Port-au-Prince has no regular international flights. Cap-Haïtien, in the north, has them. Canada warns against going by road between the airports.",
+      "url": "https://www.riotimesonline.com/haiti-visa-residency-expat-guide-2026/"
+    },
+    {
+      "topic": "Border",
+      "text": "The land and sea borders with the Dominican Republic are closed to travellers.",
+      "url": "https://www.riotimesonline.com/haiti-visa-residency-expat-guide-2026/"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "Since May 6, 2026 it goes from 500 to 1,000 gourdes a day in most jobs, depending on the type of work.",
+      "url": "https://www.haitilibre.com/en/news-47534-flash-new-minimum-wages-in-haiti-for-all-sectors-of-activity-official-2026.html"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 48 hours a week. Extra hours and night work are paid 50% more.",
+      "url": "https://www.atlashxm.com/countries/haiti.md"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 15 days after 1 year of work.",
+      "url": "https://www.atlashxm.com/countries/haiti.md"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Port-au-Prince",
+        "studio": null,
+        "one": 29600,
+        "three": 53700,
+        "pay": null
+      }
+    ],
+    "food": 28700,
+    "utilities": 8600,
+    "transport": 1980,
+    "transport_label": "Port-au-Prince transit pass",
+    "per_usd": 131,
+    "note": "These are rough numbers, because the crisis changes prices fast. In cheaper areas, one bedroom costs about 19,800 gourdes. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Port-au-Prince prices",
+        "url": "https://livingcost.org/cost/bridgetown/port-au-prince"
+      },
+      {
+        "what": "Exchange rate, November 2026",
+        "url": "https://www.riotimesonline.com/haiti-visa-residency-expat-guide-2026/"
+      }
+    ]
+  }
+}

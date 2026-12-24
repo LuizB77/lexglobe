@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is high, including armed robbery in Georgetown in daylight. Use taxis booked ahead, avoid minibuses, and do not travel to or from the airport late at night.",
+      "url": "https://gov.uk/foreign-travel-advice/guyana/safety-and-security"
+    },
+    {
+      "topic": "Drug scams",
+      "text": "Do not accept a free trip or carry a bag for anyone. Gangs use travellers to move drugs, and the minimum sentence is 3 years.",
+      "url": "https://gov.uk/foreign-travel-advice/guyana/safety-and-security"
+    },
+    {
+      "topic": "LGBT+ people",
+      "text": "Same-sex relations are illegal, though the law is rarely used.",
+      "url": "https://gov.uk/foreign-travel-advice/guyana/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "In private companies it is GY$60,147 a month.",
+      "url": "https://www.niural.com/blog/hiring-in-guyana-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid at least 50% more.",
+      "url": "https://www.niural.com/blog/hiring-in-guyana-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 12 working days a year.",
+      "url": "https://www.rivermate.com/guides/guyana/leave"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first GY$140,000 a month is tax-free. After that you pay 25%, and 35% on higher pay.",
+      "url": "https://www.niural.com/blog/hiring-in-guyana-minimum-wage-and-employment-guide"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Georgetown",
+        "studio": null,
+        "one": 201000,
+        "three": 695000,
+        "pay": null
+      }
+    ],
+    "food": 83600,
+    "utilities": 34200,
+    "transport": 12700,
+    "transport_label": "Georgetown transit pass",
+    "per_usd": 208,
+    "note": "Rents are for the centre in November 2026. Outside it, one bedroom costs about GY$108,000 and three about GY$263,000. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Georgetown prices and exchange rate, November 2026",
+        "url": "https://citycost.org/georgetown-gy/"
+      }
+    ]
+  }
+}

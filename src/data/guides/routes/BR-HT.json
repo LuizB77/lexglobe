@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa, but the advice is not to go. You need a passport valid for 6 months, a yellow fever certificate and an online form.",
+      "url": "https://mundialvistos.com.br/guia_vistos/haiti/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by a company or aid group in Haiti",
+        "text": "It lasts up to 1 year, can be renewed and is tied to one employer. It takes about 2 to 6 months.",
+        "url": "https://remotepeople.com/countries/haiti/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People who stay 90 days or more",
+        "text": "The immigration office decides. The first permit costs about 5,000 gourdes.",
+        "url": "https://remotepeople.com/countries/haiti/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husband, wife and young children of a worker",
+        "text": "You must prove the family link and show enough money.",
+        "url": "https://remotepeople.com/countries/haiti/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the travel advice",
+      "text": "The danger is very high, and travel insurance may not pay if you go against official advice.",
+      "url": "https://www.riotimesonline.com/haiti-visa-residency-expat-guide-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Take it at least 10 days before you travel, and carry the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/haiti/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need a job contract, a police record and a medical certificate. Some papers need a French translation.",
+      "url": "https://remotepeople.com/countries/haiti/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring US$10 in cash",
+      "text": "Tourists pay it when they arrive.",
+      "url": "https://www.riotimesonline.com/haiti-visa-residency-expat-guide-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Keep your boarding card",
+      "text": "Older official instructions ask for a copy of it when you request residence.",
+      "url": "https://www.haitilibre.com/en/news-4856-haiti-social-procedures-for-obtaining-a-residence-permit-in-haiti.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for the residence permit",
+      "text": "Write to the immigration office and explain your reasons. There is an interview, and your fingerprints are taken.",
+      "url": "https://www.haitilibre.com/en/news-4856-haiti-social-procedures-for-obtaining-a-residence-permit-in-haiti.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan how you get cash",
+      "text": "Cash machines are only in cities and often fail. Use one inside a hotel or supermarket.",
+      "url": "https://www.riotimesonline.com/haiti-visa-residency-expat-guide-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permits",
+      "text": "They last up to 1 year. To renew residence, you must show that you paid last year’s income tax.",
+      "url": "https://www.haitilibre.com/en/news-4856-haiti-social-procedures-for-obtaining-a-residence-permit-in-haiti.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Always have a way out",
+      "text": "Keep money, papers and a plan to leave quickly. Roadblocks and fuel shortages are common.",
+      "url": "https://gov.uk/foreign-travel-advice/haiti/safety-and-security"
+    }
+  ]
+}

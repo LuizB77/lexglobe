@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa. Sources say 90 or 180 days, so plan for 90 and check the date the officer gives you. You need a yellow fever certificate and an online form.",
+      "url": "https://mundialvistos.com.br/guia_vistos/barbados/"
+    },
+    "paths": [
+      {
+        "name": "Welcome Stamp",
+        "who": "People who work online for a company or clients abroad",
+        "text": "It lasts 12 months and costs US$2,000, or US$3,000 for a family. You must earn at least US$50,000 a year.",
+        "url": "https://www.riotimesonline.com/barbados-visa-residency/"
+      },
+      {
+        "name": "Short work permit",
+        "who": "People hired for up to 11 months",
+        "text": "The employer applies. The request costs BBD 300, plus a fee when it is approved.",
+        "url": "https://www.expatfocus.com/barbados/guide/barbados-work-permits-and-working-legally"
+      },
+      {
+        "name": "Long work permit",
+        "who": "People hired for up to 3 years",
+        "text": "The employer must first advertise the job in Barbados.",
+        "url": "https://www.expatfocus.com/barbados/guide/barbados-work-permits-and-working-legally"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a registered school",
+        "text": "It costs BBD 300. You first get up to 4 months, then the rest of your course.",
+        "url": "https://immigration.gov.bb/pages/StudentVisa.aspx"
+      },
+      {
+        "name": "Special residence permit",
+        "who": "People who buy a home worth US$300,000 or more",
+        "text": "It costs US$5,000 for each adult every 5 years. This type gives no right to work.",
+        "url": "https://www.riotimesonline.com/barbados-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Take it at least 10 days before you travel, and carry the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/barbados/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the Welcome Stamp dates",
+      "text": "The programme was approved only until December 31, 2026. Confirm that it continues before you pay.",
+      "url": "https://www.riotimesonline.com/barbados-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police records",
+      "text": "Students need one from each country where they lived for 6 months or more in the last 3 years.",
+      "url": "https://immigration.gov.bb/pages/StudentVisa.aspx"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Fill in the entry form",
+      "text": "It is online and opens 72 hours before your flight.",
+      "url": "https://mundialvistos.com.br/guia_vistos/barbados/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Need more time as a visitor?",
+      "text": "Ask for an extension. It costs BBD 100, and you need a ticket for the new date.",
+      "url": "https://www.riotimesonline.com/barbados-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Family members who want to work",
+      "text": "A husband, wife or child of a worker needs their own work permit.",
+      "url": "https://www.expatfocus.com/barbados/guide/barbados-work-permits-and-working-legally"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get the deposit rules in writing",
+      "text": "There is no public system that protects deposits, so owners usually hold the money.",
+      "url": "https://www.expatfocus.com/barbados/guide/barbados-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Before your lease ends",
+      "text": "Tell the owner your plans in writing 1 or 2 months ahead.",
+      "url": "https://www.expatfocus.com/barbados/guide/barbados-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Longer residence",
+      "text": "You can usually ask for immigrant status after 5 years of legal residence, and permanent residence 5 years later.",
+      "url": "https://www.riotimesonline.com/barbados-visa-residency/"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Violent crime and gang shootings happen. Use licensed taxis, avoid empty beaches at night and agree the fare before you go.",
+      "url": "https://www.gov.uk/foreign-travel-advice/barbados/safety-and-security"
+    },
+    {
+      "topic": "Camouflage clothes",
+      "text": "They are illegal for everyone, including children. Leave them at home.",
+      "url": "https://www.gov.uk/foreign-travel-advice/barbados/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is BBD 10.71 an hour.",
+      "url": "https://www.niural.com/blog/hiring-in-barbados-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid 50% more, and double on holidays.",
+      "url": "https://www.niural.com/blog/hiring-in-barbados-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 3 weeks after 1 year, and 4 weeks from 5 years.",
+      "url": "https://www.niural.com/blog/hiring-in-barbados-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first BBD 25,000 a year is tax-free. You pay 12.5% up to 50,000 and 28.5% above that.",
+      "url": "https://www.niural.com/blog/hiring-in-barbados-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Most leases last 1 year. The deposit is usually one month’s rent and should come back within 14 days.",
+      "url": "https://www.expatfocus.com/barbados/guide/barbados-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bridgetown",
+        "studio": null,
+        "one": 1548,
+        "three": 2780,
+        "pay": null
+      }
+    ],
+    "food": 1085,
+    "utilities": 286,
+    "transport": 113,
+    "transport_label": "Bridgetown transit pass",
+    "per_usd": 2.01,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about BBD 754 and three about BBD 1,124. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Bridgetown prices",
+        "url": "https://livingcost.org/cost/bridgetown/port-au-prince"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

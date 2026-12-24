@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa. You usually get 30 days first, and can ask for more each month, up to 6 months. You need a yellow fever certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/belize/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job in Belize",
+        "text": "It is separate from residence. The fee goes from BZ$150 to BZ$3,000, depending on the job.",
+        "url": "https://www.riotimesonline.com/belize-visa-residency/"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted by a registered school or university",
+        "text": "It costs BZ$200 for Brazilians. It covers a school year, or one semester at university.",
+        "url": "https://immigration.gov.bz/permits/student-permit/"
+      },
+      {
+        "name": "Retirement programme (QRP)",
+        "who": "People aged 40 or over with income from abroad",
+        "text": "You need US$2,000 a month and must spend 30 days in a row there each year. You cannot take a job.",
+        "url": "https://www.expatfocus.com/?p=25261"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest in Belize",
+        "text": "You need more than BZ$500,000, mostly in property. It is renewed every year.",
+        "url": "https://www.expatfocus.com/?p=25261"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People who already lived there legally for 1 year",
+        "text": "You cannot spend more than 14 days away in that year.",
+        "url": "https://www.expatfocus.com/?p=25261"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Take it at least 10 days before you travel. Some sites say it is not needed, but it is safer to carry the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/belize/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring proof for the officer",
+      "text": "You may need a return ticket, a place to stay and proof of money.",
+      "url": "https://mundialvistos.com.br/guia_vistos/belize/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your papers",
+      "text": "Student papers that are not in English need a translation.",
+      "url": "https://immigration.gov.bz/permits/student-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Renew your visitor permit each month",
+      "text": "Each 30 days costs BZ$200. You cannot take a job with it.",
+      "url": "https://www.riotimesonline.com/belize-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Do not leave a gap",
+      "text": "To count toward permanent residence, your visitor permits must follow each other without a break.",
+      "url": "https://www.expatfocus.com/?p=25261"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Do the medical exam there",
+      "text": "Permanent residence needs a medical exam done in Belize, including an HIV test.",
+      "url": "https://www.riotimesonline.com/belize-visa-residency/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent residence",
+      "text": "Apply in person after 1 year. It takes at least 3 months, and often 6 months to 2 years.",
+      "url": "https://www.expatfocus.com/?p=25261"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Citizenship",
+      "text": "You can ask after 5 years as a permanent resident.",
+      "url": "https://www.expatfocus.com/?p=25261"
+    }
+  ]
+}

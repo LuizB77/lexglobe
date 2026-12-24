@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need a yellow fever certificate and a passport valid for your whole stay.",
+      "url": "https://entrybrief.com/br-passport/gy/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in Guyana",
+        "text": "The employer applies. It lasts up to 3 years and can be renewed.",
+        "url": "https://remotepeople.com/countries/guyana/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Short work permit",
+        "who": "People sent for a project, training or advice",
+        "text": "It lasts a limited number of months.",
+        "url": "https://remotepeople.com/countries/guyana/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Business and investor residence",
+        "who": "People who own or invest in a business there",
+        "text": "The rules depend on the investment. Ask the Home Affairs ministry.",
+        "url": "https://remotepeople.com/countries/guyana/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Family permit",
+        "who": "Family of a worker",
+        "text": "They can apply only after the worker’s permit is stamped in the passport.",
+        "url": "https://www.fragomen.com/insights/guyana-work-permit-processing-time-reduced-new-application-requirements-for-dependents-and-added-restrictions-for-renewal.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Travellers from Brazil need the certificate. Take the vaccine at least 10 days before you go.",
+      "url": "https://entrybrief.com/br-passport/gy/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a job offer, a police record, a medical exam and proof of your skills. Some papers from abroad must be certified.",
+      "url": "https://remotepeople.com/countries/guyana/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the rules before you go",
+      "text": "The government is planning a new migration policy, but nothing had changed by November 2026.",
+      "url": "https://www.riotimesonline.com/guyana-migration-policy-foreign-workers-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not start work before the permit",
+      "text": "Entering without a visa never lets you take paid work.",
+      "url": "https://www.riotimesonline.com/moving-to-guyana-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your tax number",
+      "text": "You need it to open a bank account. The first certificate costs GY$1,000.",
+      "url": "https://www.riotimesonline.com/moving-to-guyana-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about floods before you rent",
+      "text": "Check the drainage, water, security and power bills before you sign.",
+      "url": "https://www.riotimesonline.com/moving-to-guyana-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your health care",
+      "text": "Public care is free but limited. Private hospitals often want cash first.",
+      "url": "https://www.riotimesonline.com/moving-to-guyana-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit in the last month",
+      "text": "A 2023 rule accepts renewals only up to 1 month before the permit ends. Ask if it still applies.",
+      "url": "https://www.fragomen.com/insights/guyana-work-permit-processing-time-reduced-new-application-requirements-for-dependents-and-added-restrictions-for-renewal.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Know when you pay tax",
+      "text": "If you stay more than 183 days in a year, you can be taxed on income from any country.",
+      "url": "https://www.riotimesonline.com/moving-to-guyana-2026/"
+    }
+  ]
+}

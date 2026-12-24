@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa to visit. The officer decides your stay, often 30 days, and you can extend up to 90. You need a yellow fever certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/bahamas/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in the Bahamas",
+        "text": "The job must usually be advertised to Bahamians first. The top yearly fee is US$16,275.",
+        "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+      },
+      {
+        "name": "Permit to live there",
+        "who": "Students and family of a resident",
+        "text": "It costs US$3,000, plus US$300 for each dependant. It does not let you work.",
+        "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+      },
+      {
+        "name": "Home owner permit",
+        "who": "People who own a home there",
+        "text": "It costs US$1,000 a year, plus a US$200 processing fee. It gives no right to work.",
+        "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+      },
+      {
+        "name": "Permanent residence by investment",
+        "who": "People who invest US$1 million",
+        "text": "You must keep the investment for 10 years and spend 90 days a year there.",
+        "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Take it at least 10 days before you travel, and carry the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/bahamas/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check if you need a US visa",
+      "text": "You need one if your flight connects in the United States.",
+      "url": "https://mundialvistos.com.br/guia_vistos/bahamas/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Wait outside the country",
+      "text": "People asking for a first home owner permit or permit to live there must wait abroad for the answer.",
+      "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the remote work permit",
+      "text": "A 1-year permit called BEATS is still advertised for US$1,025, but it was missing from the official fee list in December 2026.",
+      "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not work as a visitor",
+      "text": "Visitors cannot take paid work. You may need to show a return ticket and money.",
+      "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Need more time?",
+      "text": "Ask before your stamp ends. There is an interview and a US$200 fee.",
+      "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Agree the notice in your lease",
+      "text": "Write down how much notice each side must give and when the deposit comes back.",
+      "url": "https://www.expatfocus.com/bahamas/guide/bahamas-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Prepare for hurricanes",
+      "text": "The season goes from June to November. Keep water at home and follow official alerts.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahamas/safety-and-security"
+    }
+  ]
+}
