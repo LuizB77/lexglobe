@@ -333,7 +333,6 @@ export default function HomePage() {
             setRoute(nextRoute)
           }}
           onOpenRoute={() => openRoute(route)}
-          onOpenGuide={code => openGuide(code)}
         />
       )}
 
