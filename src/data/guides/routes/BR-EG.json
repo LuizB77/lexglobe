@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You can get it at the airport or online before you travel, for up to 30 days. The online one costs US$30. Your passport must be valid for at least 6 months.",
+      "url": "https://www.visarequirements.info/countries/brazil/egypt/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and residence",
+        "who": "People hired by a company in Egypt",
+        "text": "Most permits last 1 year or less and can be renewed. You need both the permit and the right residence.",
+        "url": "https://www.mondaq.com/work-visas/1836960/work-permits-and-residency-for-foreign-employees-in-egypt"
+      },
+      {
+        "name": "Property residence",
+        "who": "People who buy a home in Egypt",
+        "text": "A home worth US$50,000 gives 1 year, US$100,000 gives 3 years and US$200,000 gives 5 years. Confirm the amounts, because they change.",
+        "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+      },
+      {
+        "name": "Student residence",
+        "who": "People accepted by a school or university",
+        "text": "It lasts 1 year and can be renewed. You must show that you can support yourself.",
+        "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "People with a pension or steady income",
+        "text": "It lasts 1 to 5 years. You also need health insurance.",
+        "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husband, wife, children and parents of Egyptians or long-term residents",
+        "text": "It lasts 1 to 5 years. It does not let you work without a separate permit.",
+        "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Egypt asks for the certificate from people coming from Brazil. Take the vaccine at least 10 days before you travel.",
+      "url": "https://mundialvistos.com.br/guia_vistos/egito/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa",
+      "text": "If you get it at the airport, take cash, your return ticket and proof of where you will stay.",
+      "url": "https://mundialvistos.com.br/guia_vistos/egito/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate and legalise papers",
+      "text": "Papers from Brazil usually need a sworn translation and legalisation. Egypt is not in the Apostille agreement.",
+      "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not work before the permit",
+      "text": "Your employer cannot hire you without a licence from the ministry.",
+      "url": "https://taxnews.ey.com/news/2025-1555-egypt-enacts-new-labor-law-with-changes-affecting-employers-beginning-1-september-2025"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for residence",
+      "text": "Most people apply at the immigration office in Abbassiya, Cairo. It can take many weeks, and the office may keep your passport.",
+      "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a lease in two languages",
+      "text": "The Arabic text is the one that counts in court. Ask for proof that the owner can rent the home.",
+      "url": "https://www.expatfocus.com/egypt/guide/egypt-finding-property-to-rent"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Buy health insurance",
+      "text": "Emergency care in public hospitals is mostly free, but treatment after that can be expensive.",
+      "url": "https://www.gov.uk/guidance/living-in-egypt--3"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Take your passport, visa or residence permit, photos and proof of address.",
+      "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit early",
+      "text": "Ask at least 2 months before it ends.",
+      "url": "https://www.mondaq.com/work-visas/1836960/work-permits-and-residency-for-foreign-employees-in-egypt"
+    }
+  ]
+}

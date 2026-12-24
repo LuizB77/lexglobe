@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 the UK advises against all travel to Gaza, parts of northern Israel and parts of the West Bank. Flights can stop with little warning. Check the latest advice before you book.",
+      "url": "https://gov.uk/foreign-travel-advice/israel"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "Since April 2026 it is 6,443.85 shekels a month for full-time work.",
+      "url": "https://www.easyaliyah.com/blog/cost-of-living-in-israel-2026-a-complete-guide-for-expats-and-new-immigrants"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 42 hours. The first 2 extra hours in a day pay 125%, and after that 150%.",
+      "url": "https://www.expatfocus.com/israel/guide/israel-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 12 working days a year at first, and more after some years.",
+      "url": "https://www.expatfocus.com/israel/guide/israel-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Pension",
+      "text": "Employees must join a pension fund. You pay about 6% of your salary and the employer pays about 6% to 7.5%.",
+      "url": "https://www.expatfocus.com/israel/guide/israel-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Rent deposit",
+      "text": "It cannot be more than 3 months’ rent, or a third of the rent for the whole lease if that is lower. You should get it back within 60 days.",
+      "url": "https://www.expatfocus.com/israel/guide/israel-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tel Aviv",
+        "studio": null,
+        "one": 7500,
+        "three": 12500,
+        "pay": null
+      },
+      {
+        "name": "Jerusalem",
+        "studio": null,
+        "one": 5750,
+        "three": 9500,
+        "pay": null
+      }
+    ],
+    "food": 1525,
+    "utilities": 1040,
+    "transport": 310,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 3.317,
+    "note": "Tel Aviv rents are for the centre in February 2026. Outside it, one bedroom costs about 5,500 shekels. Jerusalem rents are the middle of a 2025 price range. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Tel Aviv rents and bills, February 2026",
+        "url": "https://www.expatarrivals.com/israel/cost-of-living-in-israel"
+      },
+      {
+        "what": "Jerusalem rents, 2025",
+        "url": "https://www.expatfocus.com/israel/guide/israel-property-rental-prices"
+      },
+      {
+        "what": "Food and transit pass, 2026",
+        "url": "https://citycost.org/tel-aviv-yafo/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

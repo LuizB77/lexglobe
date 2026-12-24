@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need a passport valid for at least 6 months, a return ticket, and proof of where you will stay and of money.",
+      "url": "https://mundialvistos.com.br/guia_vistos/marrocos/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People hired by a company in Morocco",
+        "text": "The employer usually has to show that no local worker fits the job. Then the ministry approves the contract. All of it takes about 3 to 5 months.",
+        "url": "https://upsilon-consulting.com/en/hiring-foreign-employee-etranger/"
+      },
+      {
+        "name": "Visitor residence",
+        "who": "Retired people and others who live on their own money",
+        "text": "You show enough money and sign a promise not to work in Morocco.",
+        "url": "https://www.expatfocus.com/morocco/guide/morocco-visas"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a recognised school or university",
+        "text": "You need proof that you were accepted.",
+        "url": "https://www.expatfocus.com/morocco/guide/morocco-visas"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husband or wife of a Moroccan citizen",
+        "text": "You prove the marriage. It does not give the right to work by itself.",
+        "url": "https://www.expatfocus.com/morocco/guide/morocco-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Carry your yellow fever certificate",
+      "text": "One visa guide says Morocco asks for it from people coming from Brazil, and another says it does not. Taking it is safer.",
+      "url": "https://entrybrief.com/br-passport/ma/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the long-stay visa in Brazil",
+      "text": "If you will work, study or join family, apply at the Moroccan consulate before you travel.",
+      "url": "https://www.expatfocus.com/morocco/guide/morocco-visas"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not count on a nomad visa",
+      "text": "Morocco does not have one. If you stay more than 90 days, you need a residence card.",
+      "url": "https://www.riotimesonline.com/morocco-digital-nomad-visa-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Collect papers for the residence card",
+      "text": "You need photos, proof of address, a medical certificate, a police record and proof of money.",
+      "url": "https://riotimesonline.com/morocco-visa-residency"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for the residence card",
+      "text": "Do it in person before your first 90 days end. In cities, go to the police office for foreigners.",
+      "url": "https://riotimesonline.com/morocco-visa-residency"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "You usually need a paper from a Moroccan bank to prove your money for the residence card.",
+      "url": "https://riotimesonline.com/morocco-visa-residency"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Arrange health cover",
+      "text": "Workers join the public system, called AMO. It pays back only part of the cost, and private clinics charge you directly.",
+      "url": "https://www.riotimesonline.com/moving-to-morocco-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not stay away too long",
+      "text": "Your residence card ends if you are out of Morocco for 6 months.",
+      "url": "https://riotimesonline.com/morocco-visa-residency"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Learn some French",
+      "text": "Offices, companies and schools use it. English is not enough at a government counter.",
+      "url": "https://www.riotimesonline.com/moving-to-morocco-2026/"
+    }
+  ]
+}

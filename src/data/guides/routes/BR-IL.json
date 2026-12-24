@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa, but must get an online permit called ETA-IL before boarding. Your passport should be valid for at least 6 months.",
+      "url": "https://mundialvistos.com.br/guia_vistos/israel/"
+    },
+    "paths": [
+      {
+        "name": "Immigration under the Law of Return (aliyah)",
+        "who": "Jews, and children and grandchildren of Jews, with their husbands or wives",
+        "text": "You apply through the Jewish Agency and need papers that prove the family link. It usually takes 3 to 6 months.",
+        "url": "https://www.jewishagency.org/aliyah/"
+      },
+      {
+        "name": "Foreign expert visa (B/1)",
+        "who": "Specialists hired by a company in Israel",
+        "text": "In 2026 the salary must be at least 27,132 shekels a month before tax.",
+        "url": "https://meitar.com/en/media/israeli-immigration-law-update-january-2026/"
+      },
+      {
+        "name": "High-tech visa",
+        "who": "Specialists hired by an approved technology company",
+        "text": "It is for people who can visit without a visa. The same minimum salary applies. It lasts up to 1 year and can be renewed up to 5 years.",
+        "url": "https://www.imidaily.com/israel-foreign-high-tech-experts/"
+      },
+      {
+        "name": "Student visa (A/2)",
+        "who": "People in a course of at least one semester",
+        "text": "It lasts up to 1 year and can be renewed. In general, you cannot work with it.",
+        "url": "https://international.tau.ac.il/student-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the safety advice",
+      "text": "Going against official advice can cancel your travel insurance. Read it again just before you fly.",
+      "url": "https://gov.uk/foreign-travel-advice/israel"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your ETA-IL",
+      "text": "Apply online at least 72 hours before you travel. Sites disagree on the price, so check it on the official page.",
+      "url": "https://entrybrief.com/br-passport/il/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the student visa in Brazil",
+      "text": "Students must get it before they arrive. Start about 2 months ahead at the Israeli embassy or consulate.",
+      "url": "https://international.tau.ac.il/student-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect papers for aliyah",
+      "text": "You need legalised birth, marriage and police papers, and proof of the link to Judaism.",
+      "url": "https://www.jewishagency.org/aliyah/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your ID card",
+      "text": "New immigrants should book at the Interior Ministry soon, because dates are hard to get. The first card with fingerprints is free.",
+      "url": "https://www.nbn.org.il/your-first-steps-after-making-aliyah/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Open a bank account",
+      "text": "New immigrants need one to receive the government’s money for the first months, called Sal Klita.",
+      "url": "https://www.nbn.org.il/your-first-steps-after-making-aliyah/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Choose a health fund",
+      "text": "New immigrants register at the airport or ministry, then finish at a branch. Buy the extra plan in the first 90 days to avoid waiting periods.",
+      "url": "https://www.nbn.org.il/your-first-steps-after-making-aliyah/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Prepare a rent guarantee",
+      "text": "Many owners want one or two Israeli guarantors. If you know nobody, offer a bank guarantee.",
+      "url": "https://www.expatfocus.com/israel/guide/israel-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Exchange your driving licence",
+      "text": "New immigrants have 5 years from the date of arrival to change it.",
+      "url": "https://www.nbn.org.il/your-first-steps-after-making-aliyah/"
+    }
+  ]
+}

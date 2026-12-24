@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You can get an e-visa online for up to 90 days. It costs US$25 for one entry or US$50 for several, and takes about 3 working days.",
+      "url": "https://www.vietnamtourism.com/pt/visa/brasil"
+    },
+    "paths": [
+      {
+        "name": "Work permit as an expert",
+        "who": "Professionals hired by a company in Vietnam",
+        "text": "You need a degree and 2 years of experience in the area. In fields such as technology, science and finance, 1 year is enough.",
+        "url": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/08/vietnam-new-work-permit-rules-for-foreign-employees"
+      },
+      {
+        "name": "Work permit for managers and technical workers",
+        "who": "Managers, directors and technical staff with a job offer",
+        "text": "The employer applies. The permit lasts up to 2 years and can be extended once for up to 2 more.",
+        "url": "https://www.china-briefing.com/china-outbound-news/working-in-vietnam-as-a-foreign-employee"
+      },
+      {
+        "name": "Student visa (DH)",
+        "who": "People accepted by a school or university",
+        "text": "It lasts up to 12 months and can be extended. To work, you also need a work permit or an exemption.",
+        "url": "https://en.vnu.edu.vn/visa-post36704.html"
+      },
+      {
+        "name": "Family visa (TT)",
+        "who": "Close family of people who qualify",
+        "text": "It lasts up to 1 year.",
+        "url": "https://www.china-briefing.com/china-outbound-news/working-in-vietnam-as-a-foreign-employee"
+      },
+      {
+        "name": "Investor visa (DT)",
+        "who": "People who invest in a business in Vietnam",
+        "text": "There are four levels, lasting from 1 to 5 years.",
+        "url": "https://www.china-briefing.com/china-outbound-news/working-in-vietnam-as-a-foreign-employee"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Legalise your papers",
+      "text": "Diplomas, references and police checks for the work permit must be legalised in the country that issued them.",
+      "url": "https://www.gov.uk/guidance/living-in-vietnam"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Wait for the work permit",
+      "text": "The employer applies 10 to 60 days before you start. Working without the permit can bring a fine and removal from the country.",
+      "url": "https://www.china-briefing.com/china-outbound-news/working-in-vietnam-as-a-foreign-employee"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Use the official e-visa site",
+      "text": "The address is evisa.gov.vn. Other sites are middlemen and charge extra.",
+      "url": "https://www.vietnamtourism.com/pt/visa/brasil"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Carry your yellow fever certificate",
+      "text": "Vietnam may ask for it from people arriving from Brazil.",
+      "url": "https://mundialvistos.com.br/guia_vistos/vietna/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "The police must know where you live within 24 hours of arrival. Hotels usually do this. In a rented home, ask the landlord for proof.",
+      "url": "https://www.gov.uk/guidance/living-in-vietnam"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check who owns the home",
+      "text": "Ask to see the ownership paper, called the Red Book, before you pay anything.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-finding-property-to-rent"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a lease in two languages",
+      "text": "It must be in Vietnamese and English. The Vietnamese text is the one that counts, so have someone check it.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-finding-property-to-rent"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Buy health insurance",
+      "text": "Private hospitals may be a better choice than public ones, so get a plan that covers them.",
+      "url": "https://www.gov.uk/guidance/living-in-vietnam"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Change your driving licence",
+      "text": "Residents can usually do it without a new test. You need at least 3 months left on your residence document.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-driving-licenses"
+    }
+  ]
+}

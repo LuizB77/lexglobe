@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa from a Saudi embassy or consulate before they travel. The online tourist visa is not open to people with only a Brazilian passport.",
+      "url": "https://mundialvistos.com.br/noticias/e-visa-para-a-arabia-saudita/"
+    },
+    "paths": [
+      {
+        "name": "Work visa and residence permit (iqama)",
+        "who": "People hired by a company in Saudi Arabia",
+        "text": "The employer sponsors you. The job on your permit must match the work you really do.",
+        "url": "https://www.middleeastbriefing.com/news/saudi-arabia-iqama-and-visa-rules-what-changed-in-q1-2026/"
+      },
+      {
+        "name": "Short work visa",
+        "who": "People with a short job",
+        "text": "It lasts up to 180 days. It does not lead to residence and you cannot bring family.",
+        "url": "https://www.expatfocus.com/saudi-arabia/guide/saudi-arabia-visas"
+      },
+      {
+        "name": "Premium residency",
+        "who": "Investors, talented professionals and owners of expensive property",
+        "text": "You do not need a sponsor. The property route asks for a home worth at least 4 million riyals.",
+        "url": "https://www.middleeastbriefing.com/news/saudi-arabia-iqama-and-visa-rules-what-changed-in-q1-2026/"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted for study or research",
+        "text": "Students from 160 countries can apply without a sponsor. Ask the university if Brazil is included.",
+        "url": "https://www.saudigazette.com.sa/article/625553"
+      },
+      {
+        "name": "Family residence permit",
+        "who": "Husband, wife and children of a resident",
+        "text": "The resident pays 400 riyals a month for each person, after the first 90 days.",
+        "url": "https://www.expatfocus.com/saudi-arabia/guide/saudi-arabia-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the safety advice",
+      "text": "Travel against official advice can cancel your insurance. Check your flight before you go to the airport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Contact the Saudi embassy",
+      "text": "Ask which visa you need and how to apply. You must have it before you travel.",
+      "url": "https://www.visarequirements.info/countries/brazil/saudi-arabia/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Certify your papers",
+      "text": "Work visa papers must be certified and, when asked, translated into Arabic.",
+      "url": "https://www.jobbatical.com/blog/saudi-arabia-visa-residence-permit-hr-guide"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your residence permit",
+      "text": "Your employer asks for it after you arrive. It must be ready within 90 days.",
+      "url": "https://www.jobbatical.com/blog/saudi-arabia-visa-residence-permit-hr-guide"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check your health plan",
+      "text": "Ask which hospitals it covers. Basic plans have low limits and often leave out dentists and eye care.",
+      "url": "https://www.expatfocus.com/move/healthcare-in-saudi-arabia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your lease in Ejar",
+      "text": "The owner must do it, but you can start it too. You have 60 days to object to wrong information.",
+      "url": "https://www.kslaw.com/news-and-insights/saudi-arabia-introduces-rent-controls-and-automatic-lease-renewal"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Exchange your driving licence",
+      "text": "Ask your sponsor if your Brazilian licence can be exchanged for a Saudi one.",
+      "url": "https://www.gov.uk/guidance/living-in-saudi-arabia"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Give notice on time",
+      "text": "Leases renew by themselves unless you or the owner gives notice at least 60 days before the end.",
+      "url": "https://www.kslaw.com/news-and-insights/saudi-arabia-introduces-rent-controls-and-automatic-lease-renewal"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Premium residents need a work permit",
+      "text": "Since June 2026, people with premium residency must also get a permit to work.",
+      "url": "https://taxnews.ey.com/news/2026-1385-saudi-arabia-updates-instant-work-visa-limits-and-introduces-work-permit-requirement-for-premium-residency-holders"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Leave the right way",
+      "text": "You need a final exit visa from your sponsor. Pay debts and fines and close bank accounts first.",
+      "url": "https://www.gov.uk/guidance/living-in-saudi-arabia"
+    }
+  ]
+}
