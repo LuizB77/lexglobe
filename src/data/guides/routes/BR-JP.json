@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians with a chip passport can visit for up to 90 days without a visa, until September 29, 2029. Paid work is not allowed.",
+      "url": "https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html"
+    },
+    "paths": [
+      {
+        "name": "Working holiday",
+        "who": "Brazilians aged 18 to 30",
+        "text": "New since December 1, 2026. You can stay up to one year and take side jobs to support the trip.",
+        "url": "https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html"
+      },
+      {
+        "name": "Family of Japanese descendants",
+        "who": "Spouses of a Japanese citizen's child",
+        "text": "A specific visa. You need your marriage certificate, your spouse's birth certificate and the Japanese parent's family register. Apply through the consulate in Brazil.",
+        "url": "https://www.sp.br.emb-japan.go.jp/files/000236340.pdf"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check that your passport has a chip",
+      "text": "Only chip passports get the 90-day visa-free visit. With an older passport you need a visa first.",
+      "url": "https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your residence card",
+      "text": "People staying mid or long term are issued one. It shows your identity, address and visa status.",
+      "url": "https://www.jetro.go.jp/en/invest/setting_up/section2/page7/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address within 14 days",
+      "text": "Go to the city office where you live with your residence card. Families also bring marriage or birth certificates.",
+      "url": "https://www.moj.go.jp/isa/content/001450969.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Look out for your My Number letter",
+      "text": "Your 12-digit number arrives by mail two to three weeks after you register. You need it for tax and social security, so keep it private.",
+      "url": "https://www.jetro.go.jp/en/invest/setting_up/section2/page7/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Switch your driving license",
+      "text": "Show that you spent at least three months in the country that issued it. You need a Japanese translation, then pass an eyesight check, a rules test and a driving test.",
+      "url": "https://english.jaf.or.jp/use-jaf-more/drive-in-japan/foreign-nationals-license"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report every new address within 14 days",
+      "text": "Each time you move, take your residence card to the city office of your new home.",
+      "url": "https://www.jetro.go.jp/en/invest/setting_up/section2/page7/"
+    }
+  ]
+}

@@ -1,9 +1,5 @@
-const COUNTRIES = [
-  { code: 'BR', name: 'Brazil', label: '🇧🇷 Brazil' },
-  { code: 'PT', name: 'Portugal', label: '🇵🇹 Portugal' },
-  { code: 'ES', name: 'Spain', label: '🇪🇸 Spain' },
-  { code: 'US', name: 'US', label: '🇺🇸 US' },
-]
+import CountryOptions from '../ui/CountryOptions'
+import { getCountry } from '../../utils/guides'
 
 function CountrySelect({ label, value, taken, onChange }) {
   return (
@@ -19,20 +15,16 @@ function CountrySelect({ label, value, taken, onChange }) {
           focus:border-[#6B8CAE]"
       >
         <option value="" className="bg-[#0d1117]">Choose…</option>
-        {COUNTRIES.map(c => (
-          <option key={c.code} value={c.code} disabled={c.code === taken} className="bg-[#0d1117]">
-            {c.label}
-          </option>
-        ))}
+        <CountryOptions taken={taken} />
       </select>
     </label>
   )
 }
 
-export default function RoutePicker({ from, to, onChange, showAction = false, onOpenPacket }) {
-  const fromName = COUNTRIES.find(c => c.code === from)?.name
-  const toName = COUNTRIES.find(c => c.code === to)?.name
-  const canOpenPacket = Boolean(showAction && fromName && toName && from !== to)
+export default function RoutePicker({ from, to, onChange, showAction = false, onOpenRoute }) {
+  const fromName = getCountry(from)?.name
+  const toName = getCountry(to)?.name
+  const canOpenRoute = Boolean(showAction && fromName && toName && from !== to)
 
   return (
     // Wrapper ignores pointer events so the globe stays draggable around the card
@@ -64,10 +56,10 @@ export default function RoutePicker({ from, to, onChange, showAction = false, on
         )}
       </div>
 
-      {canOpenPacket && (
+      {canOpenRoute && (
         <button
           type="button"
-          onClick={onOpenPacket}
+          onClick={onOpenRoute}
           className="pointer-events-auto px-4 py-2 rounded-full text-xs sm:text-sm font-semibold
             text-[#6B8CAE] border border-[#6B8CAE] transition-colors"
           style={{

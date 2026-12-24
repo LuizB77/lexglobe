@@ -1,0 +1,40 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Renting a home",
+      "text": "Budget 4 to 6 months of rent up front: a deposit, key money (a gift to the landlord), the first month, an agent fee and a guarantor company fee.",
+      "url": "https://wise.com/en-jp/blog/renting-in-japan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You count as a non-resident for tax until you have a home in Japan or have lived there for a year. Until then you pay tax only on income earned in Japan.",
+      "url": "https://www.nta.go.jp/english/taxes/individual/12006.htm"
+    },
+    {
+      "topic": "Driving",
+      "text": "A foreign license stops being valid one year after you enter Japan. International permits count only if issued under the 1949 Geneva Convention. Permits under the 1968 Vienna Convention are not valid.",
+      "url": "https://english.jaf.or.jp/use-jaf-more/drive-in-japan"
+    }
+  ],
+  "costs": {
+    "cities": [
+      { "name": "Tokyo", "studio": 111000, "one": 188000, "three": null, "pay": 333000 },
+      { "name": "Osaka", "studio": 66000, "one": 103000, "three": null, "pay": 268000 },
+      { "name": "Sapporo", "studio": 47000, "one": 57000, "three": null, "pay": null }
+    ],
+    "food": 49321,
+    "utilities": 13333,
+    "transport": 19334,
+    "transport_label": "Transport and phone",
+    "per_usd": 161.4,
+    "pay_note": "Pay is worked out as 72.5% of average gross pay, since the source says most people keep 70 to 75%.",
+    "note": "No three-bedroom rent was found. Food, power and transport are national averages for one person in 2025.",
+    "sources": [
+      { "what": "Rents, LIFULL HOME'S figures, December 2025", "url": "https://wise.com/en-jp/blog/renting-in-japan" },
+      { "what": "Food, power and transport, 2025 household survey", "url": "https://selectra.jp/en/life-in-japan/cost-of-living" },
+      { "what": "Average pay, 2025", "url": "https://housingjapan.com/blog/average-salary-in-japan-and-tokyo/" },
+      { "what": "Exchange rate, December 18, 2026", "url": "https://www.mufgresearch.com/fx/jpy-weekly-21-december-2026/" }
+    ]
+  }
+}

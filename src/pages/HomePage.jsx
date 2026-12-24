@@ -1,13 +1,15 @@
-import { useState, useRef, useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useState, useRef, useEffect, useCallback } from 'react'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import GlobeView from '../components/globe/GlobeView'
 import { COUNTRY_ACCENTS, withAlpha } from '../components/globe/countryAccents'
-import ComingSoonPanel from '../components/panels/ComingSoonPanel'
+import CountryGuidePanel from '../components/panels/CountryGuidePanel'
 import AuthModal from '../components/ui/AuthModal'
 import HeroOverlay from '../components/ui/HeroOverlay'
 import RoutePicker from '../components/globe/RoutePicker'
 import { useAuth } from '../context/AuthContext'
+import { travelPackets } from '../data/travelPackets'
+import { LIBRARY_CODES, getCountry } from '../utils/guides'
 
 const COUNTRY_PANEL_DATA = {
   BR: { flag: '🇧🇷', name: 'Brasil', subtitle: '6 legal codes · 4,281 articles', img: '/illustrations/brazil-hover.png', cta: 'Enter Law Library →' },
@@ -16,7 +18,7 @@ const COUNTRY_PANEL_DATA = {
   US: { flag: '🇺🇸', name: 'United States', subtitle: '10 legal codes · Constitution, Criminal, Civil Rights +', img: '/illustrations/usa-hover.png', cta: 'Explore US Law →' },
 }
 
-function CountryHoverPanel({ visible, countryCode, onEnter }) {
+function CountryHoverPanel({ visible, countryCode, onEnter, onOpenGuide }) {
   const data = COUNTRY_PANEL_DATA[countryCode]
   if (!data) return null
   const accent = COUNTRY_ACCENTS[countryCode]
@@ -81,6 +83,12 @@ function CountryHoverPanel({ visible, countryCode, onEnter }) {
           >
             {data.cta}
           </button>
+          <button
+            onClick={onOpenGuide}
+            className="w-full mt-1 rounded-xl text-sm font-medium min-h-[44px] text-white/70 hover:text-white transition-colors"
+          >
+            Moving guide
+          </button>
         </div>
       </div>
     </div>
@@ -119,11 +127,20 @@ function TapHint() {
   )
 }
 
+// The passport a guide is written for: the one last chosen, but never the country itself
+function passportFor(code, preferred) {
+  const choices = [preferred, localStorage.getItem('lexglobe_passport'), 'BR', 'US']
+  return choices.find(c => c && c !== code && getCountry(c))
+}
+
 export default function HomePage() {
   const navigate = useNavigate()
   const { user } = useAuth()
   const globeRef = useRef()
-  const [comingSoonCountry, setComingSoonCountry] = useState(null)
+  // An open guide lives in the address (/?guide=JP&from=BR), so it can be shared
+  const [params, setParams] = useSearchParams()
+  const guideCode = getCountry(params.get('guide'))?.code || null
+  const guideFrom = guideCode && passportFor(guideCode, params.get('from'))
   const [transitioning, setTransitioning] = useState(false)
   const [isZooming, setIsZooming] = useState(false)
   const [brazilHovered, setBrazilHovered] = useState(false)
@@ -135,6 +152,7 @@ export default function HomePage() {
   const [route, setRoute] = useState({ from: '', to: '' })
   const [routeLanded, setRouteLanded] = useState(false)
   const [showHero, setShowHero] = useState(() => {
+    if (params.get('guide')) return false
     const lastVisit = localStorage.getItem('lexglobe_last_visit')
     if (!lastVisit) return true
     const hoursSince = (Date.now() - parseInt(lastVisit)) / (1000 * 60 * 60)
@@ -146,6 +164,31 @@ export default function HomePage() {
     setShowHero(false)
   }
   const isMobile = window.innerWidth < 768
+
+  function clearHover() {
+    setBrazilHovered(false)
+    setPortugalHovered(false)
+    setSpainHovered(false)
+    setUsaHovered(false)
+  }
+
+  function openGuide(code, from) {
+    clearHover()
+    setParams({ guide: code, from: passportFor(code, from) }, { replace: Boolean(guideCode) })
+  }
+
+  const closeGuide = useCallback(() => setParams({}), [setParams])
+
+  function handlePassportChange(from) {
+    localStorage.setItem('lexglobe_passport', from)
+    openGuide(guideCode, from)
+  }
+
+  // The four library routes have their own travel packet; every other pair opens the guide
+  function openRoute({ from, to }) {
+    if (travelPackets[`${from}-${to}`]) navigate(`/travel/${from}/${to}`)
+    else openGuide(to, from)
+  }
 
   function enterCountry(country, globeInstance) {
     const latMap = {
@@ -173,15 +216,12 @@ export default function HomePage() {
   }
 
   function handleCountryClick(country, globeInstance) {
-    if (!country.active) {
-      setComingSoonCountry(country)
+    if (!LIBRARY_CODES.includes(country.code)) {
+      openGuide(country.code)
       return
     }
     if (!user) {
-      setBrazilHovered(false)
-      setPortugalHovered(false)
-      setSpainHovered(false)
-      setUsaHovered(false)
+      clearHover()
       setAuthModal({ country, globeInstance })
       return
     }
@@ -204,8 +244,8 @@ export default function HomePage() {
       'codigoProcessoPenal', 'codigoProcessoCivil', 'codigoComercial', 'codigoEstrada']
   }
 
-  // Countries that keep their flag without a hover: tapped, being signed in to
-  // or entered, or picked as a route end
+  // Countries that stay highlighted without a hover: tapped, being signed in to
+  // or entered, picked as a route end, or open as a guide
   const selectedCodes = [
     isMobile && brazilHovered && 'BR',
     isMobile && portugalHovered && 'PT',
@@ -215,6 +255,7 @@ export default function HomePage() {
     enteringCode,
     route.from,
     route.to,
+    guideCode,
   ].filter(Boolean).join(',')
 
   return (
@@ -224,7 +265,7 @@ export default function HomePage() {
       <GlobeView
         onCountryClick={handleCountryClick}
         onCountryHover={(country) => {
-          if (isMobile) return
+          if (isMobile || guideCode) return
           setBrazilHovered(country?.code === 'BR')
           setPortugalHovered(country?.code === 'PT')
           setSpainHovered(country?.code === 'ES')
@@ -232,7 +273,8 @@ export default function HomePage() {
         }}
         globeRef={globeRef}
         selectedCodes={selectedCodes}
-        showControls={!showHero && !authModal && !comingSoonCountry}
+        showControls={!showHero && !authModal && !guideCode}
+        focusCode={guideCode}
         route={route}
         zooming={isZooming}
         onRouteLandedChange={setRouteLanded}
@@ -257,10 +299,8 @@ export default function HomePage() {
             setBrazilHovered(false)
             setPortugalHovered(false)
             setSpainHovered(false)
-          } else if (country?.active) {
-            handleCountryClick(country, globeRef.current)
           } else {
-            setComingSoonCountry(country)
+            handleCountryClick(country, globeRef.current)
           }
         }}
       />
@@ -282,8 +322,8 @@ export default function HomePage() {
         <HeroOverlay onDismiss={handleHeroDismiss} />
       )}
 
-      {/* Hidden under the hero, auth modal and coming-soon panel */}
-      {!showHero && !authModal && !comingSoonCountry && (
+      {/* Hidden under the hero, auth modal and country guide */}
+      {!showHero && !authModal && !guideCode && (
         <RoutePicker
           from={route.from}
           to={route.to}
@@ -292,23 +332,26 @@ export default function HomePage() {
             setRouteLanded(false)
             setRoute(nextRoute)
           }}
-          onOpenPacket={() => navigate(`/travel/${route.from}/${route.to}`)}
+          onOpenRoute={() => openRoute(route)}
         />
       )}
 
       <CountryHoverPanel
         visible={brazilHovered && !authModal}
         countryCode="BR"
+        onOpenGuide={() => openGuide('BR')}
         onEnter={() => handleCountryClick(brazilCountry, globeRef.current)}
       />
       <CountryHoverPanel
         visible={portugalHovered && !authModal}
         countryCode="PT"
+        onOpenGuide={() => openGuide('PT')}
         onEnter={() => handleCountryClick(portugalCountry, globeRef.current)}
       />
       <CountryHoverPanel
         visible={spainHovered && !authModal}
         countryCode="ES"
+        onOpenGuide={() => openGuide('ES')}
         onEnter={() => handleCountryClick(
           { code: 'ES', name: 'Spain', nameLocal: 'España', flag: '🇪🇸', active: true,
             codes: ['constitucionES', 'codigoPenalES', 'codigoCivilES', 'estatutoTrabajadores'] },
@@ -318,6 +361,7 @@ export default function HomePage() {
       <CountryHoverPanel
         visible={usaHovered && !authModal}
         countryCode="US"
+        onOpenGuide={() => openGuide('US')}
         onEnter={() => handleCountryClick(
           { code: 'US', name: 'United States', nameLocal: 'United States',
             flag: '🇺🇸', active: true,
@@ -347,10 +391,13 @@ export default function HomePage() {
         />
       )}
 
-      {comingSoonCountry && (
-        <ComingSoonPanel
-          country={comingSoonCountry}
-          onClose={() => setComingSoonCountry(null)}
+      {guideCode && (
+        <CountryGuidePanel
+          code={guideCode}
+          from={guideFrom}
+          onFromChange={handlePassportChange}
+          onCountryChange={code => openGuide(code)}
+          onClose={closeGuide}
         />
       )}
     </div>

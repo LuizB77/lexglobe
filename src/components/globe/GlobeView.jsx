@@ -2,20 +2,45 @@ import { useEffect, useRef, useState, useCallback } from 'react'
 import Globe from 'react-globe.gl'
 import * as THREE from 'three'
 import * as solar from 'solar-calculator'
-import countries from '../../data/countries.json'
 import useRouteArc from './useRouteArc'
 import { COUNTRY_ACCENTS, withAlpha } from './countryAccents'
-import { getFlagMaterial } from './flagMaterials'
+import { countryCoords } from './routeGeometry'
+import { LIBRARY_CODES, WORLD, getCountry, hasGuide } from '../../utils/guides'
 import GlobeControls from './GlobeControls'
 
-const ACTIVE_CODES = new Set(
-  countries.filter(c => c.active).map(c => c.code)
-)
+const ACTIVE_CODES = new Set(LIBRARY_CODES)
+
+// Border shapes are matched to countries by their ISO number. Kosovo has none.
+const CODE_BY_ID = new Map(WORLD.filter(c => c.id).map(c => [c.id, c.code]))
+function getCountryCode(feat) {
+  if (!feat) return null
+  if (feat.properties?.name === 'Kosovo') return 'XK'
+  return CODE_BY_ID.get(String(feat.id ?? '').padStart(3, '0')) || null
+}
+
+// Countries too small to have a border shape are picked by distance to their flag
+const SMALL_COUNTRIES = WORLD.filter(c => c.small)
+function smallCountryAt({ lat, lng }, reach) {
+  let nearest = null
+  let best = reach
+  for (const c of SMALL_COUNTRIES) {
+    const dLng = ((lng - c.lng + 540) % 360) - 180
+    const distance = Math.hypot(lat - c.lat, dLng * Math.cos(lat * Math.PI / 180))
+    if (distance < best) {
+      best = distance
+      nearest = c
+    }
+  }
+  return nearest
+}
 
 // NASA Blue Marble (day) and Black Marble 2016 (night), served from public/
 const earthTextureUrls = size => [`/textures/earth-day-${size}.jpg`, `/textures/earth-night-${size}.jpg`]
+// Every country's flag in its own outline, built by scripts/build-flag-textures.mjs
+const FLAGS_TEXTURE = '/textures/flags-4k.webp'
 const EARTH_BUMP_TEXTURE = 'https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-topology.png'
 
+const FLAG_OPACITY = 0.6
 const VELOCITY = 0 // 0 = use real current time only, no fast-forward
 
 const dayNightShader = {
@@ -32,6 +57,8 @@ const dayNightShader = {
     #define PI 3.141592653589793
     uniform sampler2D dayTexture;
     uniform sampler2D nightTexture;
+    uniform sampler2D flagTexture; // premultiplied alpha
+    uniform float flagOpacity;
     uniform vec2 sunPosition;
     uniform vec2 globeRotation;
     varying vec3 vNormal;
@@ -75,7 +102,10 @@ const dayNightShader = {
       vec3 cityLight = nightColor.rgb * vec3(1.0, 0.88, 0.66);
       nightColor.rgb = mix(unlit, cityLight, smoothstep(0.18, 0.45, nightColor.r));
       float blendFactor = smoothstep(-0.25, 0.25, intensity);
-      gl_FragColor = mix(nightColor, dayColor, blendFactor);
+      vec4 earth = mix(nightColor, dayColor, blendFactor);
+      vec4 flag = texture2D(flagTexture, vUv) * flagOpacity;
+      flag.rgb *= mix(0.7, 1.0, blendFactor); // flags dim on the night side
+      gl_FragColor = vec4(flag.rgb + earth.rgb * (1.0 - flag.a), 1.0);
     }
   `
 }
@@ -84,14 +114,14 @@ const getPolygonGeometry = feat => feat.geometry
 const getPolygonSideColor = () => null
 
 const INVISIBLE_CAP_MATERIAL = new THREE.MeshBasicMaterial({ visible: false })
-const HOVER_INACTIVE_CAP_MATERIAL = new THREE.MeshBasicMaterial({
+const HIGHLIGHT_CAP_MATERIAL = new THREE.MeshBasicMaterial({
   color: 0xffffff,
   transparent: true,
-  opacity: 0.12,
+  opacity: 0.16,
   side: THREE.DoubleSide,
 })
 
-function buildInactiveBordersLine(features, getCountryCode) {
+function buildInactiveBordersLine(features) {
   const r = 100 * 1.0041
   const rad = Math.PI / 180
   const toPoint = (lng, lat, out) => {
@@ -119,6 +149,7 @@ function buildInactiveBordersLine(features, getCountryCode) {
       for (let i = 0; i < ring.length - 1; i++) {
         const [lng1, lat1] = ring[i]
         const [lng2, lat2] = ring[i + 1]
+        if (Math.abs(lng2 - lng1) > 180) continue // the seam at the 180° line, not a border
         const span = Math.max(Math.abs(lng2 - lng1), Math.abs(lat2 - lat1))
         const steps = span > 5 ? Math.ceil(span / 5) : 1
         for (let s = 0; s < steps; s++) {
@@ -135,7 +166,7 @@ function buildInactiveBordersLine(features, getCountryCode) {
   const material = new THREE.LineBasicMaterial({
     color: 0xffffff,
     transparent: true,
-    opacity: 0.06,
+    opacity: 0.22,
   })
   return new THREE.LineSegments(geometry, material)
 }
@@ -147,7 +178,7 @@ function sunPosAt(dt) {
   return [longitude - solar.equationOfTime(t) / 4, solar.declination(t)]
 }
 
-export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming, onRouteLandedChange, selectedCodes = '', showControls = false }) {
+export default function GlobeView({ onCountryClick, onCountryHover, globeRef: externalRef, onMobileCountryTap, route, zooming, onRouteLandedChange, selectedCodes = '', focusCode = null, showControls = false }) {
   const internalRef = useRef()
   const globeRef = externalRef || internalRef
   const [globeData, setGlobeData] = useState([])
@@ -187,6 +218,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         uniforms: {
           dayTexture: { value: dayTexture },
           nightTexture: { value: nightTexture },
+          flagTexture: { value: null },
+          flagOpacity: { value: 0 },
           sunPosition: { value: new THREE.Vector2() },
           globeRotation: { value: new THREE.Vector2() },
         },
@@ -194,6 +227,14 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         fragmentShader: dayNightShader.fragmentShader,
       })
       setGlobeMaterial(material)
+
+      loader.loadAsync(FLAGS_TEXTURE).then(texture => {
+        if (cancelled) return
+        texture.premultiplyAlpha = true
+        texture.anisotropy = 16
+        material.uniforms.flagTexture.value = texture
+        material.uniforms.flagOpacity.value = FLAG_OPACITY
+      }).catch(err => console.error('Flags failed to load:', err))
 
       return loadPair(window.innerWidth < 768 ? '4k' : '8k').then(([day, night]) => {
         if (cancelled) return
@@ -254,6 +295,10 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   const routeActiveRef = useRef(routeActive)
   const introTimerRef = useRef()
 
+  // An open country guide keeps the globe on that country
+  const focusRef = useRef(focusCode)
+  const heldStill = useCallback(() => routeActiveRef.current || Boolean(focusRef.current), [])
+
   // While a slider is in use nothing else may restart auto-rotate
   const sliderHeldRef = useRef(false)
   const hoveringRef = useRef(false)
@@ -263,7 +308,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   }
   function handleSliderRelease() {
     if (!globeRef.current) return
-    globeRef.current.controls().autoRotate = !routeActiveRef.current && !hoveringRef.current
+    globeRef.current.controls().autoRotate = !heldStill() && !hoveringRef.current
   }
 
   useEffect(() => {
@@ -301,22 +346,33 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   useEffect(() => {
     const globe = globeRef.current
     if (!globeReady || !globe || globeData.length === 0) return
-    globe.controls().autoRotate = !routeActiveRef.current
+    globe.controls().autoRotate = !heldStill()
     globe.controls().autoRotateSpeed = 0.35
     globe.controls().enableZoom = true
     globe.controls().minDistance = 150
     globe.controls().maxDistance = 550
-  }, [globeReady, globeData, globeRef])
+  }, [globeReady, globeData, globeRef, heldStill])
 
   // Initial camera
   useEffect(() => {
     const globe = globeRef.current
-    if (!globeReady || !globe || globeData.length === 0 || routeActiveRef.current) return
+    if (!globeReady || !globe || globeData.length === 0 || heldStill()) return
     introTimerRef.current = setTimeout(() => {
       globe.pointOfView({ lat: -14.2, lng: -51.9, altitude: 1.8 }, 1500)
     }, 600)
     return () => clearTimeout(introTimerRef.current)
-  }, [globeReady, globeData, globeRef])
+  }, [globeReady, globeData, globeRef, heldStill])
+
+  useEffect(() => {
+    focusRef.current = focusCode
+    const globe = globeRef.current
+    if (!globeReady || !globe || routeActiveRef.current) return
+    globe.controls().autoRotate = !focusCode
+    if (!focusCode) return
+    clearTimeout(introTimerRef.current)
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    globe.pointOfView({ ...countryCoords(focusCode), altitude: 1.5 }, reducedMotion ? 0 : 1200)
+  }, [focusCode, globeReady, globeRef])
 
   // Update globeRotation uniform whenever camera moves
   const handleZoom = useCallback(({ lng, lat }) => {
@@ -337,116 +393,100 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     return () => controls.removeEventListener('change', onChange)
   }, [handleZoom, globeData])
 
-  const getCountryCode = useCallback((feat) => {
-    const numericToAlpha2 = {
-      '076': 'BR', '840': 'US', '484': 'MX', '032': 'AR',
-      '276': 'DE', '250': 'FR', '392': 'JP', '356': 'IN',
-      '156': 'CN', '826': 'GB', '124': 'CA', '036': 'AU',
-      '620': 'PT', '380': 'IT', '724': 'ES',
-    }
-    return numericToAlpha2[String(feat?.id ?? '').padStart(3, '0')] || null
-  }, [])
-
   // Render all faint inactive borders in a single batched draw call instead of ~285 separate LineSegments
   useEffect(() => {
     const globe = globeRef.current
     if (!globeReady || !globe || globeData.length === 0) return
     const scene = globe.scene()
     if (!scene) return
-    const borders = buildInactiveBordersLine(globeData, getCountryCode)
+    const borders = buildInactiveBordersLine(globeData)
     scene.add(borders)
     return () => {
       scene.remove(borders)
       borders.geometry.dispose()
       borders.material.dispose()
     }
-  }, [globeReady, globeData, globeRef, getCountryCode])
+  }, [globeReady, globeData, globeRef, heldStill])
 
-  const getCountryData = useCallback((feat) => {
+  const isHighlighted = useCallback(feat => {
     const code = getCountryCode(feat)
-    return countries.find(c => c.code === code) || null
-  }, [getCountryCode])
+    return feat === hoveredFeat || Boolean(code && selectedCodes.includes(code))
+  }, [hoveredFeat, selectedCodes])
 
-  const hoveredId = hoveredFeat?.id
-
-  const polygonCapMaterial = useCallback((feat) => {
-    const code = getCountryCode(feat)
-    const isHovered = feat.id === hoveredId
-    const isActive = code ? ACTIVE_CODES.has(code) : false
-    if (isActive && (isHovered || selectedCodes.includes(code))) {
-      return getFlagMaterial(code, feat.geometry)
-    }
-    if (isHovered && !isActive) return HOVER_INACTIVE_CAP_MATERIAL
-    return INVISIBLE_CAP_MATERIAL
-  }, [hoveredId, selectedCodes, getCountryCode])
+  const polygonCapMaterial = useCallback(
+    feat => (isHighlighted(feat) ? HIGHLIGHT_CAP_MATERIAL : INVISIBLE_CAP_MATERIAL),
+    [isHighlighted],
+  )
 
   const polygonStroke = useCallback((feat) => {
     const code = getCountryCode(feat)
-    const isHovered = feat.id === hoveredId
-    const isActive = code ? ACTIVE_CODES.has(code) : false
-    if (isActive) {
-      const highlighted = isHovered || selectedCodes.includes(code)
-      return withAlpha(COUNTRY_ACCENTS[code], highlighted ? 1 : 0.75)
-    }
-    // Non-hovered inactive borders are rendered in one batched LineSegments object
-    return isHovered ? 'rgba(255,255,255,0.3)' : null
-  }, [getCountryCode, hoveredId, selectedCodes])
+    const highlighted = isHighlighted(feat)
+    if (ACTIVE_CODES.has(code)) return withAlpha(COUNTRY_ACCENTS[code], highlighted ? 1 : 0.75)
+    // Other borders are rendered in one batched LineSegments object
+    return highlighted ? 'rgba(255,255,255,0.85)' : null
+  }, [isHighlighted])
 
-  const polygonAltitude = useCallback((feat) => {
-    const isHovered = feat.id === hoveredId
+  const polygonAltitude = useCallback(
     // ALL countries share the same base altitude now.
     // Only hover state changes altitude, and by a small amount.
-    return isHovered ? 0.01 : 0.004
-  }, [hoveredId])
+    feat => (feat === hoveredFeat ? 0.01 : 0.004),
+    [hoveredFeat],
+  )
 
   const handleHover = useCallback((feat) => {
     const globe = globeRef.current
     hoveringRef.current = Boolean(feat)
-    if (globe) globe.controls().autoRotate = !feat && !routeActiveRef.current && !sliderHeldRef.current
+    if (globe) globe.controls().autoRotate = !feat && !heldStill() && !sliderHeldRef.current
     setHoveredFeat(feat || null)
     document.body.style.cursor = feat ? 'pointer' : 'default'
     if (onCountryHover) {
-      const code = feat ? getCountryCode(feat) : null
-      const data = code ? countries.find(c => c.code === code) : null
-      onCountryHover(data || null)
+      onCountryHover(getCountry(getCountryCode(feat)))
     }
-  }, [getCountryCode, onCountryHover])
+  }, [onCountryHover, heldStill])
 
   const isMobile = window.innerWidth < 768
 
-  const handleClick = useCallback((feat) => {
-    const data = getCountryData(feat)
-    if (!data) return
+  const pickCountry = useCallback((country) => {
+    if (!country) return
     setTimeout(() => {
-      if (globeRef.current && !routeActiveRef.current && !sliderHeldRef.current) globeRef.current.controls().autoRotate = true
+      if (globeRef.current && !heldStill() && !sliderHeldRef.current) globeRef.current.controls().autoRotate = true
     }, 100)
     if (isMobile && onMobileCountryTap) {
-      onMobileCountryTap(data)
+      onMobileCountryTap(country)
     } else {
-      onCountryClick(data, globeRef.current)
+      onCountryClick(country, globeRef.current)
     }
-  }, [getCountryData, onCountryClick, onMobileCountryTap, isMobile])
+  }, [onCountryClick, onMobileCountryTap, isMobile, heldStill])
+
+  const handleClick = useCallback((feat, event, coords) => {
+    pickCountry((coords && smallCountryAt(coords, 0.6)) || getCountry(getCountryCode(feat)))
+  }, [pickCountry])
+
+  // In open sea the reach grows with distance, so island flags stay easy to hit
+  const handleGlobeClick = useCallback((coords) => {
+    const altitude = globeRef.current?.pointOfView().altitude ?? 1.8
+    pickCountry(smallCountryAt(coords, 0.6 + altitude))
+  }, [pickCountry])
 
   const polygonLabel = useCallback(feat => {
-    const data = getCountryData(feat)
-    if (!data) return ''
-    const accent = COUNTRY_ACCENTS[data.code]
-    const dotColor = data.active ? accent : '#666'
-    const textColor = data.active ? '#e5e7eb' : '#666'
-    const label = data.active ? 'Law library available' : 'Coming soon'
-    const dot = data.active ? `<span style="color:${dotColor}">● </span>` : ''
+    const country = getCountry(getCountryCode(feat))
+    if (!country) return ''
+    const library = ACTIVE_CODES.has(country.code)
+    const ready = library || hasGuide(country.code)
+    const accent = COUNTRY_ACCENTS[country.code] || '#6B8CAE'
+    const label = library ? 'Law library available' : ready ? 'Moving guide ready' : 'Guide not written yet'
+    const dot = ready ? `<span style="color:${accent}">● </span>` : ''
     return `<div style="
       background:rgba(5,13,26,0.92);
-      border:1px solid ${accent || 'rgba(96,165,250,0.4)'};
+      border:1px solid ${accent};
       border-radius:10px;padding:8px 14px;
       color:white;font-family:system-ui;font-size:13px;
       pointer-events:none;backdrop-filter:blur(8px)
     ">
-      <span style="font-size:18px">${data.flag || ''}</span>
-      <strong style="margin-left:8px">${data.name}</strong>
-      <div style="color:${textColor};font-size:11px;margin-top:3px">${dot}${label}</div>
+      <strong>${country.name}</strong>
+      <div style="color:${ready ? '#e5e7eb' : '#9ca3af'};font-size:11px;margin-top:3px">${dot}${label}</div>
     </div>`
-  }, [getCountryData])
+  }, [])
 
   if (!globeMaterial) {
     return (
@@ -483,6 +523,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
         enablePointerInteraction={!isFlightAnimating}
         onPolygonHover={handleHover}
         onPolygonClick={handleClick}
+        onGlobeClick={handleGlobeClick}
         onZoom={handleZoom}
         polygonLabel={polygonLabel}
       />
