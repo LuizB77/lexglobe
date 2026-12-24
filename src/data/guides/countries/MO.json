@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low. Watch your wallet in crowds, and in casinos late at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/macao/safety-and-security"
+    },
+    {
+      "topic": "What you post or say",
+      "text": "National security laws also cover things done outside Macau. Police can look at social media and private messages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/macao/safety-and-security"
+    },
+    {
+      "topic": "Rides",
+      "text": "Uber is illegal. Police can act against passengers too, so use licensed taxis.",
+      "url": "https://www.gov.uk/foreign-travel-advice/macao/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is MOP 7,280 a month.",
+      "url": "https://www.niural.com/blog/hiring-in-macau-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 8 hours a day and 48 a week. Extra hours you agree to are paid 20% more.",
+      "url": "https://www.niural.com/blog/hiring-in-macau-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 6 working days a year, starting in your second year.",
+      "url": "https://www.niural.com/blog/hiring-in-macau-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first MOP 144,000 a year is tax-free. After that, rates go up to 12%.",
+      "url": "https://www.niural.com/blog/hiring-in-macau-minimum-wage-and-employment-guide"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Macau",
+        "studio": null,
+        "one": 9681,
+        "three": 16900,
+        "pay": null
+      }
+    ],
+    "food": 3410,
+    "utilities": 1056,
+    "transport": 185,
+    "transport_label": "Macau transit pass",
+    "per_usd": 8.07,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about MOP 8,190 and three about MOP 13,000. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Macau prices and exchange rate, December 2026",
+        "url": "https://citycost.org/macao/"
+      }
+    ]
+  }
+}

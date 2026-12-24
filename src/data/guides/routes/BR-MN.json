@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. Your passport must be valid for at least 6 months.",
+      "url": "https://mundialvistos.com.br/guia_vistos/mongolia/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and visa",
+        "who": "People hired by an employer in Mongolia",
+        "text": "You need both. Each lasts 1 year and can be renewed.",
+        "url": "https://remotepeople.com/countries/mongolia/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest, or who run a company with foreign money",
+        "text": "You need a local sponsor. It can lead to permanent residence.",
+        "url": "https://visaatlas.org/visas/mongolia"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students of a university, language school or trade school",
+        "text": "Your school must support the request.",
+        "url": "https://visaatlas.org/visas/mongolia"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands, wives and some relatives",
+        "text": "The type depends on who you are joining and their own permit.",
+        "url": "https://visaatlas.org/visas/mongolia"
+      },
+      {
+        "name": "Immigrant residence (G)",
+        "who": "People with 3 years of legal stay in a row",
+        "text": "You also need higher studies or special skills, and income of 5 times the minimum wage.",
+        "url": "https://visaatlas.org/visas/mongolia"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the work papers ready",
+      "text": "You need a police record, a medical exam and diplomas translated into Mongolian. The process takes 4 to 8 weeks.",
+      "url": "https://remotepeople.com/countries/mongolia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "Work visas ask for at least 12 months left on it.",
+      "url": "https://remotepeople.com/countries/mongolia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the worker limits",
+      "text": "For 2026, only public offices and international organisations had a limit on foreign staff. Ask about 2027.",
+      "url": "https://www.pwc.com/mn/en/tax_alerts/tax_alert_07_2025.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Make sure you are registered",
+      "text": "Hotels and landlords use an app. If you stay with friends, you must register yourself.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your passport stamped",
+      "text": "Without the entry stamp, you may have trouble leaving.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Workers: get your residence card",
+      "text": "Register within 7 days of arriving, or you can be fined.",
+      "url": "https://remotepeople.com/countries/mongolia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Always carry your passport",
+      "text": "Police do not accept a copy.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew every year",
+      "text": "Ask at least 30 days before your work permit ends. If it ends, you must leave and come back with a new visa.",
+      "url": "https://remotepeople.com/countries/mongolia/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

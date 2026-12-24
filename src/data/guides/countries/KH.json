@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Fake job offers",
+      "text": "Gangs offer easy jobs with high pay, then hold people and take their passports. Be careful with offers in Sihanoukville and near the borders.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia/safety-and-security"
+    },
+    {
+      "topic": "Thai border",
+      "text": "The UK advises against going within 20 km of it. There was heavy fighting in 2025, and the land crossings are closed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia"
+    },
+    {
+      "topic": "Safety",
+      "text": "Hold your bag tightly, as thieves on motorbikes grab them. Outside towns, stay on main paths because of landmines.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Even cannabis is a serious crime. Police raid bars and can test you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is none for most jobs. Clothing and shoe factories must pay US$210 a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/cambodia"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 48 hours over 6 days. Extra hours are paid 1.5 times, and double at night and on Sundays.",
+      "url": "https://www.playroll.com/global-hiring-guides/cambodia"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 18 days a year, after your first year.",
+      "url": "https://www.playroll.com/global-hiring-guides/cambodia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first 1.5 million riels a month are tax-free. Then rates go from 5% to 20%. Non-residents pay 20%.",
+      "url": "https://taxsummaries.pwc.com/cambodia/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Phnom Penh",
+        "studio": null,
+        "one": 2590000,
+        "three": 5980000,
+        "pay": null
+      }
+    ],
+    "food": 1044000,
+    "utilities": 572600,
+    "transport": 40500,
+    "transport_label": "Phnom Penh transit pass",
+    "per_usd": 4062,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 1.9 million riels and three about 4 million. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Phnom Penh prices and exchange rate, December 2026",
+        "url": "https://citycost.org/phnom-penh/"
+      }
+    ]
+  }
+}

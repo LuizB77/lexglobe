@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Watch for pickpockets in markets. Do not go out alone at night in Ulaanbaatar, and use licensed taxis or the UBCab app.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security"
+    },
+    {
+      "topic": "Weather",
+      "text": "It can go from 35°C to 40°C below zero and change fast. Storms and floods are common.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 792,000 tugriks a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/mongolia"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid 1.5 times or given back as time off.",
+      "url": "https://www.playroll.com/global-hiring-guides/mongolia"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 15 working days a year, after 6 months in the job.",
+      "url": "https://www.playroll.com/global-hiring-guides/mongolia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay 10% on the first 120 million tugriks a year, then 15% and 20%. People who are not residents pay 20%.",
+      "url": "https://taxsummaries.pwc.com/mongolia/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Ulaanbaatar",
+        "studio": null,
+        "one": 2274000,
+        "three": 5972000,
+        "pay": null
+      }
+    ],
+    "food": 844000,
+    "utilities": 309000,
+    "transport": 59400,
+    "transport_label": "Ulaanbaatar transit pass",
+    "per_usd": 3593,
+    "note": "Rents are for the centre in November 2026. Outside it, one bedroom costs about 1.7 million tugriks and three about 3.6 million. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Ulaanbaatar prices and exchange rate, November 2026",
+        "url": "https://citycost.org/ulaanbaatar/"
+      }
+    ]
+  }
+}
