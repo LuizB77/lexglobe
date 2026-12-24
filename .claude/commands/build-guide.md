@@ -26,7 +26,7 @@ Use `countries/PT.json` and `routes/BR-PT.json` as the models for shape and tone
 ## What to cover
 
 - `rules`, in this order: Working hours and pay, Renting a home, Income tax, Health care, Driving, Work rights on a visa, Things that surprise newcomers.
-- `costs`: the 3 or 4 largest cities. All amounts are monthly numbers in the local currency. `studio`, `one` and `three` are average rents for a studio, a one-bedroom and a three-bedroom home, and `pay` is typical take-home pay. `food` and `utilities` are for one person, and `transport` is a monthly city pass. `per_usd` is how much of the currency one US dollar buys. Prefer the national statistics office, then large property portals. Use `null` when you find no reliable figure, and say so in `note`.
+- `costs`: the 3 or 4 largest cities. All amounts are monthly numbers in the local currency. `studio`, `one` and `three` are average rents for a studio, a one-bedroom and a three-bedroom home, and `pay` is typical take-home pay. `food` and `utilities` are for one person, and `transport` is a monthly city pass. `per_usd` is how much of the currency one US dollar buys. Prefer the national statistics office, then large property portals. Set `transport` to `0` where it is free. Use `null` when you find no reliable figure, and say so in `note`.
 - `visa.entry`: the rules for a short visit. `visa.paths`: 4 to 6 ways to stay, covering work, study, family or ancestry, investor or remote work, and any special agreement between the two countries.
 - `steps`: 9 to 12 actions with deadlines, each in the stage `Before you leave`, `On arrival`, `First 90 days` or `Ongoing`. Cover documents from the home country, address registration, residence permit, tax number, bank, health cover, driving licence and renewals.
 

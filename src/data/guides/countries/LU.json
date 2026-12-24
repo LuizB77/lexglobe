@@ -49,7 +49,7 @@
     ],
     "food": 424,
     "utilities": 320,
-    "transport": null,
+    "transport": 0,
     "transport_label": "Public transport",
     "per_usd": 0.934,
     "note": "Rents are the middle of the asking prices in October 2026. Across the whole country, a studio averages about €1,100 and a one-bedroom about €1,700. Utilities are for a standard household with internet. Public transport is free.",

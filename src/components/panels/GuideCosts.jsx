@@ -42,7 +42,9 @@ export default function GuideCosts({ costs, country }) {
     [costs.transport_label || 'Getting around', costs.transport],
   ]
   const total = rows.reduce((sum, [, value]) => sum + (value || 0), 0)
-  const complete = rows.every(([, value]) => value)
+  // A cost of 0 means it is free, such as public transport in Luxembourg
+  const known = value => value != null
+  const complete = rows.every(([, value]) => known(value))
   const income = Number(pay) || city.pay
   const left = income ? income - total : null
 
@@ -63,7 +65,9 @@ export default function GuideCosts({ costs, country }) {
         {rows.map(([label, value]) => (
           <div key={label} className="flex justify-between gap-4 py-2 border-b border-white/10">
             <dt className="text-white/80">{label}</dt>
-            <dd className={value ? 'text-white' : 'text-white/60'}>{value ? money(value) : 'No reliable price found'}</dd>
+            <dd className={known(value) ? 'text-white' : 'text-white/60'}>
+              {value === 0 ? 'Free' : known(value) ? money(value) : 'No reliable price found'}
+            </dd>
           </div>
         ))}
         <div className="flex justify-between gap-4 py-3 text-base font-bold text-white">

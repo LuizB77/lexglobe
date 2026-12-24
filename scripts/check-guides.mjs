@@ -45,7 +45,8 @@ function checkCountry(guide) {
     expect(filled(city.name), `${where} is missing "name"`)
     for (const field of ['studio', 'one', 'three', 'pay']) expect(isPrice(city[field]), `${where} "${field}" must be a number above 0, or null`)
   })
-  for (const field of ['food', 'utilities', 'transport', 'per_usd']) expect(isPrice(costs[field]), `costs "${field}" must be a number above 0, or null`)
+  for (const field of ['food', 'utilities', 'transport', 'per_usd']) expect(isPrice(costs[field]) || (field === 'transport' && costs[field] === 0),
+    `costs "${field}" must be a number above 0, or null`)
   checkList(costs.sources, 'sources', 'what', (s, where) => {
     expect(filled(s.what), `${where} is missing "what"`)
     checkUrl(s.url, where)
