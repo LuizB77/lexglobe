@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Avoid the area near the Colombian border, in Darién and Guna Yala. There is a risk of kidnapping and violent crime. Go only with an organised group and tell the police first.",
+      "url": "https://gov.uk/foreign-travel-advice/panama/regional-risks"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 48 hours a week. Extra hours in the day are paid 25% more, and at night 50% more.",
+      "url": "https://www.niural.com/blog/hiring-in-panama-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 30 days after every 11 months of work.",
+      "url": "https://www.niural.com/blog/hiring-in-panama-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Extra salary",
+      "text": "One extra month’s pay is split in 3 parts, paid in April, August and December.",
+      "url": "https://www.niural.com/blog/hiring-in-panama-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Deductions from pay",
+      "text": "About 9.75% goes to social security and 1.25% to education insurance.",
+      "url": "https://www.niural.com/blog/hiring-in-panama-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Rent deposit",
+      "text": "The deposit is kept by the housing ministry, MIVIOT, not by the owner. It can only cover unpaid rent or real damage.",
+      "url": "https://www.riotimesonline.com/panama-lease-tenant-rights-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Panama City",
+        "studio": null,
+        "one": 1068,
+        "three": 1913,
+        "pay": null
+      }
+    ],
+    "food": 296,
+    "utilities": 135,
+    "transport": 23,
+    "transport_label": "Panama City transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre. Cheaper areas start near $747 for one bedroom and $1,223 for three. Food is a country average. Panama uses the US dollar. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Rent, utilities and transport in Panama City",
+        "url": "https://livingcost.org/cost/guatemala-city/panama-city"
+      },
+      {
+        "what": "Food in Panama, 2026",
+        "url": "https://wise.com/us/cost-of-living/panama"
+      }
+    ]
+  }
+}

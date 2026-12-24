@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need a ticket out of the country, and a yellow fever certificate if you fly from Brazil.",
+      "url": "https://entrybrief.com/br-passport/gt/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by a company in Guatemala",
+        "text": "The employer asks for a work permit, which lasts 1 year. You also ask for temporary residence of 1 to 5 years.",
+        "url": "https://livinginguatemala.com/visas-to-guatemala/work-permit-foreigners-guatemala/"
+      },
+      {
+        "name": "Student residence",
+        "who": "People accepted by a recognised school or university",
+        "text": "It lasts as long as the course. It is not a work permit. It costs $25 to apply and $100 a year.",
+        "url": "https://livinginguatemala.com/visas-to-guatemala/student-visa-guatemala/"
+      },
+      {
+        "name": "Retirement or fixed income",
+        "who": "People with a pension or steady income from abroad",
+        "text": "You need US$1,250 a month, plus $300 for each dependant. It leads straight to permanent residence.",
+        "url": "https://www.riotimesonline.com/moving-to-guatemala-2026/"
+      },
+      {
+        "name": "Working for a foreign company",
+        "who": "People paid by an employer abroad",
+        "text": "You need about US$2,000 a month, or $3,000 with dependants.",
+        "url": "https://www.riotimesonline.com/moving-to-guatemala-2026/"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest in the country",
+        "text": "The minimum is US$100,000.",
+        "url": "https://www.riotimesonline.com/moving-to-guatemala-2026/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your police record",
+      "text": "It must be apostilled and translated into Spanish. Papers should usually be less than 6 months old.",
+      "url": "https://livinginguatemala.com/visas-to-guatemala/student-visa-guatemala/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get a full job offer letter",
+      "text": "It must say your job, hours, pay, start date and place of work.",
+      "url": "https://livinginguatemala.com/visas-to-guatemala/work-permit-foreigners-guatemala/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Count your days across 4 countries",
+      "text": "The 90 days are shared with El Salvador, Honduras and Nicaragua. A trip there does not restart the count.",
+      "url": "https://www.riotimesonline.com/moving-to-guatemala-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for your entry record",
+      "text": "The immigration office gives a paper that shows your last entry. You need it for residence.",
+      "url": "https://livinginguatemala.com/visas-to-guatemala/work-permit-foreigners-guatemala/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Show your work permit",
+      "text": "Workers must present a valid permit within 3 months of getting residence.",
+      "url": "https://livinginguatemala.com/visas-to-guatemala/work-permit-foreigners-guatemala/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Many foreigners use private care, so plan for the cost.",
+      "url": "https://www.riotimesonline.com/moving-to-guatemala-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a written lease",
+      "text": "Ask what the deposit covers and when you get it back.",
+      "url": "https://livinginguatemala.com/guides/renting-an-apartment-in-guatemala-as-a-foreigner/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew early",
+      "text": "File at least 30 days before your residence ends.",
+      "url": "https://livinginguatemala.com/visas-to-guatemala/work-permit-foreigners-guatemala/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent residence",
+      "text": "Workers can ask after 5 years as temporary residents.",
+      "url": "https://livinginguatemala.com/visas-to-guatemala/work-permit-foreigners-guatemala/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Leaving a home",
+      "text": "Give the owner at least 30 days’ notice in writing.",
+      "url": "https://livinginguatemala.com/guides/renting-an-apartment-in-guatemala-as-a-foreigner/"
+    }
+  ]
+}

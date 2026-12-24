@@ -1,0 +1,70 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is high, from bag snatching to armed robbery. Do not leave drinks alone, and use hotel or airport taxis or a ride app. Avoid motorbike taxis.",
+      "url": "https://gov.uk/foreign-travel-advice/dominican-republic/safety-and-security"
+    },
+    {
+      "topic": "Border with Haiti",
+      "text": "The land and sea borders are closed. There have been armed robberies on roads near the border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/regional-risks"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 44 hours a week. Extra hours are paid 35% more.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/dominican-republic/law-and-practice"
+    },
+    {
+      "topic": "Holiday and extra pay",
+      "text": "You get 14 days of paid holiday, or 18 after 5 years. A Christmas salary is paid by December 20.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/dominican-republic/law-and-practice"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It depends on company size. In 2026 it goes from 16,993 to 29,988 pesos a month.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/dominican-republic/law-and-practice"
+    },
+    {
+      "topic": "Limit on foreign workers",
+      "text": "In general, 80% of a company’s staff must be Dominican.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/dominican-republic/law-and-practice"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is at most 2 months’ rent and goes to the bank Banco Agrícola. Rent can rise by up to 10% a year.",
+      "url": "https://www.expatfocus.com/dominican-republic/guide/dominican-republic-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Santo Domingo",
+        "studio": null,
+        "one": 42600,
+        "three": 85700,
+        "pay": null
+      },
+      {
+        "name": "Punta Cana",
+        "studio": null,
+        "one": 55600,
+        "three": 130700,
+        "pay": null
+      }
+    ],
+    "food": 13450,
+    "utilities": 7012,
+    "transport": 1002,
+    "transport_label": "Santo Domingo transit pass",
+    "per_usd": 60.6,
+    "note": "Rents are for the centre. Outside it, in Santo Domingo, one bedroom costs about 31,900 pesos and three about 48,400. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Santo Domingo and Punta Cana prices",
+        "url": "https://citycost.org/compare/santo-domingo-vs-punta-cana/"
+      }
+    ]
+  }
+}

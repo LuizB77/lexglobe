@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 the UK advises against all travel within 40 km of the borders, including Brazil’s, and all but essential travel to the rest of the country. Think hard before you move.",
+      "url": "https://www.gov.uk/foreign-travel-advice/venezuela?ta=entryRequirements"
+    },
+    {
+      "topic": "Earthquakes in 2026",
+      "text": "Earthquakes on June 24, 2026 damaged Caracas and La Guaira. Ask about damage before you choose a home.",
+      "url": "https://www.gov.uk/foreign-travel-advice/venezuela?ta=entryRequirements"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 40 hours a week. Extra hours are paid 50% more, up to 10 a week.",
+      "url": "https://www.expatfocus.com/venezuela/guide/venezuela-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is only 130 bolívares a month, plus a state bonus of about US$120. Agree your full pay in writing.",
+      "url": "https://www.expatfocus.com/venezuela/guide/venezuela-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 15 days after a year, plus 1 day for each extra year, up to 30.",
+      "url": "https://www.expatfocus.com/venezuela/guide/venezuela-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Under the August 2026 law, rent can be set in dollars and the deposit is at most 3 months. The lease must be in writing.",
+      "url": "https://www.riotimesonline.com/renting-in-venezuela-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Caracas",
+        "studio": null,
+        "one": 575500,
+        "three": 1000000,
+        "pay": null
+      }
+    ],
+    "food": 313000,
+    "utilities": 53400,
+    "transport": 27900,
+    "transport_label": "Caracas transit pass",
+    "per_usd": 947,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 550,200 bolívares and three about 922,500. The bolívar loses value fast, so think in dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Caracas prices and exchange rate, December 2026",
+        "url": "https://citycost.org/caracas/"
+      }
+    ]
+  }
+}
