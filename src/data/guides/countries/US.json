@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The federal minimum wage is $7.25 an hour, and many states set a higher one. Most hourly staff get at least 1.5 times their pay for hours over 40 a week.",
+      "url": "https://www.dol.gov/agencies/whd/flsa"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You usually become a tax resident after 183 days, counted with a formula over three years. Students on F or J visas can leave their days out, but have to file Form 8843.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test"
+    },
+    {
+      "topic": "Health care",
+      "text": "There is no public system for everyone. People with a valid visa can buy a plan on the government marketplace, but from 2027 only green card holders and a few other groups get help with the price.",
+      "url": "https://healthcare.gov/immigrants/lawfully-present-immigrants"
+    },
+    {
+      "topic": "Driving",
+      "text": "Each state has its own rules. Visitors may need an International Driving Permit alongside their licence, so get one in Brazil. Residents apply for a licence in the state where they live.",
+      "url": "https://usa.gov/visitors-driving"
+    },
+    {
+      "topic": "Investor visas",
+      "text": "Brazilians cannot get the E-2 investor visa, because Brazil has no treaty for it. The main investor route is EB-5, which starts at $800,000.",
+      "url": "https://watsonimmigrationlaw.com/visas/e-2/not-eligible/brazil"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "New York",
+        "studio": null,
+        "one": 2729,
+        "three": 3760,
+        "pay": null
+      },
+      {
+        "name": "Miami",
+        "studio": null,
+        "one": 2121,
+        "three": 3277,
+        "pay": null
+      },
+      {
+        "name": "Boston",
+        "studio": null,
+        "one": 2518,
+        "three": 3584,
+        "pay": null
+      },
+      {
+        "name": "Orlando",
+        "studio": null,
+        "one": 1726,
+        "three": 2445,
+        "pay": null
+      }
+    ],
+    "food": 355,
+    "utilities": 158,
+    "transport": null,
+    "transport_label": "Monthly travel",
+    "per_usd": 1,
+    "note": "Rents are the 2027 federal benchmark for each metro area, which sits below the typical asking price. Food is the official low-cost budget for one adult. Utilities cover the average electricity bill only.",
+    "sources": [
+      {
+        "what": "Federal rent benchmarks, 2027",
+        "url": "https://startbusinessbystate.com/fair-market-rent-2027-by-state/"
+      },
+      {
+        "what": "Food budget, May 2026",
+        "url": "https://fns-prod.azureedge.us/sites/default/files/resource-files/cnpp-costfood-3levels-may2026.pdf"
+      },
+      {
+        "what": "Average electricity bill, 2025",
+        "url": "https://www.axios.com/2026/04/10/electric-bills-map"
+      }
+    ]
+  }
+}

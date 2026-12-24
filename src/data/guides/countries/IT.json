@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The standard full-time week is 40 hours. There is no national minimum wage: pay is set by agreements for each sector. Most staff also get a 13th monthly salary in December.",
+      "url": "https://expatica.com/it/working/employment-law/italy-labor-laws-80107"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be at most three months' rent. The landlord must register any contract over 30 days with the tax office. To leave early you generally need a serious reason and 6 months' notice.",
+      "url": "https://www.uniplaces.com/city-explorer/renting-laws-in-italy-2026/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You become a tax resident if you live here, or are registered here, for most of the year. Residents are taxed on income from anywhere in the world.",
+      "url": "https://www.money.it/residenza-fiscale-2026-come-funziona-cosa-determina"
+    },
+    {
+      "topic": "Health care",
+      "text": "People who work here, and family who joined them, must register with the public health service (SSN). Others can often join by paying a yearly fee of about €2,000 or more.",
+      "url": "https://www.italianismo.com.br/it/vai-morar-na-italia-confira-o-que-fazer-assim-que-chegar-ao-pais/"
+    },
+    {
+      "topic": "Driving",
+      "text": "Residents can convert a Brazilian CNH into an Italian licence without taking the tests again.",
+      "url": "https://www.italianismo.com.br/it/acordo-para-cnh-brasil-italia-comeca-a-valer-apos-longa-espera-burocratica/"
+    },
+    {
+      "topic": "Family joining you",
+      "text": "You need a permit of at least a year and usually 2 years of legal residence. In 2026 you must earn €10,651.68 a year to bring one relative, plus €3,550.56 for each other. Minor children skip the 2-year wait.",
+      "url": "https://impatria.com/?p=4524"
+    },
+    {
+      "topic": "Citizenship by descent",
+      "text": "Since 2025 it is limited to people with a parent or grandparent born in Italy, with some exceptions. The Constitutional Court upheld the limit in 2026.",
+      "url": "https://www.cortecostituzionale.it/scheda-pronuncia/2026/63"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Milan",
+        "studio": 1031,
+        "one": 1435,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Rome",
+        "studio": 1096,
+        "one": 1429,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Naples",
+        "studio": 654,
+        "one": 851,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": 235,
+    "transport": 37,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are average asking prices in 2026. Two-bedroom homes average €2,139 in Milan, €1,858 in Rome and €1,097 in Naples. Utilities are for a whole 85 m² flat with internet. Utilities and the transit pass sit midway between Milan and Rome.",
+    "sources": [
+      {
+        "what": "Rents by city, 2026",
+        "url": "https://www.idealista.it/news/node/467083"
+      },
+      {
+        "what": "Utilities and transit pass in Milan",
+        "url": "https://www.uniplaces.com/city-explorer/cost-of-living-in-milan-2026/"
+      },
+      {
+        "what": "Utilities and transit pass in Rome",
+        "url": "https://www.uniplaces.com/city-explorer/cost-of-living-in-rome-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

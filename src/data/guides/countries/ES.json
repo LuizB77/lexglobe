@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage in 2026 is €1,221 a month before tax, paid 14 times a year.",
+      "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2024/minimum-wage-spain-smi.aspx"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is one month's rent, and extra guarantees are capped at two more. A home contract can run for up to 5 years, but you can leave after 6 months with 30 days' notice. The landlord pays the agency.",
+      "url": "https://www.uniplaces.com/city-explorer/renting-laws-and-tenant-rights-in-spain-complete-guide-for-expats-and-students-2026/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You become a tax resident if you spend more than 183 days of the calendar year here, or if your main work or business is here. Short trips away still count as days in Spain.",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can exchange a Brazilian car or motorcycle licence without taking the tests again. The original is only valid for 6 months after you become a resident.",
+      "url": "https://practicatest.com/informacion/renovaciones-y-tramites/canje-permiso-conducir-brasil"
+    },
+    {
+      "topic": "Becoming a citizen",
+      "text": "Brazilians can apply for Spanish citizenship after 2 years of legal, continuous residence. Most other nationalities have to wait 10.",
+      "url": "https://administracion.gob.es/pag_Home/Tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-nacionalidad"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Madrid",
+        "studio": 1100,
+        "one": null,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Barcelona",
+        "studio": 1200,
+        "one": null,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Valencia",
+        "studio": 1010,
+        "one": null,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Seville",
+        "studio": 854,
+        "one": null,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": 203,
+    "transport": 33,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are the middle price of studios on one rental site in spring 2026. The same site puts a whole flat of any size at €1,590 in Madrid, €1,750 in Barcelona, €1,500 in Valencia and €1,355 in Seville. Utilities are for a whole 85 m² flat in Madrid with internet, and the transit pass is for central Madrid.",
+    "sources": [
+      {
+        "what": "Rents by city, spring 2026",
+        "url": "https://www.spotahome.com/es/h/indice-precios-alquiler/q2-2026"
+      },
+      {
+        "what": "Utilities, internet and transit pass in Madrid",
+        "url": "https://www.uniplaces.com/city-explorer/cost-of-living-in-madrid-2026-student-budget-rent-prices-and-monthly-expenses/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

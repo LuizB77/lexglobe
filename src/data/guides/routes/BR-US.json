@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa even for a short visit. The B1/B2 visitor visa costs $185, needs the DS-160 form and an interview, and usually lasts 10 years. It does not let you work.",
+      "url": "https://www.nomadglobal.com/conteudos/como-tirar-visto-americano"
+    },
+    "paths": [
+      {
+        "name": "H-1B work visa",
+        "who": "Graduates with a job offer in their field",
+        "text": "The employer applies for you. A $100,000 payment for new cases was blocked in court as of December 10, 2026, but appeals are still running, so ask the employer how it affects you.",
+        "url": "https://natlawreview.com/article/dead-or-alive-where-h-1b-payment-and-proposed-h-1b-and-opt-fees-stand"
+      },
+      {
+        "name": "L-1 transfer visa",
+        "who": "Staff moving within the same company",
+        "text": "You must have worked for the company outside the US for at least one continuous year, as a manager or with specialised knowledge. It lasts up to 7 or 5 years.",
+        "url": "https://www.trade.gov/sites/default/files/2022-07/ImmigrationUpdated.pdf"
+      },
+      {
+        "name": "O-1 visa",
+        "who": "People at the top of their field",
+        "text": "It covers science, business, education, sport and the arts. You need strong evidence such as awards, press or reference letters. The first stay is up to 3 years.",
+        "url": "https://www.trade.gov/sites/default/files/2022-07/ImmigrationUpdated.pdf"
+      },
+      {
+        "name": "F-1 student visa",
+        "who": "Students accepted by an approved school",
+        "text": "You can work on campus for up to 20 hours a week during term. Work off campus needs separate approval.",
+        "url": "https://studyinthestates.dhs.gov/guide/f-1/f-1-postsecondary"
+      },
+      {
+        "name": "EB-5 investor green card",
+        "who": "Investors with at least $800,000",
+        "text": "The money goes into a business that creates 10 jobs. The minimum is $800,000 in some areas and projects, and $1.05 million elsewhere.",
+        "url": "https://www.trade.gov/sites/default/files/2022-07/ImmigrationUpdated.pdf"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Pick the visa before you book anything",
+      "text": "A visitor visa does not allow work. Work visas usually start with an employer, and student visas with a school.",
+      "url": "https://www.nomadglobal.com/conteudos/como-tirar-visto-americano"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the latest news on green card visas",
+      "text": "A pause on immigrant visas for 75 countries, Brazil included, was struck down in August 2026. The government has appealed. As of December 23 it could not be used to refuse new applications, but that may change.",
+      "url": "https://makilawfirm.com/immigration-updates/75-country-visa-ban-clinic-v-rubio/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Students: get your I-20 and pay the SEVIS fee",
+      "text": "The school issues the I-20 form after accepting you. Pay the fee before the visa is issued, and check that the number on the receipt matches your I-20.",
+      "url": "https://studyinthestates.dhs.gov/guide/f-1/f-1-postsecondary"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get an International Driving Permit",
+      "text": "It has to be issued in Brazil. Some states ask for it alongside your CNH.",
+      "url": "https://usa.gov/visitors-driving"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check your I-94 record",
+      "text": "It shows how long you may stay. Students should see \"D/S\". They can enter up to 30 days before the course starts.",
+      "url": "https://studyinthestates.dhs.gov/guide/f-1/f-1-postsecondary"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply for your Social Security number",
+      "text": "You need permission to work. Start online, ideally about 10 days after arriving, then visit an office within 45 days with your original passport and immigration papers.",
+      "url": "https://www.ssa.gov/pubs/EN-05-10096.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Arrange health insurance",
+      "text": "Ask your employer or school first. If they do not cover you, look at the government marketplace.",
+      "url": "https://healthcare.gov/immigrants/lawfully-present-immigrants"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a state driving licence",
+      "text": "Rules and deadlines differ by state, so check the motor vehicle office where you live.",
+      "url": "https://usa.gov/visitors-driving"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Work out if you are a tax resident",
+      "text": "Count your days each year. The test starts at 31 days in the current year and 183 over three years.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test"
+    }
+  ]
+}

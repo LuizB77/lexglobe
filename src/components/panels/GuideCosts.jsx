@@ -26,7 +26,9 @@ function Choice({ pressed, onClick, children }) {
 
 export default function GuideCosts({ costs, country }) {
   const [cityIndex, setCityIndex] = useState(0)
-  const [home, setHome] = useState('one')
+  // Leave out home sizes that no city here has a price for
+  const homes = HOMES.filter(([key]) => costs.cities.some(c => c[key]))
+  const [home, setHome] = useState(homes.some(([key]) => key === 'one') ? 'one' : homes[0]?.[0])
   const [pay, setPay] = useState('')
 
   const city = costs.cities[cityIndex]
@@ -52,7 +54,7 @@ export default function GuideCosts({ costs, country }) {
         ))}
       </div>
       <div className="flex flex-wrap gap-2 mt-2">
-        {HOMES.map(([key, label]) => (
+        {homes.map(([key, label]) => (
           <Choice key={key} pressed={key === home} onClick={() => setHome(key)}>{label}</Choice>
         ))}
       </div>

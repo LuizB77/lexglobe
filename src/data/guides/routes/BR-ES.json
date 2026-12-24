@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. Border officers can ask for a return ticket and proof of €100 a day per person, with a minimum of €900.",
+      "url": "https://www.exteriores.gob.es/Consulados/SAOPAULO/es/ServiciosConsulares/Documents/Requisitos%20de%20entrada%20para%20turistas.pdf"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People hired by an employer in Spain",
+        "text": "Your employer gets the work authorisation first. You then have one month to apply at the consulate, which normally decides within a month. The fee is €80.",
+        "url": "https://exteriores.gob.es/Embajadas/brasilia/pt/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx"
+      },
+      {
+        "name": "Remote work visa",
+        "who": "Remote workers paid from outside Spain",
+        "text": "You need €2,442 a month, plus €916 for the first family member and €306 for each other one. You also need a degree or 3 years of experience.",
+        "url": "https://exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Telework-visa.aspx"
+      },
+      {
+        "name": "Study visa",
+        "who": "Students staying more than 90 days",
+        "text": "You can work up to 30 hours a week if it fits around your classes and the authorities approve it. Courses under 90 days need no visa.",
+        "url": "https://www.educacionfpydeportes.gob.es/brasil/estudiar/en-espana/visados.html"
+      },
+      {
+        "name": "Non-lucrative visa",
+        "who": "People living on savings, a pension or investments",
+        "text": "You must show 400% of the Spanish IPREM index, plus 100% for each dependant. You cannot work on it, and the decision can take 3 months.",
+        "url": "https://www.exteriores.gob.es/Consulados/saopaulo/pt/ServiciosConsulares/Paginas/Consular/Visado-de-residencia-no-lucrativa.aspx"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Wait for the work authorisation",
+      "text": "For a job, the employer applies in Spain first. You have one month from its approval to request the visa in person, by appointment.",
+      "url": "https://exteriores.gob.es/Embajadas/brasilia/pt/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your criminal record certificate",
+      "text": "It must cover the countries where you lived in the last 5 years. Have it apostilled, and translated into Spanish if the consulate asks.",
+      "url": "https://exteriores.gob.es/Embajadas/brasilia/pt/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Gather three months of bank statements",
+      "text": "The study visa asks for stamped statements from the last three months, along with documents such as a tax return.",
+      "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Documents/Requisitos-visados-estudios-PT.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with Social Security before you start work",
+      "text": "With a work visa this has to happen before your first day. The visa for a one-year contract only lasts 90 days.",
+      "url": "https://exteriores.gob.es/Embajadas/brasilia/pt/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your foreigner card (TIE)",
+      "text": "With a work visa, apply at the Foreigners Office or police station within a month of joining Social Security.",
+      "url": "https://exteriores.gob.es/Embajadas/brasilia/pt/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract before signing",
+      "text": "Agency and contract fees cannot be passed on to you. Pay the deposit by bank transfer and keep the receipt.",
+      "url": "https://www.uniplaces.com/city-explorer/renting-laws-and-tenant-rights-in-spain-complete-guide-for-expats-and-students-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Exchange your CNH",
+      "text": "Start as soon as you have your residence card, because the Brazilian licence only counts for 6 months.",
+      "url": "https://practicatest.com/informacion/renovaciones-y-tramites/canje-permiso-conducir-brasil"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "File your tax return",
+      "text": "The 2026 deadline was June 30, or June 25 if you paid by direct debit. Expect similar dates each year.",
+      "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Actualidad/Notas_prensa/2026/NP_Inicio_Campana_renta_2025.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Count your 2 years towards citizenship",
+      "text": "The residence has to be legal, continuous and right before you apply, so keep your permits up to date.",
+      "url": "https://administracion.gob.es/pag_Home/Tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/obtencion-nacionalidad"
+    }
+  ]
+}

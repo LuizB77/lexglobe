@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage is £12.71 an hour if you are 21 or older. It rises to £13.21 in April 2027.",
+      "url": "https://www.gov.uk/national-minimum-wage-rates"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "In England, a landlord can ask for at most one month's rent in advance once the contract is signed. You can leave with two months' notice, and rent can only go up once a year.",
+      "url": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first £12,570 you earn in a year is normally tax free. Above that the rates are 20%, 40% and 45%. Scotland has its own rates.",
+      "url": "https://www.gov.uk/income-tax-rates"
+    },
+    {
+      "topic": "Health care",
+      "text": "Paying the immigration health surcharge with your visa lets you use the NHS from the day the visa starts. You still pay for prescriptions, dental treatment and eye tests.",
+      "url": "https://www.gov.uk/healthcare-immigration-application"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can drive on a valid Brazilian licence for 12 months after becoming a resident. It cannot be exchanged. After that you need a provisional licence and must pass the theory and practical tests.",
+      "url": "https://www.gov.uk/exchange-foreign-driving-licence/y/yes/car-or-motorcycle/other"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "London",
+        "studio": null,
+        "one": 1774,
+        "three": 2666,
+        "pay": null
+      },
+      {
+        "name": "Manchester",
+        "studio": null,
+        "one": 1015,
+        "three": 1455,
+        "pay": null
+      },
+      {
+        "name": "Birmingham",
+        "studio": null,
+        "one": 841,
+        "three": 1154,
+        "pay": null
+      },
+      {
+        "name": "Bristol",
+        "studio": null,
+        "one": 1244,
+        "three": 1792,
+        "pay": null
+      }
+    ],
+    "food": 155,
+    "utilities": 68,
+    "transport": 73,
+    "transport_label": "Monthly travel",
+    "per_usd": 0.781,
+    "note": "Rents are averages across all private tenancies, so a newly advertised home usually costs more. Food, bills and travel are averages reported by students, who often share a home. No reliable take-home pay by city was found.",
+    "sources": [
+      {
+        "what": "Rents by city and bedrooms, 2026",
+        "url": "https://pocketwise.co.uk/personal-finance/renting/"
+      },
+      {
+        "what": "Food, bills and travel, student survey",
+        "url": "https://www.savethestudent.org/money/student-budgeting/what-do-students-spend-their-money-on.html"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

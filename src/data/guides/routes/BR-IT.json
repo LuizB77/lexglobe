@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Italy and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Work visa within the quota",
+        "who": "People with a job offer in Italy",
+        "text": "Italy caps these visas at 165,850 for 2027. Employers file on fixed days: January 12, February 9, February 16 and February 18, depending on the type of job.",
+        "url": "https://italianismo.com.br/vistos-trabalho-italia-2027/"
+      },
+      {
+        "name": "Work visa for Italian descendants",
+        "who": "Brazilians with Italian ancestry",
+        "text": "Descendants of Italians living in Brazil can be hired outside the yearly quota, so they do not depend on the filing days.",
+        "url": "https://italianismo.com.br/vistos-trabalho-italia-2027/"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "Highly qualified remote workers",
+        "text": "You need about €25,500 to €26,000 a year, a degree or equivalent experience, 6 months in the same work, health insurance and an address in Italy.",
+        "url": "https://www.correio24horas.com.br/mundo/italia-oferece-visto-para-brasileiros-que-trabalham-remotamente-saiba-como-conseguir-1026"
+      },
+      {
+        "name": "Citizenship by descent",
+        "who": "Children and grandchildren of people born in Italy",
+        "text": "If a parent or grandparent was born in Italy, you may already have a right to citizenship. Older ancestors generally no longer count.",
+        "url": "https://www.italianismo.com.br/it/guia-2026-tudo-o-que-muda-nas-regras-de-cidadania-e-imigracao-na-italia/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your family tree first",
+      "text": "An Italian parent or grandparent may open citizenship, and older Italian ancestry can open a work visa outside the quota.",
+      "url": "https://www.italianismo.com.br/it/guia-2026-tudo-o-que-muda-nas-regras-de-cidadania-e-imigracao-na-italia/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Agree on the filing day with your employer",
+      "text": "For quota jobs, the employer files on a set day and places can run out. Have the paperwork ready before January 12, 2027.",
+      "url": "https://italianismo.com.br/vistos-trabalho-italia-2027/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Secure an address",
+      "text": "The digital nomad visa asks for proof of housing in Italy, such as a lease in your name.",
+      "url": "https://www.correio24horas.com.br/mundo/italia-oferece-visto-para-brasileiros-que-trabalham-remotamente-saiba-como-conseguir-1026"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Request your residence permit within 8 working days",
+      "text": "The deadline counts from the day you enter Italy.",
+      "url": "https://ambdaressalaam.esteri.it/wp-content/uploads/2026/06/DIRITTI-E-DOVERI-CITTADINO-STRANIERO-VISTO-D-ITA.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your tax code (codice fiscale)",
+      "text": "You need it to rent, work and open a bank account.",
+      "url": "https://www.italianismo.com.br/it/vai-morar-na-italia-confira-o-que-fazer-assim-que-chegar-ao-pais/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign up with the public health service",
+      "text": "It is compulsory if you work here or joined a family member. Otherwise, compare the yearly fee with private cover.",
+      "url": "https://www.italianismo.com.br/it/vai-morar-na-italia-confira-o-que-fazer-assim-que-chegar-ao-pais/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your home with the town hall",
+      "text": "Do this at the comune where you live.",
+      "url": "https://ambdaressalaam.esteri.it/wp-content/uploads/2026/06/DIRITTI-E-DOVERI-CITTADINO-STRANIERO-VISTO-D-ITA.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Make sure your lease is registered",
+      "text": "It has to be filed within 30 days of signing or of the start date. Any rent above the registered amount is not valid.",
+      "url": "https://www.uniplaces.com/city-explorer/renting-laws-in-italy-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Convert your CNH",
+      "text": "Do it once you are a resident. No new driving tests are needed.",
+      "url": "https://www.italianismo.com.br/it/acordo-para-cnh-brasil-italia-comeca-a-valer-apos-longa-espera-burocratica/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep up with your integration agreement",
+      "text": "If your permit is for a year or more, you sign an agreement to learn Italian and basic civic rules.",
+      "url": "https://ambdaressalaam.esteri.it/wp-content/uploads/2026/06/DIRITTI-E-DOVERI-CITTADINO-STRANIERO-VISTO-D-ITA.pdf"
+    }
+  ]
+}

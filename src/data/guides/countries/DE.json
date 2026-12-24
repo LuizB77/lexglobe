@@ -1,0 +1,96 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage is €13.90 an hour in 2026 and rises to €14.60 on January 1, 2027.",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be at most three months' rent without heating, and you can pay it in three parts. Most contracts are open-ended, and you can leave with three months' notice.",
+      "url": "https://www.uniplaces.com/city-explorer/renting-laws-in-germany-2026/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates run from 14% to 42% for most people, taken straight from your pay. If you register as a member of certain churches, you also pay a church tax of 8% or 9% of your income tax.",
+      "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/Willkommensmappe_English.pdf"
+    },
+    {
+      "topic": "Health care",
+      "text": "Health insurance is compulsory for everyone. If you fall ill, your employer normally keeps paying you for up to 6 weeks.",
+      "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/Willkommensmappe_English.pdf"
+    },
+    {
+      "topic": "Driving",
+      "text": "A Brazilian licence is valid for 6 months after you move, and you need a translation with it. After that you need a German licence.",
+      "url": "https://www.bmv.de/SharedDocs/EN/Articles/StV/Roadtraffic/validity-foreign-driving-licences-in-germany.html"
+    },
+    {
+      "topic": "Things that surprise newcomers",
+      "text": "Every household pays a public broadcasting fee, even without a TV. You also have to register your address with the city soon after moving in.",
+      "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/Willkommensmappe_English.pdf"
+    },
+    {
+      "topic": "Becoming a citizen",
+      "text": "You can apply for German citizenship after 5 years of living here.",
+      "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet-naturalisation-2351972"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Berlin",
+        "studio": null,
+        "one": 790,
+        "three": 1430,
+        "pay": null
+      },
+      {
+        "name": "Hamburg",
+        "studio": null,
+        "one": 820,
+        "three": 1470,
+        "pay": null
+      },
+      {
+        "name": "Munich",
+        "studio": null,
+        "one": 1180,
+        "three": 2120,
+        "pay": null
+      },
+      {
+        "name": "Cologne",
+        "studio": null,
+        "one": 785,
+        "three": 1410,
+        "pay": null
+      }
+    ],
+    "food": 250,
+    "utilities": null,
+    "transport": 63,
+    "transport_label": "Germany-wide transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are our estimate: the advertised price per square metre in early 2026, for a 50 m² one-bedroom and a 90 m² three-bedroom. They leave out heating and building charges, and small flats often cost more per square metre. No reliable take-home pay by city was found.",
+    "sources": [
+      {
+        "what": "Rent per square metre by city, early 2026",
+        "url": "https://web.de/magazine/wirtschaft/mietpreise-stagnieren-segment-boomt-42139374"
+      },
+      {
+        "what": "Food, middle of the range for a student",
+        "url": "https://www.studis-online.de/studienkosten/index.php"
+      },
+      {
+        "what": "Deutschland-Ticket price, 2026",
+        "url": "https://int.bahn.de/en/faq/deutschlandticket-cost"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}
