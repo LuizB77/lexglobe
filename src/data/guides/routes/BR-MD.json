@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. To work or study, you need a visa or permit first.",
+      "url": "https://entrybrief.com/br-passport/md/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by an employer in Moldova",
+        "text": "You need the right to stay for work, shown by a residence card.",
+        "url": "https://taxsummaries.pwc.com/moldova/individual/other-issues"
+      },
+      {
+        "name": "Digital nomad",
+        "who": "People who work online for a company outside Moldova",
+        "text": "It lasts up to 2 years. You must show income of about 3 average Moldovan salaries a month for 6 months.",
+        "url": "https://invest.gov.md/en/qa-2/digital-nomads/"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students at an accredited school or university",
+        "text": "The card covers your whole course.",
+        "url": "https://igm.gov.md/en/node"
+      },
+      {
+        "name": "Family residence",
+        "who": "Family of a Moldovan or of a foreign resident",
+        "text": "With a Moldovan, the first permit lasts 3 years and each renewal 5 years.",
+        "url": "https://refworld.org/sites/default/files/2025-06/law_no_200_of_2010.pdf"
+      },
+      {
+        "name": "Investors",
+        "who": "People who invest or create jobs",
+        "text": "It lasts from 2 to 8 years, depending on the money or the number of jobs.",
+        "url": "https://refworld.org/sites/default/files/2025-06/law_no_200_of_2010.pdf"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get a police record with apostille",
+      "text": "Digital nomads need it, translated into Romanian or English.",
+      "url": "https://igm.gov.md/en/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 3 months after you plan to leave, with 1 blank page.",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring some cash",
+      "text": "Cards may not work outside Chisinau. Notes must be in perfect condition.",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Count your 90 days",
+      "text": "The border records your arrival. Staying too long can lead to a fine or expulsion.",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for residence online or in person",
+      "text": "For work, the answer takes about 15 days. For other reasons, it can take 10 or 30.",
+      "url": "https://igm.gov.md/en/services/right-to-stay"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Buy local health insurance",
+      "text": "Digital nomads need insurance that is valid in Moldova.",
+      "url": "https://igm.gov.md/en/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year, and the deposit is usually 1 month.",
+      "url": "https://expatexchange.com/article/18331/Renting-in-Moldova-How-to-Rent-a-Home-in-Moldova"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew early",
+      "text": "Apply at least 30 days before your residence ends.",
+      "url": "https://igm.gov.md/en/services/right-to-stay"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report changes",
+      "text": "Students must report a new passport or address within 15 days.",
+      "url": "https://igm.gov.md/en/node"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Landmines",
+      "text": "Mines from the 1990s war remain in the countryside. Stay on roads and paved areas unless you have an experienced guide.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+    },
+    {
+      "topic": "Protests",
+      "text": "They are usually peaceful, but some turn violent. Move away if one starts.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/safety-and-security"
+    },
+    {
+      "topic": "Two regions, two sets of rules",
+      "text": "Work rules differ between the Federation and Republika Srpska. Check which one you will live in.",
+      "url": "https://www.niural.com/blog/hiring-in-bosnia-and-herzegovina-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 1,027 marks a month in the Federation. In Republika Srpska it goes from 1,000 to 1,450.",
+      "url": "https://www.niural.com/blog/hiring-in-bosnia-and-herzegovina-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid at least 30% more.",
+      "url": "https://www.niural.com/blog/hiring-in-bosnia-and-herzegovina-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 20 working days a year.",
+      "url": "https://www.niural.com/blog/hiring-in-bosnia-and-herzegovina-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 10% in the Federation and 8% in Republika Srpska.",
+      "url": "https://eurofast.eu/wp-content/uploads/2026/02/PayrollGuide2026-Bosnia.pdf"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Sarajevo",
+        "studio": null,
+        "one": 738,
+        "three": 1623,
+        "pay": null
+      }
+    ],
+    "food": 404,
+    "utilities": 415,
+    "transport": 61,
+    "transport_label": "Sarajevo monthly pass",
+    "per_usd": 1.83,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 577 marks and three about 1,073. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Sarajevo prices and exchange rate, December 2026",
+        "url": "https://citycost.org/sarajevo/"
+      }
+    ]
+  }
+}

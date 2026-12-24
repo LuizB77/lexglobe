@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Belarus. It warns of arrest and of a low risk that the war in Ukraine spreads there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus"
+    },
+    {
+      "topic": "Politics and your phone",
+      "text": "Old posts, donations or news you shared can lead to arrest. Police and border guards may ask you to unlock your phone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security"
+    },
+    {
+      "topic": "Bank cards",
+      "text": "Almost no large bank there accepts foreign cards. Bring US dollars or euros.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 858 roubles a month since January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/belarus"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid double or given back as a day off.",
+      "url": "https://www.playroll.com/global-hiring-guides/belarus"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 24 calendar days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/belarus"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 13%.",
+      "url": "https://www.playroll.com/global-hiring-guides/belarus"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Minsk",
+        "studio": null,
+        "one": 1746,
+        "three": 3232,
+        "pay": null
+      }
+    ],
+    "food": 570,
+    "utilities": 238,
+    "transport": 59,
+    "transport_label": "Minsk monthly pass",
+    "per_usd": 3,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 1,273 roubles and three about 2,281. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Minsk prices and exchange rate, December 2026",
+        "url": "https://citycost.org/minsk/"
+      }
+    ]
+  }
+}

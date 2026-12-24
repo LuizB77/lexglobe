@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need health insurance of at least 10,000 euros. To work, study or live there, you need the right visa.",
+      "url": "https://mundialvistos.com.br/guia_vistos/belarus/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in Belarus",
+        "text": "The employer gets a special work permit. It usually lasts 1 year, and sometimes 2 for highly qualified people.",
+        "url": "https://grsmu.by/en/university/structure/faculties/01/information/"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students",
+        "text": "It lasts as long as your course, up to 1 year at a time.",
+        "url": "https://e-pasluga.by/en_US/services/citizenship-passport-id-card/200126issuance-of-a-temporary-residence-permit-in-the-republic-of-belarus-to-a-f"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands, wives and close relatives of citizens or permanent residents",
+        "text": "It lasts up to 1 year at a time.",
+        "url": "https://e-pasluga.by/en_US/services/citizenship-passport-id-card/200126issuance-of-a-temporary-residence-permit-in-the-republic-of-belarus-to-a-f"
+      },
+      {
+        "name": "Home owners",
+        "who": "People who own a home in Belarus",
+        "text": "Owning a home is a reason to ask for temporary residence of up to 1 year.",
+        "url": "https://e-pasluga.by/en_US/services/citizenship-passport-id-card/200126issuance-of-a-temporary-residence-permit-in-the-republic-of-belarus-to-a-f"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People with 5 years there in a row, or married to a Belarusian",
+        "text": "The decision takes 1 to 6 months.",
+        "url": "https://grsmu.by/en/university/structure/faculties/01/information/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the travel warning first",
+      "text": "Travel insurance may stop covering you when a government advises against going.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your route",
+      "text": "Land borders with Poland, Lithuania and Latvia have few open points and can close with little notice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Coming through Russia? Ask first",
+      "text": "Special rules apply when you travel between Russia and Belarus. Ask the consulate before you book.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring proof of money and insurance",
+      "text": "Officers can ask for insurance papers and for about 25 euros for each day.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belarus/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your address registered",
+      "text": "Sources give limits of 5 or 10 days, so do it in the first 5. Your hotel or host does it.",
+      "url": "https://entrybrief.com/br-passport/by/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for temporary residence",
+      "text": "You need proof of your reason and of a place to live. The decision takes up to 30 days.",
+      "url": "https://e-pasluga.by/en_US/services/citizenship-passport-id-card/200126issuance-of-a-temporary-residence-permit-in-the-republic-of-belarus-to-a-f"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year, and the deposit is usually 1 month.",
+      "url": "https://www.expatexchange.com/ctryguide/18258/371/Belarus/Renting-in-Belarus-How-to-Rent-a-Home-in-Belarus"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Working after your studies",
+      "text": "For 1 year after your diploma, you can work in your field without a special permit.",
+      "url": "https://grsmu.by/en/university/structure/faculties/01/information/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Think before you ask for citizenship",
+      "text": "Belarus does not usually accept two nationalities, so you may have to give up the Brazilian one.",
+      "url": "https://www.atozserwisplus.com/blog/how-to-move-to-belarus-in-2026"
+    }
+  ]
+}

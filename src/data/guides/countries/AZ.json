@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In Baku, watch for bag theft and robbery after dark. Do not photograph military sites, as visitors have been detained for it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+    },
+    {
+      "topic": "Areas to avoid",
+      "text": "The UK advises against all travel within 5 km of the Armenian border. Land in and around Nagorno-Karabakh still has mines.",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
+    },
+    {
+      "topic": "Protests",
+      "text": "Protests are illegal. Stay away from them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 400 manats a month since January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/azerbaijan"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid double.",
+      "url": "https://www.playroll.com/global-hiring-guides/azerbaijan"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 21 calendar days a year, and more after 5 years in the job.",
+      "url": "https://www.playroll.com/global-hiring-guides/azerbaijan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "In most private companies you pay 3% on the first 2,500 manats a month in 2026, then 10% and 14%. Oil and government jobs pay more.",
+      "url": "https://taxsummaries.pwc.com/azerbaijan/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Baku",
+        "studio": null,
+        "one": 954,
+        "three": 1661,
+        "pay": null
+      }
+    ],
+    "food": 328,
+    "utilities": 118,
+    "transport": 36,
+    "transport_label": "Baku transit pass",
+    "per_usd": 1.7,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 556 manats and three about 940. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Baku prices and exchange rate, December 2026",
+        "url": "https://citycost.org/baku/"
+      }
+    ]
+  }
+}

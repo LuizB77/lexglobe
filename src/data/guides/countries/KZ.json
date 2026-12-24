@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Violent theft happens at night near bars and clubs. Do not walk alone at night, and order a licensed taxi.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security"
+    },
+    {
+      "topic": "Earthquakes",
+      "text": "The risk is high, above all in Almaty. Learn what to do.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security"
+    },
+    {
+      "topic": "LGBT+ people",
+      "text": "Same-sex relations are legal, but “promotion” has been banned since December 2025. It can lead to a fine, detention or deportation.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 85,000 tenge a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/kazakhstan"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid at least 1.5 times.",
+      "url": "https://www.playroll.com/global-hiring-guides/kazakhstan"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 24 calendar days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/kazakhstan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 10%, and 15% on the part of your income that is very high.",
+      "url": "https://taxsummaries.pwc.com/kazakhstan/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Almaty",
+        "studio": null,
+        "one": 355600,
+        "three": 612700,
+        "pay": null
+      }
+    ],
+    "food": 110800,
+    "utilities": 46850,
+    "transport": 9679,
+    "transport_label": "Almaty transit pass",
+    "per_usd": 458,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 228,500 tenge and three about 428,600. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Almaty prices and exchange rate, December 2026",
+        "url": "https://citycost.org/almaty/"
+      }
+    ]
+  }
+}
