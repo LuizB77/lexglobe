@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can enter Chile as tourists with an ID card and do not need a passport. If you want to live there, get your residence before you travel, because the Mercosur request has to be made from outside Chile.",
+      "url": "https://serviciomigraciones.cl/guia/documentos-viaje/"
+    },
+    "paths": [
+      {
+        "name": "Temporary residence for Mercosur citizens",
+        "who": "Most Brazilians moving to Chile",
+        "text": "It lasts up to 2 years and lets you work. You can only apply online from outside Chile.",
+        "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+      },
+      {
+        "name": "Residence for paid work",
+        "who": "People with a job in Chile",
+        "text": "This is one of 15 types of temporary residence, and it is based on your work.",
+        "url": "https://serviciomigraciones.cl/residencia-temporal/"
+      },
+      {
+        "name": "Residence for students",
+        "who": "People accepted on a course in Chile",
+        "text": "You apply online and enter once the residence is approved.",
+        "url": "https://serviciomigraciones.cl/residencia-temporal/"
+      },
+      {
+        "name": "Residence for family members",
+        "who": "Close relatives of Chileans or permanent residents",
+        "text": "A family tie can also shorten the wait for permanent residence from 24 to 12 months.",
+        "url": "https://serviciomigraciones.cl/residencia-definitiva/"
+      },
+      {
+        "name": "Residence for retirees and people living off income",
+        "who": "People with a pension or regular income",
+        "text": "This is a separate type of temporary residence based on the money you receive.",
+        "url": "https://serviciomigraciones.cl/residencia-temporal/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Do not move first and apply later",
+      "text": "The Mercosur residence can only be requested from outside Chile, so apply from Brazil.",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "To apply, it must be valid for at least one more year, even though tourists can enter with an ID card.",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get a recent criminal record certificate",
+      "text": "It must be no more than 60 days old when you apply. It needs an apostille and a translation into Spanish or English.",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Download your electronic stamp",
+      "text": "Once you are approved, you have 90 days to enter Chile. Your residence starts on the day you arrive.",
+      "url": "https://serviciomigraciones.cl/residencia-temporal/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply for your Chilean ID card",
+      "text": "Book at the Registro Civil and apply within 30 days of the start of your residence. If you are late, you pay a fine first.",
+      "url": "https://www.chileatiende.gob.cl/fichas/3337/1/pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join the health system",
+      "text": "Go to a Fonasa branch with your documents.",
+      "url": "https://www.superdesalud.gob.cl/preguntas-frecuentes/cuales-son-los-antecedentes-que-se-requieren-para-incorporarse-a-fonasa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a Chilean driving licence",
+      "text": "Apply at your local town hall. You need to be 18 and have finished basic education.",
+      "url": "https://practicatest.cl/blog/licencias-de-conducir/licencia-conduccion-brasilena-canje"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Limit your time away",
+      "text": "More than 2 months outside Chile makes you wait longer for permanent residence.",
+      "url": "https://serviciomigraciones.cl/residencia-definitiva/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply for permanent residence",
+      "text": "You can usually apply after 24 months. Send the request in the last 90 days before your temporary residence ends.",
+      "url": "https://serviciomigraciones.cl/residencia-definitiva/"
+    }
+  ]
+}

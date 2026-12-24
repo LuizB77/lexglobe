@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa even for a holiday. You apply online for the Visitor visa (subclass 600), which starts at AUD 250 and usually allows 3, 6 or 12 months. You cannot work on it. Apply 6 to 8 weeks before you fly.",
+      "url": "https://www.australianvisaonline.com/country-guides/australian-tourist-visa-for-brazilian-citizens"
+    },
+    "paths": [
+      {
+        "name": "Student visa (subclass 500)",
+        "who": "People accepted on a course",
+        "text": "You need AUD 29,710 for a year of living costs, plus tuition and travel. You can work 48 hours every two weeks in term time.",
+        "url": "https://www.careerlauncher.com/blogs/study-abroad/cost-of-living-in-australia-for-international-students-2027/"
+      },
+      {
+        "name": "Skills in Demand visa (subclass 482)",
+        "who": "Workers sponsored by an Australian employer",
+        "text": "The employer sponsors you. The minimum salary for most jobs is AUD 79,423 a year from July 2026.",
+        "url": "https://visaenvoy.com/?p=72630"
+      },
+      {
+        "name": "Skilled visas (subclasses 189 and 190)",
+        "who": "Skilled workers without a sponsor",
+        "text": "These are two other routes for skilled workers. Check the Home Affairs website to see whether your job qualifies.",
+        "url": "https://blog.orbitremit.com/moving-to-australia-from-brazil/"
+      },
+      {
+        "name": "Work and Holiday visa (subclass 462)",
+        "who": "People aged 18 to 30",
+        "text": "New applications from Brazilians were suspended early in the 2026-27 year. They could reopen, so check the Home Affairs website.",
+        "url": "https://visitworld.today/pt/blog/4370/australia-has-temporarily-suspended-the-acceptance-of-working-holiday-maker-visa-applications-from-24-countries"
+      },
+      {
+        "name": "Partner visa (subclasses 820 and 801)",
+        "who": "Husbands, wives and partners of Australians or permanent residents",
+        "text": "You apply from inside Australia. Since November 28, 2026, some applications made there cost AUD 1,500 extra.",
+        "url": "https://www4.mundodosvistos.com.br/p/visto-australiano-taxa-extra-1500/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check the price on the day you apply",
+      "text": "Most visa fees went up by 25% in July 2026, so older figures you find online may be wrong.",
+      "url": "https://visaenvoy.com/?p=72630"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply from Brazil if you can",
+      "text": "The student visa costs AUD 2,500. Since November 28, 2026, many student and family visas requested from inside Australia cost AUD 1,500 more.",
+      "url": "https://www4.mundodosvistos.com.br/p/visto-australiano-taxa-extra-1500/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your documents",
+      "text": "Anything in Portuguese needs an English translation. Official papers, such as birth certificates, need a sworn translator.",
+      "url": "https://brazil.embassy.gov.au/bras/Applyvisa.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "Students need a policy called OSHC, which costs roughly AUD 590 to 806 a year.",
+      "url": "https://www.careerlauncher.com/blogs/study-abroad/cost-of-living-in-australia-for-international-students-2027/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get a tax file number",
+      "text": "Apply online for free once you arrive, and give the number to your employer. Without it, 47% can be taken from your pay.",
+      "url": "https://blog.orbitremit.com/moving-to-australia-from-brazil/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check the driving deadline in your state",
+      "text": "In New South Wales it is 3 months for permanent residents. Documents that are not in English must be translated.",
+      "url": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/moving-overseas-licence"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Make sure your bond is registered",
+      "text": "Your deposit should be held by the state's bond office. Ask the landlord or agent for proof.",
+      "url": "https://www.expatica.com/au/housing/renting/renting-in-australia-2173826/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Send your tax return by October 31",
+      "text": "It covers the year from July 1 to June 30.",
+      "url": "https://taxsummaries.pwc.com/australia/individual/tax-administration"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Join Medicare if you become permanent",
+      "text": "Permanent residents can use the public health system.",
+      "url": "https://blog.orbitremit.com/moving-to-australia-from-brazil/"
+    }
+  ]
+}

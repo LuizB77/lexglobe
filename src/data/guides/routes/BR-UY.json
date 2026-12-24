@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit without a visa, usually for up to 90 days, with a passport or a physical RG. The RG should be less than 10 years old and in good condition. A CNH does not count as ID at the border.",
+      "url": "https://ncnews.com.br/2026/12/10/vai-viajar-para-argentina-paraguai-ou-uruguai-veja-quando-o-rg-substitui-o-passaporte-e-quais-documentos-nao-sao-aceitos/"
+    },
+    "paths": [
+      {
+        "name": "Permanent residence for Mercosur citizens",
+        "who": "Brazilians who plan to stay",
+        "text": "You can ask for permanent residence straight away. Brazilians do not pay the residence fee, and Brazilian documents need no apostille or translation.",
+        "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur"
+      },
+      {
+        "name": "Temporary residence for Mercosur citizens",
+        "who": "Brazilians staying for a few years",
+        "text": "It lasts 2 years and can be renewed once. Ask for the renewal 90 days before it ends.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Border resident document",
+        "who": "People living in border towns such as Chuí, Jaguarão, Livramento or Quaraí",
+        "text": "This document is for people who live their daily lives on both sides of the border.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Residence through family",
+        "who": "Close relatives of Uruguayans or residents",
+        "text": "This is a separate route based on a family tie, so you need papers that prove it.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your criminal record certificate",
+      "text": "You need one from each country where you lived in the last 5 years.",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your RG",
+      "text": "Renew it if it is more than 10 years old or damaged, or travel with your passport.",
+      "url": "https://ncnews.com.br/2026/12/10/vai-viajar-para-argentina-paraguai-ou-uruguai-veja-quando-o-rg-substitui-o-passaporte-e-quais-documentos-nao-sao-aceitos/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for residence online",
+      "text": "Fill in the request on the government site. You are then given an appointment.",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your vaccination certificate",
+      "text": "It has to be issued in Uruguay, so take your Brazilian vaccination record with you.",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your provisional identity card",
+      "text": "With your residence request open, you can get a card that lets you work. It lasts 180 days and can be renewed for another 180.",
+      "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your health card",
+      "text": "Employers ask for the carné de salud. The check-up includes a urine test and proof of vaccines.",
+      "url": "https://www.remessaonline.com.br/blog/uruguai-tudo-que-voce-precisa-saber-para-morar-no-pais/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Start work legally",
+      "text": "Uruguay has no separate work permit. An employer can hire you once you can show that your residence request is open.",
+      "url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/sites/ministerio-trabajo-seguridad-social/files/documentos/publicaciones/CARTILLA_COMO_TRABAJAR_EN_URUGUAY_LINKS_2-2.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Buy a re-entry permit before you travel",
+      "text": "If you leave the country while your request is open, you need a paid permit for each exit.",
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Switch your driving licence",
+      "text": "Ask your local Intendencia. In Maldonado you need your licence, a certificate of your licence history and a medical check.",
+      "url": "https://www.riotimesonline.com/driving-in-uruguay-2026/"
+    }
+  ]
+}
