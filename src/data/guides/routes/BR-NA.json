@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa for holidays in Namibia. You can stay up to 90 days. You need another permit to work, study or volunteer.",
+      "url": "https://mundialvistos.com.br/guia_vistos/namibia/"
+    },
+    "paths": [
+      {
+        "name": "Employment permit",
+        "who": "People with a job offer in Namibia",
+        "text": "It lasts two years and can be renewed. Your employer must first show that it looked for local workers. One guide lists a fee of N$5,200.",
+        "url": "https://remotepeople.com/countries/namibia/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "Remote workers paid from outside Namibia",
+        "text": "You need at least US$2,000 a month, plus more for family. It lasts six months and cannot be renewed.",
+        "url": "https://visaatlas.org/visas/namibia/digital-nomad-visa"
+      },
+      {
+        "name": "Business investor permit",
+        "who": "People who start or grow a business in Namibia",
+        "text": "The permit can last up to five years.",
+        "url": "https://visaatlas.org/visas/namibia"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students accepted by an approved school in Namibia",
+        "text": "You do not need a sponsor for this permit.",
+        "url": "https://visaatlas.org/visas/namibia"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "Retired people with a pension or other money",
+        "text": "This is a form of permanent residence.",
+        "url": "https://visaatlas.org/visas/namibia"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Namibia lists Brazil as a yellow fever country, so you need the certificate.",
+      "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have 3 blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get birth certificates for children",
+      "text": "Parents must carry the full birth certificate with both parents on it. Short versions are not accepted.",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need certified diplomas, a police record from home, a medical certificate and a signed contract.",
+      "url": "https://remotepeople.com/countries/namibia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check your entry stamp",
+      "text": "A wrong stamp or staying too long can lead to a fine or arrest.",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Namibia has strict rules on goods. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign a lease",
+      "text": "Landlords usually ask for your passport, your permit and proof of income.",
+      "url": "https://expatexchange.com/article/18336/Renting-in-Namibia-How-to-Rent-a-Home-in-Namibia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your social security",
+      "text": "Your employer should register you. The rate is 0.9% of basic pay, up to N$99 a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/namibia"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask about permanent residence",
+      "text": "There is no fixed number of years. Officials look at your time in the country, your ties and your record.",
+      "url": "https://visaatlas.org/visas/namibia/permanent-residence-permit"
+    }
+  ]
+}

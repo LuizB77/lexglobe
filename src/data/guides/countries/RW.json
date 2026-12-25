@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is fairly low, but theft happens in Kigali. Take care at night. Some military zones have no signs, and entering one can get you arrested.",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+    },
+    {
+      "topic": "Border with DR Congo",
+      "text": "The UK advises against most travel to parts of Rusizi District near the border. Crossings can close with little notice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda"
+    },
+    {
+      "topic": "Plastic bags and vapes",
+      "text": "Plastic bags are banned and taken from you on arrival. E-cigarettes are also banned, even for your own use.",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+    },
+    {
+      "topic": "Community day",
+      "text": "On the last Saturday of each month, most services close from 7 to 11 in the morning for community work.",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no working minimum wage. Pay depends on your contract, so get it in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/rwanda"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra hours are first paid back as time off. You get 18 working days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/rwanda"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 0% to 30%. Residents pay tax on income from anywhere in the world.",
+      "url": "https://taxsummaries.pwc.com/rwanda/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "You pay electricity and water on top of the rent. Homes on paved roads usually cost more.",
+      "url": "https://www.cmu.edu/hr/service-center/rwanda/living-in-kigali.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kigali",
+        "studio": null,
+        "one": 875000,
+        "three": 1700000,
+        "pay": null
+      }
+    ],
+    "food": 271000,
+    "utilities": 190000,
+    "transport": 37800,
+    "transport_label": "Kigali transit pass",
+    "per_usd": 1472,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about RWF 593,000 and three about RWF 1.1 million. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Kigali prices and exchange rate, December 2026",
+        "url": "https://citycost.org/kigali/"
+      }
+    ]
+  }
+}

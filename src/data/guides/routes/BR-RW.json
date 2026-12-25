@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa, but you can get it when you arrive or online first. It lasts up to 30 days.",
+      "url": "https://visarequirements.info/countries/brazil/rwanda/"
+    },
+    "paths": [
+      {
+        "name": "Skilled worker permit (H1)",
+        "who": "Workers in a job on the list of needed skills",
+        "text": "It lasts up to three years. The fee is 150,000 francs, and you need an employer.",
+        "url": "https://visaatlas.org/visas/rwanda/work-permit"
+      },
+      {
+        "name": "Employer permit (H2)",
+        "who": "Other workers with a job offer in Rwanda",
+        "text": "It lasts up to two years. The employer may need to show that it looked for local workers.",
+        "url": "https://visaatlas.org/visas/rwanda/work-permit"
+      },
+      {
+        "name": "Steady income permit (K)",
+        "who": "Retired people and others with steady income",
+        "text": "It lasts up to two years, and you cannot take a local job. The fee is 150,000 francs.",
+        "url": "https://visaatlas.org/visas/rwanda/temporary-resident-permit"
+      },
+      {
+        "name": "Investor permit",
+        "who": "People who invest in areas such as farming, hotels or technology",
+        "text": "You do not need a sponsor, and it can lead to a long-term stay.",
+        "url": "https://visaatlas.org/visas/rwanda"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students at a school or university in Rwanda",
+        "text": "There are separate permits for study, training and research.",
+        "url": "https://visaatlas.org/visas/rwanda"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it when you arrive from Brazil.",
+      "url": "https://mundialvistos.com.br/guia_vistos/ruanda/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have a blank page.",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Set aside the visa fee",
+      "text": "One guide lists US$50 for 30 days, paid in US dollar cash.",
+      "url": "https://entrybrief.com/br-passport/rw/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a contract, your diplomas, your CV and a police record.",
+      "url": "https://visaatlas.org/visas/rwanda/work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Expect a health check",
+      "text": "Kigali airport checks travellers because of Ebola in the region. Declare any drone when you land.",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your permit",
+      "text": "Apply online at IremboGov within 15 days of arrival.",
+      "url": "https://visaatlas.org/visas/rwanda/work-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Banks may ask for your lease, employer letter, work permit and passport.",
+      "url": "https://www.cmu.edu/hr/service-center/rwanda/living-in-kigali.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Be careful with rental agents",
+      "text": "Do not pay a deposit before the last tenant has left. Ask for 30 days of notice in the contract.",
+      "url": "https://livinginkigali.com/renting-a-house-in-kigali/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get a local driving licence",
+      "text": "You need a Rwandan licence after one year.",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply for permanent residence",
+      "text": "You can apply after ten years of legal residence in total. The fee is 300,000 francs.",
+      "url": "https://visaatlas.org/visas/rwanda/permanent-residence"
+    }
+  ]
+}

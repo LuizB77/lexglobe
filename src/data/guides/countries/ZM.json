@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Daytime travel in cities and big parks is generally safe, but serious crime happens. Avoid walking at night, and use cars arranged by your hotel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+    },
+    {
+      "topic": "Roads",
+      "text": "Driving after dark outside the main towns is dangerous. Floods can wash away roads from November to April. Long-distance buses are also risky.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex activity is illegal and can bring a long prison sentence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+    },
+    {
+      "topic": "Other laws",
+      "text": "Cannabis and pornography are illegal. Do not photograph army or government buildings.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no single national rate. It depends on the job and the industry.",
+      "url": "https://www.playroll.com/global-hiring-guides/zambia"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 50% more. You get 24 days of holiday after one year of work.",
+      "url": "https://www.playroll.com/global-hiring-guides/zambia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first 61,200 kwacha a year is tax free. Above that, rates are 20%, 30% and 37%.",
+      "url": "https://taxsummaries.pwc.com/zambia/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year. The deposit is usually one or two months of rent. Electricity, water and internet are usually extra.",
+      "url": "https://www.expatexchange.com/article/18380/Renting-in-Zambia-How-to-Rent-a-Home-in-Zambia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Lusaka",
+        "studio": null,
+        "one": 8780,
+        "three": 23800,
+        "pay": null
+      }
+    ],
+    "food": 4770,
+    "utilities": 2670,
+    "transport": 1270,
+    "transport_label": "Lusaka transit pass",
+    "per_usd": 22.3,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about K4,200 and three about K12,900. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Lusaka prices and exchange rate, December 2026",
+        "url": "https://citycost.org/lusaka/"
+      }
+    ]
+  }
+}
