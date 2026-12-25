@@ -1,4 +1,4 @@
-import { feature } from 'topojson-client'
+import { feature, mesh } from 'topojson-client'
 import atlasUrl from 'world-atlas/countries-50m.json?url'
 import { WORLD, getCountry } from '../../utils/guides'
 
@@ -33,18 +33,45 @@ function unroll(ring) {
   })
 }
 
-// One entry per piece of land: { code, rings, box }
-export async function loadPieces() {
+// Drops the points of a line that nobody can see are missing. `slack` is in degrees.
+function simplify(line, slack) {
+  const keep = new Set([0, line.length - 1])
+  const stack = [[0, line.length - 1]]
+  while (stack.length) {
+    const [first, last] = stack.pop()
+    const [x1, y1] = line[first]
+    const [dx, dy] = [line[last][0] - x1, line[last][1] - y1]
+    const length = dx * dx + dy * dy
+    let [far, index] = [slack * slack, 0]
+    for (let i = first + 1; i < last; i++) {
+      const [px, py] = [line[i][0] - x1, line[i][1] - y1]
+      const t = length ? Math.min(1, Math.max(0, (px * dx + py * dy) / length)) : 0
+      const distance = (px - t * dx) ** 2 + (py - t * dy) ** 2
+      if (distance > far) [far, index] = [distance, i]
+    }
+    if (index) {
+      keep.add(index)
+      stack.push([first, index], [index, last])
+    }
+  }
+  return line.filter((_, i) => keep.has(i))
+}
+
+// `pieces` has one entry per piece of land: { code, rings, box }.
+// `borders` has every border and coast once, as lines to draw.
+export async function loadShapes() {
   const response = await fetch(atlasUrl)
   if (!response.ok) throw new Error(`HTTP ${response.status}`)
   const atlas = await response.json()
-  return feature(atlas, atlas.objects.countries).features.flatMap(f => {
+  const pieces = feature(atlas, atlas.objects.countries).features.flatMap(f => {
     const polygons = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates
     return polygons.map(outlines => {
       const rings = outlines.map(unroll)
       return { code: codeOf(f), rings, box: boxOf(rings[0]) }
     })
   })
+  const borders = mesh(atlas, atlas.objects.countries).coordinates.map(line => simplify(unroll(line), 0.03))
+  return { pieces, borders }
 }
 
 // Same axes as three-globe: latitude 0, longitude 0 faces +z
@@ -54,21 +81,19 @@ export function toPoint(lat, lng, radius, out = []) {
   return out
 }
 
-export function borderPositions(pieces, radius) {
+export function borderPositions(borders, radius) {
   const positions = []
-  for (const { rings } of pieces) {
-    for (const ring of rings) {
-      for (let i = 1; i < ring.length; i++) {
-        const [lng1, lat1] = ring[i - 1]
-        const [lng2, lat2] = ring[i]
-        // Skip the seam at the 180° line, which is not a border
-        if (Math.abs(lng1) > 179.99 && Math.abs(lng2) > 179.99) continue
-        const steps = Math.ceil(Math.max(Math.abs(lng2 - lng1), Math.abs(lat2 - lat1)) / 3) || 1
-        for (let s = 0; s < steps; s++) {
-          const at = t => toPoint(lat1 + (lat2 - lat1) * t, lng1 + (lng2 - lng1) * t, radius, positions)
-          at(s / steps)
-          at((s + 1) / steps)
-        }
+  for (const line of borders) {
+    for (let i = 1; i < line.length; i++) {
+      const [lng1, lat1] = line[i - 1]
+      const [lng2, lat2] = line[i]
+      // Skip the seam at the 180° line, which is not a border
+      if (Math.abs(lng1) > 179.99 && Math.abs(lng2) > 179.99) continue
+      const steps = Math.ceil(Math.max(Math.abs(lng2 - lng1), Math.abs(lat2 - lat1)) / 3) || 1
+      for (let s = 0; s < steps; s++) {
+        const at = t => toPoint(lat1 + (lat2 - lat1) * t, lng1 + (lng2 - lng1) * t, radius, positions)
+        at(s / steps)
+        at((s + 1) / steps)
       }
     }
   }

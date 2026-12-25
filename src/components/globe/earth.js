@@ -43,8 +43,9 @@ const SURFACE = `
 
     // Mountains: tilt the surface along the slope of the height map
     vec2 e = vec2(1.0 / 2048.0, 1.0 / 1024.0);
-    float slopeEast = texture2D(reliefTexture, vUv + vec2(e.x, 0.0)).r - texture2D(reliefTexture, vUv - vec2(e.x, 0.0)).r;
-    float slopeNorth = texture2D(reliefTexture, vUv + vec2(0.0, e.y)).r - texture2D(reliefTexture, vUv - vec2(0.0, e.y)).r;
+    vec4 ground = texture2D(reliefTexture, vUv);
+    float slopeEast = 2.0 * (texture2D(reliefTexture, vUv + vec2(e.x, 0.0)).r - ground.r);
+    float slopeNorth = 2.0 * (texture2D(reliefTexture, vUv + vec2(0.0, e.y)).r - ground.r);
     vec3 bumped = normalize(normal - 3.0 * (east * slopeEast / stretch + north * slopeNorth));
 
     float height = dot(normal, sun);
@@ -70,7 +71,7 @@ const SURFACE = `
 
     vec3 color = mix(night, day, daylight);
 
-    float water = texture2D(reliefTexture, vUv).g;
+    float water = ground.g;
     float mirror = max(dot(normal, normalize(sun + view)), 0.0);
     float glint = 0.3 * pow(mirror, 90.0) + 0.1 * pow(mirror, 14.0);
     color += vec3(1.0, 0.93, 0.8) * glint * water * daylight * (1.0 - shadow);
@@ -104,7 +105,8 @@ const CLOUDS = `
 const loader = new THREE.TextureLoader()
 async function loadTexture(name, wrap) {
   const texture = await loader.loadAsync(`/textures/${name}`)
-  texture.anisotropy = 16 // three.js caps this at what the GPU supports
+  texture.anisotropy = 4
+  await texture.image.decode?.() // away from the main thread, so the globe keeps moving
   if (wrap) texture.wrapS = THREE.RepeatWrapping
   return texture
 }
@@ -142,9 +144,13 @@ export async function createEarth({ small, still }) {
   }
 
   let disposed = false
+  let busy = false
+  // Sending a large picture to the graphics card stops the globe for a moment, so not in a flight
+  const quiet = async () => { while (busy && !disposed) await new Promise(resolve => setTimeout(resolve, 200)) }
   const swap = async (uniform, name, wrap) => {
     try {
       const texture = await loadTexture(name, wrap)
+      await quiet()
       if (disposed) return texture.dispose()
       const old = uniform.value
       uniform.value = texture
@@ -157,12 +163,13 @@ export async function createEarth({ small, still }) {
   swap(shared.cloudTexture, `earth-clouds-${small ? '2k' : '4k'}.webp`, true)
   swap(reliefTexture, 'earth-relief-2k.webp', true)
   swap(dayTexture, `earth-day-${small ? '4k' : '8k'}.jpg`)
-  swap(nightTexture, `earth-night-${small ? '4k' : '8k'}.jpg`)
+  swap(nightTexture, 'earth-night-4k.jpg')
 
   return {
     surface,
     clouds,
     sun: shared.sun,
+    setBusy(value) { busy = value },
     dispose() {
       disposed = true
       for (const { value } of [shared.cloudTexture, dayTexture, nightTexture, reliefTexture]) value.dispose()

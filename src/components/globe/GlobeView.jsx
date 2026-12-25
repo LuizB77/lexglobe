@@ -3,9 +3,10 @@ import Globe from 'react-globe.gl'
 import * as THREE from 'three'
 import useRouteArc from './useRouteArc'
 import { countryCoords } from './routeGeometry'
-import { borderPositions, countryAt, loadPieces } from './countryShapes'
+import { borderPositions, countryAt, loadShapes } from './countryShapes'
 import { createEarth, sunDirection } from './earth'
 import FlagLayer from './FlagLayer'
+import keepSmooth from './keepSmooth'
 import { LEVELS, levelOf } from '../../utils/guides'
 import GlobeControls from './GlobeControls'
 
@@ -15,7 +16,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   const internalRef = useRef()
   const globeRef = externalRef || internalRef
   const [earth, setEarth] = useState(null)
-  const [pieces, setPieces] = useState(null)
+  const [shapes, setShapes] = useState(null)
+  const pieces = shapes?.pieces
   const [hovered, setHovered] = useState(null)
   const [dimensions, setDimensions] = useState({
     width: window.innerWidth,
@@ -26,7 +28,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     let cancelled = false
     let created = null
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    createEarth({ small: window.innerWidth < 768, still }).then(next => {
+    createEarth({ small: window.innerWidth < 768 || window.matchMedia('(pointer: coarse)').matches, still }).then(next => {
       if (cancelled) return next.dispose()
       created = next
       setEarth(next)
@@ -46,8 +48,8 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   useEffect(() => {
     let cancelled = false
-    loadPieces()
-      .then(loaded => { if (!cancelled) setPieces(loaded) })
+    loadShapes()
+      .then(loaded => { if (!cancelled) setShapes(loaded) })
       .catch(err => console.error('Country shapes failed to load:', err))
     return () => { cancelled = true }
   }, [])
@@ -69,7 +71,9 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   }, [onRouteLandedChange])
   const routeActive = Boolean(route?.from && route?.to && route.from !== route.to)
   const isFlightAnimating = routeActive && !routeLanded
+  const destination = route?.to
   const routeActiveRef = useRef(routeActive)
+  useEffect(() => { earth?.setBusy(isFlightAnimating) }, [earth, isFlightAnimating])
   const introTimerRef = useRef()
 
   // An open country guide keeps the globe on that country
@@ -90,7 +94,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   useEffect(() => {
     if (!globeReady || !globeRef.current) return
-    globeRef.current.renderer()?.setPixelRatio(Math.min(1.5, window.devicePixelRatio || 1))
+    return keepSmooth(globeRef.current, Math.min(1.5, window.devicePixelRatio || 1))
   }, [globeReady, globeRef])
 
   useEffect(() => {
@@ -110,7 +114,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     }
   }, [routeActive, globeRef])
 
-  const arcProps = useRouteArc(globeRef, route, globeReady, zooming, handleLandedChange)
+  useRouteArc(globeRef, route, globeReady, zooming, handleLandedChange)
 
   // Globe controls
   useEffect(() => {
@@ -154,10 +158,10 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
 
   useEffect(() => {
     const scene = globeReady && globeRef.current?.scene()
-    if (!scene || !pieces) return
+    if (!scene || !shapes) return
     const geometry = new THREE.BufferGeometry()
-    geometry.setAttribute('position', new THREE.Float32BufferAttribute(borderPositions(pieces, BORDER_RADIUS), 3))
-    const borders = new THREE.LineSegments(geometry, new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.2, depthWrite: false }))
+    geometry.setAttribute('position', new THREE.Float32BufferAttribute(borderPositions(shapes.borders, BORDER_RADIUS), 3))
+    const borders = new THREE.LineSegments(geometry, new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.3, depthWrite: false }))
     borders.renderOrder = -1
     borders.raycast = () => {}
     scene.add(borders)
@@ -166,9 +170,10 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
       geometry.dispose()
       borders.material.dispose()
     }
-  }, [globeReady, globeRef, pieces])
+  }, [globeReady, globeRef, shapes])
 
-  // Flags show only on the country under the mouse and on chosen countries
+  // Flags show only on the country under the mouse and on chosen countries.
+  // The destination's flag opens when the plane lands.
   const [flags, setFlags] = useState(null)
   const mouseRef = useRef(null) // { x, y, lat, lng } while the mouse is on the globe
   useEffect(() => {
@@ -184,8 +189,9 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
   useEffect(() => {
     const codes = new Set(selectedCodes.split(',').filter(Boolean))
     if (hoveredCode) codes.add(hoveredCode)
+    if (isFlightAnimating) codes.delete(destination)
     flags?.show([...codes], mouseRef.current)
-  }, [flags, hoveredCode, selectedCodes])
+  }, [flags, hoveredCode, selectedCodes, isFlightAnimating, destination])
 
   const find = useCallback(coords => {
     const globe = globeRef.current
@@ -285,7 +291,6 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     >
       <Globe
         ref={globeRef}
-        {...arcProps}
         onGlobeReady={handleGlobeReady}
         width={dimensions.width}
         height={dimensions.height}

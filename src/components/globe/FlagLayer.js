@@ -145,7 +145,7 @@ export default class FlagLayer {
       const [west, south, east, north] = group.box
       const map = new THREE.CanvasTexture(drawFlag(image, entry.code, index, group))
       map.premultiplyAlpha = true
-      map.anisotropy = 16
+      map.anisotropy = 4
       const center = unit((south + north) / 2, (west + east) / 2)
       const corners = [[south, west], [south, east], [north, west], [north, east], [(south + north) / 2, west], [(south + north) / 2, east]]
       const size = from => 1.3 * Math.max(...corners.map(c => unit(...c).distanceTo(from)))

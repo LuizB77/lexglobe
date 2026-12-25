@@ -1,95 +1,96 @@
 import * as THREE from 'three'
+import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js'
 
-/**
- * Builds a small solid-white airplane mesh aligned with +Z forward and +Y up.
- */
-export function createAirplaneMesh() {
-  const group = new THREE.Group()
-  const material = new THREE.MeshBasicMaterial({ color: 0xffffff })
+// A small airliner that points along +Z with +Y up. It is one mesh, so it costs
+// a single draw, and it has its own soft light, so it reads by day and by night.
 
-  const fuselageGeo = new THREE.CylinderGeometry(0.11, 0.13, 1.3, 10)
-  fuselageGeo.rotateX(Math.PI / 2)
-  const fuselage = new THREE.Mesh(fuselageGeo, material)
+const WHITE = 0xffffff
+const GREY = 0xc3cfdc
+const BLUE = 0x3f7fc4
 
-  const noseGeo = new THREE.ConeGeometry(0.11, 0.42, 10)
-  noseGeo.rotateX(Math.PI / 2)
-  const nose = new THREE.Mesh(noseGeo, material)
-  nose.position.set(0, 0, 0.86)
-
-  const tailConeGeo = new THREE.ConeGeometry(0.13, 0.45, 10)
-  tailConeGeo.rotateX(-Math.PI / 2)
-  const tailCone = new THREE.Mesh(tailConeGeo, material)
-  tailCone.position.set(0, 0, -0.87)
-
-  const wingShape = new THREE.Shape()
-  wingShape.moveTo(0, 0.28)
-  wingShape.lineTo(1.15, -0.24)
-  wingShape.lineTo(1.15, -0.44)
-  wingShape.lineTo(0, -0.14)
-  wingShape.lineTo(-1.15, -0.44)
-  wingShape.lineTo(-1.15, -0.24)
-  wingShape.closePath()
-  const wingGeo = new THREE.ExtrudeGeometry(wingShape, { depth: 0.04, bevelEnabled: false })
-  wingGeo.rotateX(Math.PI / 2)
-  const wings = new THREE.Mesh(wingGeo, material)
-  wings.position.set(0, 0.02, 0.1)
-
-  const hTailShape = new THREE.Shape()
-  hTailShape.moveTo(0, 0.12)
-  hTailShape.lineTo(0.45, -0.1)
-  hTailShape.lineTo(0.45, -0.2)
-  hTailShape.lineTo(0, -0.05)
-  hTailShape.lineTo(-0.45, -0.2)
-  hTailShape.lineTo(-0.45, -0.1)
-  hTailShape.closePath()
-  const hTailGeo = new THREE.ExtrudeGeometry(hTailShape, { depth: 0.03, bevelEnabled: false })
-  hTailGeo.rotateX(Math.PI / 2)
-  const hTail = new THREE.Mesh(hTailGeo, material)
-  hTail.position.set(0, 0.02, -0.78)
-
-  const vFinShape = new THREE.Shape()
-  vFinShape.moveTo(-0.08, 0)
-  vFinShape.lineTo(0.14, 0)
-  vFinShape.lineTo(-0.04, 0.36)
-  vFinShape.lineTo(-0.18, 0.36)
-  vFinShape.closePath()
-  const vFinGeo = new THREE.ExtrudeGeometry(vFinShape, { depth: 0.03, bevelEnabled: false })
-  vFinGeo.rotateY(Math.PI / 2)
-  const vFin = new THREE.Mesh(vFinGeo, material)
-  vFin.position.set(-0.015, 0.04, -0.78)
-
-  group.add(fuselage, nose, tailCone, wings, hTail, vFin)
-
-  return {
-    group,
-    dispose: () => {
-      fuselageGeo.dispose()
-      noseGeo.dispose()
-      tailConeGeo.dispose()
-      wingGeo.dispose()
-      hTailGeo.dispose()
-      vFinGeo.dispose()
-      material.dispose()
-    },
-  }
+// A flat part drawn from above: x to the side, y to the front
+function flat(points, thickness, color, place) {
+  const shape = new THREE.Shape(points.map(([x, y]) => new THREE.Vector2(x, y)))
+  const geometry = new THREE.ExtrudeGeometry(shape, { depth: thickness, bevelEnabled: false })
+  geometry.rotateX(Math.PI / 2)
+  return paint(geometry, color, place)
 }
 
-/**
- * Places an Object3D at progress `t` along a CubicBezierCurve3, oriented along travel direction.
- */
-export function placeAirplaneOnCurve(obj, curve, t, scratch) {
-  const { pos, tangent, up, right, orthoUp, rotMatrix } = scratch
-  curve.getPoint(t, pos)
-  curve.getTangent(Math.max(0.002, Math.min(0.998, t)), tangent).normalize()
-  up.copy(pos).normalize()
-  right.crossVectors(up, tangent)
-  if (right.lengthSq() < 1e-6) {
-    right.set(1, 0, 0)
-  } else {
-    right.normalize()
+function paint(source, color, place = [0, 0, 0]) {
+  const geometry = source.index ? source.toNonIndexed() : source
+  if (geometry !== source) source.dispose()
+  geometry.translate(...place)
+  const { r, g, b } = new THREE.Color().setHex(color, THREE.LinearSRGBColorSpace) // drawn as is
+  const count = geometry.attributes.position.count
+  geometry.setAttribute('color', new THREE.Float32BufferAttribute(Array.from({ length: count }, () => [r, g, b]).flat(), 3))
+  return geometry
+}
+
+const mirrored = points => points.map(([x, y]) => [-x, y]).reverse()
+
+function buildGeometry() {
+  // The body from tail to nose: [radius, position]
+  const outline = [[0.001, -1.12], [0.045, -1.02], [0.1, -0.72], [0.135, -0.4], [0.14, 0.62], [0.125, 0.8], [0.085, 0.95], [0.035, 1.04], [0.001, 1.06]]
+  const body = new THREE.LatheGeometry(outline.map(([r, z]) => new THREE.Vector2(r, z)), 16)
+  body.rotateX(Math.PI / 2)
+
+  const wing = [[0.08, 0.36], [1.2, -0.36], [1.2, -0.52], [0.42, -0.2], [0.08, -0.16]]
+  const tail = [[0.03, -0.74], [0.46, -1.02], [0.46, -1.13], [0.03, -1.0]]
+  const engine = () => {
+    const geometry = new THREE.CylinderGeometry(0.06, 0.048, 0.3, 10)
+    geometry.rotateX(Math.PI / 2)
+    return geometry
   }
-  orthoUp.crossVectors(tangent, right).normalize()
-  rotMatrix.makeBasis(right, orthoUp, tangent)
-  obj.position.copy(pos)
-  obj.quaternion.setFromRotationMatrix(rotMatrix)
+  const fin = new THREE.ExtrudeGeometry(
+    new THREE.Shape([[-0.68, 0.06], [-0.98, 0.46], [-1.12, 0.46], [-1.04, 0.04]].map(([z, y]) => new THREE.Vector2(-z, y))),
+    { depth: 0.03, bevelEnabled: false },
+  )
+  fin.rotateY(Math.PI / 2)
+
+  const parts = [
+    paint(body, WHITE),
+    flat(wing, 0.035, GREY, [0, -0.02, 0]),
+    flat(mirrored(wing), 0.035, GREY, [0, -0.02, 0]),
+    flat(tail, 0.028, GREY, [0, 0.05, 0]),
+    flat(mirrored(tail), 0.028, GREY, [0, 0.05, 0]),
+    paint(engine(), BLUE, [0.42, -0.1, 0.16]),
+    paint(engine(), BLUE, [-0.42, -0.1, 0.16]),
+    paint(fin, BLUE, [-0.015, 0, 0]),
+  ]
+  const merged = mergeGeometries(parts)
+  parts.forEach(part => part.dispose())
+  return merged
+}
+
+export function createAirplane() {
+  return new THREE.Mesh(buildGeometry(), new THREE.ShaderMaterial({
+    vertexColors: true,
+    side: THREE.DoubleSide,
+    vertexShader: `
+      varying vec3 vColor;
+      varying float vLight;
+      void main() {
+        vColor = color;
+        vLight = 0.72 + 0.28 * dot(normal, normalize(vec3(0.45, 1.0, 0.35)));
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+      }
+    `,
+    fragmentShader: `
+      varying vec3 vColor;
+      varying float vLight;
+      void main() { gl_FragColor = vec4(vColor * vLight, 1.0); }
+    `,
+  }))
+}
+
+const [ahead, up, right, basis] = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3(), new THREE.Matrix4()]
+
+// Puts the plane at `u` of the curve's length, nose forward. `climb` is 1 in full flight.
+export function placeAirplane(plane, curve, u, climb) {
+  curve.getPointAt(u, plane.position)
+  curve.getTangentAt(u, ahead)
+  right.crossVectors(up.copy(plane.position).normalize(), ahead).normalize()
+  up.crossVectors(ahead, right)
+  plane.quaternion.setFromRotationMatrix(basis.makeBasis(right, up, ahead))
+  plane.rotateZ(0.16 * climb * Math.sin(u * Math.PI * 4)) // a gentle sway of the wings
 }

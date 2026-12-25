@@ -47,6 +47,18 @@ const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
 const mix = (a, b, s, t) => a.map((v, i) => v * s + b[i] * t)
 const unit = a => a.map(v => v / Math.hypot(...a))
 
+// The shortest way over the globe from one camera centre to another
+export function blendCenters(from, to) {
+  const a = toVec(from)
+  const b = toVec(to)
+  const angle = Math.acos(Math.min(1, Math.max(-1, dot(a, b))))
+  const sin = Math.sin(angle)
+  return {
+    angle,
+    at: t => (sin < 1e-5 ? to : toLatLng(mix(a, b, Math.sin((1 - t) * angle) / sin, Math.sin(t * angle) / sin))),
+  }
+}
+
 // A curve between far-apart countries would cut through the globe, so it has to
 // start higher. Solves the curve's midpoint for the altitude that clears the ground.
 function clearingAltitude(angle) {
@@ -58,7 +70,7 @@ function clearingAltitude(angle) {
 export function describeArc(from, to) {
   const start = countryCoords(from)
   const end = countryCoords(to)
-  const angle = Math.acos(dot(toVec(start), toVec(end))) // radians
+  const { angle } = blendCenters(start, end) // radians
   return {
     start,
     end,

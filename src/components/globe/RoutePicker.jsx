@@ -37,8 +37,7 @@ export default function RoutePicker({ from, to, onChange, showAction = false, on
         className="pointer-events-auto flex items-end gap-1 sm:gap-2 w-full max-w-md
           rounded-2xl p-2 sm:p-3 shadow-2xl"
         style={{
-          background: 'rgba(5,10,20,0.60)',
-          backdropFilter: 'blur(20px)',
+          background: 'rgba(5,10,20,0.82)',
           border: '1px solid rgba(255,255,255,0.15)',
         }}
       >
@@ -66,7 +65,6 @@ export default function RoutePicker({ from, to, onChange, showAction = false, on
             text-[#6B8CAE] border border-[#6B8CAE] transition-colors"
           style={{
             background: 'rgba(5,10,20,0.82)',
-            backdropFilter: 'blur(20px)',
           }}
           onMouseEnter={e => (e.currentTarget.style.background = 'rgba(107,140,174,0.22)')}
           onMouseLeave={e => (e.currentTarget.style.background = 'rgba(5,10,20,0.82)')}
