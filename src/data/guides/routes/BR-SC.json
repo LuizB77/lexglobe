@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa, but you must get a travel authorisation online before you fly. You can stay up to 90 days.",
+      "url": "https://mundialvistos.com.br/guia_vistos/seicheles/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer, or who work for themselves",
+        "text": "It is called the Gainful Occupation Permit. It costs 1,000 rupees to apply, plus 500 for each month.",
+        "url": "https://visaatlas.org/visas/seychelles/gainful-occupation-permit"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People with family ties or a special contribution",
+        "text": "The fee for five years is 150,000 rupees. You need a separate permit to work.",
+        "url": "https://visaatlas.org/visas/seychelles/residence-permit"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students accepted by an approved school",
+        "text": "You must show money for the course and your stay.",
+        "url": "https://visaatlas.org/visas/seychelles"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husbands, wives and young children of citizens",
+        "text": "A family member must sponsor you.",
+        "url": "https://visaatlas.org/visas/seychelles"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your travel authorisation",
+      "text": "Apply in the 30 days before you arrive. The normal fee is 10 euros.",
+      "url": "https://visaatlas.org/visas/seychelles/visitors-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pack your yellow fever certificate",
+      "text": "Officers may ask for it when you come from Brazil.",
+      "url": "https://mundialvistos.com.br/guia_vistos/seicheles/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Show that you can pay for your stay",
+      "text": "Officers can ask for US$150 a day, a ticket out and a booked place to stay.",
+      "url": "https://visaatlas.org/visas/seychelles/visitors-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Wait for your work permit",
+      "text": "Do not enter to start work before it is issued. If you have a job offer, your employer applies.",
+      "url": "https://visaatlas.org/visas/seychelles/gainful-occupation-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare cash",
+      "text": "Declare 50,000 rupees or more in your travel authorisation.",
+      "url": "https://www.gov.uk/foreign-travel-advice/seychelles/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Most owners prefer to be paid in local rupees.",
+      "url": "https://www.jarniascyril.com/expatriation/seychelles-expat-installation-guide/find-accommodation-seychelles-tips-tricks/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Set up water and power",
+      "text": "Take your lease and ID to the Public Utilities Corporation.",
+      "url": "https://www.jarniascyril.com/expatriation/seychelles-expat-installation-guide/find-accommodation-seychelles-tips-tricks/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask to see the owner's licence",
+      "text": "Get a receipt for your deposit too.",
+      "url": "https://www.jarniascyril.com/expatriation/seychelles-expat-installation-guide/find-accommodation-seychelles-tips-tricks/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Extend your visitor stay",
+      "text": "Each extra three months costs 5,000 rupees, up to one year in total.",
+      "url": "https://visaatlas.org/visas/seychelles/visitors-permit"
+    }
+  ]
+}

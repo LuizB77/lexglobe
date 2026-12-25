@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Crime",
+      "text": "Pickpocketing and mugging happen in Freetown. Avoid walking alone at night, and stay away from protests.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military or government buildings, prisons or courts.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Sex between men is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a foreign licence for only one month. Roads are dangerous at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide lists 1,200 leones a month since April 2026, but the same page also shows 800. Ask the labour ministry.",
+      "url": "https://www.playroll.com/global-hiring-guides/sierra-leone"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay 50% more on weekdays and double on weekends. About 21 working days of holiday is common.",
+      "url": "https://www.playroll.com/global-hiring-guides/sierra-leone"
+    },
+    {
+      "topic": "Social security",
+      "text": "You pay 5% of your basic salary, and your employer pays 10%.",
+      "url": "https://www.playroll.com/global-hiring-guides/sierra-leone"
+    },
+    {
+      "topic": "Renting",
+      "text": "Owners often want several months of rent in advance, sometimes a full year. Power cuts are frequent.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-sierra-leone-as-an-expat-complete-guide/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Freetown",
+        "studio": null,
+        "one": 20800,
+        "three": 81200,
+        "pay": null
+      }
+    ],
+    "food": 4820,
+    "utilities": null,
+    "transport": null,
+    "transport_label": "Freetown transit pass",
+    "per_usd": 22.86,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about SLE 16,700. The source uses old leones, so we divided by 1,000. Food was converted from US dollars. Home internet costs about SLE 1,300.",
+    "sources": [
+      {
+        "what": "Freetown prices and exchange rate, November 2026",
+        "url": "https://citycost.org/freetown/"
+      }
+    ]
+  }
+}

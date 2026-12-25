@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel within 25 km of the land borders. For the rest of the country, it says to go only if you must.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea"
+    },
+    {
+      "topic": "Travel permits",
+      "text": "Foreigners need a permit to leave the Asmara area. It can take several days, and it is not always approved.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security"
+    },
+    {
+      "topic": "Crime",
+      "text": "Asmara is fairly safe, but do not walk alone at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal and can mean prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph government or military buildings.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Change money only at Himbol, the state exchange. When you leave, you must show how you spent your foreign money.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/entry-requirements"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide shows 360 nakfa a month, but also says private companies have no minimum. Agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/eritrea"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay at least 25% more. You get 14 working days of holiday in the first year.",
+      "url": "https://www.playroll.com/global-hiring-guides/eritrea"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Your employer takes it from your pay each month. Rates go from 2% to 38%.",
+      "url": "https://www.playroll.com/global-hiring-guides/eritrea"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Asmara",
+        "studio": null,
+        "one": 3811,
+        "three": 6764,
+        "pay": null
+      }
+    ],
+    "food": 5510,
+    "utilities": 3356,
+    "transport": 118,
+    "transport_label": "Asmara transit pass",
+    "per_usd": 15.05,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about ERN 3,000 and three about ERN 6,400. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Asmara prices and exchange rate, December 2026",
+        "url": "https://citycost.org/asmara/"
+      }
+    ]
+  }
+}

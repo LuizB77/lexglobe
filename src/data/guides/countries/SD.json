@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "There is a war in Sudan. The UK advises against all travel to almost the whole country. Ceasefires are often broken.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan"
+    },
+    {
+      "topic": "Crime",
+      "text": "Violent crime is widespread in Khartoum. If someone stops or attacks you, do not resist.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/safety-and-security"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "People who are not Muslim may drink in private, but you can still be arrested.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/safety-and-security"
+    },
+    {
+      "topic": "Relationships",
+      "text": "Sex outside marriage and same-sex acts are illegal. Unmarried couples cannot share a hotel room or live together.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph government or military sites, bridges, airports or petrol stations.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Foreign cards and most cash machines do not work. Bring US dollar notes from 2006 or later, and use only banks or official offices.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The legal minimum is only 3,000 pounds a month, about US$5. Agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/sudan"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours, and Friday is usually free. Extra hours pay 50% more. You get 20 days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/sudan"
+    },
+    {
+      "topic": "Tax and social security",
+      "text": "The top income tax rate is 15%. You also pay 8% of your salary for social insurance.",
+      "url": "https://www.playroll.com/global-hiring-guides/sudan"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Khartoum",
+        "studio": null,
+        "one": 252800,
+        "three": 667600,
+        "pay": null
+      }
+    ],
+    "food": 54500,
+    "utilities": 47000,
+    "transport": null,
+    "transport_label": "Khartoum transit pass",
+    "per_usd": 599,
+    "note": "The war makes prices change fast, so use these only as a rough guide. Rents are for the centre. Food was converted from US dollars. Utilities are for two people, without internet, which can be very expensive.",
+    "sources": [
+      {
+        "what": "Khartoum prices and exchange rate, December 2026",
+        "url": "https://citycost.org/khartoum/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to most of Libya. In Tripoli, Benghazi, Misrata and a few other cities, it says to go only if you must.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya"
+    },
+    {
+      "topic": "Crime and kidnapping",
+      "text": "Violent robbery and car theft are widespread, and kidnapping is a risk. Be careful at night and change your routine.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/safety-and-security"
+    },
+    {
+      "topic": "Roads",
+      "text": "Road travel is very dangerous. There are bombs and mines off the road.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "Both are illegal and punished hard. Illegal drinks can also be poisonous.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/safety-and-security"
+    },
+    {
+      "topic": "Religion",
+      "text": "It is illegal to try to convert Muslims to another religion.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with up to five years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 1,000 dinars a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/libya"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 48 hours a week, and Friday is free. Extra hours pay 50% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/libya"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tripoli",
+        "studio": null,
+        "one": 2298,
+        "three": 3718,
+        "pay": null
+      }
+    ],
+    "food": 887,
+    "utilities": 855,
+    "transport": null,
+    "transport_label": "Tripoli transit pass",
+    "per_usd": 6.52,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about LYD 940 and three about LYD 1,710. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Tripoli prices and exchange rate, December 2026",
+        "url": "https://citycost.org/tripoli/"
+      }
+    ]
+  }
+}

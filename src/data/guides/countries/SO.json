@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to almost all of Somalia, because of terrorism and fighting. In three areas of Somaliland, it says to go only if you must.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia"
+    },
+    {
+      "topic": "Kidnapping and crime",
+      "text": "The kidnapping risk is high everywhere. Armed robbery and murder happen.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
+    },
+    {
+      "topic": "Roads",
+      "text": "Road travel is dangerous, and armed groups run checkpoints. Get advice from a security company first.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "Alcohol is banned. Drug crimes can mean many years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
+    },
+    {
+      "topic": "Religion",
+      "text": "Part of the law is Islamic law. It is illegal for Somali Muslims to change religion or to promote another one.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no national minimum wage, so agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/somalia"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours, and Friday is usually free. Extra hours pay at least 25% more. You get 15 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/somalia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Tax goes from 0% on the first US$200 a month up to 18%.",
+      "url": "https://www.playroll.com/global-hiring-guides/somalia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Mogadishu",
+        "studio": null,
+        "one": 111100,
+        "three": 257800,
+        "pay": null
+      }
+    ],
+    "food": 104000,
+    "utilities": 205500,
+    "transport": null,
+    "transport_label": "Mogadishu transit pass",
+    "per_usd": 568,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about SOS 43,400 and three about SOS 154,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Mogadishu prices and exchange rate, December 2026",
+        "url": "https://citycost.org/mogadishu/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Crime",
+      "text": "Small thefts happen, and some men on the beaches push hard to be your guide. Say no politely and walk on.",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "The law allows no drugs at all. Never carry a package for someone else.",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal, with long prison sentences.",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/safety-and-security"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a foreign licence for three months. After that you need a Gambian one.",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no national minimum wage today. The last rate, from 2015, was 50 dalasi a day.",
+      "url": "https://www.playroll.com/global-hiring-guides/gambia"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 to 48 hours. You get 21 working days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/gambia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Your employer takes tax from your pay if you earn more than 3,000 dalasi a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/gambia"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year. Expect a deposit of one to three months, plus an agent fee of about 5% to 10% of the yearly rent.",
+      "url": "https://expatexchange.com/article/18289/Renting-in-Gambia-How-to-Rent-a-Home-in-Gambia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Banjul",
+        "studio": null,
+        "one": 7744,
+        "three": 16300,
+        "pay": null
+      }
+    ],
+    "food": 11260,
+    "utilities": 5555,
+    "transport": 493,
+    "transport_label": "Banjul transit pass",
+    "per_usd": 74.1,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about GMD 6,100 and three about GMD 10,200. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Banjul prices and exchange rate, October 2026",
+        "url": "https://citycost.org/banjul/"
+      }
+    ]
+  }
+}

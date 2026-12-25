@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Politics are unstable. If there is trouble, stay away from protests, military sites and government buildings.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security"
+    },
+    {
+      "topic": "Landmines",
+      "text": "Some areas outside Bissau still have mines. Ask locally and stay on paved roads.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security"
+    },
+    {
+      "topic": "Crime",
+      "text": "Pickpockets and phone thieves are common in Bissau. Keep your phone out of sight.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security"
+    },
+    {
+      "topic": "Papers",
+      "text": "Carry your passport or residence permit. Police often ask for it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are not a crime, but society is conservative.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Almost everything is paid in cash, and cash machines are rare. Change money only at an official office.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide shows two amounts, 59,000 and 15,000 francs a month. Agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/guinea-bissau"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 25% more. You get 30 days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/guinea-bissau"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bissau",
+        "studio": null,
+        "one": 308300,
+        "three": 502500,
+        "pay": null
+      }
+    ],
+    "food": 176000,
+    "utilities": 88100,
+    "transport": 15000,
+    "transport_label": "Bissau transit pass",
+    "per_usd": 582,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about XOF 102,000 and three about XOF 251,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Bissau prices and exchange rate, September 2026",
+        "url": "https://citycost.org/bissau/"
+      }
+    ]
+  }
+}

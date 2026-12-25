@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Avoid the centres of Mbabane and Manzini after dark. Carry little cash, and keep jewellery out of sight.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/safety-and-security"
+    },
+    {
+      "topic": "Protests",
+      "text": "Stay away from protests and marches. Security forces sometimes use force.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/safety-and-security"
+    },
+    {
+      "topic": "Roads and buses",
+      "text": "Watch for animals and potholes, above all at night. Public transport is generally dangerous.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex activity is illegal, but arrests are rare.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no single national rate. Each industry sets its own minimum. The lowest, for home workers, is about E1,554 a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/eswatini"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 50% more, and Sundays pay double. You get at least two weeks of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/eswatini"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 20% to 33%. You pay no tax if you earn 41,000 emalangeni a year or less.",
+      "url": "https://taxsummaries.pwc.com/eswatini/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Mbabane",
+        "studio": null,
+        "one": 4630,
+        "three": 7500,
+        "pay": null
+      }
+    ],
+    "food": 3040,
+    "utilities": 3070,
+    "transport": null,
+    "transport_label": "Mbabane transit pass",
+    "per_usd": 17.77,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about E2,900 and three about E5,900. We found no monthly transit pass. One ride costs about E12. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Mbabane prices and exchange rate, December 2026",
+        "url": "https://citycost.org/mbabane/"
+      }
+    ]
+  }
+}

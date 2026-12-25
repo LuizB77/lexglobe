@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Terrorist groups are active in the north. The UK advises against all travel within 5 km of the border with Burkina Faso.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo"
+    },
+    {
+      "topic": "Crime",
+      "text": "Theft is common on the beaches and in the markets of Lomé. Cars are also stolen by force.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military buildings, government buildings or the airport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal and can mean prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 52,500 francs a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/togo"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 20% more. You get 30 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/togo"
+    },
+    {
+      "topic": "Power and internet",
+      "text": "Power cuts are frequent and home internet can be slow. If you work online, plan for a backup battery.",
+      "url": "https://cyriljarnias.com/expatriation/sinstaller-au-togo-expatrie-guide-complet/guide-installation-expatrie-togo/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Lomé",
+        "studio": null,
+        "one": null,
+        "three": 399200,
+        "pay": null
+      }
+    ],
+    "food": 123000,
+    "utilities": 109100,
+    "transport": null,
+    "transport_label": "Lomé transit pass",
+    "per_usd": 613,
+    "note": "Rent is for the centre. Outside it, one bedroom costs about XOF 60,300 and three about XOF 142,000. We found no centre price for one bedroom. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Lomé prices and exchange rate, December 2026",
+        "url": "https://citycost.org/lome/"
+      }
+    ]
+  }
+}

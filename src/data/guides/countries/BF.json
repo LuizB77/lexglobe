@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Burkina Faso, because of terrorist attacks, kidnapping and unstable politics.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso"
+    },
+    {
+      "topic": "Crime",
+      "text": "Bag and phone theft is a serious risk in Ouagadougou. On roads outside it, armed robbers stop cars. Kidnapping is widespread.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/safety-and-security"
+    },
+    {
+      "topic": "Papers",
+      "text": "Always carry your passport or residence permit.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts, and promoting them, are crimes with up to five years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military or government buildings.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Few places take cards, and the few cash machines take only Visa. Bring US dollars in cash.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "Outside farming, it is 45,000 francs a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/burkina-faso"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 15% more. You get about 22 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/burkina-faso"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Ouagadougou",
+        "studio": null,
+        "one": 199100,
+        "three": 771400,
+        "pay": null
+      }
+    ],
+    "food": 208000,
+    "utilities": 135300,
+    "transport": null,
+    "transport_label": "Ouagadougou transit pass",
+    "per_usd": 587,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about XOF 137,000 and three about XOF 438,000. One bus trip costs about XOF 100. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Ouagadougou prices and exchange rate, November 2026",
+        "url": "https://citycost.org/ouagadougou/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need an online visa before you fly to Mogadishu. One guide lists US$50 for 30 days. Somaliland does not accept it and sells its own visa on arrival.",
+      "url": "https://entrybrief.com/br-passport/so/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with an employer in Somalia",
+        "text": "Your employer asks for it before you start. It costs US$320 for 3 months, US$490 for 6 or US$780 for 12.",
+        "url": "https://visaatlas.org/visas/somalia/foreign-worker-work-permit"
+      },
+      {
+        "name": "Permit to stay for work",
+        "who": "Workers who have a work permit",
+        "text": "Your employer applies at the immigration office. Your passport must be valid for at least one year.",
+        "url": "https://visaatlas.org/visas/somalia/work-and-residence-permit"
+      },
+      {
+        "name": "Permit to stay for investors",
+        "who": "People with a business permit from the commerce ministry",
+        "text": "You need a business profile, a CV and a passport valid for one year.",
+        "url": "https://visaatlas.org/visas/somalia/investor-permit-of-stay"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Think hard before you go. Your insurance may not be valid.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Know the risk of the online visa",
+      "text": "Hackers took personal data from the visa website, and the UK says the problem is not solved.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months, or one year if you will work.",
+      "url": "https://visaatlas.org/visas/somalia/work-and-residence-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "One guide says travellers from Brazil need it.",
+      "url": "https://entrybrief.com/br-passport/so/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask for an invitation letter",
+      "text": "It should say why you are going. Without it, they may refuse you at the border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring US dollars in cash",
+      "text": "Few places take cards.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get help before any road trip",
+      "text": "Ask a security company first. At checkpoints, follow the instructions closely.",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get both permits before you work",
+      "text": "The work permit and the permit to stay are separate.",
+      "url": "https://visaatlas.org/visas/somalia/foreign-worker-work-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Follow the date on your permit",
+      "text": "There is no fixed length, so read the end date and renew early.",
+      "url": "https://visaatlas.org/visas/somalia/work-and-residence-permit"
+    }
+  ]
+}

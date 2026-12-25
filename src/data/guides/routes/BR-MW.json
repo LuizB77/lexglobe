@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. You can get it on arrival or online first. Sources disagree on 30 or 90 days, so check the date you are given.",
+      "url": "https://visarequirements.info/countries/brazil/malawi/"
+    },
+    "paths": [
+      {
+        "name": "Temporary employment permit",
+        "who": "People with a job offer in Malawi",
+        "text": "Your employer applies while you wait outside Malawi. It usually lasts six months to two years. Most employers pay US$1,000, plus US$100 to apply.",
+        "url": "https://visaatlas.org/visas/malawi/temporary-employment-permit"
+      },
+      {
+        "name": "Business residence permit",
+        "who": "Owners who invest at least US$50,000",
+        "text": "It lasts five years. The money must come from a legal source outside Malawi.",
+        "url": "https://visaatlas.org/visas/malawi"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students at an approved school in Malawi",
+        "text": "The first permit lasts one year.",
+        "url": "https://visaatlas.org/visas/malawi"
+      },
+      {
+        "name": "Temporary residence permit",
+        "who": "People with a good reason to stay more than 90 days",
+        "text": "The first permit lasts up to six months.",
+        "url": "https://visaatlas.org/visas/malawi"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it when you arrive from Brazil. Get the vaccine at least 10 days before you travel.",
+      "url": "https://entrybrief.com/br-passport/mw/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/malawi/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring US dollars in cash",
+      "text": "A visa for one entry costs US$50 on arrival.",
+      "url": "https://visaatlas.org/visas/malawi/visa-on-arrival"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get health insurance",
+      "text": "Choose one that covers medical evacuation. Serious cases may be sent to Kenya or South Africa.",
+      "url": "https://www.william-russell.com/blog/expat-guide-moving-living-malawi/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your foreign cash",
+      "text": "Declare it at the airport or border and keep the receipt.",
+      "url": "https://www.gov.uk/foreign-travel-advice/malawi/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a copy of your papers",
+      "text": "Police may ask for your passport and visa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/malawi/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Choose a bank before you move and ask which papers it needs.",
+      "url": "https://www.william-russell.com/blog/expat-guide-moving-living-malawi/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit early",
+      "text": "Send the papers three months before it ends. Work permits can normally be renewed only twice.",
+      "url": "https://visaatlas.org/visas/malawi/temporary-employment-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask about permanent residence",
+      "text": "You may qualify after five years of living in Malawi.",
+      "url": "https://visaatlas.org/visas/malawi"
+    }
+  ]
+}

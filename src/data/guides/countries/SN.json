@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Protests",
+      "text": "Protests are frequent and can turn violent. Foreigners have been prosecuted for joining one, so stay away.",
+      "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security"
+    },
+    {
+      "topic": "Crime",
+      "text": "Robberies are rising in Dakar. Some people at the airport pretend to be taxi drivers, so arrange your ride first.",
+      "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with 5 to 10 years in prison. Since March 2026, promoting them is a crime too.",
+      "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a foreign licence for six months. After that you need a Senegalese one.",
+      "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "Outside farming, it is 371 francs an hour, or about 64,000 francs a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/senegal"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 15% more. You get 24 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/senegal"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 0% on the first 630,000 francs a year up to 43%.",
+      "url": "https://taxsummaries.pwc.com/senegal/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year. Expect a deposit of one or two months and an agent fee of about one month. Some owners also want several months in advance.",
+      "url": "https://www.expatexchange.com/article/18355/Renting-in-Senegal-How-to-Rent-a-Home-in-Senegal"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Dakar",
+        "studio": null,
+        "one": 476500,
+        "three": 1000000,
+        "pay": null
+      }
+    ],
+    "food": 171000,
+    "utilities": 146000,
+    "transport": 30600,
+    "transport_label": "Dakar transit pass",
+    "per_usd": 601,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about XOF 248,000 and three about XOF 538,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Dakar prices and exchange rate, November 2026",
+        "url": "https://citycost.org/dakar/"
+      }
+    ]
+  }
+}

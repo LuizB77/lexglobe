@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Do not walk alone in quiet areas or after dark. Do not stop your car for people who wave you down. Violence against women is very high.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/safety-and-security"
+    },
+    {
+      "topic": "Roads and taxis",
+      "text": "Roads are poor, and animals are a danger at night. Avoid shared minibus taxis. Ask your hotel to arrange transport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/safety-and-security"
+    },
+    {
+      "topic": "Laws",
+      "text": "Drugs can mean prison. Sex between men is illegal, although the UK knows of no cases where this law was used.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "The loti has the same value as the South African rand. You can pay with both.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/entry-requirements"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It starts at 2,242 maloti a month from April 2026. The rate depends on the industry.",
+      "url": "https://www.playroll.com/global-hiring-guides/lesotho"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra hours pay at least 25% more. You get at least 12 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/lesotho"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay 20% on the first 77,760 maloti a year and 30% above that. A tax credit of 12,240 maloti lowers the bill.",
+      "url": "https://www.rsl.org.ls/sites/default/files/2026-06/2026%20-2027%20Income%20Tax%20structure.pdf"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Maseru",
+        "studio": null,
+        "one": 1520,
+        "three": 15800,
+        "pay": null
+      }
+    ],
+    "food": 3200,
+    "utilities": null,
+    "transport": 498,
+    "transport_label": "Maseru transit pass",
+    "per_usd": 17.66,
+    "note": "Rents are for the centre and come from few listings. One bedroom goes from about M590 to M2,450. Outside the centre, three bedrooms cost about M10,200. Food was converted from US dollars. Internet costs about M660, and we found no price for power and water.",
+    "sources": [
+      {
+        "what": "Maseru prices and exchange rate, December 2026",
+        "url": "https://citycost.org/maseru/"
+      }
+    ]
+  }
+}

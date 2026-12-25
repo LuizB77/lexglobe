@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa before you travel. The online visa system is suspended, so write to the immigration office first and ask how to apply.",
+      "url": "https://visaatlas.org/visas/lesotho/tourist-entry-visa"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Lesotho",
+        "text": "Your employer applies and must show that no local worker fits. A permit for more than six months costs 2,500 or 3,000 maloti. Allow two to three weeks.",
+        "url": "https://visaatlas.org/visas/lesotho/work-permit"
+      },
+      {
+        "name": "Work entry visa",
+        "who": "Workers from abroad, including school and college staff",
+        "text": "You need it as well as the work permit. Your employer must support you.",
+        "url": "https://visaatlas.org/visas/lesotho"
+      },
+      {
+        "name": "Study visa",
+        "who": "Students accepted by a school in Lesotho",
+        "text": "You need the school letter, fee records and proof that someone can support you.",
+        "url": "https://visaatlas.org/visas/lesotho"
+      },
+      {
+        "name": "Family visa",
+        "who": "People who join a relative or marry in Lesotho",
+        "text": "You need a local host and proof of the relationship.",
+        "url": "https://visaatlas.org/visas/lesotho"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your visa papers",
+      "text": "You need your passport, travel plan, place to stay and bank records.",
+      "url": "https://visaatlas.org/visas/lesotho/tourist-entry-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the visa fee",
+      "text": "The official list says 1,000 maloti for one entry. Some embassies charge more, so ask first.",
+      "url": "https://visaatlas.org/visas/lesotho/tourist-entry-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pack your vaccine certificate",
+      "text": "Officers may ask for a yellow fever certificate when you come from Brazil.",
+      "url": "https://mundialvistos.com.br/guia_vistos/lesoto/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 90 days after you arrive. It needs 4 blank pages, because South Africa stamps it too.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare cash",
+      "text": "You must declare 25,000 maloti or more, in any currency.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a copy of your passport",
+      "text": "Include the page with your entry stamp. Officials may ask for it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Wait for your work permit",
+      "text": "Do not start work before you have it.",
+      "url": "https://visaatlas.org/visas/lesotho/work-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your work insurance",
+      "text": "There is no national social security. Your employer must insure you against accidents at work.",
+      "url": "https://www.playroll.com/global-hiring-guides/lesotho"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not overstay",
+      "text": "You can be held and pay fines for each week.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lesotho/entry-requirements"
+    }
+  ]
+}

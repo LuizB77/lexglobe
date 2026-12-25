@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Robbery and armed attacks happen. Avoid quiet beaches near Libreville and remote areas after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/safety-and-security"
+    },
+    {
+      "topic": "Taxis",
+      "text": "Use licensed taxis and pay for the whole car, so that the driver does not pick up other people.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/safety-and-security"
+    },
+    {
+      "topic": "ID and photos",
+      "text": "Carry your passport and visa, or a certified copy. Photos of government buildings, military sites and airports can get you arrested.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Most places outside big hotels do not take cards, and card fraud is common.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 150,000 francs a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/gabon"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. You get 24 working days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/gabon"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 0% to 35% and depend on your family size. A separate 5% tax applies to pay above 150,000 francs a month.",
+      "url": "https://taxsummaries.pwc.com/gabon/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "You usually pay a deposit plus two or three months in advance. A written lease is required for rents of 200,000 francs or more.",
+      "url": "https://ufe.org/?p=973771"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Libreville",
+        "studio": null,
+        "one": 598000,
+        "three": 1200000,
+        "pay": null
+      }
+    ],
+    "food": 218000,
+    "utilities": 88900,
+    "transport": 20100,
+    "transport_label": "Libreville transit pass",
+    "per_usd": 597,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about FCFA 246,000 and three about FCFA 505,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Libreville prices and exchange rate, November 2026",
+        "url": "https://citycost.org/libreville/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel within 30 km of the borders with Libya, Mauritania, Mali and Niger, and near parts of the Tunisian border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria"
+    },
+    {
+      "topic": "Crime",
+      "text": "Theft and robbery happen in big cities. Avoid areas you do not know after dark, and use taxis your hotel recommends.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "It is illegal to drink or be drunk in public. Drug crimes have very hard penalties.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 24,000 dinars a month from January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/algeria"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours, from Sunday to Thursday. Extra hours pay at least 50% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/algeria"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 0% on the first 240,000 dinars a year up to 35%.",
+      "url": "https://taxsummaries.pwc.com/algeria/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year and are in Arabic, so get a translation. The deposit is one month. Some owners want a full year in advance.",
+      "url": "https://expatarrivals.com/africa/algeria/accommodation-algeria"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Algiers",
+        "studio": null,
+        "one": 21900,
+        "three": 58100,
+        "pay": null
+      }
+    ],
+    "food": 23600,
+    "utilities": 7438,
+    "transport": 910,
+    "transport_label": "Algiers transit pass",
+    "per_usd": 139,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about DZD 18,500 and three about DZD 32,200. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Algiers prices and exchange rate, December 2026",
+        "url": "https://citycost.org/algiers/"
+      }
+    ]
+  }
+}

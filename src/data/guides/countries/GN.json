@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Crime",
+      "text": "Break-ins, mugging and pickpocketing are common. Armed robbers stop cars, mostly on roads out of Conakry and at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security"
+    },
+    {
+      "topic": "Protests",
+      "text": "Protests can start fast and turn violent. Stay away from them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with six months to three years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military sites, police offices, airports, bridges or the president’s home.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Cards are rarely accepted and cash machines often fail. Changing money on the street is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 550,000 Guinean francs a month, set in 2022.",
+      "url": "https://www.playroll.com/minimum-wage/guinea-conakry"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 40 hours a week. Extra hours pay at least 15% more. You get 30 working days of holiday after one year.",
+      "url": "https://africarrieres.com/guinea/en/guide/droit-du-travail/working-hours-leave"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Conakry",
+        "studio": null,
+        "one": 5600000,
+        "three": 9700000,
+        "pay": null
+      }
+    ],
+    "food": 2210000,
+    "utilities": 3400000,
+    "transport": 256800,
+    "transport_label": "Conakry transit pass",
+    "per_usd": 8842,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about GNF 2.7 million and three about GNF 8.9 million. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Conakry prices and exchange rate, November 2026",
+        "url": "https://citycost.org/conakry/"
+      }
+    ]
+  }
+}

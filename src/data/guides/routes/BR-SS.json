@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa before you travel. One embassy says online visas are on hold, so ask an embassy which way works now.",
+      "url": "https://visaatlas.org/visas/south-sudan/single-entry-evisa"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with an employer in South Sudan",
+        "text": "Your employer must show that no local worker can do the job. It is only for that employer and that job.",
+        "url": "https://africarrieres.com/south-sudan/en/guide/employeur-entreprise/foreign-workers"
+      },
+      {
+        "name": "Residence permit",
+        "who": "Workers who have arrived",
+        "text": "You normally apply at the immigration office within 30 days of arriving.",
+        "url": "https://africarrieres.com/south-sudan/en/guide/employeur-entreprise/foreign-workers"
+      },
+      {
+        "name": "Business visa",
+        "who": "People on a short business trip",
+        "text": "You need an invitation from a local company. One guide lists about US$200 for 90 days.",
+        "url": "https://entrybrief.com/br-passport/ss/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Think hard before you go. Have your own plan to leave.",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-sudan"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-sudan/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive, with 2 blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-sudan/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Start your work permit early",
+      "text": "It usually takes 4 to 8 weeks, so begin 8 to 12 weeks ahead.",
+      "url": "https://africarrieres.com/south-sudan/en/guide/employeur-entreprise/foreign-workers"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, diplomas, a medical certificate and a police record.",
+      "url": "https://africarrieres.com/south-sudan/en/guide/employeur-entreprise/foreign-workers"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with the police",
+      "text": "You must do it if you stay five days or more.",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-sudan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a colour copy of your passport",
+      "text": "Police can ask to see your ID.",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-sudan/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Choose a home with security",
+      "text": "Homes for foreigners often include guards, a generator and water.",
+      "url": "https://africarrieres.com/south-sudan/en/guide/decouvrir/cost-of-living"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit",
+      "text": "It lasts one to two years.",
+      "url": "https://rivermate.com/guides/south-sudan/work-permits-and-visas"
+    }
+  ]
+}

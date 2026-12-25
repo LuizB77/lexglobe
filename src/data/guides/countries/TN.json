@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to some mountain areas near Algeria and places near the Libyan border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tunisia"
+    },
+    {
+      "topic": "Crime",
+      "text": "Theft is the most common crime. Some thieves try to distract you first.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Any amount of an illegal drug can mean many years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "You cannot take Tunisian dinars out of the country. Keep your exchange receipts.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tunisia/entry-requirements"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide lists 554.736 dinars a month for a 48-hour week in 2026. Check the current amount before you sign.",
+      "url": "https://www.playroll.com/global-hiring-guides/tunisia"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 48 hours a week, but many jobs use 40. The law gives at least 12 working days of holiday a year, and many contracts give more.",
+      "url": "https://www.playroll.com/global-hiring-guides/tunisia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 0% on the first 5,000 dinars a year up to 40%, plus a small solidarity tax.",
+      "url": "https://taxsummaries.pwc.com/tunisia/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Expect a deposit of one or two months and an agent fee of one month. Without local pay slips, owners may ask for three to six months in advance.",
+      "url": "https://carthagemagazine.com/renting-housing-in-tunisia/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tunis",
+        "studio": null,
+        "one": 1214,
+        "three": 1995,
+        "pay": null
+      }
+    ],
+    "food": 702,
+    "utilities": 246,
+    "transport": 43,
+    "transport_label": "Tunis transit pass",
+    "per_usd": 3.08,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about TND 836 and three about TND 1,200. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Tunis prices and exchange rate, December 2026",
+        "url": "https://citycost.org/tunis/"
+      }
+    ]
+  }
+}

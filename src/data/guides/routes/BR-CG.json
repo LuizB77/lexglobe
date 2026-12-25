@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa before you travel. Apply at an embassy. The guide we used says Brazilians cannot use the online visa or get one on arrival.",
+      "url": "https://entrybrief.com/br-passport/cg/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Congo",
+        "text": "The labour ministry must approve it. It lasts one or two years and can be renewed. Allow 4 to 10 weeks.",
+        "url": "https://remotepeople.com/countries/republic-of-the-congo/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence card for workers",
+        "who": "Workers with an approved contract",
+        "text": "The first card lasts one year. One guide puts the full cost, with visa and permit, at 480,000 to 950,000 francs.",
+        "url": "https://openshores.co/blog/congo-brazzaville/programmes/cg-sejour-salarie"
+      },
+      {
+        "name": "Investor visa",
+        "who": "People who start or manage a business in Congo",
+        "text": "One guide lists a fee of US$400. Confirm it with the embassy.",
+        "url": "https://www.playroll.com/work-permit-visas/republic-of-congo"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You must show it at the border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa a month early",
+      "text": "It can take two to four weeks. One entry costs about US$100.",
+      "url": "https://entrybrief.com/br-passport/cg/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It should be valid for at least 6 months and have a blank page.",
+      "url": "https://entrybrief.com/br-passport/cg/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need translated diplomas and a police record less than 3 months old.",
+      "url": "https://openshores.co/blog/congo-brazzaville/programmes/cg-sejour-salarie"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Congo has strict rules on goods. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence card",
+      "text": "You must apply within 30 days of arrival. You need your work permit and proof of where you live.",
+      "url": "https://remotepeople.com/countries/republic-of-the-congo/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Take a medical exam",
+      "text": "The certificate must come from an approved doctor in Congo.",
+      "url": "https://openshores.co/blog/congo-brazzaville/programmes/cg-sejour-salarie"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew early",
+      "text": "Start at least 60 days before your permit ends.",
+      "url": "https://remotepeople.com/countries/republic-of-the-congo/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask about permanent residence",
+      "text": "It may be possible after five years of legal stay.",
+      "url": "https://openshores.co/blog/congo-brazzaville/programmes/cg-sejour-salarie"
+    }
+  ]
+}

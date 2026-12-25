@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa, and you can apply online before you travel. It costs 70 euros. You must arrive at the Libreville airport. Sources disagree on 30 or 90 days, so check your visa.",
+      "url": "https://visarequirements.info/countries/brazil/gabon/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Gabon",
+        "text": "The labour ministry must approve it. It lasts two years and can be renewed once. The fee is 500,000 francs.",
+        "url": "https://remotepeople.com/countries/gabon/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence card",
+        "who": "Workers who stay more than 90 days",
+        "text": "You need the work permit first. It costs 150,000 to 450,000 francs, based on how long you stay.",
+        "url": "https://remotepeople.com/countries/gabon/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Short work permit",
+        "who": "People sent for a technical job of under three months",
+        "text": "You do not need the full residence card process.",
+        "url": "https://remotepeople.com/countries/gabon/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Family visit visa",
+        "who": "People who visit family or friends",
+        "text": "Your host in Gabon must give you a hosting certificate.",
+        "url": "https://visaatlas.org/visas/gabon"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Everyone needs one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Book your place to stay",
+      "text": "Tourists need a hotel booking or a letter from the hotel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the right visa",
+      "text": "The online visa may not turn into a residence card, so get a long-term work visa if you will live there.",
+      "url": "https://remotepeople.com/countries/gabon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your CV in French, certified diplomas and a job description.",
+      "url": "https://remotepeople.com/countries/gabon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Gabon has strict rules on goods. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence card",
+      "text": "You need your contract, a local medical certificate and proof of housing. Allow one to three months.",
+      "url": "https://remotepeople.com/countries/gabon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for building costs",
+      "text": "Charges for a flat are about 12% to 15% of the rent. Houses often need a guard.",
+      "url": "https://ufe.org/?p=973771"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Watch your permit limit",
+      "text": "Work permits for technical jobs last four years at most.",
+      "url": "https://remotepeople.com/countries/gabon/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

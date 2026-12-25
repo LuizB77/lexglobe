@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa from an embassy before you travel. One guide lists about US$150 for 30 days.",
+      "url": "https://entrybrief.com/br-passport/cf/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and visa",
+        "who": "People with an employer in the country",
+        "text": "The permit usually lasts one year and can be renewed. One guide lists US$100 to US$500 for the visa.",
+        "url": "https://remotepeople.com/countries/central-african-republic/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence card",
+        "who": "People who will stay more than three months",
+        "text": "The law lists 380,000 francs for the normal one-year card.",
+        "url": "https://visaatlas.org/visas/central-african-republic/work-or-residence-authority-check"
+      },
+      {
+        "name": "Visa for 45 to 90 days",
+        "who": "People on a longer visit",
+        "text": "The Paris embassy form lists 300 euros. You need a ticket and an invitation or hotel booking.",
+        "url": "https://visaatlas.org/visas/central-african-republic/paris-consular-long-stay-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Your insurance may not be valid if you go against it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever vaccine",
+      "text": "You need it at least 10 days before you travel. You must show the certificate.",
+      "url": "https://entrybrief.com/br-passport/cf/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa early",
+      "text": "It takes about two to four weeks.",
+      "url": "https://entrybrief.com/br-passport/cf/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, a police record, a medical certificate and proof of where you will live.",
+      "url": "https://remotepeople.com/countries/central-african-republic/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with immigration",
+      "text": "Do it within about 15 days of arriving.",
+      "url": "https://remotepeople.com/countries/central-african-republic/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask who approves your contract",
+      "text": "The process is not clear, so your employer should ask the labour ministry for the current steps.",
+      "url": "https://visaatlas.org/visas/central-african-republic/work-or-residence-authority-check"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "You need your licence and the 1968 international permit. Roads are very bad from May to November.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit early",
+      "text": "Renewal is not automatic. A new employer usually means a new request.",
+      "url": "https://remotepeople.com/countries/central-african-republic/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

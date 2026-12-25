@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The risk of terrorism is high. Bag theft and armed robbery happen in tourist areas. Use licensed taxis, because visitors have been kidnapped for cash in Dar es Salaam.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security"
+    },
+    {
+      "topic": "Protests and posts",
+      "text": "Avoid protests. Filming them is illegal, and political posts can get you detained. Security officers may check your phone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex activity is illegal, also in Zanzibar. Showing affection in public can lead to arrest.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Dress modestly, above all in Zanzibar. Fines there start at US$700.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It depends on the industry. The general rate for other jobs is 175,000 shillings a month from January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/tanzania"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra hours pay 50% more. You get 28 days of holiday in a row each year.",
+      "url": "https://www.playroll.com/global-hiring-guides/tanzania"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay no tax on the first 270,000 shillings a month. Above that, rates go up to 30%.",
+      "url": "https://www.playroll.com/global-hiring-guides/tanzania"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one to three months of rent. Power cuts can be frequent.",
+      "url": "https://expatexchange.com/article/18367/Renting-in-Tanzania-How-to-Rent-a-Home-in-Tanzania"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Dar es Salaam",
+        "studio": null,
+        "one": 1200000,
+        "three": 2500000,
+        "pay": null
+      }
+    ],
+    "food": 434000,
+    "utilities": 327000,
+    "transport": 39700,
+    "transport_label": "Dar es Salaam transit pass",
+    "per_usd": 2784,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about TSh 468,000 and three about TSh 998,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Dar es Salaam prices and exchange rate, December 2026",
+        "url": "https://citycost.org/dar-es-salaam/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need an online visa before you travel. You get the visa itself at Conakry airport.",
+      "url": "https://visaatlas.org/visas/guinea/tourist-evisa"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with an employer in Guinea",
+        "text": "It lasts 12 months. Your employer needs approval first and pays US$1,200 to US$3,000 a year, depending on your job level.",
+        "url": "https://visaatlas.org/visas/guinea/foreign-worker-work-permit"
+      },
+      {
+        "name": "Long-stay family visa",
+        "who": "The spouse or minor child of someone in Guinea",
+        "text": "It lasts one year. One guide lists US$500 a year. It does not let you work.",
+        "url": "https://visaatlas.org/visas/guinea/long-term-family-visa"
+      },
+      {
+        "name": "Long-stay study visa",
+        "who": "Students and interns",
+        "text": "It lasts one year. One guide lists US$500 a year. Bring your school certificate or internship agreement.",
+        "url": "https://visaatlas.org/visas/guinea/long-term-study-or-internship-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Upload it with your visa request and carry the original.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pick the right visa type",
+      "text": "People with the wrong visa have been refused at the border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply online and wait for the approval letter",
+      "text": "Prices differ between guides, from 80 euros to US$150, so check the official site before you pay.",
+      "url": "https://visaatlas.org/visas/guinea/tourist-evisa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need legal copies of your diplomas, a CV, and a police record and medical certificate under three months old.",
+      "url": "https://visaatlas.org/visas/guinea/foreign-worker-work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Give your photo and fingerprints",
+      "text": "You do this at Conakry airport to get your visa.",
+      "url": "https://visaatlas.org/visas/guinea/tourist-evisa"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a photo ID",
+      "text": "Keep your passport with you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get the right driving permit",
+      "text": "You need your own licence and the 1949 international permit.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask your employer to renew on time",
+      "text": "A late renewal costs 50% more.",
+      "url": "https://visaatlas.org/visas/guinea/foreign-worker-work-permit"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Muggings are common near bus stations and after dark. Armed burglaries have increased in Lilongwe and Blantyre. Do not accept food or drinks from strangers.",
+      "url": "https://www.gov.uk/foreign-travel-advice/malawi/safety-and-security"
+    },
+    {
+      "topic": "Roads and fuel",
+      "text": "Roads are dangerous, so avoid driving after dark. Fuel often runs out, with long queues.",
+      "url": "https://www.gov.uk/foreign-travel-advice/malawi/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex activity is illegal and can mean prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/malawi/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "You need permission from the central bank to take out more than US$1,000 in foreign cash, unless you can show where you bought it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/malawi/entry-requirements"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been about 6,058 kwacha a day since June 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/malawi"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 50% more. You get 15 working days of holiday on a five-day week, or 18 on a six-day week.",
+      "url": "https://www.playroll.com/global-hiring-guides/malawi"
+    },
+    {
+      "topic": "Pension",
+      "text": "Your employer must pay at least 10% of your pay into a pension fund.",
+      "url": "https://www.playroll.com/global-hiring-guides/malawi"
+    },
+    {
+      "topic": "Renting",
+      "text": "Have up to three months of rent ready. Check that the home has stored water and backup power, because cuts are common.",
+      "url": "https://www.william-russell.com/blog/expat-guide-moving-living-malawi/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Lilongwe",
+        "studio": null,
+        "one": 918000,
+        "three": 999700,
+        "pay": null
+      }
+    ],
+    "food": 431000,
+    "utilities": 182000,
+    "transport": 7380,
+    "transport_label": "Lilongwe transit pass",
+    "per_usd": 1717,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about MWK 144,000 and three about MWK 1.2 million. There are few listings, so prices vary a lot. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Lilongwe prices and exchange rate, December 2026",
+        "url": "https://citycost.org/lilongwe/"
+      }
+    ]
+  }
+}

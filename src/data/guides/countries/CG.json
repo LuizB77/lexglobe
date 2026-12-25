@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Theft happens in Brazzaville and Pointe-Noire. Do not walk after dark, and avoid quiet places, including beaches.",
+      "url": "https://www.gov.uk/foreign-travel-advice/congo/safety-and-security"
+    },
+    {
+      "topic": "Risky areas",
+      "text": "Car thefts are a danger outside the cities and in the Pool region. Unrest there could return with little notice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/congo/safety-and-security"
+    },
+    {
+      "topic": "ID",
+      "text": "Carry a colour copy of your passport and entry stamp. If you live there, also carry a copy of your residence card.",
+      "url": "https://www.gov.uk/foreign-travel-advice/congo/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 70,400 francs a month from January 2025.",
+      "url": "https://www.playroll.com/global-hiring-guides/republic-of-congo"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The legal week is 40 hours. Extra hours pay at least 30% more. You get 26 working days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/republic-of-congo"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates are 1%, 10%, 25% and 40%. The top rate starts above 3 million francs a year.",
+      "url": "https://taxsummaries.pwc.com/republic-of-congo/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Social security",
+      "text": "You pay 4% of your salary for your pension. Your employer takes it from your pay.",
+      "url": "https://www.playroll.com/global-hiring-guides/republic-of-congo"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Brazzaville",
+        "studio": null,
+        "one": 674000,
+        "three": 1900000,
+        "pay": null
+      }
+    ],
+    "food": 200000,
+    "utilities": null,
+    "transport": 13900,
+    "transport_label": "Brazzaville transit pass",
+    "per_usd": 587,
+    "note": "Rents are for the centre and vary a lot. Outside it, one bedroom costs about FCFA 269,000 and three about FCFA 862,000. Food was converted from US dollars. Home internet costs about FCFA 25,000. The power and water price we found looked too high, so we left it out.",
+    "sources": [
+      {
+        "what": "Brazzaville prices and exchange rate, October 2026",
+        "url": "https://citycost.org/brazzaville/"
+      }
+    ]
+  }
+}

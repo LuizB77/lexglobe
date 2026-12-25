@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need an online visa before you travel. One guide lists about US$100 for 30 days.",
+      "url": "https://entrybrief.com/br-passport/bf/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with an employer in Burkina Faso",
+        "text": "Your employer needs approval to hire you, and you need the permit before you start. A new labour law from 2026 sets these rules.",
+        "url": "https://visaatlas.org/visas/burkina-faso/foreign-worker-permit"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People who will stay more than 90 days",
+        "text": "A police receipt is not a permit, so ask the migration office for the current list of papers.",
+        "url": "https://visaatlas.org/visas/burkina-faso/family-study-or-long-stay-authority-check"
+      },
+      {
+        "name": "Business owner permit",
+        "who": "People with a business plan and money to invest",
+        "text": "One guide says it usually lasts one year and can be renewed.",
+        "url": "https://remotepeople.com/countries/burkina-faso/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Think hard before you go. Your insurance may not be valid.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You must show it at the border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for your whole stay and have 2 blank pages. One guide asks for 6 months, so aim for that.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the online visa",
+      "text": "It usually takes two to five business days. You also need a return or onward ticket.",
+      "url": "https://entrybrief.com/br-passport/bf/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the online travel form",
+      "text": "Since April 2026, everyone needs it to enter and to leave. It is not a visa.",
+      "url": "https://visaatlas.org/visas/burkina-faso/family-study-or-long-stay-authority-check"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Move only by day",
+      "text": "Avoid driving at night, and change your routes and times.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burkina-faso/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Tell the local police where you live",
+      "text": "Do it within 10 days if you will stay more than 30 days. Keep the receipt.",
+      "url": "https://visaatlas.org/visas/burkina-faso/family-study-or-long-stay-authority-check"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your permits",
+      "text": "Do not start work before your work permit is approved.",
+      "url": "https://visaatlas.org/visas/burkina-faso/foreign-worker-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report a new address",
+      "text": "Tell the police at least 72 hours before you move.",
+      "url": "https://visaatlas.org/visas/burkina-faso/family-study-or-long-stay-authority-check"
+    }
+  ]
+}

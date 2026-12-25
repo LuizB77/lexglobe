@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "There is a risk of terrorism in the north, near the borders. Read the latest advice before you go there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/safety-and-security"
+    },
+    {
+      "topic": "Crime",
+      "text": "Armed hold-ups happen in Abidjan. Use a taxi app or a car you booked.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/safety-and-security"
+    },
+    {
+      "topic": "Papers",
+      "text": "Carry your original passport with you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/safety-and-security"
+    },
+    {
+      "topic": "Beaches",
+      "text": "Currents are strong and there is no rescue service.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 75,000 francs a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/ivory-coast"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 15% more. You get about 26 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/ivory-coast"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates on monthly pay go from 0% on the first 75,000 francs up to 32%.",
+      "url": "https://taxsummaries.pwc.com/ivory-coast/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "The owner sets the deposit and the guarantee. A French expat group says not to accept more than three months of rent for either one.",
+      "url": "https://ufe.org/dossier-pays/cote-divoire/habiter-en-cote-divoire-le-logement"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Abidjan",
+        "studio": null,
+        "one": 490800,
+        "three": 1700000,
+        "pay": null
+      }
+    ],
+    "food": 148000,
+    "utilities": 116800,
+    "transport": 24900,
+    "transport_label": "Abidjan transit pass",
+    "per_usd": 598,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about XOF 203,000 and three about XOF 589,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Abidjan prices and exchange rate, November 2026",
+        "url": "https://citycost.org/abidjan/"
+      }
+    ]
+  }
+}

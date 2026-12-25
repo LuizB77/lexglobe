@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Niger. There are terrorist attacks and more kidnappings of foreigners, also in Niamey.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger"
+    },
+    {
+      "topic": "Trips outside Niamey",
+      "text": "Foreigners need permission from the government and an armed escort to leave the capital.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/safety-and-security"
+    },
+    {
+      "topic": "Crime",
+      "text": "Street robbery is common in Niamey. Do not cross the river bridges on foot, and use cash machines inside hotels.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal, with 5 to 10 years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military or government buildings.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 42,000 francs a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/niger"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 10% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/niger"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Niamey",
+        "studio": null,
+        "one": null,
+        "three": 299600,
+        "pay": null
+      }
+    ],
+    "food": 104000,
+    "utilities": 142700,
+    "transport": null,
+    "transport_label": "Niamey transit pass",
+    "per_usd": 613,
+    "note": "Rent is for the centre. Outside it, three bedrooms cost about XOF 121,000. The source price for one bedroom looked wrong, so we left it out. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Niamey prices and exchange rate, December 2026",
+        "url": "https://citycost.org/niamey/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Crime",
+      "text": "Crime is high, and sexual assault is common. Avoid Monrovia after dark and use transport you booked.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/safety-and-security"
+    },
+    {
+      "topic": "Roads",
+      "text": "Many roads cannot be used in the rainy season, from May to November. Motorbike taxis are dangerous.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/safety-and-security"
+    },
+    {
+      "topic": "Beaches",
+      "text": "Currents are strong and dangerous.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Most places take only cash, so bring US dollars. When you leave, you cannot take out more than US$7,500 in cash.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is US$0.68 an hour for unskilled work and US$0.43 for home and casual work. It has not changed since 2015.",
+      "url": "https://www.playroll.com/global-hiring-guides/liberia"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 50% more. Holiday starts at one week and grows to four weeks after five years.",
+      "url": "https://www.playroll.com/global-hiring-guides/liberia"
+    },
+    {
+      "topic": "Social security",
+      "text": "You pay 4% of your salary, and your employer pays 6%.",
+      "url": "https://www.playroll.com/global-hiring-guides/liberia"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, and the deposit is usually one month of rent.",
+      "url": "https://expatexchange.com/article/18319/Renting-in-Liberia-How-to-Rent-a-Home-in-Liberia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Monrovia",
+        "studio": null,
+        "one": 41200,
+        "three": 103800,
+        "pay": null
+      }
+    ],
+    "food": 74700,
+    "utilities": 46700,
+    "transport": 3272,
+    "transport_label": "Monrovia transit pass",
+    "per_usd": 163,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about LRD 15,400 and three about LRD 42,800. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Monrovia prices and exchange rate, December 2026",
+        "url": "https://citycost.org/monrovia/"
+      }
+    ]
+  }
+}

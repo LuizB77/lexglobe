@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. Get it before you travel. One site says you can get it on arrival, but others do not, so ask the embassy.",
+      "url": "https://entrybrief.com/br-passport/ml/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Mali",
+        "text": "Your employer must ask for it before you start and show they looked for a local worker. It lasts one to two years.",
+        "url": "https://remotepeople.com/countries/mali/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Resident card",
+        "who": "People with an approved job contract, or enough money to settle",
+        "text": "It lasts five years. You must ask for it within 15 days after you enter.",
+        "url": "https://visaatlas.org/visas/mali/resident-card"
+      },
+      {
+        "name": "Temporary stay permission",
+        "who": "Adults who have already been in Mali for three months",
+        "text": "It lasts up to one year. It does not let you work by itself.",
+        "url": "https://visaatlas.org/visas/mali/temporary-stay-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Think hard before you go. Your insurance may not be valid, and help from your embassy may be limited.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You must show one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It should be valid for at least 6 months.",
+      "url": "https://visaatlas.org/visas/mali/general-consular-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa online",
+      "text": "Use the official visa website and upload your ticket and a hotel booking or invitation. You may need an appointment.",
+      "url": "https://visaatlas.org/visas/mali/general-consular-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect recent papers",
+      "text": "Your police record must be under three months old, and your medical certificate under two months.",
+      "url": "https://visaatlas.org/visas/mali/resident-card"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry your original passport",
+      "text": "A copy may not be enough at a security check.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for your resident card fast",
+      "text": "The limit is 15 days after you enter.",
+      "url": "https://visaatlas.org/visas/mali/resident-card"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask what the card costs",
+      "text": "The official price is not published, so ask the police office for the current one.",
+      "url": "https://visaatlas.org/visas/mali/resident-card"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not stay away too long",
+      "text": "Your card ends if you leave Mali for more than six months in a row.",
+      "url": "https://visaatlas.org/visas/mali/resident-card"
+    }
+  ]
+}
