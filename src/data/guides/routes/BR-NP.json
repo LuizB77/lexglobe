@@ -55,7 +55,8 @@
       "stage": "Before you leave",
       "title": "Bring a yellow fever certificate",
       "text": "Officers may ask people coming from Brazil for it.",
-      "url": "https://mundialvistos.com.br/guia_vistos/nepal/"
+      "url": "https://mundialvistos.com.br/guia_vistos/nepal/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

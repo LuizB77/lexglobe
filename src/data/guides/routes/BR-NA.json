@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "Namibia lists Brazil as a yellow fever country, so you need the certificate.",
-      "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf"
+      "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

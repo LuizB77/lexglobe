@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Take it at least 10 days before you travel, and carry the certificate.",
-      "url": "https://mundialvistos.com.br/guia_vistos/honduras/"
+      "url": "https://mundialvistos.com.br/guia_vistos/honduras/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +56,8 @@
       "stage": "Before you leave",
       "title": "Get your papers ready",
       "text": "You need a police record and a medical certificate less than 6 months old. Papers from Brazil need an apostille and a Spanish translation.",
-      "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -67,7 +69,8 @@
       "stage": "On arrival",
       "title": "Need more time as a visitor?",
       "text": "You can extend up to 120 days in total. It costs US$20 a month. Ask 3 days before your time ends.",
-      "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",
@@ -91,7 +94,8 @@
       "stage": "Ongoing",
       "title": "Citizenship",
       "text": "People from Latin America can usually ask after 2 years of residence. Ask first if you must give up your Brazilian nationality.",
-      "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/",
+      "brazilOnly": true
     }
   ]
 }

@@ -10,7 +10,8 @@
         "name": "Friendly Nations visa",
         "who": "Brazilians with a job, a property or a bank deposit in Panama",
         "text": "You need a job with a Panamanian company, or $200,000 in property or a bank deposit. It starts with 2 years, then becomes permanent.",
-        "url": "https://www.globalcitizensolutions.com/pt/panama-friendly-nations-visa/"
+        "url": "https://www.globalcitizensolutions.com/pt/panama-friendly-nations-visa/",
+        "brazilOnly": true
       },
       {
         "name": "Retirement visa",
@@ -37,13 +38,15 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Travellers coming from Brazil must show the certificate. It is not needed if you only change planes at the airport.",
-      "url": "https://www.maisgoias.com.br/brasil/panama-passa-exigir-certificado-de-vacina-contra-febre-amarela-de-brasileiros/"
+      "url": "https://www.maisgoias.com.br/brasil/panama-passa-exigir-certificado-de-vacina-contra-febre-amarela-de-brasileiros/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get your papers apostilled",
       "text": "For the remote work visa, papers made abroad must be apostilled. The lawyer’s guide says to keep them under 6 months old.",
-      "url": "https://kraemerlaw.com/en/immigration/panama-digital-nomad-visa/"
+      "url": "https://kraemerlaw.com/en/immigration/panama-digital-nomad-visa/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

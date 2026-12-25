@@ -67,7 +67,8 @@
       "stage": "First 90 days",
       "title": "Ask for the single permit",
       "text": "Brazilians do not need a visa, so you can apply after you arrive.",
-      "url": "https://welcometoserbia.gov.rs/information-about-the-single-permit"
+      "url": "https://welcometoserbia.gov.rs/information-about-the-single-permit",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You must show it at the border.",
-      "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/congo/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

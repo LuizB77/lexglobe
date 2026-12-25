@@ -1,0 +1,419 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "url": "https://www.evisa.gov.kh/information/tourist_visa/4",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CO",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "CZ",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "EG",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "FR",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "IE",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JM",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "KZ",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MN",
+    "MR",
+    "MT",
+    "MU",
+    "MW",
+    "MX",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PK",
+    "PL",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SE",
+    "SI",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Visa T (Tourist Visa), eVisa",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.gov.kh/"
+   },
+   "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/kambodscha",
+   "checked": "2026-10-13",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Visa T (Tourist Visa), eVisa",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.gov.kh/"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/asia/cambodia",
+   "checked": "2026-10-13",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://www.cambodiaembassyuk.org/visa-exemption/",
+   "checked": "2026-10-13",
+   "for": [
+    "BN",
+    "MM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Visa T (Tourist Visa), eVisa",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.gov.kh/"
+   },
+   "url": "https://travel.gc.ca/destinations/cambodia",
+   "checked": "2026-10-13",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "note": "Cambodia's e-Visa portal says a stay of 14 days or less qualifies for a temporary visa exemption between 15 June 2026 and 15 October 2026: no Tourist Visa (Visa T) application and no visa fee, but the E-Arrival Card must be completed before entering Cambodia. It gives the effective period as 15 June to 15 October 2026 (4 months), the eligible travellers as Chinese citizens holding passports of the People's Republic of China, including those from the Hong Kong and Macao Special Administrative Regions, regardless of their place of departure, and the duration of stay as up to 14 days per entry.",
+   "url": "https://www.evisa.gov.kh/news",
+   "checked": "2026-10-13",
+   "for": [
+    "CN",
+    "HK",
+    "MO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Visa T (Tourist Visa), eVisa",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.gov.kh/"
+   },
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/kambodscha-node/kambodschasicherheit-220008",
+   "checked": "2026-10-13",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Visa T (Tourist Visa), eVisa",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.gov.kh/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/cambodia/entry-requirements",
+   "checked": "2026-10-13",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.cambodiaembassyuk.org/visa-exemption/",
+   "checked": "2026-10-13",
+   "for": [
+    "ID",
+    "LA",
+    "MV",
+    "MY",
+    "PH",
+    "VN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Visa T (Tourist Visa), eVisa",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.gov.kh/"
+   },
+   "url": "https://www.viaggiaresicuri.it/find-country/country/KHM",
+   "checked": "2026-10-13",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Visa T (Tourist Visa), eVisa",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.gov.kh/"
+   },
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/cambodja",
+   "checked": "2026-10-13",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 15,
+   "url": "https://www.cambodiaembassyuk.org/visa-exemption/",
+   "checked": "2026-10-13",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.sg/Countries-Regions/C/cambodia/travel-page",
+   "checked": "2026-10-13",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://image.mfa.go.th/mfa/0/XS0Mt9WAaq/%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8/%E0%B8%9B%E0%B8%97.%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%96%E0%B8%B7%E0%B8%AD_%E0%B8%99%E0%B8%AA%E0%B8%94%E0%B8%97._%E0%B9%84%E0%B8%97%E0%B8%A2_%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%82%E0%B8%AD_VISA_%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0_2_%E0%B8%9E.%E0%B8%84._2568.pdf",
+   "checked": "2026-10-13",
+   "for": [
+    "TH"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.evisa.gov.kh/information/tourist_visa/4"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://travel.gc.ca/destinations/cambodia"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://travel.gc.ca/destinations/cambodia"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Cambodia e-Arrival Card (CeA)",
+   "text": "Within 7 days before arrival. It is free. Do it on the official site.",
+   "url": "https://arrival.gov.kh/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AE",
+    "AG",
+    "AR",
+    "AU",
+    "BN",
+    "BR",
+    "BS",
+    "CA",
+    "CL",
+    "CR",
+    "DM",
+    "FM",
+    "GB",
+    "GD",
+    "GT",
+    "HK",
+    "HN",
+    "IL",
+    "JP",
+    "KI",
+    "KN",
+    "KR",
+    "LC",
+    "MC",
+    "MH",
+    "MO",
+    "MU",
+    "MX",
+    "MY",
+    "NI",
+    "NZ",
+    "PA",
+    "PE",
+    "PW",
+    "PY",
+    "SB",
+    "SC",
+    "SG",
+    "SM",
+    "SV",
+    "TL",
+    "TO",
+    "TT",
+    "TV",
+    "TW",
+    "US",
+    "UY",
+    "VC",
+    "VE",
+    "WS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa",
+    "fee": "90 EUR"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "AF",
+    "AO",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BO",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CN",
+    "CU",
+    "DJ",
+    "DO",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "GA",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GW",
+    "GY",
+    "HT",
+    "ID",
+    "IN",
+    "IQ",
+    "IR",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KM",
+    "KP",
+    "KW",
+    "LA",
+    "LB",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "ML",
+    "MM",
+    "MN",
+    "MR",
+    "MV",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NP",
+    "NR",
+    "OM",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "QA",
+    "RW",
+    "SA",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TM",
+    "TN",
+    "TZ",
+    "UG",
+    "UZ",
+    "VN",
+    "VU",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The EU visa regulation limits the visa exemption to holders of biometric passports.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "AL",
+    "ME",
+    "MK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa — Armenia facilitation agreement",
+    "fee": "35 EUR"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "AM"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32004L0038",
+   "checked": "2026-10-13",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa — Azerbaijan facilitation agreement",
+    "fee": "35 EUR"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "AZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 28,
+   "url": "https://www.mvp.gov.ba/en/vize",
+   "checked": "2026-10-10",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Barbados' Foreign Ministry list says, for Italy, that under the Barbados–European Community short-stay visa waiver nationals of both countries may visit the other for up to three months in any six-month period, and that the same rules apply for Vatican City.",
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa — Belarus facilitation agreement",
+    "fee": "35 EUR"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22002A0430%2801%29",
+   "checked": "2026-10-13",
+   "for": [
+    "CH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa — Cabo Verde agreement",
+    "fee": "67.5 EUR"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "CV"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-10",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The EU visa regulation limits the visa exemption to holders of biometric passports issued by Georgia in line with ICAO standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "GE"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22007D0158",
+   "checked": "2026-10-13",
+   "for": [
+    "IS",
+    "LI",
+    "NO"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+   "checked": "2026-10-13",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The EU visa regulation limits the visa exemption to holders of biometric passports issued in line with ICAO standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Türkiye's Foreign Ministry says that for Italy holders of ordinary passports are subject to a visa while holders of diplomatic, service and special passports are exempt for up to 90 days within 180, and that this also applies to the Vatican.",
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-10",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The EU visa regulation limits the visa exemption to holders of biometric passports issued by Ukraine in line with ICAO standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The EU visa regulation limits the visa exemption to holders of biometric passports issued by Kosovo in line with ICAO standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-13",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 3 months after the day you leave.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02016R0399-20251012"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0399-20251012"
+  }
+ ]
+}

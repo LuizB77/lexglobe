@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Do not plan on the digital nomad visa",
       "text": "When it launched, Brazil was not on the list of accepted countries. Ask the Turkish consulate if that has changed.",
-      "url": "https://assets.ey.com/content/dam/ey-sites/ey-com/tr_tr/pdf/ey-tr-turkiye-new-digital-nomad-visa.pdf"
+      "url": "https://assets.ey.com/content/dam/ey-sites/ey-com/tr_tr/pdf/ey-tr-turkiye-new-digital-nomad-visa.pdf",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +56,8 @@
       "stage": "Before you leave",
       "title": "Apply for work at the consulate",
       "text": "From Brazil, work permit requests start at a Turkish consulate. You can only apply inside Turkey with a residence permit of at least 6 months.",
-      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice"
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

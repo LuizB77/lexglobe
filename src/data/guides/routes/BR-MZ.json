@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Check the entry rule for your passport",
       "text": "Sites disagree about which online form Brazilians need. Confirm it on evisa.gov.mz, and do not pay other sites extra.",
-      "url": "https://safarifind.com/it/blog/mozambique-visa-for-brazilian-citizens-in-2026-what-to-know"
+      "url": "https://safarifind.com/it/blog/mozambique-visa-for-brazilian-citizens-in-2026-what-to-know",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

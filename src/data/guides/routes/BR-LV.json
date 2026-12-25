@@ -22,7 +22,8 @@
         "name": "Digital nomad visa",
         "who": "People who work online for a company abroad",
         "text": "You need at least 3,192.50 euros a month. The company must be based in an OECD country, so a Brazilian employer may not be accepted.",
-        "url": "https://digitalnomads.world/news/latvia-digital-nomad-visa/"
+        "url": "https://digitalnomads.world/news/latvia-digital-nomad-visa/",
+        "brazilOnly": true
       },
       {
         "name": "Business permit",

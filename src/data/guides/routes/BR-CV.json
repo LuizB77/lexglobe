@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Take your yellow fever certificate",
       "text": "It is on the list for people who travel from Brazil.",
-      "url": "https://mundialvistos.com.br/guia_vistos/cabo-verde/"
+      "url": "https://mundialvistos.com.br/guia_vistos/cabo-verde/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

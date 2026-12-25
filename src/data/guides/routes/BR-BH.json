@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your vaccine certificate",
       "text": "Take the yellow fever vaccine at least 10 days before you travel, and bring the certificate.",
-      "url": "https://mundialvistos.com.br/guia_vistos/bahrein/"
+      "url": "https://mundialvistos.com.br/guia_vistos/bahrein/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

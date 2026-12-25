@@ -79,13 +79,15 @@
       "stage": "First 90 days",
       "title": "Open a bank account",
       "text": "You need a Swedish account for your salary. A letter from your bank in Brazil may help with your credit history.",
-      "url": "https://www.norden.org/en/info-norden/moving-sweden-abroad"
+      "url": "https://www.norden.org/en/info-norden/moving-sweden-abroad",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",
       "title": "Start on a Swedish licence",
       "text": "Your Brazilian licence stops being valid one year after you register, so begin well before that.",
-      "url": "https://transportstyrelsen.se/en/road/driving-licences/i-have-a-driving-licence"
+      "url": "https://transportstyrelsen.se/en/road/driving-licences/i-have-a-driving-licence",
+      "brazilOnly": true
     }
   ]
 }

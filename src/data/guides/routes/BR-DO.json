@@ -55,13 +55,15 @@
       "stage": "Before you leave",
       "title": "Prepare your papers",
       "text": "They must be apostilled and translated into Spanish.",
-      "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/"
+      "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Check the yellow fever rule",
       "text": "Sites disagree about whether Brazilians need the certificate. It is safer to take it with you.",
-      "url": "https://mundialvistos.com.br/guia_vistos/republica-dominicana/"
+      "url": "https://mundialvistos.com.br/guia_vistos/republica-dominicana/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

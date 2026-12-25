@@ -10,7 +10,8 @@
         "name": "Temporary residence for Mercosur citizens",
         "who": "Most Brazilians moving to Paraguay",
         "text": "It lasts 2 years and lets you work or open a company. It cannot be extended, so you move on to permanent residence. The fee is 2,341,540 guaranis.",
-        "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/"
+        "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/",
+        "brazilOnly": true
       },
       {
         "name": "Permanent residence",
@@ -37,13 +38,15 @@
       "stage": "Before you leave",
       "title": "Gather your documents",
       "text": "You need your RG or passport, birth certificate, criminal record certificate and, if it applies, your marriage or divorce certificate. Portuguese papers need no translation.",
-      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia"
+      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get your birth certificate apostilled",
       "text": "A cartório in Brazil can do this. It is easier to sort out before you leave.",
-      "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/"
+      "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -55,7 +58,8 @@
       "stage": "On arrival",
       "title": "Get a Paraguayan police certificate",
       "text": "Foreigners need this local certificate as well as the Brazilian one.",
-      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia"
+      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",
@@ -73,7 +77,8 @@
       "stage": "First 90 days",
       "title": "Tell the Brazilian tax office you left",
       "text": "If you move for good, send the exit notice by the end of February of the following year.",
-      "url": "https://www.facilite.co/como-morar-no-paraguai"
+      "url": "https://www.facilite.co/como-morar-no-paraguai",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

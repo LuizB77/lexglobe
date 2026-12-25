@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Do it at least 10 days before the flight and get the international certificate.",
-      "url": "https://mundialvistos.com.br/guia_vistos/india/"
+      "url": "https://mundialvistos.com.br/guia_vistos/india/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

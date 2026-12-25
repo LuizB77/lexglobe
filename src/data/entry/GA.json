@@ -1,0 +1,408 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://evisa.dgdi.ga/",
+   "checked": "2026-10-09",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AT",
+    "AZ",
+    "BA",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CH",
+    "CI",
+    "CL",
+    "CN",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "CZ",
+    "DE",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EE",
+    "EG",
+    "ER",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IE",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "IT",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "KZ",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MC",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TG",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "YE",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/africa/gabon",
+   "checked": "2026-10-07",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://travel.gc.ca/destinations/gabon",
+   "checked": "2026-10-07",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "days": 90,
+   "url": "https://sgg.cg/txts-droit-reg/CEMAC-Acte-2013-01-libre-circulation.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "CF",
+    "CG",
+    "CM",
+    "GQ",
+    "TD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-07",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Gabon",
+   "checked": "2026-10-13",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/gabon/conseils-aux-voyageurs-entree-sejour",
+   "checked": "2026-10-07",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements",
+   "checked": "2026-10-07",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.dgdi.ga/catalogs?lang=en-GB",
+   "checked": "2026-10-03",
+   "for": [
+    "MA",
+    "MU",
+    "ZA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-09",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.mfa.gov.rs/gradjani/putovanje-u-inostranstvo/vize-i-informacije-o-drzavama/gabon",
+   "checked": "2026-10-09",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-07",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "banned",
+   "note": "The US State Department says that on 18 December 2025 Gabon's Council of Ministers announced that Gabon would suspend visa issuance to US citizens, in reciprocity with similar restrictions imposed by the United States on 1 January 2026, and that US citizens considering travel to Gabon should check with the nearest Gabonese embassy or consulate for the most up-to-date entry requirements.",
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Gabon.html",
+   "checked": "2026-10-15",
+   "for": [
+    "US"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa — single entry, 1 to 3 months",
+    "apply": "https://evisa.dgdi.ga/"
+   },
+   "url": "https://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/Updated_Visa_Requirements_List_July_2020.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "VC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://evisa.dgdi.ga/",
+   "checked": "2026-10-09",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after the end of your stay.",
+   "url": "https://evisa.dgdi.ga/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements"
+ }
+}

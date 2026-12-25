@@ -67,7 +67,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
-      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

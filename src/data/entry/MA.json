@@ -1,0 +1,334 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "url": "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AE",
+    "AR",
+    "AT",
+    "AU",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BR",
+    "CA",
+    "CH",
+    "CL",
+    "CN",
+    "CO",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "DZ",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GA",
+    "GR",
+    "HR",
+    "ID",
+    "IE",
+    "IS",
+    "IT",
+    "JP",
+    "KR",
+    "KW",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MO",
+    "MT",
+    "MX",
+    "NE",
+    "NL",
+    "NO",
+    "NZ",
+    "OM",
+    "PE",
+    "PH",
+    "PL",
+    "PT",
+    "QA",
+    "RO",
+    "RU",
+    "SA",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "SN",
+    "TG",
+    "TN",
+    "TR",
+    "US"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.acces-maroc.ma/",
+   "checked": "2026-10-13",
+   "for": [
+    "AF",
+    "AG",
+    "AM",
+    "AO",
+    "BA",
+    "BB",
+    "BD",
+    "BI",
+    "BO",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CI",
+    "CM",
+    "CR",
+    "CU",
+    "DJ",
+    "DM",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GD",
+    "GE",
+    "GM",
+    "GQ",
+    "GW",
+    "GY",
+    "HN",
+    "HT",
+    "IQ",
+    "IR",
+    "JM",
+    "KE",
+    "KG",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "LB",
+    "LC",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MD",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "MM",
+    "MN",
+    "MR",
+    "MU",
+    "MW",
+    "MZ",
+    "NA",
+    "NG",
+    "NI",
+    "NP",
+    "NR",
+    "PA",
+    "PG",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "RS",
+    "RW",
+    "SB",
+    "SC",
+    "SD",
+    "SL",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TJ",
+    "TM",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VU",
+    "WS",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.acces-maroc.ma/",
+   "checked": "2026-10-13",
+   "for": [
+    "AL",
+    "CV",
+    "ML"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://mfa.gov.az/en/category/visa/visa-free-countries",
+   "checked": "2026-10-13",
+   "for": [
+    "AZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa",
+    "apply": "https://www.acces-maroc.ma/"
+   },
+   "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+   "checked": "2026-10-13",
+   "for": [
+    "BJ",
+    "BN",
+    "GT",
+    "IL",
+    "IN",
+    "KH",
+    "LA",
+    "TH",
+    "VN"
+   ]
+  },
+  {
+   "need": "eta",
+   "visa": {
+    "name": "Electronic Travel Authorisation for Morocco (AEVM)",
+    "apply": "https://www.acces-maroc.ma/"
+   },
+   "url": "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+   "checked": "2026-10-13",
+   "for": [
+    "CG",
+    "GN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "url": "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+   "checked": "2026-10-13",
+   "for": [
+    "DO"
+   ]
+  },
+  {
+   "need": "eta",
+   "visa": {
+    "name": "Electronic Travel Authorisation for Morocco (AEVM)",
+    "apply": "https://www.acces-maroc.ma/"
+   },
+   "url": "https://www.acces-maroc.ma/",
+   "checked": "2026-10-13",
+   "for": [
+    "EC",
+    "GH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The UK government says that to stay longer than 90 days, you must request an extension at a Moroccan police station.",
+   "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements",
+   "checked": "2026-10-13",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+   "checked": "2026-10-13",
+   "for": [
+    "HK",
+    "MV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+   "checked": "2026-10-13",
+   "for": [
+    "HU",
+    "MY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa, free of charge",
+    "fee": "free",
+    "apply": "https://www.acces-maroc.ma/"
+   },
+   "url": "https://api.acces-maroc.ma/api/api/referentiel/nationalite/en",
+   "checked": "2026-10-13",
+   "for": [
+    "JO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-13",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.consulat.ma/fr/liste-des-pays-dont-les-ressortissants-sont-dispenses-du-visa-dentree-au-maroc",
+   "checked": "2026-10-13",
+   "for": [
+    "TL",
+    "XK"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Taiwan's Bureau of Consular Affairs says ROC nationals travelling to Morocco must apply for an entry visa confirmation letter (an A4 letter, not a visa stuck in the passport).",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-129-8e956-02-1.html",
+   "checked": "2026-10-13",
+   "for": [
+    "TW"
+   ]
+  }
+ ]
+}

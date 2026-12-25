@@ -39,6 +39,7 @@ function checkCountry(guide) {
   checkUpdated(guide)
   expect(guide.rules || guide.costs, 'needs "rules" or "costs"')
   if (guide.rules) checkList(guide.rules, 'rules', 'topic', (r, where) => checkText(r, where, ['topic', 'text']))
+  if (guide.stay) checkStay(guide.stay)
   if (!guide.costs) return
   const { costs } = guide
   checkList(costs.cities, 'cities', 'name', (city, where) => {
@@ -53,19 +54,20 @@ function checkCountry(guide) {
   })
 }
 
+function checkStay({ paths, steps }) {
+  if (paths) checkList(paths, 'paths', 'name', (p, where) => checkText(p, where, ['name', 'who', 'text']))
+  if (!steps) return
+  checkList(steps, 'steps', 'title', (s, where) => {
+    checkText(s, where, ['title', 'text'])
+    expect(STAGES.includes(s.stage), `${where} has an unknown stage "${s.stage}"`)
+  })
+}
+
 function checkRoute(guide) {
   checkUpdated(guide)
   expect(guide.visa || guide.steps, 'needs "visa" or "steps"')
-  if (guide.visa) {
-    checkText(guide.visa.entry, 'visa entry', ['text'])
-    checkList(guide.visa.paths, 'paths', 'name', (p, where) => checkText(p, where, ['name', 'who', 'text']))
-  }
-  if (guide.steps) {
-    checkList(guide.steps, 'steps', 'title', (s, where) => {
-      checkText(s, where, ['title', 'text'])
-      expect(STAGES.includes(s.stage), `${where} has an unknown stage "${s.stage}"`)
-    })
-  }
+  if (guide.visa) checkText(guide.visa.entry, 'visa entry', ['text'])
+  checkStay({ paths: guide.visa?.paths, steps: guide.steps })
 }
 
 const counts = {}
@@ -94,6 +96,20 @@ const basics = JSON.parse(readFileSync(new URL(file, root)))
 for (const code of codes) {
   expect(basics[code], `has no entry for ${code}`)
   expect(filled(basics[code]?.dial), `${code} has no dialling code`)
+}
+
+// The visit rule for every pair, built by scripts/build-entry-rules.mjs
+const NEEDS = ['visa-free', 'freedom-of-movement', 'eta', 'evisa', 'visa-on-arrival', 'embassy-visa', 'visa-required', 'travel-permit', 'banned', 'unconfirmed']
+for (const code of codes) {
+  file = `entry/${code}.json`
+  const { rules, border = [], forms = [] } = JSON.parse(readFileSync(new URL(file, root)))
+  const passports = rules.flatMap(rule => rule.for)
+  expect(passports.length === codes.size - 1 && new Set(passports).size === passports.length && !passports.includes(code), 'needs one rule for every other passport')
+  for (const rule of rules) {
+    expect(NEEDS.includes(rule.need), `has an unknown rule "${rule.need}"`)
+    if (rule.url) checkUrl(rule.url, rule.need)
+  }
+  for (const item of [...border, ...forms]) checkText(item, item.title, ['title', 'text'])
 }
 
 file = 'agreements.json'

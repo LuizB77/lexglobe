@@ -79,7 +79,8 @@
       "stage": "Ongoing",
       "title": "Exchange your driving licence",
       "text": "The UK guide says residents must do this after 185 days. Ask if a Brazilian licence can be exchanged or if you need a test.",
-      "url": "https://gov.uk/guidance/living-in-lithuania"
+      "url": "https://gov.uk/guidance/living-in-lithuania",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

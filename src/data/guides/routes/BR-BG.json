@@ -85,7 +85,8 @@
       "stage": "Ongoing",
       "title": "Exchange your driving licence",
       "text": "Your Brazilian licence is valid for 1 year from the date on your residence document. Do it before then.",
-      "url": "https://innovires.com/tax-residency/blog/bulgarian-drivers-license-foreigners.html"
+      "url": "https://innovires.com/tax-residency/blog/bulgarian-drivers-license-foreigners.html",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

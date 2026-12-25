@@ -16,7 +16,8 @@
         "name": "Work visa for Italian descendants",
         "who": "Brazilians with Italian ancestry",
         "text": "Descendants of Italians living in Brazil can be hired outside the yearly quota, so they do not depend on the filing days.",
-        "url": "https://italianismo.com.br/vistos-trabalho-italia-2027/"
+        "url": "https://italianismo.com.br/vistos-trabalho-italia-2027/",
+        "brazilOnly": true
       },
       {
         "name": "Digital nomad visa",
@@ -85,7 +86,8 @@
       "stage": "Ongoing",
       "title": "Convert your CNH",
       "text": "Do it once you are a resident. No new driving tests are needed.",
-      "url": "https://www.italianismo.com.br/it/acordo-para-cnh-brasil-italia-comeca-a-valer-apos-longa-espera-burocratica/"
+      "url": "https://www.italianismo.com.br/it/acordo-para-cnh-brasil-italia-comeca-a-valer-apos-longa-espera-burocratica/",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

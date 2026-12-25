@@ -61,7 +61,8 @@
       "stage": "Before you leave",
       "title": "Carry your yellow fever certificate",
       "text": "Vietnam may ask for it from people arriving from Brazil.",
-      "url": "https://mundialvistos.com.br/guia_vistos/vietna/"
+      "url": "https://mundialvistos.com.br/guia_vistos/vietna/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

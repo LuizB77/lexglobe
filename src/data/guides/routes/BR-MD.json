@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get a police record with apostille",
       "text": "Digital nomads need it, translated into Romanian or English.",
-      "url": "https://igm.gov.md/en/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte"
+      "url": "https://igm.gov.md/en/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

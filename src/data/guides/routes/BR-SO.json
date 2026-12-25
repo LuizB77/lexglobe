@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Know the risk of the online visa",
       "text": "Hackers took personal data from the visa website, and the UK says the problem is not solved.",
-      "url": "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -49,7 +50,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "One guide says travellers from Brazil need it.",
-      "url": "https://entrybrief.com/br-passport/so/"
+      "url": "https://entrybrief.com/br-passport/so/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

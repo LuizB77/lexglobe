@@ -1,0 +1,523 @@
+{
+ "rules": [
+  {
+   "need": "eta",
+   "days": 90,
+   "visa": {
+    "name": "ESTA — Electronic System for Travel Authorization",
+    "apply": "https://esta.cbp.dhs.gov/"
+   },
+   "url": "https://www.dhs.gov/visa-waiver-program",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AT",
+    "AU",
+    "BE",
+    "BN",
+    "CH",
+    "CL",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IL",
+    "IS",
+    "IT",
+    "JP",
+    "KR",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MT",
+    "NL",
+    "NO",
+    "NZ",
+    "PL",
+    "PT",
+    "QA",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "TW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.1",
+   "checked": "2026-10-13",
+   "for": [
+    "AE",
+    "AL",
+    "AM",
+    "AR",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BH",
+    "BO",
+    "BR",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CM",
+    "CO",
+    "CR",
+    "CV",
+    "CY",
+    "DJ",
+    "DO",
+    "DZ",
+    "EC",
+    "EG",
+    "ET",
+    "FJ",
+    "GD",
+    "GE",
+    "GH",
+    "GN",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "ID",
+    "IN",
+    "IQ",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KW",
+    "KZ",
+    "LB",
+    "LC",
+    "LK",
+    "LR",
+    "LS",
+    "MA",
+    "MD",
+    "ME",
+    "MG",
+    "MK",
+    "MN",
+    "MO",
+    "MU",
+    "MV",
+    "MY",
+    "MZ",
+    "NA",
+    "NI",
+    "NP",
+    "NR",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PY",
+    "RS",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SR",
+    "ST",
+    "SV",
+    "SZ",
+    "TH",
+    "TJ",
+    "TL",
+    "TN",
+    "TR",
+    "TT",
+    "TV",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "ZA"
+   ]
+  },
+  {
+   "need": "banned",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "AF",
+    "BF",
+    "CG",
+    "ER",
+    "GQ",
+    "HT",
+    "IR",
+    "LA",
+    "LY",
+    "ML",
+    "MM",
+    "NE",
+    "SD",
+    "SL",
+    "SO",
+    "SS",
+    "SY",
+    "TD",
+    "YE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Antigua and Barbuda as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "AG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Angola as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "AO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.dhs.gov/visa-waiver-program",
+   "checked": "2026-10-13",
+   "for": [
+    "BG",
+    "RO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "BI",
+    "CU",
+    "TG",
+    "TM",
+    "VE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Benin as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "BJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "Under 8 CFR 212.1, Bahamian nationals need a visa unless, before or at embarkation for the United States on a vessel or aircraft, they satisfied the examining US immigration officer in the Bahamas that they are clearly and beyond a doubt entitled to admission under section 212(a) of the Immigration and Nationality Act in all other respects.",
+   "url": "https://www.ecfr.gov/current/title-8/section-212.1",
+   "checked": "2026-10-13",
+   "for": [
+    "BS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "CBP says Canadian citizens traveling to the United States by land or sea must present one of the listed travel documents and may generally visit for up to six months.",
+   "url": "https://www.help.cbp.gov/s/article/Article-1418?language=en_US",
+   "checked": "2026-10-13",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Côte d'Ivoire as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "CI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "DHS says nationals of the People's Republic of China with an approved US-issued visa of a designated category must enroll in EVUS and provide or update personal and travel information to receive a determination of travel eligibility.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20185.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Dominica as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "DM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.ecfr.gov/current/title-8/section-212.1",
+   "checked": "2026-10-13",
+   "for": [
+    "FM",
+    "MH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Gabon as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "GA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of The Gambia as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "GM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Mauritania as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "MR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Malawi as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "MW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Under 8 CFR 212.1, a visa is not required of a Mexican national who holds a Form DSP-150 with a biometric identifier issued by the Department of State, and a passport, and is applying for admission as a temporary visitor for business or pleasure from other than contiguous territory.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-212/section-212.1",
+   "checked": "2026-10-13",
+   "for": [
+    "MX"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Nigeria as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "NG"
+   ]
+  },
+  {
+   "need": "banned",
+   "note": "The December 2025 presidential proclamation fully suspends the entry into the United States, as immigrants and nonimmigrants, of foreign nationals who seek to travel on any travel documents issued or endorsed by the Palestinian Authority.",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "PS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-100/pdf/STATUTE-100-Pg3672.pdf",
+   "checked": "2026-10-13",
+   "for": [
+    "PW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Senegal as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "SN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Tonga as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "TO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Tanzania as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "TZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Zambia as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "ZM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The December 2025 presidential proclamation suspends the entry into the United States of nationals of Zimbabwe as immigrants, and as nonimmigrants on B-1, B-2, B-1/B-2, F, M and J visas.",
+   "visa": {
+    "name": "B-1/B-2 Visitor Visa (Business/Tourism)",
+    "fee": "185 USD",
+    "apply": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm",
+   "checked": "2026-10-13",
+   "for": [
+    "ZW"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after the end of your stay.",
+   "url": "https://www.cbp.gov/document/bulletins/six-month-validity-update"
+  }
+ ]
+}

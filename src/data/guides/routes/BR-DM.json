@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "visa": {
     "entry": {
-      "text": "Brazilians can visit for up to 90 days without a visa.",
-      "url": "https://entrybrief.com/br-passport/dm/"
+      "text": "Brazilians can visit for up to 21 days without a visa. You need a return ticket. Ask Immigration if you want to stay longer.",
+      "url": "https://www.dominica.gov.dm/services/passports-and-travel-documents-non-nationals/do-i-need-a-visa-to-enter-into-dominica"
     },
     "paths": [
       {
@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
-      "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

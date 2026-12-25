@@ -16,7 +16,8 @@
         "name": "Working Holiday visa",
         "who": "People aged 18 to 30 without children coming along",
         "text": "There are 300 places a year for Brazilians, for a stay of up to 12 months. You can only have this visa once.",
-        "url": "https://www.mfat.govt.nz/fr/countries-and-regions/americas/brazil/new-zealand-embassy-to-brazil/brazil-new-zealand-working-holidays"
+        "url": "https://www.mfat.govt.nz/fr/countries-and-regions/americas/brazil/new-zealand-embassy-to-brazil/brazil-new-zealand-working-holidays",
+        "brazilOnly": true
       },
       {
         "name": "Student visa",
@@ -49,7 +50,8 @@
       "stage": "Before you leave",
       "title": "Translate your licence",
       "text": "Get an English translation of your CNH or an international driving permit before you go.",
-      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/"
+      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

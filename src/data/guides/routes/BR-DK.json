@@ -55,7 +55,8 @@
       "stage": "Before you leave",
       "title": "Bring your CNH in good condition",
       "text": "A lost, damaged or very worn licence cannot be exchanged. If it has expired, you have to take a test.",
-      "url": "https://international.kk.dk/artikel/foreign-driving-licences-denmark"
+      "url": "https://international.kk.dk/artikel/foreign-driving-licences-denmark",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -85,7 +86,8 @@
       "stage": "First 90 days",
       "title": "Exchange your CNH",
       "text": "Do it within 180 days. You need a medical certificate less than 6 months old, your passport, a photo and your residence permit.",
-      "url": "https://international.kk.dk/artikel/foreign-driving-licences-denmark"
+      "url": "https://international.kk.dk/artikel/foreign-driving-licences-denmark",
+      "brazilOnly": true
     }
   ]
 }

@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "Everyone needs one to enter.",
-      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -43,19 +44,22 @@
       "stage": "Before you leave",
       "title": "Apply for the online visa",
       "text": "Do it at least 10 working days before you fly. It costs 73 euros, and you do not get it back if they say no.",
-      "url": "https://visaatlas.org/visas/cote-divoire/evisa"
+      "url": "https://visaatlas.org/visas/cote-divoire/evisa",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Prepare proof of where you will stay",
       "text": "The online visa asks for an official invitation or lodging certificate. A hotel booking is not enough.",
-      "url": "https://visaatlas.org/visas/cote-divoire/evisa"
+      "url": "https://visaatlas.org/visas/cote-divoire/evisa",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
       "title": "Collect your visa at Abidjan airport",
       "text": "Bring the printed receipt, the approval, your passport and your yellow fever certificate.",
-      "url": "https://visaatlas.org/visas/cote-divoire/evisa"
+      "url": "https://visaatlas.org/visas/cote-divoire/evisa",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

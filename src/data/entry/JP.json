@@ -1,0 +1,422 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AR",
+    "AT",
+    "AU",
+    "BE",
+    "BG",
+    "BS",
+    "CA",
+    "CH",
+    "CL",
+    "CR",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "DO",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "GT",
+    "HN",
+    "HR",
+    "HU",
+    "IE",
+    "IL",
+    "IS",
+    "IT",
+    "KR",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MK",
+    "MT",
+    "MU",
+    "MX",
+    "NL",
+    "NO",
+    "NZ",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "SR",
+    "SV",
+    "TN",
+    "US",
+    "UY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of the United Arab Emirates (since 1 November 2022) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "AE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-Term Stay Visa — Single Entry",
+    "fee": "15000 JPY",
+    "apply": "https://www.mofa.go.jp/j_info/visit/visa/index.html"
+   },
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+   "checked": "2026-10-13",
+   "for": [
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AZ",
+    "BA",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BO",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CN",
+    "CO",
+    "CU",
+    "CV",
+    "DJ",
+    "DM",
+    "DZ",
+    "EC",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GW",
+    "GY",
+    "HT",
+    "IQ",
+    "IR",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KI",
+    "KM",
+    "KN",
+    "KW",
+    "KZ",
+    "LB",
+    "LC",
+    "LR",
+    "LY",
+    "MA",
+    "MD",
+    "MG",
+    "MH",
+    "ML",
+    "MR",
+    "MV",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NP",
+    "NR",
+    "OM",
+    "PG",
+    "PK",
+    "PS",
+    "PW",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TJ",
+    "TL",
+    "TM",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Barbados (since 1 April 2010) visas are not required only for holders of a Machine-Readable Passport (MRP) in compliance with ICAO standards; those who do not hold one are advised to obtain a visa in advance, otherwise they will be strictly examined and may be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "BN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Brazil (since 30 September 2023) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "BR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for citizens of Hong Kong visas are not required only for holders of a Hong Kong SAR passport or of a British National (Overseas) passport who have the right of residence in Hong Kong.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "HK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 15,
+   "note": "Japan's Ministry of Foreign Affairs says the period of stay granted upon landing permission is 15 days for Indonesia, and that for nationals of Indonesia (since 1 December 2014) visas are not required only for those who have registered an ICAO-compliant ePassport with Japan's diplomatic missions in Indonesia; the registration is valid for three years or until the passport expires, whichever comes first.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "ID"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Japan eVisa — single entry, tourism",
+    "fee": "15000 JPY",
+    "apply": "https://www.evisa.mofa.go.jp/"
+   },
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+   "checked": "2026-10-13",
+   "for": [
+    "IN",
+    "KH",
+    "MN"
+   ]
+  },
+  {
+   "need": "banned",
+   "url": "https://www.mofa.go.jp/a_o/na/kp/page4e_000377.html",
+   "checked": "2026-10-13",
+   "for": [
+    "KP"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-Term Stay Visa — Single Entry",
+    "fee": "15000 JPY",
+    "apply": "https://www.mofa.go.jp/j_info/visit/visa/index.html"
+   },
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+   "checked": "2026-10-13",
+   "for": [
+    "LA",
+    "LK",
+    "MM",
+    "PH",
+    "VN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Lesotho (since 1 April 2010) visas are not required only for holders of a Machine-Readable Passport (MRP) in compliance with ICAO standards; those who do not hold one are advised to obtain a visa in advance, otherwise they will be strictly examined and may be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "LS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Montenegro (since 1 September 2025) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for citizens of Macao visas are not required only for holders of a passport issued by the Macao SAR of the People's Republic of China.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "MO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Malaysia (since 1 July 2013) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are advised to obtain a visa in advance, otherwise they will be strictly examined and may be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "MY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Panama (since 1 April 2024) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "PA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Peru (since 1 July 2025) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "PE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Paraguay (since 1 June 2025) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "PY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Qatar (since 2 April 2023) visas are not required only for those who have registered an ICAO-compliant ePassport with Japan's diplomatic missions.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "QA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Serbia (since 1 May 2011) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 15,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Thailand (since 1 July 2013) visas are not required only for holders of ePassports in compliance with ICAO standards; those who do not hold one are requested to obtain a visa in advance, otherwise they will be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "TH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says that for nationals of Türkiye (since 1 April 2011) visas are not required only for holders of a Machine-Readable Passport (MRP) in compliance with ICAO standards; those who do not hold one are advised to obtain a visa in advance, otherwise they will be strictly examined and may be refused entry to Japan.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Japan's Ministry of Foreign Affairs says the visa exemption arrangement for Taiwan is limited to passport holders with a personal ID number.",
+   "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+   "checked": "2026-10-13",
+   "for": [
+    "TW"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for your whole stay.",
+   "url": "https://www.gov.uk/foreign-travel-advice/japan/entry-requirements"
+  }
+ ]
+}

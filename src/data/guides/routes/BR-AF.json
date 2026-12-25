@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Read the latest travel advice",
       "text": "The UK has no embassy there and cannot help people in person. Ask what help Brazil can give you.",
-      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan"
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -49,7 +50,8 @@
       "stage": "Before you leave",
       "title": "Check your vaccines",
       "text": "Sources disagree on yellow fever, so bring the certificate. You may also need proof of a polio vaccine when you leave.",
-      "url": "https://entrybrief.com/br-passport/af/"
+      "url": "https://entrybrief.com/br-passport/af/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

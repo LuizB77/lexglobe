@@ -49,7 +49,8 @@
       "stage": "Before you leave",
       "title": "Check your passport and vaccines",
       "text": "Your passport must be valid for 6 months. You may need a yellow fever certificate, so ask the embassy about travel from Brazil.",
-      "url": "https://entrybrief.com/br-passport/bd/"
+      "url": "https://entrybrief.com/br-passport/bd/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

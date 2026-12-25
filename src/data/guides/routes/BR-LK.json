@@ -43,13 +43,15 @@
       "stage": "Before you leave",
       "title": "Check if your travel permit is free",
       "text": "Since May 2026, tourists from 40 countries do not pay. We could not confirm if Brazil is on the list, so check before you pay.",
-      "url": "https://www.bal.com/immigration-news/sri-lanka-tourist-visa-fee-waiver-introduced-for-40-countries/"
+      "url": "https://www.bal.com/immigration-news/sri-lanka-tourist-visa-fee-waiver-introduced-for-40-countries/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get your vaccine certificate",
       "text": "You need a yellow fever certificate when you arrive from Brazil.",
-      "url": "https://entrybrief.com/br-passport/lk/"
+      "url": "https://entrybrief.com/br-passport/lk/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -79,7 +81,8 @@
       "stage": "First 90 days",
       "title": "Change your driving licence",
       "text": "You need a Sri Lankan licence or a temporary one. Ask the Department of Motor Traffic about Brazilian licences.",
-      "url": "https://www.gov.uk/guidance/living-in-sri-lanka"
+      "url": "https://www.gov.uk/guidance/living-in-sri-lanka",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

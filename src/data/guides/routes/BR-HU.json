@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Avoid old advice about guest workers",
       "text": "Many websites still say Brazilians can use this permit. It has been closed to new people since June 2026.",
-      "url": "https://oif.gov.hu/news/the-legislation-on-residence-permits-for-guest-workers-has-been-amended"
+      "url": "https://oif.gov.hu/news/the-legislation-on-residence-permits-for-guest-workers-has-been-amended",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

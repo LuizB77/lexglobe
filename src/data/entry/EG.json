@@ -1,0 +1,377 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://visa2egypt.gov.eg/eVisa/FAQ",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AG",
+    "AO",
+    "BF",
+    "BI",
+    "BJ",
+    "BN",
+    "BS",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CR",
+    "CU",
+    "CV",
+    "DJ",
+    "DM",
+    "DO",
+    "DZ",
+    "ER",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HT",
+    "ID",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "MH",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MU",
+    "MV",
+    "MW",
+    "MZ",
+    "NA",
+    "NG",
+    "NI",
+    "NP",
+    "NR",
+    "PA",
+    "PG",
+    "PH",
+    "PK",
+    "PW",
+    "RW",
+    "SB",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "UZ",
+    "VC",
+    "VU",
+    "WS",
+    "YE",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourism eVisa — Single Entry",
+    "fee": "30 USD",
+    "apply": "https://visa2egypt.gov.eg/"
+   },
+   "url": "https://visa2egypt.gov.eg/eVisa/FAQ",
+   "checked": "2026-10-13",
+   "for": [
+    "AE",
+    "AL",
+    "AM",
+    "AR",
+    "AT",
+    "AU",
+    "AZ",
+    "BA",
+    "BE",
+    "BG",
+    "BH",
+    "BO",
+    "BR",
+    "BY",
+    "CH",
+    "CL",
+    "CN",
+    "CO",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EC",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GE",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IN",
+    "IQ",
+    "IS",
+    "IT",
+    "JP",
+    "KR",
+    "KW",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MD",
+    "ME",
+    "MK",
+    "MT",
+    "MX",
+    "MY",
+    "NL",
+    "NO",
+    "NZ",
+    "OM",
+    "PE",
+    "PL",
+    "PT",
+    "PY",
+    "QA",
+    "RO",
+    "RS",
+    "RU",
+    "SA",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "TW",
+    "UA",
+    "US",
+    "UY",
+    "VA",
+    "VE",
+    "VN",
+    "XK",
+    "ZA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The Egyptian Consulate in Washington says holders of passports on its list of countries requiring pre-approval cannot get a visa on arrival.",
+   "visa": {
+    "name": "Pre-approval visa (Egyptian Consulate)"
+   },
+   "url": "https://egyptembassy.net/consular-services/visas-travel/visa-requirements/",
+   "checked": "2026-10-13",
+   "for": [
+    "AF",
+    "ET",
+    "IL",
+    "IR",
+    "ML",
+    "NE",
+    "PS",
+    "SY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist Visa (Egyptian consulate)",
+    "apply": "https://www.mfa.gov.eg/"
+   },
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-13",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist Visa (Egyptian consulate)",
+    "apply": "https://www.mfa.gov.eg/"
+   },
+   "url": "https://egyptembassy.net/consular-services/visas-travel/visa-requirements/",
+   "checked": "2026-10-13",
+   "for": [
+    "BD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourism eVisa — Single Entry",
+    "fee": "30 USD",
+    "apply": "https://visa2egypt.gov.eg/"
+   },
+   "url": "https://travel.gc.ca/destinations/egypt",
+   "checked": "2026-10-13",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourism eVisa — Single Entry",
+    "fee": "30 USD",
+    "apply": "https://visa2egypt.gov.eg/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/egypt/entry-requirements",
+   "checked": "2026-10-13",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-13",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-13",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-13",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The Egyptian Consulate in Washington lists Sudan among the countries requiring pre-approval, and says Sudanese nationals must apply with Sudanese passports only.",
+   "visa": {
+    "name": "Pre-approval visa (Egyptian Consulate)"
+   },
+   "url": "https://egyptembassy.net/consular-services/visas-travel/visa-requirements/",
+   "checked": "2026-10-13",
+   "for": [
+    "SD"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-13",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.gov.tr/misir-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "TR"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://visa2egypt.gov.eg/eVisa/FAQ"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

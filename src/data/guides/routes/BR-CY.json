@@ -79,7 +79,8 @@
       "stage": "First 90 days",
       "title": "Sort out your driving licence",
       "text": "The UK guide says foreign licences work for 6 months. Ask the transport office if a Brazilian one can be exchanged.",
-      "url": "https://www.gov.uk/guidance/living-in-cyprus"
+      "url": "https://www.gov.uk/guidance/living-in-cyprus",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

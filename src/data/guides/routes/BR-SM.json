@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Collect your papers",
       "text": "You need police records, photos and family papers from the last six months. Most need an apostille and an official Italian translation.",
-      "url": "https://visaatlas.org/visas/san-marino/stay-permit-work"
+      "url": "https://visaatlas.org/visas/san-marino/stay-permit-work",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

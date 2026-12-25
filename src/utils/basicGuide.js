@@ -2,8 +2,10 @@ import basics from '../data/basics.json'
 import agreements from '../data/agreements.json'
 import { inSentence } from './guides'
 
-// Builds a guide for any passport and country from public data, in the same shape
-// as the researched files in src/data/guides, so no pair is ever empty.
+// Builds a guide for any passport and country, in the same shape as the researched
+// files in src/data/guides, so no pair is ever empty. The visit rules come from
+// src/data/entry. Ways to stay come from the researched guides, without the parts
+// that are only for Brazilians.
 
 const IATA = 'https://www.iata.org/en/travel-centre/'
 const HCCH = 'https://www.hcch.net/en/instruments/conventions/specialised-sections/apostille'
@@ -40,42 +42,84 @@ function lawText(legal) {
   return [`${legal}.`, ...notes.filter(([pattern]) => pattern.test(legal)).map(([, note]) => note)].join(' ')
 }
 
-function buildVisa(from, to) {
-  const { govuk } = basics[to.code]
-  const treaties = agreements.filter(a => a.from.includes(from.code) && a.to.includes(to.code))
-  const visaFree = treaties.some(a => a.visaFree)
-  const official = to.code === 'GB'
-    ? { name: 'Check on the official UK site', text: 'Answer a few questions and the UK government tells you if you need a visa for a visit, work or study.', url: 'https://www.gov.uk/check-uk-visa' }
-    : govuk && {
-      name: 'Find the official immigration site',
-      text: from.code === 'GB'
-        ? `Entry rules for British citizens going to ${inSentence(to)}, with links to the official visa sites.`
-        : `This UK government page covers passports, vaccines and customs for ${inSentence(to)}, and often links to the official visa sites. It is written for British travellers, so do not use its visa rule for your passport.`,
-      url: `https://www.gov.uk/foreign-travel-advice/${govuk}/entry-requirements`,
-    }
+// The visit rule for one passport, in plain words
+function entryText({ need, days, visa, note }, from, to) {
+  const place = inSentence(to)
+  // Travellers reach Vatican City through Italy
+  const office = to.code === 'VA' ? 'Italy' : place
+  const years = days && days % 365 === 0 && days / 365
+  const time = years ? `${years} year${years > 1 ? 's' : ''}` : `${days} days`
+  const stay = days ? ` You can stay for up to ${time}.` : ''
+  const price = visa?.fee === 'free' ? ' It is free.' : visa?.fee ? ` It costs about ${visa.fee}.` : ''
+  const texts = {
+    'visa-free': `You do not need a visa to visit ${place}.${stay || ' Check how long you can stay at the link.'}`,
+    'freedom-of-movement': `You do not need a visa. An agreement lets citizens of ${inSentence(from)} enter ${place} freely.${stay}`,
+    eta: `You do not need a visa, but you must get an online travel permit before you go.${price}${stay}`,
+    evisa: `You need a visa, and you can ask for it online before you travel.${price}${stay}`,
+    'visa-on-arrival': `You can get a visa when you arrive in ${place}.${price}${stay}`,
+    'embassy-visa': `You need a visa before you travel. Ask at an embassy or visa centre of ${office}.${price}${stay}`,
+    'visa-required': `You need a visa before you travel to ${place}. Ask the embassy how to apply.${stay}`,
+    'travel-permit': 'You need a special travel permit, not a visa.',
+    banned: `People with this passport cannot enter ${place} for a visit right now, apart from a few exceptions.`,
+    unconfirmed: `We could not confirm this rule on an official site, so ask the embassy of ${office} before you buy a ticket.`,
+  }
+  const paused = need === 'embassy-visa' && /suspend/i.test(note ?? '')
+  return paused ? `You need a visa, but ${place} has paused most visas for people with this passport.` : texts[need]
+}
+
+const moveFreely = (from, to) => agreements.some(a => a.visaFree && a.from.includes(from.code) && a.to.includes(to.code))
+
+function buildVisa(from, to, entry, stay) {
+  const rule = entry.rules.find(x => x.for.includes(from.code))
+  const free = moveFreely(from, to)
+  const paths = free ? [] : stay?.paths ?? []
   return {
     entry: {
-      text: visaFree
-        ? 'You do not need a visa to visit. Check which passport or identity card you must carry.'
-        : `Check if a passport from ${inSentence(from)} needs a visa for ${inSentence(to)}, even for a short trip. The IATA Travel Centre gives the rule for your passport and dates.`,
-      url: IATA,
+      text: entryText(rule, from, to),
+      note: rule.note,
+      url: rule.need === 'unconfirmed' ? IATA : rule.url,
+      apply: rule.visa?.apply,
+      checked: rule.need === 'unconfirmed' ? undefined : rule.checked,
     },
-    agreements: treaties,
-    paths: [
-      official,
-      !visaFree && {
-        name: 'Staying to live',
-        text: `Common ways to stay are a job offer, study, joining family, or investing. Ask the embassy of ${inSentence(to)} which are open to you, what they cost and how long they take. Do not plan to work on a visitor visa.`,
-      },
-    ].filter(Boolean),
+    border: entry.border ?? [],
+    agreements: agreements.filter(a => a.from.includes(from.code) && a.to.includes(to.code)),
+    paths: paths.length || free ? paths : [{
+      name: 'Staying to live',
+      text: `Common ways to stay are a job offer, study, joining family, or investing. Ask the embassy of ${inSentence(to)} which are open to you, what they cost and how long they take.`,
+    }],
+    // These were written with Brazilians in mind, and the panel says so
+    borrowed: paths.length > 0,
   }
 }
 
-function buildSteps(from, to) {
+function buildSteps(from, to, entry, stay) {
   const facts = basics[to.code]
+  const rule = entry.rules.find(x => x.for.includes(from.code))
+  const researched = moveFreely(from, to) ? [] : stay?.steps ?? []
+  const needsVisa = ['evisa', 'embassy-visa', 'visa-required'].includes(rule.need)
+  const covered = pattern => researched.some(s => pattern.test(s.title))
+  const visaCovered = needsVisa && covered(/^get (your|the) visa/i)
+  const { yellowFever } = entry
+  const online = ['eta', 'evisa'].includes(rule.need)
   const shared = to.languages.find(l => from.languages.includes(l))
-  return [
-    { stage: 'Before you leave', title: 'Check the visa rule for your passport', text: 'Do this before you buy a ticket. Also check how many months your passport must still be valid.', url: IATA },
+  const passport = entry.border?.find(b => b.title === 'Your passport')
+  const general = [
+    !visaCovered && {
+      stage: 'Before you leave',
+      title: needsVisa ? 'Get your visa' : rule.need === 'eta' ? 'Get your online travel permit' : 'Check the visit rule before you buy a ticket',
+      text: online && rule.visa?.apply ? 'Ask for it on the official site. Other sites may charge extra.' : entryText(rule, from, to),
+      url: (online && rule.visa?.apply) || (rule.need === 'unconfirmed' ? IATA : rule.url),
+    },
+    passport && !covered(/passport/i) && { stage: 'Before you leave', title: 'Check your passport', text: passport.text, url: passport.url },
+    yellowFever && (!yellowFever.from || yellowFever.from.includes(from.code)) && {
+      stage: 'Before you leave',
+      title: 'Get your yellow fever certificate',
+      text: yellowFever.from
+        ? `You need one if you come from ${inSentence(from)}, because of the risk of yellow fever there.`
+        : 'Travellers must show one.',
+      url: yellowFever.url,
+    },
+    ...(covered(/arrival card|arrival form|entry form|declaration/i) ? [] : entry.forms ?? []).map(form => ({ stage: 'Before you leave', ...form })),
     { stage: 'Before you leave', title: 'Get your documents accepted abroad', text: documentsText(from, to), url: HCCH },
     !shared && to.languages.length > 0 && {
       stage: 'Before you leave',
@@ -95,6 +139,9 @@ function buildSteps(from, to) {
     },
     { stage: 'Ongoing', title: 'Renew your permit early', text: 'Put the expiry date in your calendar and ask about renewal at least three months before. Gaps can reset the years you need for permanent residence.' },
   ].filter(Boolean)
+  // General advice covers only the stages that have no researched steps, apart from what to do before leaving
+  const has = stage => researched.some(s => s.stage === stage)
+  return [...general.filter(s => s.stage === 'Before you leave' || !has(s.stage)), ...researched]
 }
 
 function buildRules(from, to) {
@@ -116,11 +163,12 @@ function buildRules(from, to) {
   ].filter(Boolean)
 }
 
-export function buildBasicGuide(from, to, unitedStates) {
+// `entry` is the country's file in src/data/entry. `stay` has researched paths and steps, if any.
+export function buildBasicGuide(from, to, unitedStates, entry, stay) {
   const home = basics[from.code].level ? from : unitedStates
   return {
-    visa: buildVisa(from, to),
-    steps: buildSteps(from, to),
+    visa: buildVisa(from, to, entry, stay),
+    steps: buildSteps(from, to, entry, stay),
     rules: buildRules(from, to),
     costs: {
       ...basics[to.code],

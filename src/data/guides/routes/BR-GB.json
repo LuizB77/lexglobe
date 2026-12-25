@@ -55,7 +55,8 @@
       "stage": "Before you leave",
       "title": "Skip the tuberculosis test",
       "text": "Some visa applicants need one, but Brazil is not on the list. Check again if you have recently lived in another country.",
-      "url": "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk"
+      "url": "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",
@@ -79,7 +80,8 @@
       "stage": "Ongoing",
       "title": "Pass the British driving test",
       "text": "Your Brazilian licence stops counting 12 months after you become a resident, so book the theory and practical tests well before then.",
-      "url": "https://www.gov.uk/exchange-foreign-driving-licence/y/yes/car-or-motorcycle/other"
+      "url": "https://www.gov.uk/exchange-foreign-driving-licence/y/yes/car-or-motorcycle/other",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

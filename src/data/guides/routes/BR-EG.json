@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Egypt asks for the certificate from people coming from Brazil. Take the vaccine at least 10 days before you travel.",
-      "url": "https://mundialvistos.com.br/guia_vistos/egito/"
+      "url": "https://mundialvistos.com.br/guia_vistos/egito/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +56,8 @@
       "stage": "Before you leave",
       "title": "Translate and legalise papers",
       "text": "Papers from Brazil usually need a sworn translation and legalisation. Egypt is not in the Apostille agreement.",
-      "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/"
+      "url": "https://www.jarniascyril.com/expatriation/install-egypt-expat-complete-guide/administrative-procedures-living-egypt-complete-guide/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

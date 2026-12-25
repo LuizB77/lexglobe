@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your vaccine certificate",
       "text": "Sources disagree on yellow fever. Bring the certificate if you come from Brazil.",
-      "url": "https://entrybrief.com/br-passport/lb/"
+      "url": "https://entrybrief.com/br-passport/lb/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

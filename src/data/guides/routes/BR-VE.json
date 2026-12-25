@@ -49,13 +49,15 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Sites disagree about the rule, but one recent guide says travellers from Brazil need the certificate.",
-      "url": "https://www.riotimesonline.com/venezuela-visa-residency/"
+      "url": "https://www.riotimesonline.com/venezuela-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Apostille your papers",
       "text": "Do it in Brazil before you leave.",
-      "url": "https://www.riotimesonline.com/venezuela-visa-residency/"
+      "url": "https://www.riotimesonline.com/venezuela-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -79,7 +81,8 @@
       "stage": "Ongoing",
       "title": "Extending a visit",
       "text": "A visitor can ask once for 90 more days.",
-      "url": "https://www.riotimesonline.com/venezuela-visa-residency/"
+      "url": "https://www.riotimesonline.com/venezuela-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

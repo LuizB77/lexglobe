@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Kenya asks for the certificate from people coming from Brazil. Take the vaccine at least 10 days before you travel.",
-      "url": "https://entrybrief.com/br-passport/ke/"
+      "url": "https://entrybrief.com/br-passport/ke/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

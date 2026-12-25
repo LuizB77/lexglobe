@@ -49,7 +49,8 @@
       "stage": "Before you leave",
       "title": "Collect your papers",
       "text": "You need police records, civil papers and proof of a home. Most need an apostille, and a translation if they are not in Catalan, Spanish or French.",
-      "url": "https://www.expatfocus.com/andorra/guide/andorra-visas"
+      "url": "https://www.expatfocus.com/andorra/guide/andorra-visas",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

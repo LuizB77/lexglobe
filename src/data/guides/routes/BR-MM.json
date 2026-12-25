@@ -55,7 +55,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "Brazil is on the list of countries that need one.",
-      "url": "https://entrybrief.com/br-passport/mm/"
+      "url": "https://entrybrief.com/br-passport/mm/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

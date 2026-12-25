@@ -53,5 +53,33 @@
         "url": "https://www.ambito.com/uruguay/economia/el-dolar-aumento-y-se-mantiene-la-franja-los-41-n6358756/amp"
       }
     ]
+  },
+  "stay": {
+    "paths": [
+      {
+        "name": "Permanent residence",
+        "who": "People who plan to stay in Uruguay",
+        "text": "You can ask for it directly, without having temporary residence first.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Temporary residence for work",
+        "who": "People with a job or business in Uruguay",
+        "text": "It is for stays of more than 180 days and less than 2 years. You need a letter with your pay and contract dates, certified by a notary.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Temporary residence for study",
+        "who": "Students enrolled in Uruguay",
+        "text": "It lasts up to one year and can be renewed. You must show that you can support yourself.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Residence through family",
+        "who": "Close relatives of Uruguayans or residents",
+        "text": "This is a separate route based on a family tie, so you need papers that prove it.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      }
+    ]
   }
 }

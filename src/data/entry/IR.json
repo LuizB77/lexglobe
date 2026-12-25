@@ -1,0 +1,381 @@
+{
+ "rules": [
+  {
+   "need": "embassy-visa",
+   "url": "https://evisa.mfa.ir/en/",
+   "checked": "2026-10-09",
+   "for": [
+    "AD",
+    "AG",
+    "AL",
+    "AO",
+    "AR",
+    "AT",
+    "BB",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BI",
+    "BJ",
+    "BO",
+    "BS",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CO",
+    "CR",
+    "CV",
+    "CY",
+    "CZ",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "FR",
+    "GA",
+    "GD",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HN",
+    "HT",
+    "HU",
+    "IE",
+    "IN",
+    "IS",
+    "IT",
+    "JM",
+    "JO",
+    "KE",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "LA",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MT",
+    "MV",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "PA",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "RO",
+    "RU",
+    "RW",
+    "SB",
+    "SD",
+    "SE",
+    "SI",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TO",
+    "TT",
+    "TV",
+    "TW",
+    "UA",
+    "UG",
+    "UY",
+    "VA",
+    "VC",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 15,
+   "note": "Iran's Foreign Ministry eVisa portal says ordinary passport holders from 27 listed countries can stay in Iran for tourism for a non-extendable period of 15 days once every six months.",
+   "url": "https://evisa.mfa.ir/en/",
+   "checked": "2026-10-09",
+   "for": [
+    "AE",
+    "BA",
+    "BH",
+    "BN",
+    "BR",
+    "BY",
+    "CU",
+    "HR",
+    "ID",
+    "JP",
+    "KG",
+    "KH",
+    "KW",
+    "MR",
+    "MU",
+    "MX",
+    "PE",
+    "QA",
+    "RS",
+    "SA",
+    "SC",
+    "SG",
+    "TN",
+    "TZ",
+    "UZ",
+    "VN",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://germany.mfa.ir/de/generalcategoryservices/10399",
+   "checked": "2026-10-08",
+   "for": [
+    "AF"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The 2016 Iran–Armenia memorandum on visa exemption says nationals of either state may enter, transit, exit and stay in the other without an entry visa, with multiple entries, for a maximum of 90 days within any 180-day period.",
+   "url": "https://www.arlis.am/en/acts/109433/download/act",
+   "checked": "2026-10-02",
+   "for": [
+    "AM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.smartraveller.gov.au/destinations/middle-east/iran",
+   "checked": "2026-10-08",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 15,
+   "url": "https://mfa.gov.az/en/category/visa/visa-free-countries",
+   "checked": "2026-10-06",
+   "for": [
+    "AZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Visa for applicants with Canada passports residing in the USA or Canada, through the Interests Section of the Islamic Republic of Iran in Washington (through travel agencies or their host in Iran)",
+    "fee": "63 USD"
+   },
+   "url": "https://travel.gc.ca/destinations/iran",
+   "checked": "2026-10-06",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 21,
+   "url": "https://hongkong.mfa.gov.ir/en/generalcategoryservices/11765",
+   "checked": "2026-10-03",
+   "for": [
+    "CN",
+    "HK",
+    "MO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourist eVisa",
+    "fee": "50 EUR",
+    "apply": "https://evisa.mfa.ir/"
+   },
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/iran-node/iransicherheit-202396",
+   "checked": "2026-10-08",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.mfa.ir/en/",
+   "checked": "2026-10-09",
+   "for": [
+    "EG",
+    "GE",
+    "IQ",
+    "KZ",
+    "LB",
+    "OM",
+    "SY",
+    "VE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The UK government's travel advice says the Iranian Embassy has told it that, to get a visa with a British passport, you must either apply as part of an organised tour or have a sponsor in Iran.",
+   "visa": {
+    "name": "Visa for applicants with United Kingdom passports residing in the USA or Canada, through the Interests Section of the Islamic Republic of Iran in Washington (through travel agencies or their host in Iran)",
+    "fee": "225 USD"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/iran/entry-requirements",
+   "checked": "2026-10-05",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://evisa.mfa.ir/en/",
+   "checked": "2026-10-09",
+   "for": [
+    "IL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Iran's Embassy in Malaysia says the governments of Iran and Malaysia have agreed to extend the entry period for each other's citizens from 14 days to 30 days.",
+   "url": "https://malaysia.mfa.gov.ir/en/newsview/774326/Extension-of-the-period-of-entry-visas",
+   "checked": "2026-10-02",
+   "for": [
+    "MY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-07",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The US State Department says a tourist visa is required, except for Kish Island.",
+   "visa": {
+    "name": "Visa for applicants with United States passports residing in the USA or Canada, through the Interests Section of the Islamic Republic of Iran in Washington (through travel agencies or their host in Iran)",
+    "fee": "75 USD"
+   },
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Iran.html",
+   "checked": "2026-10-15",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.gov.uk/foreign-travel-advice/iran/entry-requirements",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

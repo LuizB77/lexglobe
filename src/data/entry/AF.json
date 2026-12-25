@@ -1,0 +1,405 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://mfa.gov.af/en/types-of-visa",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AE",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AT",
+    "AU",
+    "AZ",
+    "BA",
+    "BD",
+    "BE",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CN",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EE",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "FR",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SE",
+    "SG",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.bg/bg/embassyinfo/afghanistan",
+   "checked": "2026-10-10",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://travel.gc.ca/destinations/afghanistan",
+   "checked": "2026-10-03",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/asie/afghanistan/cestovani/visa.html",
+   "checked": "2026-10-10",
+   "for": [
+    "CZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/afghanistan-node/afghanistansicherheit-204692",
+   "checked": "2026-10-08",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-10",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Afganist%C3%A1n",
+   "checked": "2026-10-10",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://um.fi/matkustustiedote/-/c/AF",
+   "checked": "2026-10-10",
+   "for": [
+    "FI"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent/afganisztan",
+   "checked": "2026-10-10",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/afghanistan/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.viaggiaresicuri.it/find-country/country/AFG",
+   "checked": "2026-10-10",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.gov.me/diplomatske-misije/strane-misije-u-crnoj-gori/avganistan",
+   "checked": "2026-10-10",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/afghanistan",
+   "checked": "2026-10-10",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://odyseusz.gov.pl/AF",
+   "checked": "2026-10-10",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes/asia/afeganistao",
+   "checked": "2026-10-10",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/afghanistan",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.gov.si/drzave/afganistan/",
+   "checked": "2026-10-10",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-10",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-190-fde3f-1.html",
+   "checked": "2026-10-10",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Afghanistan.html",
+   "checked": "2026-10-10",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://travel.gc.ca/destinations/afghanistan"
+  }
+ ]
+}

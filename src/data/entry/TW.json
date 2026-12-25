@@ -1,0 +1,439 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "AD",
+    "AL",
+    "AT",
+    "AU",
+    "BE",
+    "BG",
+    "CH",
+    "CL",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "GT",
+    "HR",
+    "HU",
+    "IE",
+    "IL",
+    "IS",
+    "IT",
+    "JP",
+    "KR",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MH",
+    "MT",
+    "NL",
+    "NO",
+    "NZ",
+    "PL",
+    "PT",
+    "PW",
+    "PY",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "US",
+    "VA",
+    "XK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa",
+    "fee": "1600 TWD",
+    "apply": "https://www.boca.gov.tw/"
+   },
+   "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+   "checked": "2026-10-03",
+   "for": [
+    "AE",
+    "BA",
+    "BH",
+    "DM",
+    "EC",
+    "HT",
+    "KW",
+    "ME",
+    "MU",
+    "PA",
+    "PE",
+    "QA",
+    "SA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Visitor visa",
+    "apply": "https://www.boca.gov.tw/"
+   },
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-08",
+   "for": [
+    "AF",
+    "AG",
+    "AO",
+    "AR",
+    "AZ",
+    "BB",
+    "BD",
+    "BF",
+    "BI",
+    "BJ",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CR",
+    "CU",
+    "CV",
+    "DJ",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GW",
+    "GY",
+    "IQ",
+    "IR",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KI",
+    "KM",
+    "KP",
+    "LB",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MD",
+    "MG",
+    "ML",
+    "MN",
+    "MR",
+    "MV",
+    "MW",
+    "MX",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NP",
+    "NR",
+    "PG",
+    "PK",
+    "PS",
+    "RS",
+    "RW",
+    "SB",
+    "SC",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "TD",
+    "TG",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "VE",
+    "VU",
+    "WS",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Taiwan's Bureau of Consular Affairs says that from 31 March 2026 through 31 March 2027 nationals of Armenia, Kazakhstan and Uzbekistan must provide a valid visa or resident certificate issued by a Schengen country, or a valid US resident certificate or visa valid for more than 180 days.",
+   "visa": {
+    "name": "eVisa",
+    "fee": "1600 TWD",
+    "apply": "https://www.boca.gov.tw/"
+   },
+   "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+   "checked": "2026-10-03",
+   "for": [
+    "AM",
+    "KZ",
+    "UZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "note": "Taiwan's Bureau of Consular Affairs says nationals of Brunei, except holders of diplomatic or official/service passports, are eligible for the visa-exemption program for stays of up to 14 days, effective until 31 July 2027, and that holders of a Brunei Certificate of Identity are also eligible for stays of up to 14 days.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "BN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Taiwan's Bureau of Consular Affairs says holders of Belize, Eswatini, Saint Kitts and Nevis, Saint Lucia and Tuvalu passports whose data page records a place of birth in Afghanistan, Iran, Iraq, Libya, Nigeria, Pakistan, the People's Republic of China, Syria or Yemen are ineligible for the visa exemption.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "BZ",
+    "KN",
+    "LC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Taiwan's Bureau of Consular Affairs says Canadian and UK passport holders are eligible for the visa-exemption program with a stay of 90 days, extendable up to 180 days, and refers them to its notice on applying for an extension of stay.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "CA",
+    "GB"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-08",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Taiwan's Bureau of Consular Affairs says Colombian nationals must provide a valid visa or resident certificate issued by a Schengen country, or a valid US resident certificate or visa valid for more than 180 days.",
+   "visa": {
+    "name": "eVisa",
+    "fee": "1600 TWD",
+    "apply": "https://www.boca.gov.tw/"
+   },
+   "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+   "checked": "2026-10-03",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Taiwan's Bureau of Consular Affairs says nationals of the Dominican Republic, except holders of diplomatic or official/service passports, are eligible for the visa-exemption program for stays of up to 30 days.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "DO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Online entry permit (Hong Kong and Macao residents)"
+   },
+   "url": "https://www.immigration.gov.tw/5382/5385/12162/12209//CP_QA?alias=QAClass&type=%E6%B8%AF%E6%BE%B3%E4%BA%BA%E5%A3%AB%E7%94%B3%E8%BE%A6%E7%9B%B8%E9%97%9C",
+   "checked": "2026-10-07",
+   "for": [
+    "HK",
+    "MO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Taiwan's Bureau of Consular Affairs says holders of Honduran passports whose data page records a place of birth in the People's Republic of China are also ineligible for the visa exemption.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "HN"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 14,
+   "visa": {
+    "name": "Travel Authorization Certificate (TAC)"
+   },
+   "url": "https://niaspeedy.immigration.gov.tw/nia_southeast/doMessage?language=1",
+   "checked": "2026-10-07",
+   "for": [
+    "ID",
+    "IN",
+    "LA",
+    "MM",
+    "VN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Visitor visa",
+    "apply": "https://www.boca.gov.tw/"
+   },
+   "url": "https://niaspeedy.immigration.gov.tw/nia_southeast/",
+   "checked": "2026-10-03",
+   "for": [
+    "KH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Taiwan's Bureau of Consular Affairs lists North Macedonia among the countries whose nationals are eligible for the visa-exemption program with stays of up to 90 days, effective until 31 March 2030.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "MK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "MY",
+    "SG",
+    "VC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "OM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "note": "Taiwan's Bureau of Consular Affairs says nationals of the Philippines, except holders of diplomatic or official/service passports, are eligible for the visa-exemption program for stays of up to 14 days, effective until 31 July 2027.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "PH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "note": "Taiwan's Bureau of Consular Affairs says that for Russia only holders of ordinary passports are eligible for an eVisa, from 7 July 2026 to 6 July 2027.",
+   "visa": {
+    "name": "eVisa",
+    "fee": "1600 TWD",
+    "apply": "https://www.boca.gov.tw/"
+   },
+   "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+   "checked": "2026-10-03",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Taiwan's Bureau of Consular Affairs says holders of Belize, Eswatini, Saint Kitts and Nevis, Saint Lucia and Tuvalu passports whose data page records a place of birth in Afghanistan, Iran, Iraq, Libya, Nigeria, Pakistan, the People's Republic of China, Syria or Yemen are ineligible for the visa exemption.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "SZ",
+    "TV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "note": "Taiwan's Bureau of Consular Affairs says nationals of Thailand, except holders of diplomatic or official/service passports, are eligible for the visa-exemption program for stays of up to 14 days, effective until 31 July 2027.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html",
+   "checked": "2026-10-06",
+   "for": [
+    "TH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "note": "Taiwan's Bureau of Consular Affairs says that for Türkiye only holders of ordinary and special passports are eligible for an eVisa.",
+   "visa": {
+    "name": "eVisa",
+    "fee": "1600 TWD",
+    "apply": "https://www.boca.gov.tw/"
+   },
+   "url": "https://visawebapp.boca.gov.tw/BOCA_EVISA/MRV04FORM.do",
+   "checked": "2026-10-03",
+   "for": [
+    "TR"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Taiwan Arrival Card",
+   "text": "Within 7 days before arrival. It is free. Do it on the official site.",
+   "url": "https://twac.immigration.gov.tw/"
+  }
+ ]
+}

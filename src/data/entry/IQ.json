@@ -1,0 +1,454 @@
+{
+ "rules": [
+  {
+   "need": "visa-required",
+   "url": "https://www.govern.ad/ca/tematiques/turisme-i-viatges/viatjar-a-l-estranger/visats",
+   "checked": "2026-10-06",
+   "for": [
+    "AD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Iraq e-Visa",
+    "apply": "https://evisa.iq/"
+   },
+   "url": "https://mofa.gov.iq/dubai/?p=4404",
+   "checked": "2026-10-10",
+   "for": [
+    "AE",
+    "BH",
+    "KW",
+    "OM",
+    "QA",
+    "SA"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mofa.gov.iq/visa/",
+   "checked": "2026-10-22",
+   "for": [
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BD",
+    "BF",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CL",
+    "CM",
+    "CR",
+    "CU",
+    "CV",
+    "DJ",
+    "DM",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HT",
+    "ID",
+    "IN",
+    "IS",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KZ",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MC",
+    "MG",
+    "MH",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "RW",
+    "SB",
+    "SD",
+    "SG",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Iraq e-Visa",
+    "apply": "https://evisa.iq/"
+   },
+   "url": "https://mofa.gov.iq/texas/en/visa/",
+   "checked": "2026-10-10",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CN",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "JP",
+    "KR",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NZ",
+    "PL",
+    "PT",
+    "RO",
+    "RU",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Iraq e-Visa",
+    "apply": "https://evisa.iq/"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/middle-east/iraq",
+   "checked": "2026-10-03",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mvp.gov.ba/bs/vize",
+   "checked": "2026-10-06",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.br/mre/pt-br/embaixada-bagda",
+   "checked": "2026-10-06",
+   "for": [
+    "BR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Canada's travel advice says you must obtain an electronic visa for Kurdistan online before travelling, and if you plan to travel outside Kurdistan to other regions of Iraq, you must obtain a distinct Iraqi visa before travelling.",
+   "visa": {
+    "name": "Iraq e-Visa",
+    "apply": "https://evisa.iq/"
+   },
+   "url": "https://travel.gc.ca/destinations/iraq",
+   "checked": "2026-10-03",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Colombia's Foreign Ministry says a visa is required to enter federal Iraq, either through ministerial approval via an authorised operator or an electronic visa in certain limited cases.",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-dominicanos-viajar-al-exterior/results?condicion=Dominicanos&country=94&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-06",
+   "for": [
+    "DO"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-06",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "The UK government's travel advice says you can no longer get a visit visa on arrival in Iraq, and you must apply for a visa on the Government of Iraq's e-visa portal at least 24 hours before you travel.",
+   "visa": {
+    "name": "Iraq e-Visa",
+    "apply": "https://evisa.iq/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://geoconsul.gov.ge/en/leaving-georgia",
+   "checked": "2026-10-06",
+   "for": [
+    "GE"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://travel.gc.ca/destinations/iraq",
+   "checked": "2026-10-06",
+   "for": [
+    "IL"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://mfa.gov.ir/portal/newsview/792078",
+   "checked": "2026-10-06",
+   "for": [
+    "IR"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "url": "https://www.mfa.gov.jo/travelGuide/23",
+   "checked": "2026-10-06",
+   "for": [
+    "JO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-06",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.me/diplomatske-misije/strane-misije-u-crnoj-gori/irak",
+   "checked": "2026-10-06",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.mk/mk-MK/konzularni-uslugi/proveri-dali-ti-e-potrebna-viza?region=asia",
+   "checked": "2026-10-06",
+   "for": [
+    "MK"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "MU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Visit or tourism visa"
+   },
+   "url": "https://www.mfa.gov.rs/gradjani/putovanje-u-inostranstvo/vize-i-informacije-o-drzavama/irak",
+   "checked": "2026-10-06",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.esteri.sm/pub1/EsteriSM/dettaglio_info.html?idItem=36a3c62f-5ca9-4f33-9be9-c4c5476ff3fd",
+   "checked": "2026-10-06",
+   "for": [
+    "SM"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-06",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Türkiye's Ministry of Foreign Affairs says holders of ordinary passports younger than 15 or older than 50 are exempt from a visa for 30 days, and holders of ordinary passports aged 15 to 50 are subject to a visa.",
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-22",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Taiwan's Bureau of Consular Affairs says Iraq's Kurdish region has its own autonomous government; a visa issued by that government allows travel only to the area it administers and is not valid for areas under Iraq's central government, whereas an Iraqi visa issued by an embassy abroad is generally valid throughout Iraq, including the Kurdish autonomous region.",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-247-7d3d1-1.html",
+   "checked": "2026-10-22",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "note": "Ukraine's embassy in Iraq says Ukrainian citizens can obtain an e-visa to visit the Republic of Iraq on the https://eservice.evisa.iq/ portal provided they have a guarantor (sponsor).",
+   "visa": {
+    "name": "Iraq visit e-Visa (with an Iraqi sponsor)",
+    "fee": "40 USD",
+    "apply": "https://eservice.evisa.iq/"
+   },
+   "url": "https://iraq.mfa.gov.ua/konsulski-pitannya/oformlennya-viz/oformlennya-viz-dlya-vyizdu-v-irak",
+   "checked": "2026-10-07",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/Updated_Visa_Requirements_List_July_2020.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "VC"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.gov.uk/foreign-travel-advice/iraq/entry-requirements"
+  }
+ ]
+}

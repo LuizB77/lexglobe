@@ -86,5 +86,33 @@
         "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-22-diciembre-n6358419/amp"
       }
     ]
+  },
+  "stay": {
+    "paths": [
+      {
+        "name": "Worker residence",
+        "who": "People with a job contract in Argentina",
+        "text": "It lasts one year and can be renewed. The employer must be registered with Migraciones, in a list called RENURE. You need criminal record certificates.",
+        "url": "https://www.argentina.gob.ar/node/152612"
+      },
+      {
+        "name": "Student residence",
+        "who": "People enrolled at a recognised school or university",
+        "text": "It lasts one year and can be extended. You need proof of enrolment and criminal record certificates.",
+        "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-como-estudiante"
+      },
+      {
+        "name": "Digital nomad residence",
+        "who": "Remote workers who do not need a tourist visa for Argentina",
+        "text": "It lasts up to 180 days and can be extended once for the same time. You ask for it inside Argentina, with proof of your work abroad.",
+        "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital"
+      },
+      {
+        "name": "Citizenship by residence",
+        "who": "Adults with 2 years of legal residence",
+        "text": "The 2 years have to be continuous, right before you apply, with no trips abroad.",
+        "url": "https://argentina.gob.ar/normativa/nacional/norma-413297/texto"
+      }
+    ]
   }
 }

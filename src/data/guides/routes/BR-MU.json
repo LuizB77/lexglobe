@@ -49,7 +49,8 @@
       "stage": "Before you leave",
       "title": "Pack your yellow fever certificate",
       "text": "The guide we used gives mixed advice for travellers from Brazil, so it is safer to carry it.",
-      "url": "https://entrybrief.com/br-passport/mu/"
+      "url": "https://entrybrief.com/br-passport/mu/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

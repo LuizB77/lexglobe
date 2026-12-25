@@ -10,7 +10,8 @@
         "name": "Temporary residence for Mercosur citizens",
         "who": "Most Brazilians moving to Chile",
         "text": "It lasts up to 2 years and lets you work. You can only apply online from outside Chile.",
-        "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+        "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/",
+        "brazilOnly": true
       },
       {
         "name": "Residence for paid work",
@@ -43,19 +44,22 @@
       "stage": "Before you leave",
       "title": "Do not move first and apply later",
       "text": "The Mercosur residence can only be requested from outside Chile, so apply from Brazil.",
-      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Check your passport",
       "text": "To apply, it must be valid for at least one more year, even though tourists can enter with an ID card.",
-      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get a recent criminal record certificate",
       "text": "It must be no more than 60 days old when you apply. It needs an apostille and a translation into Spanish or English.",
-      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/"
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/reciprocidad-internacional/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

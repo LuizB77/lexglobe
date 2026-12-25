@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "visa": {
     "entry": {
-      "text": "Sources do not agree. One guide says Brazilians can get a visa on arrival, and others say everyone applies first. Ask the immigration office before you buy a ticket.",
-      "url": "https://entrybrief.com/br-passport/sb/"
+      "text": "You need a visa before you travel. Ask for a visitor visa on the government's online portal.",
+      "url": "https://immigration.gov.sb/visas/"
     },
     "paths": [
       {
@@ -49,7 +49,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
-      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

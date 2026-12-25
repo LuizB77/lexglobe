@@ -61,7 +61,8 @@
       "stage": "On arrival",
       "title": "Apply before your 90 days end",
       "text": "People who enter without a visa can apply at the police station where they will live. If you apply in time, you may stay until the decision.",
-      "url": "https://gov.hr/en/registration-of-temporary-residence-for-third-country-nationals/1210"
+      "url": "https://gov.hr/en/registration-of-temporary-residence-for-third-country-nationals/1210",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

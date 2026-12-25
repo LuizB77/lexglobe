@@ -10,7 +10,8 @@
         "name": "Mercosur residence",
         "who": "Brazilian citizens, with no job offer needed",
         "text": "It lasts 2 years and can be renewed once. It costs $50 for the form and $200 for the visa.",
-        "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-mercosur"
+        "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-mercosur",
+        "brazilOnly": true
       },
       {
         "name": "Family visa",
@@ -43,19 +44,22 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Travellers who spent more than 10 days in Brazil must show the certificate. Take the vaccine at least 10 days before you go.",
-      "url": "https://catracalivre.com.br/viagem-livre/equador-passa-a-exigir-vacina-contra-febre-amarela-de-brasileiros/"
+      "url": "https://catracalivre.com.br/viagem-livre/equador-passa-a-exigir-vacina-contra-febre-amarela-de-brasileiros/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get your police record",
       "text": "It must be apostilled and cover where you lived in the last 5 years. You need it for the Mercosur visa.",
-      "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-mercosur"
+      "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-mercosur",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Compare the visa options",
       "text": "The Mercosur visa needs no job offer or fixed monthly amount. The UN refugee agency’s guide lists Brazil as eligible.",
-      "url": "https://help.unhcr.org/ecuador/bienvenido-a/alternativas-migratorias/visas-y-alternativas-migratorias"
+      "url": "https://help.unhcr.org/ecuador/bienvenido-a/alternativas-migratorias/visas-y-alternativas-migratorias",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get permission to stay before you move",
       "text": "Apply to the immigration office while you are still in Brazil. For workers, the answer can take up to 4 months.",
-      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-luxembourg_en"
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-luxembourg_en",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -79,7 +80,8 @@
       "stage": "Ongoing",
       "title": "Exchange your CNH",
       "text": "You can do it after 185 days of living there, and before your first year ends. It costs €30.",
-      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg"
+      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

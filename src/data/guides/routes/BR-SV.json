@@ -37,13 +37,15 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Travellers coming from Brazil need the certificate. It is valid from 10 days after the vaccine.",
-      "url": "https://mundialvistos.com.br/guia_vistos/el-salvador/"
+      "url": "https://mundialvistos.com.br/guia_vistos/el-salvador/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get your police record",
       "text": "It must cover the last 2 years and be apostilled. Papers that are not in Spanish need an official translation.",
-      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -55,7 +57,8 @@
       "stage": "On arrival",
       "title": "Need more time as a visitor?",
       "text": "You can ask for up to 90 more days, but only before your stay ends.",
-      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

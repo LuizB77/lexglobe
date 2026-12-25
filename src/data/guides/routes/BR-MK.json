@@ -22,7 +22,8 @@
         "name": "Family residence",
         "who": "Close family of a citizen or resident",
         "text": "You need birth or marriage certificates with an apostille and a translation.",
-        "url": "https://globallawexperts.com/news/residence-permit-north-macedonia"
+        "url": "https://globallawexperts.com/news/residence-permit-north-macedonia",
+        "brazilOnly": true
       },
       {
         "name": "Business and investor residence",
@@ -37,13 +38,15 @@
       "stage": "Before you leave",
       "title": "Get your papers certified",
       "text": "You need a police record. Most papers from abroad need an apostille and a certified Macedonian translation.",
-      "url": "https://globallawexperts.com/news/residence-permit-north-macedonia"
+      "url": "https://globallawexperts.com/news/residence-permit-north-macedonia",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Buying a home will not be enough",
       "text": "The law gives property residence to citizens of EU and OECD countries. Brazil is not an OECD member, so ask before you buy.",
-      "url": "https://www.refworld.org/sites/default/files/2024-05/5_law_on_foreigners_2023_consolidated_eng.pdf"
+      "url": "https://www.refworld.org/sites/default/files/2024-05/5_law_on_foreigners_2023_consolidated_eng.pdf",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

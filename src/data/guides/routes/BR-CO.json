@@ -10,7 +10,8 @@
         "name": "Mercosur visa",
         "who": "Most Brazilians moving to Colombia",
         "text": "It lasts 2 years and usually lets you do any work. You can only get it once, and then you can apply for a resident visa.",
-        "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos"
+        "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+        "brazilOnly": true
       },
       {
         "name": "Digital nomad visa",
@@ -37,19 +38,22 @@
       "stage": "Before you leave",
       "title": "Get your criminal records",
       "text": "For the Mercosur visa you need one from each country you lived in during the last 3 years, with an apostille.",
-      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos"
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Check your passport",
       "text": "It must be valid for at least 6 months when you apply for the Mercosur visa.",
-      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos"
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Carry a yellow fever certificate",
       "text": "A January 2026 guide lists it as required for Brazilians, while others only recommend it. Carry the international certificate to be safe.",
-      "url": "https://www.itatiaia.com.br/turismo/vacinas-exigidas-para-brasileiros-entrarem-em-paises-da-america-do-sul/"
+      "url": "https://www.itatiaia.com.br/turismo/vacinas-exigidas-para-brasileiros-entrarem-em-paises-da-america-do-sul/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -79,13 +83,15 @@
       "stage": "Ongoing",
       "title": "Watch your time abroad",
       "text": "You lose the Mercosur visa if you spend more than 180 days in a row outside Colombia.",
-      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos"
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",
       "title": "Apply for the resident visa",
       "text": "You can ask for it after 2 years on the Mercosur visa.",
-      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos"
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
     }
   ]
 }

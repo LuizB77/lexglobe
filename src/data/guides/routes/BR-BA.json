@@ -61,7 +61,8 @@
       "stage": "First 90 days",
       "title": "Apply inside the country",
       "text": "Brazilians do not need a visa, so you can ask for your first residence after you arrive.",
-      "url": "https://sps.gov.ba/en/information-for-foreigners/stay-of-aliens-in-bih/"
+      "url": "https://sps.gov.ba/en/information-for-foreigners/stay-of-aliens-in-bih/",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

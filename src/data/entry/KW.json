@@ -1,0 +1,320 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Kuwait Tourist eVisa",
+    "fee": "3 KWD",
+    "apply": "https://kuwaitvisa.moi.gov.kw/"
+   },
+   "url": "https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions",
+   "checked": "2026-10-05",
+   "for": [
+    "AD",
+    "AT",
+    "AU",
+    "BE",
+    "BG",
+    "BN",
+    "BT",
+    "CA",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GE",
+    "GR",
+    "HK",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "JP",
+    "KH",
+    "KR",
+    "LA",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MT",
+    "MY",
+    "NL",
+    "NO",
+    "NZ",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "TR",
+    "UA",
+    "US",
+    "VA"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions",
+   "checked": "2026-10-05",
+   "for": [
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BB",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BO",
+    "BR",
+    "BS",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CL",
+    "CM",
+    "CR",
+    "CU",
+    "CV",
+    "DJ",
+    "DM",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HN",
+    "HT",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "JO",
+    "KE",
+    "KG",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KZ",
+    "LB",
+    "LC",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NP",
+    "NR",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "UY",
+    "UZ",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.mvp.gov.ba/en/vize",
+   "checked": "2026-10-22",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Kuwait Tourist eVisa",
+    "fee": "3 KWD",
+    "apply": "https://kuwaitvisa.moi.gov.kw/"
+   },
+   "url": "https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions",
+   "checked": "2026-10-22",
+   "for": [
+    "CN",
+    "RS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-22",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-dominicanos-viajar-al-exterior/results?condicion=Dominicanos&country=130&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-22",
+   "for": [
+    "DO"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-22",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-22",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-22",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-09",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-22",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-22",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Taiwan's Bureau of Consular Affairs says Taiwanese nationals planning a short visit to Kuwait must apply through a hotel of four stars or above.",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-46-a835f-02-1.html",
+   "checked": "2026-10-22",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/Updated_Visa_Requirements_List_July_2020.pdf",
+   "checked": "2026-10-22",
+   "for": [
+    "VC"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://kuwaitvisa.moi.gov.kw/tourist-visa-instructions"
+  }
+ ]
+}

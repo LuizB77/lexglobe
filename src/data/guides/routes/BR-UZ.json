@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get the right visa for work or study",
       "text": "The visa-free visit is for tourism and business trips only.",
-      "url": "https://entrybrief.com/br-passport/uz/"
+      "url": "https://entrybrief.com/br-passport/uz/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -61,7 +62,8 @@
       "stage": "On arrival",
       "title": "Register within 3 days",
       "text": "Your hotel or host does it. Some websites say Brazilians do not need this, but the new rules cover all foreigners.",
-      "url": "https://www.uzdaily.uz/en/uzbekistan-approves-new-rules-for-registering-foreigners/"
+      "url": "https://www.uzdaily.uz/en/uzbekistan-approves-new-rules-for-registering-foreigners/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -91,7 +93,8 @@
       "stage": "Ongoing",
       "title": "Buying a home to get residence?",
       "text": "Only some nationalities can use this route. Check that Brazil is on the official list before you pay.",
-      "url": "https://visaatlas.org/visas/uzbekistan/real-estate-residency"
+      "url": "https://visaatlas.org/visas/uzbekistan/real-estate-residency",
+      "brazilOnly": true
     }
   ]
 }

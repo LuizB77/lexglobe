@@ -37,13 +37,15 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "Everyone needs one to enter.",
-      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Apply for your visa early",
       "text": "Some people have technical problems with the website. The online visa works only at airports.",
-      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

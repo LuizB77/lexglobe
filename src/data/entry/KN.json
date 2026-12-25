@@ -1,0 +1,396 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "url": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AF",
+    "AM",
+    "AO",
+    "AZ",
+    "BA",
+    "BF",
+    "BI",
+    "BJ",
+    "BT",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CV",
+    "DJ",
+    "DO",
+    "DZ",
+    "ER",
+    "ET",
+    "FM",
+    "GA",
+    "GN",
+    "GQ",
+    "GW",
+    "HT",
+    "IQ",
+    "IR",
+    "KG",
+    "KH",
+    "KM",
+    "KP",
+    "LA",
+    "LB",
+    "LR",
+    "LY",
+    "MG",
+    "ML",
+    "MM",
+    "MN",
+    "MR",
+    "MZ",
+    "NA",
+    "NE",
+    "NP",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "SN",
+    "SO",
+    "ST",
+    "SY",
+    "TD",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "UZ",
+    "VN",
+    "WS",
+    "YE"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+   "checked": "2026-10-03",
+   "for": [
+    "AE",
+    "AG",
+    "AL",
+    "AR",
+    "AT",
+    "AU",
+    "BD",
+    "BE",
+    "BG",
+    "BH",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BW",
+    "BZ",
+    "CH",
+    "CL",
+    "CN",
+    "CR",
+    "CU",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "DM",
+    "EC",
+    "EE",
+    "EG",
+    "FI",
+    "FJ",
+    "FR",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GR",
+    "GT",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "ID",
+    "IL",
+    "IN",
+    "IS",
+    "JO",
+    "JP",
+    "KE",
+    "KI",
+    "KR",
+    "KW",
+    "LC",
+    "LI",
+    "LK",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "MA",
+    "MC",
+    "ME",
+    "MH",
+    "MK",
+    "MO",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "NG",
+    "NI",
+    "NO",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PT",
+    "PY",
+    "QA",
+    "RO",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SK",
+    "SL",
+    "SM",
+    "SR",
+    "SS",
+    "SV",
+    "SZ",
+    "TG",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "US",
+    "UY",
+    "VA",
+    "VC",
+    "VE",
+    "VU",
+    "XK",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 180,
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 30,
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-10",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "eta",
+   "url": "https://travel.gc.ca/destinations/saint-kitts-and-nevis",
+   "checked": "2026-10-08",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "eta",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=San+Crist%c3%b3bal+y+Nieves",
+   "checked": "2026-10-10",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 180,
+   "note": "The UK government's travel advice says that if you want to stay longer, you must apply and pay for an extension through the St Kitts and Nevis Immigration Department.",
+   "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements",
+   "checked": "2026-10-04",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "url": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent/saint-kitts-es-nevis",
+   "checked": "2026-10-10",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "eta",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/saint-kitts-and-nevis/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "eta",
+   "url": "https://www.viaggiaresicuri.it/find-country/country/KNA",
+   "checked": "2026-10-08",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "eta",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "url": "https://www.mofa.gov.kn/visa-required-countries-for-entry-2/",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/saint-kitts-en-nevis",
+   "checked": "2026-10-10",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "url": "https://odyseusz.gov.pl/KN",
+   "checked": "2026-10-10",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "note": "Serbia's Foreign Ministry says holders of Serbian passports do not need a visa for visits of up to 90 days.",
+   "url": "https://www.mfa.gov.rs/gradjani/putovanje-u-inostranstvo/vize-i-informacije-o-drzavama/sent-kits-i-nevis",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "note": "Russia's Foreign Ministry Consular Department table lists Saint Kitts and Nevis as visa-free for up to 90 days out of every 180.",
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/saint-kitts-and-nevis/",
+   "checked": "2026-10-10",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "eta",
+   "url": "https://www.gov.si/drzave/sveti-kristof-in-nevis/",
+   "checked": "2026-10-10",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-10",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "note": "Taiwan's Bureau of Consular Affairs says its nationals enjoy visa-free treatment for purposes such as tourism and business, for a maximum stay of 90 days, but must show their passport and return ticket to the airline when leaving Taiwan and to the immigration officer on entry, and can then receive from Saint Kitts and Nevis immigration a stay permit valid for one month, which can afterwards be extended.",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-84-19903-02-1.html",
+   "checked": "2026-10-07",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "note": "Ukraine's Foreign Ministry says that under the agreement citizens of Ukraine and of Saint Kitts and Nevis holding any type of passport may, whatever the purpose of travel, enter, transit and stay in the other party's territory without a visa, provided the stay does not exceed 90 days within 180.",
+   "url": "https://mfa.gov.ua/news/54301-shhodo-vzajemnogo-skasuvannya-vizovih-vimog-mizh-ukrajinoju-ta-federacijeju-svyatogo-kristofera-sent-kitts-i-nevisu",
+   "checked": "2026-10-10",
+   "for": [
+    "UA"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.knatravelform.kn/en/enroll/intro"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Immigration and Customs Declaration",
+   "text": "Do it on the official site.",
+   "url": "https://www.knatravelform.kn/"
+  }
+ ]
+}

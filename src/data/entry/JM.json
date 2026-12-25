@@ -1,0 +1,416 @@
+{
+ "rules": [
+  {
+   "need": "visa-on-arrival",
+   "visa": {
+    "name": "Port of Entry Visa",
+    "fee": "100 USD"
+   },
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "AD",
+    "AM",
+    "AZ",
+    "GE",
+    "KG",
+    "TJ",
+    "TM",
+    "TW",
+    "UZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Jamaican tourist visa"
+   },
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "AE",
+    "AF",
+    "AL",
+    "AO",
+    "BA",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BT",
+    "BY",
+    "CD",
+    "CF",
+    "CI",
+    "CM",
+    "CU",
+    "CV",
+    "DJ",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FM",
+    "GA",
+    "GN",
+    "GQ",
+    "GW",
+    "HN",
+    "HR",
+    "HT",
+    "ID",
+    "IQ",
+    "IR",
+    "JO",
+    "KH",
+    "KM",
+    "KP",
+    "KW",
+    "KZ",
+    "LA",
+    "LB",
+    "LK",
+    "LR",
+    "LY",
+    "MA",
+    "MD",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MR",
+    "MV",
+    "NE",
+    "NG",
+    "NI",
+    "NP",
+    "OM",
+    "PH",
+    "PK",
+    "PW",
+    "QA",
+    "RO",
+    "RS",
+    "RW",
+    "SA",
+    "SD",
+    "SN",
+    "SO",
+    "SS",
+    "ST",
+    "SY",
+    "TD",
+    "TG",
+    "TH",
+    "TN",
+    "VN",
+    "XK",
+    "YE",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "AG",
+    "AU",
+    "BB",
+    "BD",
+    "BN",
+    "BS",
+    "BW",
+    "BZ",
+    "CA",
+    "CY",
+    "DM",
+    "FJ",
+    "GB",
+    "GD",
+    "GH",
+    "GM",
+    "GY",
+    "IN",
+    "KE",
+    "KI",
+    "KN",
+    "LC",
+    "LS",
+    "MT",
+    "MU",
+    "MW",
+    "MY",
+    "MZ",
+    "NA",
+    "NR",
+    "NZ",
+    "PG",
+    "SB",
+    "SC",
+    "SG",
+    "SL",
+    "SZ",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "VC",
+    "VU",
+    "WS",
+    "ZA",
+    "ZM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "AR",
+    "AT",
+    "CO",
+    "CR",
+    "CZ",
+    "EC",
+    "ES",
+    "FR",
+    "GR",
+    "GT",
+    "HK",
+    "HU",
+    "JP",
+    "MC",
+    "PA",
+    "PL",
+    "PT",
+    "SK",
+    "SV",
+    "UA",
+    "UY",
+    "VE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "BE",
+    "BR",
+    "CH",
+    "CL",
+    "DE",
+    "DK",
+    "FI",
+    "IL",
+    "IS",
+    "IT",
+    "KR",
+    "LI",
+    "LU",
+    "MX",
+    "NL",
+    "NO",
+    "RU",
+    "SE",
+    "SM",
+    "SR",
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Bolivia: no visa required for 30 days or less as tourists, with proof of vaccination against yellow fever (effective May 17, 2016).",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "BO"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "CG",
+    "PS",
+    "TL",
+    "VA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists China: no visa required for 30 days (effective February 21, 2014, for tourism only).",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 180,
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "DO",
+    "US"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Estonia: no visa required for 30 days or less as tourists (effective May 10, 2016), provided they have proof of vaccination against measles, rubella and polio.",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "EE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "PICA says holders of Irish ordinary, diplomatic or official passports need no visa when travelling to Jamaica for tourism or cultural purposes, for periods not exceeding 90 days, or to transit through Jamaica for those purposes (effective March 5, 2024).",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Lithuania: no visa required for 30 days or less as tourists (effective May 10, 2016), provided they have proof of vaccination against measles, rubella and polio.",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "LT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Latvia: no visa required for 30 days or less as tourists (effective May 10, 2016), provided they have proof of vaccination against measles, rubella and polio.",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "LV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Macau: no visa required for 30 days (effective February 21, 2014, for tourism only).",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "MO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Peru: no visa required for 30 days or less as tourists, with proof of vaccination against yellow fever (effective May 17, 2016).",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "PE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Paraguay: no visa required for 30 days or less as tourists, with proof of vaccination against yellow fever (effective May 17, 2016).",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "PY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "PICA's visa table lists Slovenia: no visa required for 30 days or less as tourists (effective May 10, 2016), provided they have proof of vaccination against measles, rubella and polio.",
+   "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+   "checked": "2026-09-26",
+   "for": [
+    "SI"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://embwashington.mfaft.gov.jm/visitor_to_jamaica"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://embwashington.mfaft.gov.jm/visitor_to_jamaica"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Immigration/Customs (C5) form",
+   "text": "Online before arrival where possible; a paper form is also accepted. Do it on the official site.",
+   "url": "https://www.enterjamaica.gov.jm/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.gov.uk/foreign-travel-advice/jamaica/entry-requirements",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

@@ -10,13 +10,15 @@
         "name": "Working holiday",
         "who": "Brazilians aged 18 to 30",
         "text": "New since December 1, 2026. You can stay up to one year and take side jobs to support the trip.",
-        "url": "https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html"
+        "url": "https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html",
+        "brazilOnly": true
       },
       {
         "name": "Family of Japanese descendants",
         "who": "Spouses of a Japanese citizen's child",
         "text": "A specific visa. You need your marriage certificate, your spouse's birth certificate and the Japanese parent's family register. Apply through the consulate in Brazil.",
-        "url": "https://www.sp.br.emb-japan.go.jp/files/000236340.pdf"
+        "url": "https://www.sp.br.emb-japan.go.jp/files/000236340.pdf",
+        "brazilOnly": true
       }
     ]
   },
@@ -25,7 +27,8 @@
       "stage": "Before you leave",
       "title": "Check that your passport has a chip",
       "text": "Only chip passports get the 90-day visa-free visit. With an older passport you need a visa first.",
-      "url": "https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html"
+      "url": "https://www.jetro.go.jp/biznews/2026/08/72156cc956e6f82f.html",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -49,7 +52,8 @@
       "stage": "First 90 days",
       "title": "Switch your driving license",
       "text": "Show that you spent at least three months in the country that issued it. You need a Japanese translation, then pass an eyesight check, a rules test and a driving test.",
-      "url": "https://english.jaf.or.jp/use-jaf-more/drive-in-japan/foreign-nationals-license"
+      "url": "https://english.jaf.or.jp/use-jaf-more/drive-in-japan/foreign-nationals-license",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

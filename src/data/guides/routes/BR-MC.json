@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Collect your papers",
       "text": "You need a birth certificate, proof of money and home, and a police record from the last three months. Some need an apostille and a translation.",
-      "url": "https://france-visas.gouv.fr/en/monaco"
+      "url": "https://france-visas.gouv.fr/en/monaco",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

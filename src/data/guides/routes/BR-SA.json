@@ -28,7 +28,8 @@
         "name": "Student visa",
         "who": "People accepted for study or research",
         "text": "Students from 160 countries can apply without a sponsor. Ask the university if Brazil is included.",
-        "url": "https://www.saudigazette.com.sa/article/625553"
+        "url": "https://www.saudigazette.com.sa/article/625553",
+        "brazilOnly": true
       },
       {
         "name": "Family residence permit",
@@ -79,7 +80,8 @@
       "stage": "First 90 days",
       "title": "Exchange your driving licence",
       "text": "Ask your sponsor if your Brazilian licence can be exchanged for a Saudi one.",
-      "url": "https://www.gov.uk/guidance/living-in-saudi-arabia"
+      "url": "https://www.gov.uk/guidance/living-in-saudi-arabia",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

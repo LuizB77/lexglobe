@@ -73,7 +73,8 @@
       "stage": "Ongoing",
       "title": "Apply for an Irish driving licence",
       "text": "Once Ireland is your home you cannot rely on your CNH, so ask the licence service what tests you need.",
-      "url": "https://www.ndls.ie/holders-of-foreign-licences.html"
+      "url": "https://www.ndls.ie/holders-of-foreign-licences.html",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

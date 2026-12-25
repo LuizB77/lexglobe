@@ -1,0 +1,392 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "SM",
+    "VA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says nationals of the countries listed in its Annex II, which include this one, are exempt from the visa requirement for stays of no more than 90 days in any 180-day period.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "AE",
+    "AG",
+    "AR",
+    "AU",
+    "BB",
+    "BN",
+    "BR",
+    "BS",
+    "CA",
+    "CL",
+    "CO",
+    "CR",
+    "DM",
+    "FM",
+    "GB",
+    "GD",
+    "GT",
+    "HN",
+    "IL",
+    "JP",
+    "KI",
+    "KN",
+    "KR",
+    "LC",
+    "MH",
+    "MU",
+    "MX",
+    "MY",
+    "NI",
+    "NZ",
+    "PA",
+    "PE",
+    "PW",
+    "PY",
+    "RS",
+    "SB",
+    "SC",
+    "SG",
+    "SV",
+    "TL",
+    "TO",
+    "TT",
+    "TV",
+    "US",
+    "UY",
+    "VC",
+    "VE",
+    "WS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Monaco's government says visa applications to enter Monaco must therefore be made at the embassy of the Schengen country that will be the gateway of the stay in Europe; once the Schengen visa is obtained, Monaco can be visited without any other formality.",
+   "visa": {
+    "name": "Schengen short-stay visa",
+    "fee": "90 EUR",
+    "apply": "https://france-visas.gouv.fr/"
+   },
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "AF",
+    "AO",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BO",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CN",
+    "CU",
+    "DJ",
+    "DO",
+    "DZ",
+    "EC",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "GA",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GW",
+    "GY",
+    "HT",
+    "ID",
+    "IN",
+    "IQ",
+    "IR",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KM",
+    "KP",
+    "KW",
+    "KZ",
+    "LA",
+    "LB",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "ML",
+    "MM",
+    "MN",
+    "MR",
+    "MV",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NP",
+    "OM",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "QA",
+    "RU",
+    "RW",
+    "SA",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TJ",
+    "TM",
+    "TN",
+    "TR",
+    "TZ",
+    "UG",
+    "UZ",
+    "VN",
+    "VU",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement for this country applies only to holders of biometric passports.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "AL",
+    "BA",
+    "ME",
+    "MK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Monaco's government says visa applications to enter Monaco must therefore be made at the embassy of the Schengen country that will be the gateway of the stay in Europe; once the Schengen visa is obtained, Monaco can be visited without any other formality.",
+   "visa": {
+    "name": "Schengen short-stay visa — European Union and Armenia visa facilitation agreement",
+    "fee": "35 EUR",
+    "apply": "https://france-visas.gouv.fr/"
+   },
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "AM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Monaco's government says visa applications to enter Monaco must therefore be made at the embassy of the Schengen country that will be the gateway of the stay in Europe; once the Schengen visa is obtained, Monaco can be visited without any other formality.",
+   "visa": {
+    "name": "Schengen short-stay visa — European Union and Azerbaijan visa facilitation agreement",
+    "fee": "35 EUR",
+    "apply": "https://france-visas.gouv.fr/"
+   },
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "AZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Monaco's government says visa applications to enter Monaco must therefore be made at the embassy of the Schengen country that will be the gateway of the stay in Europe; once the Schengen visa is obtained, Monaco can be visited without any other formality.",
+   "visa": {
+    "name": "Schengen short-stay visa — European Union and Belarus visa facilitation agreement",
+    "fee": "35 EUR",
+    "apply": "https://france-visas.gouv.fr/"
+   },
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Monaco's government says visa applications to enter Monaco must therefore be made at the embassy of the Schengen country that will be the gateway of the stay in Europe; once the Schengen visa is obtained, Monaco can be visited without any other formality.",
+   "visa": {
+    "name": "Schengen short-stay visa — European Union and Cabo Verde short-stay visa agreement",
+    "fee": "67.5 EUR",
+    "apply": "https://france-visas.gouv.fr/"
+   },
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "CV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement is limited to holders of biometric passports issued by Georgia in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "GE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement applies only to holders of a Hong Kong Special Administrative Region passport.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "HK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement is limited to holders of biometric passports issued by Moldova in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement applies only to holders of a Macao Special Administrative Region (Região Administrativa Especial de Macau) passport.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "MO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa",
+    "fee": "90 EUR",
+    "apply": "https://france-visas.gouv.fr/"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-08",
+   "for": [
+    "NR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement applies only to holders of passports issued by Taiwan that include an identity card number.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement is limited to holders of biometric passports issued by Ukraine in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "EU Regulation 2018/1806 says the exemption from the visa requirement applies only to holders of biometric passports issued by Kosovo in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://monservicepublic.gouv.mc/thematiques/transports-et-mobilite/voyages/visiter-monaco/sejourner-a-monaco",
+   "checked": "2026-10-07",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 3 months after the day you leave.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21921"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay: 65 EUR per day.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21921"
+  },
+  {
+   "title": "Travel insurance",
+   "text": "You must have travel insurance.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21921"
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "rules": [
+  {
+   "need": "visa-on-arrival",
+   "days": 60,
+   "visa": {
+    "name": "Visa on arrival"
+   },
+   "url": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "AL",
+    "AM",
+    "AZ",
+    "BA",
+    "BF",
+    "BO",
+    "BT",
+    "BY",
+    "CF",
+    "CI",
+    "CM",
+    "CO",
+    "CR",
+    "CU",
+    "DJ",
+    "DO",
+    "EC",
+    "ER",
+    "ET",
+    "FM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "HN",
+    "HT",
+    "ID",
+    "JO",
+    "KG",
+    "KH",
+    "KZ",
+    "LB",
+    "LK",
+    "LR",
+    "MA",
+    "MD",
+    "ME",
+    "MH",
+    "MK",
+    "MN",
+    "MR",
+    "NE",
+    "NI",
+    "NP",
+    "PA",
+    "PE",
+    "PH",
+    "PW",
+    "RS",
+    "SN",
+    "ST",
+    "SV",
+    "TG",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TW",
+    "UY",
+    "UZ",
+    "VE",
+    "VN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "AE",
+    "AG",
+    "AO",
+    "AR",
+    "BB",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BR",
+    "BS",
+    "BW",
+    "BZ",
+    "CD",
+    "CG",
+    "CH",
+    "CL",
+    "CV",
+    "DM",
+    "EG",
+    "FJ",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "HK",
+    "IL",
+    "IN",
+    "IS",
+    "JM",
+    "JP",
+    "KE",
+    "KI",
+    "KN",
+    "KR",
+    "KW",
+    "LC",
+    "LI",
+    "LS",
+    "MC",
+    "MO",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NO",
+    "NR",
+    "NZ",
+    "OM",
+    "PG",
+    "PY",
+    "QA",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SG",
+    "SL",
+    "SM",
+    "SR",
+    "SZ",
+    "TD",
+    "TN",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "US",
+    "VA",
+    "VC",
+    "VU",
+    "WS",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Visa (apply prior to travel)",
+    "fee": "free"
+   },
+   "url": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "AF",
+    "BD",
+    "IQ",
+    "KP",
+    "LA",
+    "LY",
+    "ML",
+    "PK",
+    "PS",
+    "SD",
+    "SO",
+    "SS",
+    "SY",
+    "YE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The EU–Mauritius visa waiver agreement says citizens of the European Union may stay in the territory of Mauritius for a maximum period of 90 days in any 180-day period.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:22019A0121(04)",
+   "checked": "2026-10-03",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "url": "https://travel.gc.ca/destinations/mauritius",
+   "checked": "2026-10-03",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/fz_648564/mlqs_650737/",
+   "checked": "2026-10-07",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 14,
+   "visa": {
+    "name": "Visa on arrival"
+   },
+   "url": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "DZ",
+    "IR",
+    "KM",
+    "MG",
+    "MM",
+    "NG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "note": "The UK government says you must be able to show proof of onward or return travel.",
+   "url": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "GY",
+    "XK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://mauritius.mid.ru/ru/countries/info_turistam/",
+   "checked": "2026-10-07",
+   "for": [
+    "RU"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for your whole stay.",
+   "url": "https://passport.govmu.org/passport/?page_id=587"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://passport.govmu.org/passport/?page_id=587"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://passport.govmu.org/passport/?page_id=587"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Mauritius All-in-One Travel Form and Health Declaration Form",
+   "text": "Before boarding. It is free. Do it on the official site.",
+   "url": "https://safemauritius.govmu.org/"
+  }
+ ]
+}

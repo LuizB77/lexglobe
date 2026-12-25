@@ -49,13 +49,15 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
-      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Legalise your diplomas",
       "text": "Ethiopia does not accept the apostille, so papers must go through a consulate.",
-      "url": "https://remotepeople.com/countries/ethiopia/employer-of-record/work-visa-permit/"
+      "url": "https://remotepeople.com/countries/ethiopia/employer-of-record/work-visa-permit/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

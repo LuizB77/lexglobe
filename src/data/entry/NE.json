@@ -1,0 +1,429 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://diplomatie.gouv.ne/index.php/services-aux-usagers/entree-au-niger",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AT",
+    "AZ",
+    "BB",
+    "BD",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CL",
+    "CM",
+    "CN",
+    "CR",
+    "CU",
+    "CY",
+    "DE",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EE",
+    "EG",
+    "ER",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GQ",
+    "GR",
+    "GT",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SE",
+    "SK",
+    "SM",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.smartraveller.gov.au/destinations/africa/niger",
+   "checked": "2026-10-08",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.mvp.gov.ba/en/vize",
+   "checked": "2026-10-10",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://diplomatie.belgium.be/fr/pays/niger/voyager-au-niger-conseils-aux-voyageurs/informations-pratiques-pour-le-niger",
+   "checked": "2026-10-10",
+   "for": [
+    "BE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "Niger's embassy in Turkey says a visa is mandatory to enter Niger except for nationals of the member states of the Economic Community of West African States (ECOWAS) and of certain states with which Niger has agreements abolishing short-stay visas.",
+   "url": "https://diplomatie.gouv.ne/index.php/services-aux-usagers/entree-au-niger",
+   "checked": "2026-10-03",
+   "for": [
+    "BJ",
+    "CI",
+    "CV",
+    "GH",
+    "GM",
+    "GN",
+    "GW",
+    "LR",
+    "NG",
+    "SL",
+    "SN",
+    "TG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://travel.gc.ca/destinations/niger",
+   "checked": "2026-10-08",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/niger/cestovani/visa.html",
+   "checked": "2026-10-10",
+   "for": [
+    "CZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-10",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=N%c3%adger",
+   "checked": "2026-10-10",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/niger/conseils-aux-voyageurs-entree-sejour",
+   "checked": "2026-10-10",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.gov.uk/foreign-travel-advice/niger/entry-requirements",
+   "checked": "2026-10-08",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Hungary's consular service says that for tourist travel a visa is needed to travel to the country, and the application must be submitted in person at Niger's embassy in Berlin.",
+   "url": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent/niger",
+   "checked": "2026-10-10",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/niger/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.viaggiaresicuri.it/find-country/country/NER",
+   "checked": "2026-10-10",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/niger",
+   "checked": "2026-10-10",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Poland's Foreign Ministry (Odyseusz) says a visa and a yellow fever vaccination are required.",
+   "url": "https://odyseusz.gov.pl/NE",
+   "checked": "2026-10-10",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Portugal's Foreign Ministry says an entry visa is compulsory for holders of a Portuguese passport, to be obtained before travel from Niger's embassy in Paris.",
+   "url": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes/africa/niger",
+   "checked": "2026-10-10",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Serbia's Foreign Ministry says citizens of Serbia can enter Niger and must hold the appropriate visa.",
+   "url": "https://www.mfa.gov.rs/gradjani/putovanje-u-inostranstvo/vize-i-informacije-o-drzavama/niger",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/niger/",
+   "checked": "2026-10-10",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.gov.si/drzave/niger/",
+   "checked": "2026-10-10",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Niger's embassy in Turkey says a visa is mandatory to enter Niger except for nationals of ECOWAS member states and of certain states with which Niger has agreements abolishing short-stay visas, and that the visa exemption agreement between Turkey and Niger, in force since 11 August 2021, covers holders of diplomatic, service and special passports.",
+   "url": "https://diplomatie.gouv.ne/index.php/services-aux-usagers/entree-au-niger",
+   "checked": "2026-10-03",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Taiwan's Bureau of Consular Affairs says a visa must be obtained in advance and a yellow fever vaccination certificate prepared.",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-237-c449b-02-1.html",
+   "checked": "2026-10-10",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/Updated_Visa_Requirements_List_July_2020.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "VC"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for your whole stay.",
+   "url": "https://www.gov.uk/foreign-travel-advice/niger/entry-requirements"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf"
+ }
+}

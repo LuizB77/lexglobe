@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your criminal record certificate",
       "text": "It must cover the countries where you lived in the last 5 years. Have it apostilled, and translated into Spanish if the consulate asks.",
-      "url": "https://exteriores.gob.es/Embajadas/brasilia/pt/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx"
+      "url": "https://exteriores.gob.es/Embajadas/brasilia/pt/ServiciosConsulares/Paginas/Consular/Visado-de-trabajo-por-cuenta-ajena.aspx",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -73,7 +74,8 @@
       "stage": "First 90 days",
       "title": "Exchange your CNH",
       "text": "Start as soon as you have your residence card, because the Brazilian licence only counts for 6 months.",
-      "url": "https://practicatest.com/informacion/renovaciones-y-tramites/canje-permiso-conducir-brasil"
+      "url": "https://practicatest.com/informacion/renovaciones-y-tramites/canje-permiso-conducir-brasil",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

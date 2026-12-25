@@ -55,7 +55,8 @@
       "stage": "Before you leave",
       "title": "Check your vaccines",
       "text": "You need a yellow fever certificate if you come from a risk country. A polio certificate is needed in some cases.",
-      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

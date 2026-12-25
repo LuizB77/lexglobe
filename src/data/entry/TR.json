@@ -1,0 +1,444 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AE",
+    "AL",
+    "AR",
+    "AT",
+    "AZ",
+    "BA",
+    "BE",
+    "BG",
+    "BH",
+    "BO",
+    "BR",
+    "BZ",
+    "CA",
+    "CH",
+    "CL",
+    "CN",
+    "CO",
+    "CZ",
+    "DE",
+    "DK",
+    "EC",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GE",
+    "GR",
+    "GT",
+    "HK",
+    "HN",
+    "HR",
+    "HU",
+    "IE",
+    "IL",
+    "IR",
+    "IS",
+    "IT",
+    "JO",
+    "JP",
+    "KG",
+    "KR",
+    "KW",
+    "KZ",
+    "LB",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MK",
+    "MT",
+    "MY",
+    "NI",
+    "NL",
+    "NO",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PL",
+    "PT",
+    "PY",
+    "QA",
+    "RO",
+    "RS",
+    "SA",
+    "SC",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "SV",
+    "TN",
+    "TT",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "XK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Türkiye's Ministry of Foreign Affairs says ordinary passport holders with a valid Schengen, US, UK or Irish visa or residence permit may get a single-entry e-Visa valid for one month at www.evisa.gov.tr, provided that they meet certain conditions.",
+   "visa": {
+    "name": "Tourist/businessperson visa",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "AF"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa (tourism or commerce)",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "AG",
+    "AM",
+    "BB",
+    "BS",
+    "DO",
+    "FJ",
+    "GD",
+    "JM",
+    "LC",
+    "MU",
+    "MV",
+    "MX",
+    "NA",
+    "VC",
+    "ZA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist/businessperson visa",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "AO",
+    "BF",
+    "BI",
+    "BJ",
+    "BT",
+    "BW",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CU",
+    "DJ",
+    "DM",
+    "ER",
+    "ET",
+    "FM",
+    "GA",
+    "GH",
+    "GM",
+    "GN",
+    "GW",
+    "GY",
+    "HT",
+    "KE",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "LA",
+    "LR",
+    "LS",
+    "MG",
+    "MH",
+    "ML",
+    "MM",
+    "MR",
+    "MW",
+    "MZ",
+    "NE",
+    "NG",
+    "NR",
+    "PG",
+    "PW",
+    "RW",
+    "SB",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TJ",
+    "TM",
+    "TO",
+    "TV",
+    "TZ",
+    "UG",
+    "VU",
+    "WS",
+    "YE",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Türkiye's Ministry of Foreign Affairs says holders of ordinary passports are exempt from visa requirements for touristic visits and transit travel for 90 days within any 180-day period.",
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Türkiye's Ministry of Foreign Affairs says ordinary passport holders with a valid Schengen, US, UK or Irish visa or residence permit may get a single-entry e-Visa valid for one month at www.evisa.gov.tr, provided that they meet certain conditions.",
+   "visa": {
+    "name": "Single-entry e-Visa for holders of a Schengen, USA, UK or Ireland visa or residence permit",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "BD",
+    "IN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "BN",
+    "BY",
+    "CR",
+    "MN",
+    "MO",
+    "TH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Türkiye's Ministry of Foreign Affairs says ordinary passport holders with a valid Schengen, US, UK or Irish visa or residence permit, provided that certain conditions are fulfilled, may obtain 30-day single-entry e-Visas at www.evisa.gov.tr.",
+   "visa": {
+    "name": "Tourist/businessperson visa",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "CV",
+    "GQ",
+    "PS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Türkiye's Ministry of Foreign Affairs says visa issuance at the Turkish border gates for all holders of Greek Cypriot passports will be terminated as of 2 January 2026.",
+   "visa": {
+    "name": "e-Visa (tourism or commerce)",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "CY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Türkiye's Ministry of Foreign Affairs says Algerian ordinary passport holders under the age of 15 or above the age of 50 are exempt from visa for up to 90 days within any 180-day period for touristic visits, and ordinary passport holders between the ages of 15 and 50 are required to have a visa.",
+   "visa": {
+    "name": "Tourist/businessperson visa",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "DZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "note": "Türkiye's Ministry of Foreign Affairs says Egyptian nationals under 15 or above 45 years of age may obtain an e-Visa without additional conditions, and Egyptian ordinary passport holders aged 15 to 45 may obtain 30-day single-entry e-Visas at www.evisa.gov.tr provided that they have a valid Schengen, US, UK or Irish visa or residence permit and travel to Türkiye with Turkish Airlines, AJet, Pegasus, Egypt Air or Air Cairo.",
+   "visa": {
+    "name": "Single-entry e-Visa for holders of a Schengen, USA, UK or Ireland visa or residence permit",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "EG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Türkiye's Ministry of Foreign Affairs says ordinary passport holders are exempt from visa for up to 30 days for each entry, provided that they do not exceed 90 days in any 180-day period.",
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "ID"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Türkiye's Ministry of Foreign Affairs says Iraqi ordinary passport holders under the age of 15 or over the age of 50 are exempt from visa for up to 90 days in any 180-day period, and those between the ages of 15 and 50 are required to have a visa to enter Türkiye; those between 15 and 50 who hold a valid Schengen, US, UK or Irish visa or residence permit may get a single-entry e-Visa valid for one month at www.evisa.gov.tr, provided that they meet certain conditions.",
+   "visa": {
+    "name": "Single-entry e-Visa for holders of a Schengen, USA, UK or Ireland visa or residence permit",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "IQ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry e-Visa for holders of a Schengen, USA, UK or Ireland visa or residence permit",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "LK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Türkiye's Ministry of Foreign Affairs says Libyan ordinary passport holders under the age of 16 or above the age of 45 are exempt from visa for up to 90 days within any 180-day period for touristic visits, and ordinary passport holders between the ages of 16 and 45 are required to have a visa.",
+   "visa": {
+    "name": "Tourist/businessperson visa",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "LY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Türkiye's Ministry of Foreign Affairs says ordinary passport holders can get 15-day visas from Turkish diplomatic or consular missions abroad, and Nepalese passport holders with a valid Schengen, US, UK or Irish visa or residence permit may get a single-entry e-Visa valid for one month at www.evisa.gov.tr, provided that they meet certain conditions.",
+   "visa": {
+    "name": "Single-entry e-Visa for holders of a Schengen, USA, UK or Ireland visa or residence permit",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "NP"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "note": "Türkiye's Ministry of Foreign Affairs says ordinary passport holders may obtain 30-day single-entry e-Visas at www.evisa.gov.tr, provided that they have a valid Schengen, US, UK or Irish visa or residence permit.",
+   "visa": {
+    "name": "Single-entry e-Visa for holders of a Schengen, USA, UK or Ireland visa or residence permit",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "PH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Single-entry e-Visa for holders of a Schengen, USA, UK or Ireland visa or residence permit",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "PK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "e-Visa (tourism or commerce)",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "SR",
+    "TL",
+    "VN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Türkiye's Ministry of Foreign Affairs says ordinary passport holders may get a single-entry e-Visa valid for one month at www.evisa.gov.tr, provided that they meet certain conditions.",
+   "visa": {
+    "name": "e-Visa (tourism or commerce)",
+    "apply": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Türkiye's Ministry of Foreign Affairs says Ukrainian nationals may use their valid biometric identity cards for direct travel from Ukraine to Türkiye.",
+   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "checked": "2026-10-13",
+   "for": [
+    "UA"
+   ]
+  }
+ ]
+}

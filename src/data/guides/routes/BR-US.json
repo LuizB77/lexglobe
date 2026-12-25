@@ -49,7 +49,8 @@
       "stage": "Before you leave",
       "title": "Check the latest news on green card visas",
       "text": "A pause on immigrant visas for 75 countries, Brazil included, was struck down in August 2026. The government has appealed. As of December 23 it could not be used to refuse new applications, but that may change.",
-      "url": "https://makilawfirm.com/immigration-updates/75-country-visa-ban-clinic-v-rubio/"
+      "url": "https://makilawfirm.com/immigration-updates/75-country-visa-ban-clinic-v-rubio/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -61,7 +62,8 @@
       "stage": "Before you leave",
       "title": "Get an International Driving Permit",
       "text": "It has to be issued in Brazil. Some states ask for it alongside your CNH.",
-      "url": "https://usa.gov/visitors-driving"
+      "url": "https://usa.gov/visitors-driving",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

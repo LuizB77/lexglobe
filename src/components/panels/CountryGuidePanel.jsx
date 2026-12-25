@@ -5,7 +5,7 @@ import Flag from '../ui/Flag'
 import CountryOptions from '../ui/CountryOptions'
 import GuideCosts from './GuideCosts'
 import BasicCosts from './BasicCosts'
-import { LEVELS, LIBRARY_CODES, getCountry, levelOf, loadGuide, passportsFor } from '../../utils/guides'
+import { LEVELS, LIBRARY_CODES, getCountry, levelOf, loadGuide } from '../../utils/guides'
 
 const STAGES = ['Before you leave', 'On arrival', 'First 90 days', 'Ongoing']
 const TABS = ['Visas', 'Steps', 'Rules', 'Costs']
@@ -36,13 +36,18 @@ export function Source({ url, label }) {
   )
 }
 
-function Item({ title, who, text, url, source }) {
+function Item({ title, who, text, note, url, source, apply, checked }) {
   return (
     <li className="py-3 border-b border-white/10 last:border-0">
       <h4 className="text-sm font-semibold text-white">{title}</h4>
       {who && <p className="text-xs text-white/60 mt-0.5">For: {who}</p>}
       <p className="text-sm text-white/80 leading-relaxed mt-1">{text}</p>
-      {url && <Source url={url} label={source} />}
+      {note && <p className="text-xs text-white/60 leading-relaxed mt-1">{note}</p>}
+      <div className="flex flex-wrap items-center gap-x-4">
+        {url && <Source url={url} label={source} />}
+        {apply && apply !== url && <Source url={apply} label="Apply on the official site" />}
+        {checked && <span className="text-xs text-white/60">Checked {formatDate(checked)}</span>}
+      </div>
     </li>
   )
 }
@@ -86,48 +91,29 @@ function Steps({ steps, storageKey }) {
   })
 }
 
-function CountryButton({ country, onClick }) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      className="flex items-center gap-2 min-h-[44px] px-3 rounded-xl text-sm text-white
-        bg-white/[0.07] border border-white/15 hover:bg-white/15 transition-colors"
-    >
-      <Flag code={country.code} width={22} />
-      {country.name}
-    </button>
-  )
-}
-
 const BADGES = {
   library: 'border-white/40 text-white',
   full: 'border-[#7FD4FF]/60 text-[#7FD4FF]',
   basic: 'border-white/20 text-white/70',
 }
 
-// Says what a tab is based on. A basic one points to the full version when another passport has it.
-function TabNotice({ basic, perPassport, country, onFromChange }) {
-  if (!basic) {
+// Says what a tab is based on
+function TabNotice({ researched, borrowed }) {
+  if (researched) {
     return (
       <p className="mt-4 rounded-xl border border-amber-400/40 bg-amber-400/10 px-3 py-2 text-xs text-amber-200">
         <strong>AI draft, not legal advice.</strong> No lawyer has checked it. Open the source before you act.
       </p>
     )
   }
-  const passports = perPassport ? passportsFor(country.code) : []
   return (
-    <div className="mt-4 rounded-xl border border-white/15 bg-white/[0.05] px-3 py-2 text-xs text-white/80">
-      <p>
-        <strong>Basic guide, not legal advice.</strong> Built from public data. Open the source before you act.
-      </p>
-      {passports.length > 0 && (
-        <div className="mt-2 flex flex-wrap items-center gap-2">
-          <span>Full version for a passport from</span>
-          {passports.map(c => <CountryButton key={c.code} country={c} onClick={() => onFromChange(c.code)} />)}
-        </div>
-      )}
-    </div>
+    <p className="mt-4 rounded-xl border border-white/15 bg-white/[0.05] px-3 py-2 text-xs text-white/80">
+      <strong>Not legal advice.</strong>{' '}
+      {borrowed
+        ? 'The ways to stay were researched by AI, mostly for Brazilians. Prices and papers can be different for your passport.'
+        : 'Built from public data.'}{' '}
+      Open the source before you act.
+    </p>
   )
 }
 
@@ -165,7 +151,8 @@ export default function CountryGuidePanel({ code, from, onFromChange, onClose })
   const file = perPassport ? route : guide
   // A researched file can leave a section out; public data fills it
   const researched = file?.[{ Visas: 'visa', Steps: 'steps', Rules: 'rules', Costs: 'costs' }[tab]]
-  const visa = route?.visa ?? basic?.visa
+  // Researched routes already list the agreements among the ways to stay
+  const visa = basic && (route ? { ...basic.visa, agreements: [], ...route.visa } : basic.visa)
 
   return (
     <aside
@@ -246,13 +233,20 @@ export default function CountryGuidePanel({ code, from, onFromChange, onClose })
             </div>
 
             <div role="tabpanel" aria-label={tab}>
-              <TabNotice basic={!researched} perPassport={perPassport} country={country} onFromChange={onFromChange} />
+              <TabNotice researched={Boolean(researched)} borrowed={perPassport && basic.visa.borrowed} />
               {tab === 'Visas' && (
-                <ul>
-                  {visa.agreements?.map(a => <Item key={a.name + a.url} title={a.name} {...a} />)}
-                  <Item title="Visiting first" {...visa.entry} />
-                  {visa.paths.map(p => <Item key={p.name} title={p.name} {...p} />)}
-                </ul>
+                <>
+                  <h3 className="mt-5 text-xs font-semibold text-[#9DB8D2]">Visiting</h3>
+                  <ul>
+                    <Item title="Do you need a visa?" {...visa.entry} />
+                    {visa.border.map(b => <Item key={b.title} {...b} />)}
+                  </ul>
+                  <h3 className="mt-5 text-xs font-semibold text-[#9DB8D2]">Staying to live</h3>
+                  <ul>
+                    {visa.agreements.map(a => <Item key={a.name + a.url} title={a.name} {...a} />)}
+                    {visa.paths.map(p => <Item key={p.name} title={p.name} {...p} />)}
+                  </ul>
+                </>
               )}
               {tab === 'Steps' && (
                 <Steps key={pair} steps={route?.steps ?? basic.steps} storageKey={`lexglobe_steps_${pair}`} />
@@ -269,7 +263,9 @@ export default function CountryGuidePanel({ code, from, onFromChange, onClose })
         )}
         <p className="mt-6 text-xs text-white/50 leading-relaxed">
           Country facts from{' '}
-          <Source url="https://github.com/mledoze/countries" label="mledoze/countries" /> (ODbL).
+          <Source url="https://github.com/mledoze/countries" label="mledoze/countries" /> (ODbL). Visit rules adapted from the{' '}
+          <Source url="https://travelrequirements.info/data/" label="TravelRequirements.info Entry Requirements Dataset" />, AXG Sp. z o.o.{' '}
+          (<Source url="https://creativecommons.org/licenses/by/4.0/" label="CC BY 4.0" />).
         </p>
       </div>
     </aside>

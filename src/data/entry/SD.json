@@ -1,0 +1,451 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://sudanembassy.de/index.php/ct-menu-item-29",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AT",
+    "AZ",
+    "BA",
+    "BD",
+    "BE",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "CZ",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EE",
+    "EG",
+    "ER",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RW",
+    "SA",
+    "SB",
+    "SE",
+    "SG",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.smartraveller.gov.au/destinations/africa/sudan",
+   "checked": "2026-10-08",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.mfa.bg/bg/embassyinfo/sudan",
+   "checked": "2026-10-10",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://travel.gc.ca/destinations/sudan",
+   "checked": "2026-10-03",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The German Foreign Office says German nationals need a visa to enter, which must be applied for before entry at the competent missions, in Germany the Embassy of the Republic of the Sudan in Berlin.",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/sudan-node/sudansicherheit-203266",
+   "checked": "2026-10-08",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-10",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Sud%C3%A1n",
+   "checked": "2026-10-10",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/soudan/conseils-aux-voyageurs-entree-sejour",
+   "checked": "2026-10-10",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent/szudan",
+   "checked": "2026-10-10",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/sudan/",
+   "checked": "2026-10-13",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.viaggiaresicuri.it/find-country/country/SDN",
+   "checked": "2026-10-10",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/sudan",
+   "checked": "2026-10-10",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://odyseusz.gov.pl/SD",
+   "checked": "2026-10-10",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes/africa/sudao",
+   "checked": "2026-10-10",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/sudan",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.kdmid.ru/docs/sudan/information-about-the-country/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.si/drzave/sudan/",
+   "checked": "2026-10-10",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-10",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa",
+    "fee": "80 EUR"
+   },
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-194-3f925-1.html",
+   "checked": "2026-10-10",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://sudanembassy.org/entry-visa/",
+   "checked": "2026-10-08",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements"
+  }
+ ]
+}

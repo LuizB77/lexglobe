@@ -1,0 +1,333 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "AG",
+    "AR",
+    "AT",
+    "AU",
+    "BB",
+    "BE",
+    "BG",
+    "BN",
+    "BR",
+    "BS",
+    "BW",
+    "BZ",
+    "CA",
+    "CH",
+    "CL",
+    "CO",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "DM",
+    "EC",
+    "EE",
+    "EG",
+    "ES",
+    "FI",
+    "FJ",
+    "FR",
+    "GD",
+    "GR",
+    "GY",
+    "HR",
+    "HU",
+    "IE",
+    "IL",
+    "IS",
+    "IT",
+    "JM",
+    "JP",
+    "KE",
+    "KI",
+    "KN",
+    "KR",
+    "LC",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "NA",
+    "NL",
+    "NO",
+    "NR",
+    "NZ",
+    "PG",
+    "PL",
+    "PT",
+    "RO",
+    "SA",
+    "SC",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TZ",
+    "US",
+    "UY",
+    "VC",
+    "VE",
+    "VU",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "AE",
+    "AM",
+    "BH",
+    "BO",
+    "BY",
+    "CR",
+    "CV",
+    "DO",
+    "GE",
+    "GT",
+    "HN",
+    "ID",
+    "JO",
+    "KW",
+    "MA",
+    "NI",
+    "OM",
+    "PA",
+    "PE",
+    "PY",
+    "QA",
+    "SB",
+    "SV",
+    "TH",
+    "TN",
+    "UG",
+    "WS",
+    "ZA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Visit visa or entry permit",
+    "fee": "330 HKD",
+    "apply": "https://www.immd.gov.hk/eng/"
+   },
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "AF",
+    "AO",
+    "AZ",
+    "BD",
+    "BI",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CU",
+    "ER",
+    "ET",
+    "GH",
+    "GM",
+    "GW",
+    "IQ",
+    "IR",
+    "KG",
+    "KH",
+    "KP",
+    "LA",
+    "LB",
+    "LK",
+    "LR",
+    "LY",
+    "MD",
+    "MM",
+    "NG",
+    "NP",
+    "PK",
+    "PS",
+    "RW",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SS",
+    "SY",
+    "SZ",
+    "TG",
+    "TJ",
+    "TM",
+    "UZ",
+    "VN",
+    "YE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "note": "The Immigration Department's table gives 14 days for Albania (holders of Albanian biometric passports only).",
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "AL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "BA",
+    "BF",
+    "BJ",
+    "BT",
+    "DJ",
+    "DZ",
+    "FM",
+    "GA",
+    "GN",
+    "GQ",
+    "HT",
+    "KM",
+    "KZ",
+    "LS",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MN",
+    "MR",
+    "MZ",
+    "NE",
+    "PH",
+    "PW",
+    "RS",
+    "RU",
+    "SR",
+    "ST",
+    "TD",
+    "UA"
+   ]
+  },
+  {
+   "need": "travel-permit",
+   "note": "The Immigration Department says Mainland residents who wish to visit Hong Kong must obtain an Exit-entry Permit (EEP) and an appropriate exit endorsement from the relevant Public Security Bureau Office; in general, a Mainland resident holding a valid EEP with a valid exit endorsement may be landed as a visitor, with a limit of stay in line with the endorsement, provided normal immigration requirements are met.",
+   "url": "https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html",
+   "checked": "2026-10-08",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 180,
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 14,
+   "note": "The Immigration Department says Indian nationals must apply for and successfully complete pre-arrival registration (PAR) online before they can visit Hong Kong visa-free.",
+   "visa": {
+    "name": "Pre-arrival Registration for Indian Nationals",
+    "fee": "free",
+    "apply": "https://www.immd.gov.hk/eng/"
+   },
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "IN"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html",
+   "checked": "2026-10-09",
+   "for": [
+    "MO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 7,
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "TL"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 30,
+   "note": "The Immigration Department says a pre-arrival registration is valid for two months and good for two entries, with a stay of up to 30 days as a visitor on each landing, provided the applicant meets normal immigration requirements.",
+   "visa": {
+    "name": "Pre-arrival Registration for Taiwan Residents",
+    "fee": "free",
+    "apply": "https://www.immd.gov.hk/eng/"
+   },
+   "url": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_taiwan_residents.html",
+   "checked": "2026-10-13",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-03",
+   "for": [
+    "VA"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+   "checked": "2026-10-07",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html"
+  }
+ ]
+}

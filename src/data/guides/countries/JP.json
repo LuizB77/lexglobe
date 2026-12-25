@@ -19,9 +19,27 @@
   ],
   "costs": {
     "cities": [
-      { "name": "Tokyo", "studio": 111000, "one": 188000, "three": null, "pay": 333000 },
-      { "name": "Osaka", "studio": 66000, "one": 103000, "three": null, "pay": 268000 },
-      { "name": "Sapporo", "studio": 47000, "one": 57000, "three": null, "pay": null }
+      {
+        "name": "Tokyo",
+        "studio": 111000,
+        "one": 188000,
+        "three": null,
+        "pay": 333000
+      },
+      {
+        "name": "Osaka",
+        "studio": 66000,
+        "one": 103000,
+        "three": null,
+        "pay": 268000
+      },
+      {
+        "name": "Sapporo",
+        "studio": 47000,
+        "one": 57000,
+        "three": null,
+        "pay": null
+      }
     ],
     "food": 49321,
     "utilities": 13333,
@@ -31,10 +49,56 @@
     "pay_note": "Pay is worked out as 72.5% of average gross pay, since the source says most people keep 70 to 75%.",
     "note": "No three-bedroom rent was found. Food, power and transport are national averages for one person in 2025.",
     "sources": [
-      { "what": "Rents, LIFULL HOME'S figures, December 2025", "url": "https://wise.com/en-jp/blog/renting-in-japan" },
-      { "what": "Food, power and transport, 2025 household survey", "url": "https://selectra.jp/en/life-in-japan/cost-of-living" },
-      { "what": "Average pay, 2025", "url": "https://housingjapan.com/blog/average-salary-in-japan-and-tokyo/" },
-      { "what": "Exchange rate, December 18, 2026", "url": "https://www.mufgresearch.com/fx/jpy-weekly-21-december-2026/" }
+      {
+        "what": "Rents, LIFULL HOME'S figures, December 2025",
+        "url": "https://wise.com/en-jp/blog/renting-in-japan"
+      },
+      {
+        "what": "Food, power and transport, 2025 household survey",
+        "url": "https://selectra.jp/en/life-in-japan/cost-of-living"
+      },
+      {
+        "what": "Average pay, 2025",
+        "url": "https://housingjapan.com/blog/average-salary-in-japan-and-tokyo/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.mufgresearch.com/fx/jpy-weekly-21-december-2026/"
+      }
+    ]
+  },
+  "stay": {
+    "paths": [
+      {
+        "name": "Work visa (Engineer, Humanities, International Services)",
+        "who": "Office, technical and language jobs",
+        "text": "You need a contract, and a related degree or more than 10 years of experience. The pay must match what a Japanese person would earn. The employer first gets you a Certificate of Eligibility, which takes 1 to 3 months.",
+        "url": "https://www.jetro.go.jp/en/invest/setting_up/section2/page4"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a school in Japan",
+        "text": "Your school asks for your Certificate of Eligibility. You must enter Japan within 3 months of the date on it.",
+        "url": "https://www.us.emb-japan.go.jp/itpr_en/visa-coe.html"
+      },
+      {
+        "name": "Family visas",
+        "who": "Husbands, wives and children",
+        "text": "There are separate visas for family of Japanese citizens, of permanent residents, and of people with a work visa.",
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/long/index.html"
+      },
+      {
+        "name": "Digital nomad",
+        "who": "Remote workers from countries with visa-free and tax agreements with Japan",
+        "text": "You need income of at least 10 million yen a year and private health insurance that covers 10 million yen of treatment.",
+        "url": "https://www.houston.us.emb-japan.go.jp/itpr_ja/11_000001_00861.html"
+      },
+      {
+        "name": "Business manager",
+        "who": "People who run a company in Japan",
+        "text": "You need a real office in Japan that only your company uses. Virtual and shared offices make approval less likely.",
+        "url": "https://www.jetro.go.jp/en/invest/setting_up/section2/page4"
+      }
     ]
   }
 }

@@ -49,13 +49,15 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Sources disagree about the rule for Brazilians, so carry the certificate.",
-      "url": "https://entrybrief.com/br-passport/ni/"
+      "url": "https://entrybrief.com/br-passport/ni/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Collect your papers",
       "text": "You need a birth certificate and a health certificate, both apostilled, and a police record. Translate them into Spanish.",
-      "url": "https://www.riotimesonline.com/nicaragua-visa-residency/"
+      "url": "https://www.riotimesonline.com/nicaragua-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

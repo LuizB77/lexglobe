@@ -85,7 +85,8 @@
       "stage": "First 90 days",
       "title": "Convert your driving licence",
       "text": "You have 6 months from your first registration. Your Brazilian licence must still be valid, and you must bring a car for the test.",
-      "url": "https://www.oesterreich.gv.at/en/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/3/Seite.040500.html"
+      "url": "https://www.oesterreich.gv.at/en/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/3/Seite.040500.html",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

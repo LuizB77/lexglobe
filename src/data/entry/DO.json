@@ -1,0 +1,2200 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=6&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=59&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=2&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AF"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=10&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "The Dominican Foreign Ministry's visa lookup says: under Decree 691-07 of 18 December 2007, for tourist purposes only.",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=3&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=13&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=7&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=12&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=16&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=15&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=17&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "AZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=29&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=21&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=20&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=22&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=34&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BF"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=33&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=19&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=35&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=24&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=32&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=28&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=31&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=18&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=25&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "The Dominican Foreign Ministry's visa lookup says they enter Dominican territory under Decree 690-07 of 18 December 2007, for tourist purposes only.",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=30&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=26&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=23&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "BZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=39&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=189&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=185&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CF"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=188&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=219&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=49&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=41&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=38&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=42&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=45&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=50&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=52&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=36&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=43&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=186&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "CZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=4&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=247&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "DJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=54&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "DK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=55&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "DM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=5&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "DZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=56&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=65&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "EE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=57&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "EG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=60&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ER"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=63&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=66&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ET"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=68&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "FI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=69&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "FJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=153&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "FM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=70&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=71&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=184&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=76&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=73&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=74&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=72&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=84&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=85&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GQ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=77&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=81&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=86&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=87&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "GY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=90&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "HK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=89&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "HN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=51&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "HR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=88&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "HT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=91&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=93&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ID"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=96&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=120&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "IL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=92&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "IN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=94&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "IQ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=95&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "IR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=101&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "IS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=121&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=122&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=125&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "JO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=123&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=127&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=128&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=37&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=129&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=46&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=199&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=47&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KP"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=48&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=130&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=126&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=131&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=134&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=205&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=137&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=215&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=135&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=132&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=138&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=139&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=133&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LV"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=136&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "LY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "The Dominican Foreign Ministry's visa lookup cites the agreement between the Dominican Republic and the Kingdom of Morocco exempting holders of ordinary passports of both countries from tourist and business visas.",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=147&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=155&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=154&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=157&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=142&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=113&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=141&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=145&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ML"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=27&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=156&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=140&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=150&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=146&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=149&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=110&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MV"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=144&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=152&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MX"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=143&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=159&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "MZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "The Dominican Foreign Ministry's visa lookup says they may enter Dominican territory under Decree 690-07 of 18 December 2007, for tourist purposes only.",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=160&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=164&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=165&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=163&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=171&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=167&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=162&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NP"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=161&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=169&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "NZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=170&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "OM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=175&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=178&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=176&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=67&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=172&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=180&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=174&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=181&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=173&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=177&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "PY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=183&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "QA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=193&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "RO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=208&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=194&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=192&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "RW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=11&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=115&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=209&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=217&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=218&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=211&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=62&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=61&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=210&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=200&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=207&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=214&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=220&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=187&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=206&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ST"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=58&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SV"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=213&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=222&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "SZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=40&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=230&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=223&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=226&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=229&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=235&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=234&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=232&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "The Dominican Foreign Ministry's visa lookup says they may enter Dominican territory under Decree 690-07 of 18 December 2007, for tourist purposes only.",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=236&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=233&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=237&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=224&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=225&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "TZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=238&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=239&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "UG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=64&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "US"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=240&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "UY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=241&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "UZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=44&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "VA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=203&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "VC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=243&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "VE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=244&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "VN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=242&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "VU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=196&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "WS"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana",
+   "checked": "2026-10-13",
+   "for": [
+    "XK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=246&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "YE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "The Dominican Foreign Ministry's visa lookup says they may enter Dominican territory under Decree 690-07 of 18 December 2007, for tourist purposes only.",
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=216&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ZA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=248&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ZM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Single-entry tourist visa (Visa de Turismo Simple, TS)",
+    "fee": "100 USD",
+    "apply": "https://mirex.gob.do/"
+   },
+   "url": "https://consultas.mirex.gob.do/servicios/visas/consulta-de-requisitos-para-extranjeros-ingresar-a-la-republica-dominicana/results?condicion=Extranjeros&country=249&tipoPasaporte=Ordinario&tipoVisa=visa_ts",
+   "checked": "2026-10-13",
+   "for": [
+    "ZW"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for your whole stay.",
+   "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/entry-requirements"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://www.gov.uk/foreign-travel-advice/dominican-republic/entry-requirements"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the e-Ticket (digital entry and exit form)",
+   "text": "Online, for arrival and again for departure. It is free. Do it on the official site.",
+   "url": "https://eticket.migracion.gob.do/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

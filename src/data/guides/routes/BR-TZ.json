@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need it when you arrive from Brazil.",
-      "url": "https://entrybrief.com/br-passport/tz/"
+      "url": "https://entrybrief.com/br-passport/tz/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -79,7 +80,8 @@
       "stage": "First 90 days",
       "title": "Sort out your driving licence",
       "text": "UK visitors can use their own licence for 6 months. Zanzibar also asks for a local permit. Ask what applies to a Brazilian licence.",
-      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security"
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

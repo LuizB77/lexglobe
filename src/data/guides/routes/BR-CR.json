@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Travellers coming from Brazil must show the certificate.",
-      "url": "https://visarequirements.info/countries/brazil/costa-rica/"
+      "url": "https://visarequirements.info/countries/brazil/costa-rica/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

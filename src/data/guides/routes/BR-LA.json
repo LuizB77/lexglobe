@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "People coming from Brazil need the certificate.",
-      "url": "https://mundialvistos.com.br/guia_vistos/laos/"
+      "url": "https://mundialvistos.com.br/guia_vistos/laos/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -49,7 +50,8 @@
       "stage": "On arrival",
       "title": "Bring cash and photos for the visa",
       "text": "On arrival you pay in cash, about US$30 to US$40. Take 2 passport photos.",
-      "url": "https://entrybrief.com/br-passport/la/"
+      "url": "https://entrybrief.com/br-passport/la/",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",
@@ -73,7 +75,8 @@
       "stage": "Ongoing",
       "title": "Extend a visit on time",
       "text": "A tourist visa can be extended twice, for up to 60 more days. After 90 days, the fine is US$2,000.",
-      "url": "https://www.gov.uk/foreign-travel-advice/laos/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

@@ -3,6 +3,7 @@ import world from '../data/world.json'
 // Guides are plain data files. Each one is only downloaded when it is opened.
 const countryFiles = import.meta.glob('../data/guides/countries/*.json', { import: 'default' })
 const routeFiles = import.meta.glob('../data/guides/routes/*.json', { import: 'default' })
+const entryFiles = import.meta.glob('../data/entry/*.json', { import: 'default' })
 
 const countryPath = code => `../data/guides/countries/${code}.json`
 const routePath = (from, to) => `../data/guides/routes/${from}-${to}.json`
@@ -30,17 +31,22 @@ export const levelOf = code => (LIBRARY_CODES.includes(code) ? 'library' : hasGu
 
 export const hasRoute = (from, to) => routePath(from, to) in routeFiles
 
-// Passports that have a written route into this country
-export const passportsFor = to => WORLD.filter(c => hasRoute(c.code, to))
+// The routes researched for Brazilians also serve other passports, without the parts only for Brazilians
+const HOME = 'BR'
+const forAnyone = list => list?.filter(item => !item.brazilOnly)
 
 // Every pair gets a guide: the researched files where they exist, public data for the rest
 export async function loadGuide(from, to) {
-  const [country, route, { buildBasicGuide }] = await Promise.all([
-    countryFiles[countryPath(to)]?.(),
-    routeFiles[routePath(from, to)]?.(),
+  const load = path => countryFiles[path]?.() ?? routeFiles[path]?.()
+  const [country, route, shared, entry, { buildBasicGuide }] = await Promise.all([
+    load(countryPath(to)),
+    load(routePath(from, to)),
+    load(routePath(HOME, to)),
+    entryFiles[`../data/entry/${to}.json`](),
     import('./basicGuide'),
   ])
-  const basic = buildBasicGuide(getCountry(from), getCountry(to), getCountry('US'))
+  const stay = { paths: forAnyone(shared?.visa?.paths), steps: forAnyone(shared?.steps), ...country?.stay }
+  const basic = buildBasicGuide(getCountry(from), getCountry(to), getCountry('US'), entry, stay)
   return { country: country || null, route: route || null, basic }
 }
 

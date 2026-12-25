@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need one to enter.",
-      "url": "https://www.gov.uk/foreign-travel-advice/niger/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -49,7 +50,8 @@
       "stage": "Before you leave",
       "title": "Contact an embassy near Brazil",
       "text": "Ask about the price, the papers and how to send your passport.",
-      "url": "https://entrybrief.com/br-passport/ne/"
+      "url": "https://entrybrief.com/br-passport/ne/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

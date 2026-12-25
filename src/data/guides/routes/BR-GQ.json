@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "Everyone needs one. Get the vaccine at least 10 days before you travel.",
-      "url": "https://mundialvistos.com.br/guia_vistos/guine-equatorial/"
+      "url": "https://mundialvistos.com.br/guia_vistos/guine-equatorial/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +56,8 @@
       "stage": "Before you leave",
       "title": "Print your visa approval",
       "text": "You must show it on arrival. Check that your airport accepts the online visa, because sources disagree about Bata.",
-      "url": "https://visaatlas.org/visas/equatorial-guinea/tourist-evisa"
+      "url": "https://visaatlas.org/visas/equatorial-guinea/tourist-evisa",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

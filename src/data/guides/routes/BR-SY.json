@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Read the latest travel advice",
       "text": "The UK cannot help its citizens inside Syria. Ask what help Brazil can give you.",
-      "url": "https://www.gov.uk/foreign-travel-advice/syria"
+      "url": "https://www.gov.uk/foreign-travel-advice/syria",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +56,8 @@
       "stage": "First 90 days",
       "title": "Extend your visa",
       "text": "Go to the immigration office in Damascus. A tourist visa can be extended for 30 days.",
-      "url": "https://www.inyourpocket.com/damascus/visas-red-tape_81028f"
+      "url": "https://www.inyourpocket.com/damascus/visas-red-tape_81028f",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

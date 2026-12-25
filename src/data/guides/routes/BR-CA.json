@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Check if you can use an eTA",
       "text": "A valid US visitor visa or an older Canadian visa can save you the full visa application when you fly in.",
-      "url": "https://canxglobal.com/brazil-to-canada-immigration/"
+      "url": "https://canxglobal.com/brazil-to-canada-immigration/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

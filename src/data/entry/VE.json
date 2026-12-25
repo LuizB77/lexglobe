@@ -1,0 +1,387 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "url": "https://mppre.gob.ve/index.php/detalle_turismo/2",
+   "checked": "2026-10-08",
+   "for": [
+    "AD",
+    "AG",
+    "AR",
+    "AT",
+    "BB",
+    "BE",
+    "BG",
+    "BO",
+    "BR",
+    "BY",
+    "CH",
+    "CO",
+    "CR",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "DM",
+    "EC",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GD",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IR",
+    "IS",
+    "IT",
+    "JM",
+    "JP",
+    "KN",
+    "KR",
+    "LC",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MT",
+    "MX",
+    "MY",
+    "NI",
+    "NL",
+    "NO",
+    "NZ",
+    "PL",
+    "PT",
+    "PY",
+    "RO",
+    "RU",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "TR",
+    "TT",
+    "UY",
+    "VC",
+    "ZA"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://mppre.gob.ve/index.php/detalle_turismo/2",
+   "checked": "2026-10-08",
+   "for": [
+    "AE",
+    "AF",
+    "AL",
+    "AM",
+    "AO",
+    "AZ",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BS",
+    "BT",
+    "BW",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CL",
+    "CM",
+    "CN",
+    "CU",
+    "CV",
+    "DJ",
+    "DO",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HN",
+    "HT",
+    "IL",
+    "IN",
+    "IQ",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KP",
+    "KW",
+    "LA",
+    "LB",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "ME",
+    "MG",
+    "MH",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MU",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NP",
+    "NR",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PW",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SG",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TV",
+    "TW",
+    "TZ",
+    "UG",
+    "UZ",
+    "VA",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.smartraveller.gov.au/destinations/americas/venezuela",
+   "checked": "2026-10-03",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mvp.gov.ba/en/vize",
+   "checked": "2026-10-09",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://mppre.gob.ve/index.php/detalle_turismo/2",
+   "checked": "2026-10-03",
+   "for": [
+    "BZ",
+    "ID",
+    "LK",
+    "MV",
+    "OM",
+    "PS",
+    "QA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourist visa (Visa de Turista) — Cancillería Digital portal",
+    "apply": "https://cancilleriadigital.mppre.gob.ve/"
+   },
+   "url": "https://travel.gc.ca/destinations/venezuela",
+   "checked": "2026-10-11",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The UK government's travel advice says that if you arrive by air, you can stay for up to 90 days visa-free on a 'tourist card', issued on arrival, and must show your return or onward travel ticket.",
+   "url": "https://www.gov.uk/foreign-travel-advice/venezuela/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Hong Kong's Immigration Department says the Venezuelan Government has extended its Tourist Card system to HKSAR passport holders, which allows Tourist Card holders visa-free visits to Venezuela for 90 days.",
+   "url": "https://www.immd.gov.hk/pdf/Visa-free%20Access%20or%20Visa-on-arrival%20for%20HKSAR%20passport%20list_Eng.pdf",
+   "checked": "2026-10-22",
+   "for": [
+    "HK"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Kazakhstan's foreign ministry lists Venezuela as requiring a visa of holders of ordinary passports.",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-09",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa (Visa de Turista, T)"
+   },
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-09",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.mk/mk-MK/konzularni-uslugi/proveri-dali-ti-e-potrebna-viza?region=south_america",
+   "checked": "2026-10-11",
+   "for": [
+    "MK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "Venezuela's Foreign Ministry reports that the two countries' diplomats welcomed the approval and entry into force of the Agreement on the Abolition of Visas for Holders of Ordinary Passports.",
+   "url": "https://mppre.gob.ve/index.php/publicacion/4431-0",
+   "checked": "2026-10-03",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-09",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Tajikistan's consular service lists Venezuela as requiring a visa of holders of ordinary passports.",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-07",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Ukraine's foreign ministry gives Venezuela's entry regime as visa-required for holders of Ukrainian passports for travel abroad.",
+   "url": "https://mfa.gov.ua/podorozhnim/krayini-svitu-poperedzhennya-ta-poradi-rezhim-vyizdu",
+   "checked": "2026-10-11",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourist visa (Visa de Turista) — Cancillería Digital portal",
+    "apply": "https://cancilleriadigital.mppre.gob.ve/"
+   },
+   "url": "https://ve.usembassy.gov/venezuela-electronic-visa-application-process-update/",
+   "checked": "2026-10-03",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after the end of your stay.",
+   "url": "https://www.gov.uk/foreign-travel-advice/venezuela/entry-requirements"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

@@ -10,7 +10,8 @@
         "name": "Employee visa",
         "who": "People hired by a company in France",
         "text": "The employer first gets a work authorisation online. You then apply at the French consulate in Brazil with it attached. The permit only covers that employer and place of work.",
-        "url": "https://www.skema.edu/br/news/como-trabalhar-na-franca-o-guia-para-brasileiros"
+        "url": "https://www.skema.edu/br/news/como-trabalhar-na-franca-o-guia-para-brasileiros",
+        "brazilOnly": true
       },
       {
         "name": "Talent permit for qualified employees",
@@ -55,7 +56,8 @@
       "stage": "Before you leave",
       "title": "Take your physical CNH",
       "text": "A digital licence cannot be exchanged, and an expired one is refused. Renew it in Brazil before you go if it is close to its date.",
-      "url": "https://www.diplomatie.gouv.fr/files/files/liste-reciprocite-hors-ue-et-eee-au-1er-mai-2026.pdf"
+      "url": "https://www.diplomatie.gouv.fr/files/files/liste-reciprocite-hors-ue-et-eee-au-1er-mai-2026.pdf",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",
@@ -79,7 +81,8 @@
       "stage": "Ongoing",
       "title": "Exchange your CNH",
       "text": "Apply online within a year of your first permit. It costs €40, and you need an official translation of the licence.",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460?lang=fr"
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460?lang=fr",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

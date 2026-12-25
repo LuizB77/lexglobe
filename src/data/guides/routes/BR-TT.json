@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Travellers from Brazil need the certificate. Take the vaccine at least 10 days before you fly.",
-      "url": "https://entrybrief.com/br-passport/tt/"
+      "url": "https://entrybrief.com/br-passport/tt/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -79,7 +80,8 @@
       "stage": "First 90 days",
       "title": "Check if you can drive",
       "text": "Ask the Licensing Division if your Brazilian licence is accepted before you drive.",
-      "url": "https://www.riotimesonline.com/moving-to-trinidad-and-tobago-2026/"
+      "url": "https://www.riotimesonline.com/moving-to-trinidad-and-tobago-2026/",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

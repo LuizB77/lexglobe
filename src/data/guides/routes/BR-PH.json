@@ -22,7 +22,8 @@
         "name": "Digital nomad visa",
         "who": "People who work online for a company abroad",
         "text": "It lasts 1 year and can be renewed once. Your country must offer the same to Filipinos, so ask the embassy about Brazil.",
-        "url": "https://www.expatden.com/philippines/philippines-digital-nomad-visa/"
+        "url": "https://www.expatden.com/philippines/philippines-digital-nomad-visa/",
+        "brazilOnly": true
       },
       {
         "name": "Retirement visa",
@@ -37,13 +38,15 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Do it at least 10 days before you travel and carry the international certificate.",
-      "url": "https://mundialvistos.com.br/guia_vistos/filipinas"
+      "url": "https://mundialvistos.com.br/guia_vistos/filipinas",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Ask for the right visa before you travel",
       "text": "Visitors cannot work or study on the 59 days.",
-      "url": "https://mundialvistos.com.br/guia_vistos/filipinas"
+      "url": "https://mundialvistos.com.br/guia_vistos/filipinas",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your vaccine certificate",
       "text": "You need a yellow fever certificate when you arrive from Brazil.",
-      "url": "https://entrybrief.com/br-passport/mv/"
+      "url": "https://entrybrief.com/br-passport/mv/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

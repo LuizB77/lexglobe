@@ -28,7 +28,8 @@
         "name": "Work and Holiday visa (subclass 462)",
         "who": "People aged 18 to 30",
         "text": "New applications from Brazilians were suspended early in the 2026-27 year. They could reopen, so check the Home Affairs website.",
-        "url": "https://visitworld.today/pt/blog/4370/australia-has-temporarily-suspended-the-acceptance-of-working-holiday-maker-visa-applications-from-24-countries"
+        "url": "https://visitworld.today/pt/blog/4370/australia-has-temporarily-suspended-the-acceptance-of-working-holiday-maker-visa-applications-from-24-countries",
+        "brazilOnly": true
       },
       {
         "name": "Partner visa (subclasses 820 and 801)",
@@ -49,13 +50,15 @@
       "stage": "Before you leave",
       "title": "Apply from Brazil if you can",
       "text": "The student visa costs AUD 2,500. Since November 28, 2026, many student and family visas requested from inside Australia cost AUD 1,500 more.",
-      "url": "https://www4.mundodosvistos.com.br/p/visto-australiano-taxa-extra-1500/"
+      "url": "https://www4.mundodosvistos.com.br/p/visto-australiano-taxa-extra-1500/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Translate your documents",
       "text": "Anything in Portuguese needs an English translation. Official papers, such as birth certificates, need a sworn translator.",
-      "url": "https://brazil.embassy.gov.au/bras/Applyvisa.html"
+      "url": "https://brazil.embassy.gov.au/bras/Applyvisa.html",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

@@ -1,0 +1,390 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Tourist visa (tarjeta turística)",
+    "apply": "https://evisacuba.cu/"
+   },
+   "url": "https://cubaminrex.cu/es/procedimientos-para-los-tramites-consulares",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AT",
+    "AZ",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CO",
+    "CR",
+    "CV",
+    "CY",
+    "CZ",
+    "DE",
+    "DJ",
+    "DK",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "EG",
+    "ES",
+    "FI",
+    "FR",
+    "GA",
+    "GE",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "HK",
+    "HN",
+    "HR",
+    "HU",
+    "ID",
+    "IL",
+    "IN",
+    "IR",
+    "IS",
+    "IT",
+    "JM",
+    "JO",
+    "JP",
+    "KH",
+    "KM",
+    "KR",
+    "KW",
+    "KZ",
+    "LB",
+    "LI",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MG",
+    "MH",
+    "ML",
+    "MM",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MZ",
+    "NE",
+    "NL",
+    "NO",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PL",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "SN",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TR",
+    "TV",
+    "TW",
+    "TZ",
+    "UG",
+    "US",
+    "UY",
+    "VA",
+    "VE",
+    "WS",
+    "XK",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://cubaminrex.cu/es/procedimientos-para-los-tramites-consulares",
+   "checked": "2026-10-03",
+   "for": [
+    "AE",
+    "AF",
+    "AG",
+    "BA",
+    "BB",
+    "BD",
+    "BJ",
+    "BW",
+    "CM",
+    "CN",
+    "DM",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GD",
+    "GH",
+    "GM",
+    "GN",
+    "GY",
+    "HT",
+    "IQ",
+    "KE",
+    "KG",
+    "KI",
+    "KN",
+    "KP",
+    "LA",
+    "LC",
+    "LK",
+    "MD",
+    "ME",
+    "MK",
+    "MN",
+    "NG",
+    "NI",
+    "NP",
+    "PH",
+    "PK",
+    "SL",
+    "SO",
+    "SY",
+    "TT",
+    "UA",
+    "UZ",
+    "VC",
+    "VN",
+    "VU",
+    "YE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Tourist visa (tarjeta turística)",
+    "apply": "https://evisacuba.cu/"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/americas/cuba",
+   "checked": "2026-10-08",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-06",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Tourist visa (tarjeta turística)",
+    "apply": "https://evisacuba.cu/"
+   },
+   "url": "https://travel.gc.ca/destinations/cuba",
+   "checked": "2026-10-08",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Tourist visa (tarjeta turística)",
+    "apply": "https://evisacuba.cu/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements",
+   "checked": "2026-10-08",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Tourist visa (tarjeta turística)",
+    "apply": "https://evisacuba.cu/"
+   },
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/cuba/",
+   "checked": "2026-10-08",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kln.gov.my/web/cub_havana/requirement_malaysians",
+   "checked": "2026-10-06",
+   "for": [
+    "MY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "NA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 90,
+   "visa": {
+    "name": "Tourist visa (tarjeta turística)",
+    "apply": "https://evisacuba.cu/"
+   },
+   "url": "https://www.mfa.gov.rs/gradjani/putovanje-u-inostranstvo/vize-i-informacije-o-drzavama/kuba",
+   "checked": "2026-10-07",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-07",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/cuba/",
+   "checked": "2026-10-07",
+   "for": [
+    "SG"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements"
+  },
+  {
+   "title": "Travel insurance",
+   "text": "You must have travel insurance.",
+   "url": "https://travel.gc.ca/destinations/cuba"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the D'Viajeros traveler information form",
+   "text": "From 72 hours before arrival until immigration; passengers are asked to complete it 48 hours in advance. Do it on the official site.",
+   "url": "https://dviajeros.mitrans.gob.cu/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

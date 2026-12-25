@@ -37,19 +37,22 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need one to enter.",
-      "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Check your passport",
       "text": "For the online visa, it must be valid for more than 6 months after you apply.",
-      "url": "https://visaatlas.org/visas/benin/evisa-90-day-multiple-entry"
+      "url": "https://visaatlas.org/visas/benin/evisa-90-day-multiple-entry",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Apply for the online visa",
       "text": "Do it at least seven days ahead. You need a photo, a ticket out of Benin and a hotel booking or invitation.",
-      "url": "https://visaatlas.org/visas/benin/evisa-90-day-multiple-entry"
+      "url": "https://visaatlas.org/visas/benin/evisa-90-day-multiple-entry",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

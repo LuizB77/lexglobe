@@ -10,19 +10,22 @@
         "name": "Work visa",
         "who": "People with a job contract or offer",
         "text": "You need a contract, a job offer or a letter of interest from the employer, plus an apostilled Federal Police certificate. As a Brazilian you do not need travel insurance or a return ticket.",
-        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf"
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+        "brazilOnly": true
       },
       {
         "name": "Study visa",
         "who": "Students accepted by a Portuguese institution",
         "text": "You need proof of admission. Students admitted to a recognised university do not have to prove tuition, income or insurance.",
-        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf"
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf",
+        "brazilOnly": true
       },
       {
         "name": "Digital nomad visa",
         "who": "Remote workers paid from abroad",
         "text": "Show average income over the last three months of at least four Portuguese minimum wages, which is €3,680 a month in 2026, plus your contract and proof of tax residence.",
-        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf"
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf",
+        "brazilOnly": true
       },
       {
         "name": "Retirement or own-income visa",
@@ -34,7 +37,8 @@
         "name": "CPLP residence permit",
         "who": "Brazilians who already hold a residence visa",
         "text": "The agreement between Portuguese-speaking countries lets you apply to AIMA inside Portugal for a CPLP permit. The residence visa from the consulate has to come first.",
-        "url": "https://files.diariodarepublica.pt/1s/2025/10/20400/0000900017.pdf"
+        "url": "https://files.diariodarepublica.pt/1s/2025/10/20400/0000900017.pdf",
+        "brazilOnly": true
       },
       {
         "name": "Qualified job-search visa",
@@ -49,31 +53,36 @@
       "stage": "Before you leave",
       "title": "Do not plan to switch from a tourist stay",
       "text": "Since October 23, 2025, Brazilians can no longer enter as tourists and then apply for residence with a job contract. The visa has to be requested in Brazil.",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2025-10/saiba-como-nova-lei-dos-estrangeiros-afeta-brasileiros-em-portugal"
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2025-10/saiba-como-nova-lei-dos-estrangeiros-afeta-brasileiros-em-portugal",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get your Federal Police certificate",
       "text": "It must be apostilled. The visa checklist says it is valid for 90 days, but the visa centre asks for one issued in the last 30, so request it just before you apply.",
-      "url": "https://www.vfsglobal.com/Portugal/Brazil/longstay-visa.html"
+      "url": "https://www.vfsglobal.com/Portugal/Brazil/longstay-visa.html",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Apply for the residence visa in Brazil",
       "text": "Use the checklist for your visa type at the VFS centre. The fee listed is R$819. Do not buy tickets before the visa is approved.",
-      "url": "https://www.vfsglobal.com/Portugal/Brazil/longstay-visa.html"
+      "url": "https://www.vfsglobal.com/Portugal/Brazil/longstay-visa.html",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Request your PB4 health certificate",
       "text": "It lets you use Portugal's public health system as a local would. It is free on gov.br, but can take up to 90 days, so ask early.",
-      "url": "https://www.gov.br/pt-br/servicos/obter-certificado-de-direito-a-assistencia-medica"
+      "url": "https://www.gov.br/pt-br/servicos/obter-certificado-de-direito-a-assistencia-medica",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
       "title": "Get your tax number (NIF)",
       "text": "Book a visit to the tax office on 217 206 707 and take your passport with the visa. It is free. Some Citizen Spaces give foreigners with a Portuguese address the tax, social security and health numbers together.",
-      "url": "https://www.gov.pt/guias/como-pedir-o-nif-e-o-niss-para-pessoas-estrangeiras-em-portugal"
+      "url": "https://www.gov.pt/guias/como-pedir-o-nif-e-o-niss-para-pessoas-estrangeiras-em-portugal",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",
@@ -97,7 +106,8 @@
       "stage": "First 90 days",
       "title": "Check that your CNH counts",
       "text": "You can drive on a valid Brazilian licence without exchanging it if you are under 60 and it was issued or renewed in the last 15 years. Driving for ride apps needs a Portuguese licence.",
-      "url": "https://www.imt-ip.pt/condutores/reconhecimento/troca-de-titulo-de-conducao-estrangeiro/cartas-de-conducao-emitidas-pelos-paises-da-ocde-e-cplp/"
+      "url": "https://www.imt-ip.pt/condutores/reconhecimento/troca-de-titulo-de-conducao-estrangeiro/cartas-de-conducao-emitidas-pelos-paises-da-ocde-e-cplp/",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

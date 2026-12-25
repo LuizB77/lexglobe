@@ -55,7 +55,8 @@
       "stage": "Before you leave",
       "title": "Get your CNH translated",
       "text": "Finnish police may ask for an international permit or an official translation if your licence is not clear.",
-      "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence"
+      "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -91,7 +92,8 @@
       "stage": "Ongoing",
       "title": "Exchange your licence",
       "text": "Your Brazilian licence works for up to 2 years after you move, or until it expires if that is sooner.",
-      "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence"
+      "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

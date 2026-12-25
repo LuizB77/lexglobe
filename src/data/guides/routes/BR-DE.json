@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get your visa first if you are going to work",
       "text": "The rule that lets Brazilians apply after arriving does not cover people who want to take a job. Apply at the German consulate in Brazil.",
-      "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+      "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -79,7 +80,8 @@
       "stage": "First 90 days",
       "title": "Start the driving licence process",
       "text": "Your Brazilian licence only counts for the first 6 months. Get a translation and ask the licence office what you need early on.",
-      "url": "https://www.bmv.de/SharedDocs/EN/Articles/StV/Roadtraffic/validity-foreign-driving-licences-in-germany.html"
+      "url": "https://www.bmv.de/SharedDocs/EN/Articles/StV/Roadtraffic/validity-foreign-driving-licences-in-germany.html",
+      "brazilOnly": true
     },
     {
       "stage": "Ongoing",

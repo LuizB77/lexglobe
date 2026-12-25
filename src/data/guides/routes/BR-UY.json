@@ -10,13 +10,15 @@
         "name": "Permanent residence for Mercosur citizens",
         "who": "Brazilians who plan to stay",
         "text": "You can ask for permanent residence straight away. Brazilians do not pay the residence fee, and Brazilian documents need no apostille or translation.",
-        "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur"
+        "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur",
+        "brazilOnly": true
       },
       {
         "name": "Temporary residence for Mercosur citizens",
         "who": "Brazilians staying for a few years",
         "text": "It lasts 2 years and can be renewed once. Ask for the renewal 90 days before it ends.",
-        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai",
+        "brazilOnly": true
       },
       {
         "name": "Border resident document",
@@ -43,7 +45,8 @@
       "stage": "Before you leave",
       "title": "Check your RG",
       "text": "Renew it if it is more than 10 years old or damaged, or travel with your passport.",
-      "url": "https://ncnews.com.br/2026/12/10/vai-viajar-para-argentina-paraguai-ou-uruguai-veja-quando-o-rg-substitui-o-passaporte-e-quais-documentos-nao-sao-aceitos/"
+      "url": "https://ncnews.com.br/2026/12/10/vai-viajar-para-argentina-paraguai-ou-uruguai-veja-quando-o-rg-substitui-o-passaporte-e-quais-documentos-nao-sao-aceitos/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +58,8 @@
       "stage": "On arrival",
       "title": "Get your vaccination certificate",
       "text": "It has to be issued in Uruguay, so take your Brazilian vaccination record with you.",
-      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur"
+      "url": "https://www.gub.uy/tramites/residencia-legal-permanente-mercosur",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

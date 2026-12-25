@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need it to apply for the visa.",
-      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -43,7 +44,8 @@
       "stage": "Before you leave",
       "title": "Apply for the online visa",
       "text": "One guide lists a fee of US$100.",
-      "url": "https://entrybrief.com/br-passport/lr/"
+      "url": "https://entrybrief.com/br-passport/lr/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

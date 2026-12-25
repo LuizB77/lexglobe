@@ -1,0 +1,457 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://consular.tj/en/pages/entry-rules/",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AE",
+    "AG",
+    "AR",
+    "AT",
+    "AU",
+    "BA",
+    "BE",
+    "BG",
+    "BH",
+    "BN",
+    "BR",
+    "BS",
+    "CA",
+    "CH",
+    "CL",
+    "CR",
+    "CU",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "DO",
+    "EC",
+    "EE",
+    "ES",
+    "FI",
+    "FM",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "ID",
+    "IE",
+    "IR",
+    "IS",
+    "IT",
+    "JM",
+    "JO",
+    "JP",
+    "KN",
+    "KR",
+    "KW",
+    "LC",
+    "LI",
+    "LK",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "ME",
+    "MH",
+    "MN",
+    "MT",
+    "MV",
+    "MX",
+    "MY",
+    "NL",
+    "NO",
+    "NZ",
+    "OM",
+    "PH",
+    "PL",
+    "PT",
+    "QA",
+    "RO",
+    "RS",
+    "SA",
+    "SB",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "TH",
+    "US",
+    "UZ",
+    "VA",
+    "VC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa (category «Т»)",
+    "fee": "30 USD"
+   },
+   "url": "https://consular.tj/en/pages/entry-rules/",
+   "checked": "2026-10-03",
+   "for": [
+    "AF",
+    "AO",
+    "BI",
+    "BW",
+    "CD",
+    "CF",
+    "CI",
+    "DJ",
+    "ER",
+    "ET",
+    "GA",
+    "GM",
+    "GN",
+    "GQ",
+    "GW",
+    "HT",
+    "IQ",
+    "KI",
+    "KM",
+    "LR",
+    "LS",
+    "LY",
+    "ML",
+    "MM",
+    "MR",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NP",
+    "NR",
+    "PS",
+    "PW",
+    "RW",
+    "SD",
+    "SL",
+    "SO",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TL",
+    "TO",
+    "TR",
+    "TV",
+    "UG",
+    "WS",
+    "YE",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Republic of Albania: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "AL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://consular.tj/en/pages/entry-rules/",
+   "checked": "2026-10-03",
+   "for": [
+    "AM",
+    "AZ",
+    "GD",
+    "SR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Barbados: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 60,
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "BD",
+    "BF",
+    "BJ",
+    "BO",
+    "BT",
+    "BZ",
+    "CG",
+    "CM",
+    "CO",
+    "CV",
+    "EG",
+    "GB",
+    "GH",
+    "GT",
+    "GY",
+    "HK",
+    "HN",
+    "IL",
+    "IN",
+    "KE",
+    "KH",
+    "MO",
+    "MU",
+    "PE",
+    "PG",
+    "PK",
+    "PY",
+    "SC",
+    "SN",
+    "SV",
+    "TM",
+    "TT",
+    "TW",
+    "TZ",
+    "UY",
+    "VE",
+    "ZA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://consular.tj/en/pages/entry-rules/",
+   "checked": "2026-10-03",
+   "for": [
+    "BY",
+    "GE",
+    "KG",
+    "KP",
+    "KZ",
+    "MD",
+    "RU",
+    "UA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists People's Republic of China: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Commonwealth of Dominica: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "DM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists People's Democratic Republic of Algeria: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "DZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Republic of Fiji: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "FJ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Lao People's Democratic Republic: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "LA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Lebanese Republic: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "LB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Kingdom of Morocco: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "MA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Tajikistan's Consular Department lists Republic of Madagascar: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Tourist visa (category «Т»)",
+    "fee": "30 USD"
+   },
+   "url": "https://consular.tj/en/pages/entry-rules/",
+   "checked": "2026-10-03",
+   "for": [
+    "MG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Republic of North Macedonia: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "MK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Republic of Nicaragua: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "NI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://consular.tj/en/pages/entry-rules/",
+   "checked": "2026-10-03",
+   "for": [
+    "PA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Republic of Tunisia: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "TN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Tajikistan's Consular Department lists Socialist Republic of Viet Nam: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Electronic visa (e-Visa)",
+    "fee": "30 USD",
+    "apply": "https://www.evisa.tj/"
+   },
+   "url": "https://consular.tj/en/pages/e-visa/",
+   "checked": "2026-10-07",
+   "for": [
+    "VN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Tajikistan's Consular Department lists Republic of Vanuatu: visa-free for up to 14 days for travellers over 55 years old.",
+   "visa": {
+    "name": "Tourist visa (category «Т»)",
+    "fee": "30 USD"
+   },
+   "url": "https://consular.tj/en/pages/entry-rules/",
+   "checked": "2026-10-03",
+   "for": [
+    "VU"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.evisa.tj/catalogs?lang=en-GB",
+   "checked": "2026-10-05",
+   "for": [
+    "XK"
+   ]
+  }
+ ]
+}

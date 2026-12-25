@@ -37,13 +37,15 @@
       "stage": "Before you leave",
       "title": "Carry your yellow fever certificate",
       "text": "One visa guide says Morocco asks for it from people coming from Brazil, and another says it does not. Taking it is safer.",
-      "url": "https://entrybrief.com/br-passport/ma/"
+      "url": "https://entrybrief.com/br-passport/ma/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Get the long-stay visa in Brazil",
       "text": "If you will work, study or join family, apply at the Moroccan consulate before you travel.",
-      "url": "https://www.expatfocus.com/morocco/guide/morocco-visas"
+      "url": "https://www.expatfocus.com/morocco/guide/morocco-visas",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

@@ -10,7 +10,8 @@
         "name": "Mercosur residence",
         "who": "Most Brazilians moving to Bolivia",
         "text": "A special route for citizens of Mercosur countries. It gives you temporary residence for up to 2 years.",
-        "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+        "url": "https://www.riotimesonline.com/bolivia-visa-residency/",
+        "brazilOnly": true
       },
       {
         "name": "Work permit",
@@ -37,13 +38,15 @@
       "stage": "Before you leave",
       "title": "Get a yellow fever certificate",
       "text": "You need the international version. Bring it printed if you will cross by land.",
-      "url": "https://mundialvistos.com.br/guia_vistos/bolivia/"
+      "url": "https://mundialvistos.com.br/guia_vistos/bolivia/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "Apostille your certificates",
       "text": "You need your birth certificate, and your marriage certificate if you have one. Certified translators must put them into Spanish.",
-      "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+      "url": "https://www.riotimesonline.com/bolivia-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +58,8 @@
       "stage": "On arrival",
       "title": "Get your Bolivian records",
       "text": "The Mercosur route asks for two Bolivian certificates, called REJAP and FELCC, even if you just arrived.",
-      "url": "https://www.riotimesonline.com/bolivia-visa-residency/"
+      "url": "https://www.riotimesonline.com/bolivia-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

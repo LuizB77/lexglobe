@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "One guide says you need it if you fly straight from Brazil.",
-      "url": "https://entrybrief.com/br-passport/dj/"
+      "url": "https://entrybrief.com/br-passport/dj/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

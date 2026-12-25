@@ -34,7 +34,8 @@
         "name": "KAZA visa",
         "who": "Tourists who visit both Zimbabwe and Zambia",
         "text": "It costs US$50, lasts 30 days and also covers day trips to Botswana. Check that Brazilians can get it before you travel.",
-        "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements"
+        "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements",
+        "brazilOnly": true
       }
     ]
   },
@@ -43,7 +44,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need it when you arrive from Brazil.",
-      "url": "https://mundialvistos.com.br/guia_vistos/zimbabue/"
+      "url": "https://mundialvistos.com.br/guia_vistos/zimbabue/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

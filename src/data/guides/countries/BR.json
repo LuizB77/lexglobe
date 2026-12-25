@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "rules": [
     {
       "topic": "Safety",
@@ -83,6 +83,102 @@
       {
         "what": "Rio de Janeiro rents, December 2026",
         "url": "https://citycost.org/rio-de-janeiro/"
+      }
+    ]
+  },
+  "stay": {
+    "paths": [
+      {
+        "name": "Work visa (VITEM V)",
+        "who": "People with a job contract in Brazil",
+        "text": "Your employer asks the Labour Ministry first, which usually takes up to 30 days. You need a diploma or experience that fits the job. The first stay is up to two years.",
+        "url": "https://visaatlas.org/visas/brazil/employed-worker-residence"
+      },
+      {
+        "name": "Digital nomad visa (VITEM XIV)",
+        "who": "People who work online for a company abroad",
+        "text": "You need income of US$1,500 a month or US$18,000 in the bank. It lasts one year and can be renewed for one more.",
+        "url": "https://visaatlas.org/visas/brazil/digital-nomad"
+      },
+      {
+        "name": "Family reunion (VITEM XI)",
+        "who": "Family of Brazilians or of legal residents",
+        "text": "You need marriage or birth certificates and a police record. You can work with the same rights as a Brazilian.",
+        "url": "https://visaatlas.org/visas/brazil/family-reunion"
+      },
+      {
+        "name": "Student visa (VITEM IV)",
+        "who": "People accepted by a school in Brazil",
+        "text": "It lasts up to one year and can be renewed until the course ends. You can take paid work that fits your class hours.",
+        "url": "https://zsassociados.com/blog/student-visa-brazil-complete-guide/"
+      },
+      {
+        "name": "Retirement",
+        "who": "People with a pension",
+        "text": "You must bring at least US$2,000 a month to Brazil. The first stay is up to two years and can be renewed.",
+        "url": "https://visaatlas.org/visas/brazil/retiree-residence"
+      },
+      {
+        "name": "Home buyer residence",
+        "who": "People who buy property in a city",
+        "text": "You must spend at least R$1 million, or R$700,000 in the North and Northeast. The first stay is four years.",
+        "url": "https://visaatlas.org/visas/brazil/real-estate-investor-residence"
+      },
+      {
+        "name": "Business investor residence",
+        "who": "People who invest in a Brazilian company",
+        "text": "You need at least R$500,000 of your own money from abroad and a three-year business plan.",
+        "url": "https://visaatlas.org/visas/brazil/business-investor-residence"
+      }
+    ],
+    "steps": [
+      {
+        "stage": "Before you leave",
+        "title": "Prepare your papers",
+        "text": "For a work visa, you need a police record and diplomas. They need an apostille or a consulate stamp, and a sworn translation into Portuguese.",
+        "url": "https://visaatlas.org/visas/brazil/employed-worker-residence"
+      },
+      {
+        "stage": "On arrival",
+        "title": "Get a CPF",
+        "text": "This is the tax number you need for almost everything. It is free, and you can ask online or by email.",
+        "url": "https://gov.br/pt-br/servicos/inscrever-no-cpf"
+      },
+      {
+        "stage": "First 90 days",
+        "title": "Register with the Federal Police",
+        "text": "People with a long-stay visa must do it within 90 days of arriving. If you get residence inside Brazil, you have 30 days.",
+        "url": "https://visaatlas.org/visas/brazil/employed-worker-residence"
+      },
+      {
+        "stage": "First 90 days",
+        "title": "Pay for your migrant card",
+        "text": "The card is called CRNM and costs R$204.77. Bring your passport, the visa form and the receipt.",
+        "url": "https://www.gov.br/pf/pt-br/assuntos/imigracao/registrar-se-como-estrangeiro-no-brasil/registro-de-imigrante-detentor-de-visto"
+      },
+      {
+        "stage": "First 90 days",
+        "title": "Sign up at your local health post",
+        "text": "Public health care is called SUS. Staff should not ask migrants for papers that keep them from getting care.",
+        "url": "https://www.gov.br/saude/pt-br/composicao/saps/equidade-em-saude/migrantes-refugiadas-e-apatridas"
+      },
+      {
+        "stage": "First 90 days",
+        "title": "Plan for a Brazilian driving licence",
+        "text": "You can use a foreign one for 180 days.",
+        "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+      },
+      {
+        "stage": "Ongoing",
+        "title": "Keep your residence valid",
+        "text": "Ask to renew before it ends. A digital nomad stay does not renew by itself.",
+        "url": "https://visaatlas.org/visas/brazil/digital-nomad"
+      },
+      {
+        "stage": "Ongoing",
+        "title": "Think about citizenship",
+        "text": "You can usually ask after four years of residence, or one year with a Brazilian child or partner. You need basic Portuguese.",
+        "url": "https://www.riotimesonline.com/brazil-immigration-visa-guide-2026/"
       }
     ]
   }

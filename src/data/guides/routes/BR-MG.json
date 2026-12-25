@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Get a police record in Brazil",
       "text": "It must be an original from the last six months for your first long-stay request.",
-      "url": "https://visaatlas.org/visas/madagascar/long-stay-worker-visa"
+      "url": "https://visaatlas.org/visas/madagascar/long-stay-worker-visa",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -55,7 +56,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
-      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",

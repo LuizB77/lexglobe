@@ -31,7 +31,8 @@
       "stage": "Before you leave",
       "title": "Apply for the online visa",
       "text": "Do it well before you travel and print the approval.",
-      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -43,7 +44,8 @@
       "stage": "Before you leave",
       "title": "Get your yellow fever certificate",
       "text": "One guide says travellers from Brazil will probably be asked for it.",
-      "url": "https://entrybrief.com/br-passport/mr/"
+      "url": "https://entrybrief.com/br-passport/mr/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

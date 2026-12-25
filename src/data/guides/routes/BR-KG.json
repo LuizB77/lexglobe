@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "visa": {
     "entry": {
-      "text": "Brazilians can visit for up to 60 days without a visa. Your passport should be valid for at least 6 months.",
-      "url": "https://mundialvistos.com.br/guia_vistos/quirguistao/"
+      "text": "Brazilians can visit without a visa for 30 days in any 60. Your passport should be valid for at least 6 months.",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en"
     },
     "paths": [
       {
@@ -49,7 +49,8 @@
       "stage": "On arrival",
       "title": "Staying more than 30 days? Register",
       "text": "Some countries now have 30 days without registration, not 60. Sources differ for Brazil, so register early.",
-      "url": "https://24.kg/en/article/389965"
+      "url": "https://24.kg/en/article/389965",
+      "brazilOnly": true
     },
     {
       "stage": "On arrival",
@@ -61,7 +62,8 @@
       "stage": "First 90 days",
       "title": "Use the digital nomad benefits",
       "text": "You do not need a work permit or local registration, and you can open a bank account.",
-      "url": "https://timesca.com/kyrgyzstan-launches-online-platform-for-digital-nomad-applications/"
+      "url": "https://timesca.com/kyrgyzstan-launches-online-platform-for-digital-nomad-applications/",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

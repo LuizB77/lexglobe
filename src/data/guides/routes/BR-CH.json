@@ -16,7 +16,8 @@
         "name": "Student permit",
         "who": "Students accepted by a recognised school",
         "text": "Apply at the Swiss consulate in Brazil with proof that you can pay your costs. After 6 months you can work up to 15 hours a week, if the school and canton agree.",
-        "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+        "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html",
+        "brazilOnly": true
       },
       {
         "name": "Self-employed permit",

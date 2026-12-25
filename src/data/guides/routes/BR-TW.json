@@ -43,13 +43,15 @@
       "stage": "Before you leave",
       "title": "Get your visa first",
       "text": "There is no visa on arrival for Brazilians. Leave 2 to 3 weeks for the answer.",
-      "url": "https://entrybrief.com/br-passport/tw/"
+      "url": "https://entrybrief.com/br-passport/tw/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
       "title": "The digital nomad visa is not for you yet",
       "text": "Only people from countries that do not need a visa can use it. Brazil is not one of them.",
-      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-009.html"
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-009.html",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

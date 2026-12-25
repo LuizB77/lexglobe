@@ -43,7 +43,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Take it at least 10 days before you travel, and carry the certificate.",
-      "url": "https://mundialvistos.com.br/guia_vistos/barbados/"
+      "url": "https://mundialvistos.com.br/guia_vistos/barbados/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",
@@ -67,7 +68,8 @@
       "stage": "On arrival",
       "title": "Need more time as a visitor?",
       "text": "Ask for an extension. It costs BBD 100, and you need a ticket for the new date.",
-      "url": "https://www.riotimesonline.com/barbados-visa-residency/"
+      "url": "https://www.riotimesonline.com/barbados-visa-residency/",
+      "brazilOnly": true
     },
     {
       "stage": "First 90 days",

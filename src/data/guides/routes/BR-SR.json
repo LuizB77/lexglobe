@@ -37,7 +37,8 @@
       "stage": "Before you leave",
       "title": "Take the yellow fever vaccine",
       "text": "Travellers from Brazil need the certificate. If you will go to the forest, ask a doctor about malaria too.",
-      "url": "https://mundialvistos.com.br/guia_vistos/suriname/"
+      "url": "https://mundialvistos.com.br/guia_vistos/suriname/",
+      "brazilOnly": true
     },
     {
       "stage": "Before you leave",

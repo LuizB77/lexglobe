@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "check:guides": "node scripts/check-guides.mjs",
     "build:basics": "node scripts/build-basics.mjs",
-    "build:flags": "node scripts/build-flag-images.mjs"
+    "build:flags": "node scripts/build-flag-images.mjs",
+    "build:entry": "node scripts/build-entry-rules.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.22.0",
