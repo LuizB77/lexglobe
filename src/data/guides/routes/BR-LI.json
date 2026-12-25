@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Liechtenstein and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Residence permit for work (B)",
+        "who": "Managers, experts and skilled workers",
+        "text": "Your employer must show that nobody local fits the job. It usually lasts one year. The fees are about CHF 1,060.",
+        "url": "https://visaatlas.org/visas/liechtenstein/residence-permit-b-employment"
+      },
+      {
+        "name": "Short stay permit (L)",
+        "who": "Skilled workers with a short contract",
+        "text": "It lasts up to 12 months. You must leave when it ends.",
+        "url": "https://llv.li/en/national-administration/migration-and-passport-office/residence-in-liechtenstein-for-employment-purposes/short-stay-permit-l-"
+      },
+      {
+        "name": "Commuter permit (G)",
+        "who": "People who already have a lasting right to live in Switzerland or the EEA",
+        "text": "You keep your home abroad and go back every day. It lasts one year and costs CHF 80.",
+        "url": "https://visaatlas.org/visas/liechtenstein/cross-border-commuter-permit"
+      },
+      {
+        "name": "Family reunification",
+        "who": "Spouses, and children under 18",
+        "text": "Your spouse needs a home and enough money. You normally need basic German (A1) before you move.",
+        "url": "https://visaatlas.org/visas/liechtenstein/family-reunification"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Wait for the permit",
+      "text": "Do not move or start work before you have it. The answer usually takes up to three months.",
+      "url": "https://visaatlas.org/visas/liechtenstein/residence-permit-b-employment"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police record translated",
+      "text": "It must be recent and have an accepted German translation.",
+      "url": "https://visaatlas.org/visas/liechtenstein/residence-permit-b-employment"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Start learning German",
+      "text": "A basic A1 certificate is normally needed to join your husband or wife.",
+      "url": "https://visaatlas.org/visas/liechtenstein/family-reunification"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be less than 10 years old and valid for 3 months after you leave the Schengen area.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register at the border",
+      "text": "You may have to give fingerprints and a photo on your first visit to the Schengen area. It is free.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Buy the motorway stickers",
+      "text": "You need one for motorways in Switzerland and one for Austria.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Save the emergency number",
+      "text": "Call 144 or 112 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/health"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Budget for your deposit",
+      "text": "It is usually three months of rent.",
+      "url": "https://expatexchange.com/ctryguide/18321/71/Liechtenstein/How-to-Rent-a-Home-in-Liechtenstein"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for the settlement permit",
+      "text": "You can after five years in a row. You need German at level A2 and must pass a civics test.",
+      "url": "https://visaatlas.org/visas/liechtenstein/settlement-permit-c"
+    }
+  ]
+}

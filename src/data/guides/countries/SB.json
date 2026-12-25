@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Foreigners are often targets of robbery. Be careful in Honiara at night, at the central market and on nearby beaches.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/safety-and-security"
+    },
+    {
+      "topic": "Swearing",
+      "text": "It is illegal. You may have to pay a lot of money or go to prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/safety-and-security"
+    },
+    {
+      "topic": "Local customs",
+      "text": "Cover your shoulders and knees. Some places are \"tabu\", and some beaches ask you to pay the owner.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal and can mean prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 8 dollars an hour in most jobs and 7.20 in farming and fishing.",
+      "url": "https://remotepeople.com/countries/solomon-islands/employer-of-record/"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra hours pay 50% more. You get 15 working days of holiday a year.",
+      "url": "https://remotepeople.com/countries/solomon-islands/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "One guide says you pay nothing on the first 30,080 dollars a year. Then rates go from 11% to 40%.",
+      "url": "https://remotepeople.com/countries/solomon-islands/employer-of-record/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Honiara",
+        "studio": null,
+        "one": 5580,
+        "three": 15000,
+        "pay": null
+      }
+    ],
+    "food": 2826,
+    "utilities": 4231,
+    "transport": 205,
+    "transport_label": "Honiara transit pass",
+    "per_usd": 8.19,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about SBD 3,450 and three about SBD 11,300. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Honiara prices and exchange rate, December 2026",
+        "url": "https://citycost.org/honiara/"
+      }
+    ]
+  }
+}

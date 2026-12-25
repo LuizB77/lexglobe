@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Street crime is very rare, but look after your passport and money.",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "There is zero tolerance. You can go to prison or get a heavy fine.",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no single national one. Each sector has its own minimum in a collective agreement.",
+      "url": "https://remotepeople.com/countries/san-marino/employer-of-record/"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. The first extra hours pay 25% more. You get about 26 working days of holiday a year.",
+      "url": "https://remotepeople.com/countries/san-marino/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 9% on the first 10,000 euros a year up to 35% above 80,000.",
+      "url": "https://remotepeople.com/countries/san-marino/employer-of-record/payroll-tax/"
+    },
+    {
+      "topic": "Social security",
+      "text": "You pay about 8.3% of your salary, and your employer pays about 27%.",
+      "url": "https://remotepeople.com/countries/san-marino/employer-of-record/"
+    },
+    {
+      "topic": "Proof of housing",
+      "text": "You need it to get a normal work stay permit, so sort out your home early.",
+      "url": "https://visaatlas.org/visas/san-marino/stay-permit-work"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "San Marino",
+        "studio": null,
+        "one": 714,
+        "three": 916,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": 132,
+    "transport": 25,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.935,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about €705 and three about €894. We left food out because the price we found did not look right. Prices were converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "San Marino prices and exchange rate, December 2026",
+        "url": "https://citycost.org/san-marino/"
+      }
+    ]
+  }
+}

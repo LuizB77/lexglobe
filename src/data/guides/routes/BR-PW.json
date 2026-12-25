@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a visa on arrival for 30 days. One guide says it costs 50 dollars in cash. You may need to show a ticket out.",
+      "url": "https://entrybrief.com/br-passport/pw/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer",
+        "text": "Your employer must advertise the job for 30 days first. The contract lasts up to two years. A permit costs 125 to 300 dollars.",
+        "url": "https://visaatlas.org/visas/palau/work-visa-authority-check"
+      },
+      {
+        "name": "Resident visa",
+        "who": "People who can support themselves",
+        "text": "It lasts up to two years and costs 200 dollars. You need proof of income and a lease. It does not say you can work.",
+        "url": "https://visaatlas.org/visas/palau/resident-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "Full-time students who live in school housing",
+        "text": "It is free and lasts up to one year. You need written permission to work.",
+        "url": "https://visaatlas.org/visas/palau/student-visa"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husbands, wives and children under 21",
+        "text": "It normally costs 150 dollars. If the family member is a foreign worker, they must earn at least 15,000 dollars a year.",
+        "url": "https://visaatlas.org/visas/palau/dependent-visa"
+      },
+      {
+        "name": "Investor visa",
+        "who": "People who own at least 25% of an approved business",
+        "text": "You need a foreign investment certificate. The visa costs 50 dollars and lasts up to five years.",
+        "url": "https://visaatlas.org/visas/palau/investor-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need police and health certificates in English, and proof of two years of experience from past employers.",
+      "url": "https://visaatlas.org/visas/palau/work-visa-authority-check"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have two blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the entry form",
+      "text": "Do it online in the last 72 hours before you travel.",
+      "url": "https://visaatlas.org/visas/palau/visitor-entry-visa-stamp-check"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Sign the Palau Pledge",
+      "text": "It is a promise to protect nature, stamped in your passport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare cash and valuables",
+      "text": "Do it for 10,000 dollars or more, and for personal things worth over 400 dollars.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your medical check",
+      "text": "Workers with a provisional labour visa must do it within ten days.",
+      "url": "https://visaatlas.org/visas/palau/work-visa-authority-check"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a Palau driving licence",
+      "text": "A foreign photo card licence works for 30 days only.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your pay slip",
+      "text": "You pay 7% for social security and 2.5% for health care.",
+      "url": "https://remotepeople.com/countries/palau/employer-of-record/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit early",
+      "text": "Your employer must ask at least 15 working days before it ends.",
+      "url": "https://visaatlas.org/visas/palau/work-visa-authority-check"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep insurance that covers a flight out",
+      "text": "Care for serious problems is limited. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/health"
+    }
+  ]
+}

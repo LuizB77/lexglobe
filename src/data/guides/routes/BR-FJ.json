@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 120 days without a visa. You need a return or onward ticket.",
+      "url": "https://entrybrief.com/br-passport/fj/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a contract from a company in Fiji",
+        "text": "Your employer applies online, usually while you are still abroad. It lasts one to three years. Applying costs about 650 dollars, plus 185 if approved.",
+        "url": "https://visaatlas.org/visas/fiji/work-permit"
+      },
+      {
+        "name": "Residence on assured income",
+        "who": "People aged 45 or over with income from abroad",
+        "text": "You start with six months. To stay for three years, you bring in 100,000 dollars or buy a home that qualifies. You cannot work.",
+        "url": "https://visaatlas.org/visas/fiji/assured-income-residence"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students with a place at a Fiji school",
+        "text": "It costs 321 dollars and lasts one to three years. You must go to at least 80% of classes, and you cannot work.",
+        "url": "https://visaatlas.org/visas/fiji/student-permit"
+      },
+      {
+        "name": "Investor permit",
+        "who": "People who will run an approved business in Fiji",
+        "text": "You need a Foreign Investment Certificate and proof of where your money comes from.",
+        "url": "https://visaatlas.org/visas/fiji/investor-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your permit papers",
+      "text": "You need a police report from the last year, a medical report from the last three months and certified diplomas.",
+      "url": "https://visaatlas.org/visas/fiji/work-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Expect to wait about a month",
+      "text": "The normal time is 21 working days. You can follow your request online in Immi Hub.",
+      "url": "https://visaatlas.org/visas/fiji/work-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Leave fresh food at home",
+      "text": "Bags are X-rayed at Nadi airport, and most fresh food is taken.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "Do it if you carry 10,000 Fiji dollars or more.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Take only licensed taxis",
+      "text": "They have yellow number plates.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Hospitals usually want cash at once, and serious cases may be flown abroad. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask before you change jobs",
+      "text": "Your work permit is only for the employer who asked for it.",
+      "url": "https://visaatlas.org/visas/fiji/work-permit"
+    }
+  ]
+}

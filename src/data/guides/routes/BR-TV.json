@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a visa on arrival for 30 days. Sources disagree on the price, which may be free or about 100 dollars, so bring cash.",
+      "url": "https://entrybrief.com/br-passport/tv/"
+    },
+    "paths": [
+      {
+        "name": "Employment permit",
+        "who": "People with a job offer",
+        "text": "Your employer sponsors you with a form. The permit is tied to that job. Ask Immigration for the current price.",
+        "url": "https://visaatlas.org/visas/tuvalu/employment-permit-to-enter-and-reside"
+      },
+      {
+        "name": "Business permit",
+        "who": "People who will run a business",
+        "text": "It costs 600 dollars if you ask from abroad and 1,200 from inside Tuvalu. It lasts up to one year.",
+        "url": "https://visaatlas.org/visas/tuvalu/business-permit-to-enter-and-reside"
+      },
+      {
+        "name": "Study permit",
+        "who": "People with a place to study",
+        "text": "It costs 300 dollars and lasts up to one year.",
+        "url": "https://visaatlas.org/visas/tuvalu/permit-to-enter-and-reside"
+      },
+      {
+        "name": "Research permit",
+        "who": "People doing research",
+        "text": "It costs 600 dollars and lasts up to one year.",
+        "url": "https://visaatlas.org/visas/tuvalu/permit-to-enter-and-reside"
+      },
+      {
+        "name": "Family support permit",
+        "who": "People who join family for support",
+        "text": "It costs 100 dollars and lasts up to one year.",
+        "url": "https://visaatlas.org/visas/tuvalu/permit-to-enter-and-reside"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your permit papers",
+      "text": "You need the form, your passport, two photos, proof of good health and character, and proof of money or a sponsor.",
+      "url": "https://visaatlas.org/visas/tuvalu/permit-to-enter-and-reside"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy a ticket out",
+      "text": "You need one for a permit. If not, you leave a sum that covers your trip home.",
+      "url": "https://visaatlas.org/visas/tuvalu/permit-to-enter-and-reside"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get extra papers for long stays",
+      "text": "For more than one year, you need a medical report, an X-ray and police reports.",
+      "url": "https://visaatlas.org/visas/tuvalu/permit-to-enter-and-reside"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tuvalu/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Buy a local SIM card",
+      "text": "Foreign phone networks do not work. You can buy a card in Funafuti.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Do it for anything that may be banned or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tuvalu/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "You can use a foreign photo card licence for two weeks only.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tuvalu/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "The only hospital is on Funafuti. Serious cases go to Fiji or Australia. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tuvalu/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Extend your permit before it ends",
+      "text": "You can normally do this only three times in five years. Asking does not give you extra days.",
+      "url": "https://visaatlas.org/visas/tuvalu/permit-to-enter-and-reside"
+    }
+  ]
+}

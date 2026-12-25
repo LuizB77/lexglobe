@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Gang violence, robbery and assault are common. Ask your hotel to book taxis for you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/safety-and-security"
+    },
+    {
+      "topic": "Carrying ID",
+      "text": "Carry a copy of your passport and visa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/safety-and-security"
+    },
+    {
+      "topic": "Language",
+      "text": "People use Tetum, Portuguese, Indonesian and English. Learn some Tetum for daily life.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-east-timor-expat-guide/"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is US$115 a month in private jobs. It has not changed since 2012.",
+      "url": "https://remotepeople.com/countries/timor-leste/employer-of-record/"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 44 hours. Extra hours pay 50% more on weekdays. You get 12 working days of holiday after a year.",
+      "url": "https://remotepeople.com/countries/timor-leste/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay nothing on the first US$500 of pay each month, then 10%. Other people pay 10% on everything.",
+      "url": "https://remotepeople.com/countries/timor-leste/employer-of-record/"
+    },
+    {
+      "topic": "Social security",
+      "text": "You pay 4% of your salary, and your employer pays 6%.",
+      "url": "https://remotepeople.com/countries/timor-leste/employer-of-record/"
+    },
+    {
+      "topic": "Finding a home",
+      "text": "Homes are found in Facebook and WhatsApp groups and by word of mouth. See several in person before you sign, and check the water and power.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-east-timor-expat-guide/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Dili",
+        "studio": null,
+        "one": 830,
+        "three": 2706,
+        "pay": null
+      }
+    ],
+    "food": 274,
+    "utilities": 150,
+    "transport": 29.5,
+    "transport_label": "Dili transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about US$765 and three about US$1,530. Utilities are for two people. We found no price for internet.",
+    "sources": [
+      {
+        "what": "Dili prices, November 2026",
+        "url": "https://citycost.org/dili/"
+      }
+    ]
+  }
+}

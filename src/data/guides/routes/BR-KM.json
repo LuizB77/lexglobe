@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a visa on arrival for 30 euros in cash. You also need a return ticket.",
+      "url": "https://entrybrief.com/br-passport/km/"
+    },
+    "paths": [
+      {
+        "name": "Entry visa and resident card",
+        "who": "People with a job offer",
+        "text": "There is no separate work permit. You enter with a long-stay visa, and the resident card lets you work. Your employer usually asks for the card.",
+        "url": "https://remotepeople.com/countries/comoros/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Family or study stay",
+        "who": "People joining family or a school for more than three months",
+        "text": "You need a sponsor in Comoros and proof of your reason. Ask the embassy for the current list and price.",
+        "url": "https://visaatlas.org/visas/comoros/family-study-or-long-stay-authority-check"
+      },
+      {
+        "name": "Business visa",
+        "who": "People on a business trip",
+        "text": "You need an invitation, a hotel booking and proof of money. It is not for working or living there.",
+        "url": "https://visaatlas.org/visas/comoros/business-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask the embassy for the current rules",
+      "text": "Little is published about living and working there. The embassy in Belgium is one place to ask.",
+      "url": "https://visaatlas.org/visas/comoros/work-or-residence-authority-check"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a signed contract, an invitation letter, a medical certificate, a police record and proof of where you will stay.",
+      "url": "https://remotepeople.com/countries/comoros/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy strong health insurance",
+      "text": "Hospitals lack equipment. Serious cases are often flown to another country, which is very expensive.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-comoros-as-an-expat-practical-guide/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring cash",
+      "text": "Most things are paid in cash, and there are few ATMs outside Moroni.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-comoros-as-an-expat-practical-guide/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Save the local hospital number",
+      "text": "Each island has its own. On Grande Comore, call +269 773 26 04 and ask for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/health"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence card",
+      "text": "The law says it is given within ten days of arrival for stays of more than three months.",
+      "url": "https://visaatlas.org/visas/comoros/family-study-or-long-stay-authority-check"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Take your passport, proof of address and proof of where your money comes from. You also need a first deposit.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-comoros-as-an-expat-practical-guide/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "You can use a foreign licence for up to three months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Pay for your card every year",
+      "text": "You must also prove that your taxes were paid when you renew it.",
+      "url": "https://remotepeople.com/countries/comoros/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

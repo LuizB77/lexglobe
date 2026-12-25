@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Serious crime is low, but small thefts are fairly common. Lock your home.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "You must be 21 to drink. Drinking in public is illegal, except in bars and restaurants.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security"
+    },
+    {
+      "topic": "Sundays",
+      "text": "Many people rest on Sunday and may not like to see sport or beach games.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Going topless or naked in public is illegal. Keep swimwear for the beach.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Sex between men is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security"
+    },
+    {
+      "topic": "Whales",
+      "text": "You can only swim with them from a licensed boat with a guide. Breaking this can mean a big fine or 18 months in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security"
+    },
+    {
+      "topic": "Pay and hours",
+      "text": "There is no minimum wage in private jobs and no legal limit on hours. Put your pay, hours and holiday in your contract.",
+      "url": "https://www.playroll.com/global-hiring-guides/tonga"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay nothing on the first 10,000 paʻanga a year. Then rates are 10%, 20% and 25%.",
+      "url": "https://remotepeople.com/countries/tonga/employer-of-record/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Nukuʻalofa",
+        "studio": null,
+        "one": 1565,
+        "three": 2062,
+        "pay": null
+      }
+    ],
+    "food": 717,
+    "utilities": 765,
+    "transport": 101,
+    "transport_label": "Nukuʻalofa transit pass",
+    "per_usd": 2.48,
+    "note": "Rents are for the centre. Outside it, three bedrooms cost about TOP 1,340. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Nukuʻalofa prices and exchange rate, December 2026",
+        "url": "https://citycost.org/nuku-alofa/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Robberies are common, especially on buses. Phone thefts peak between 4 pm and 9 pm. The police number is 190.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    },
+    {
+      "topic": "Drugs and vapes",
+      "text": "Drug crimes can mean many years in prison. All electronic cigarettes are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex marriage is legal. Some people still face abuse, mostly outside big cities.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is R$1,621 a month in 2026. It goes up to R$1,743 in January 2027.",
+      "url": "https://www.brasildefato.com.br/2026/12/18/salario-minimo-sera-de-r-1743-em-2027-com-ganho-real-de-25/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "Since December 16, 2026, the limit is 42 hours a week, with two days off and no cut in pay.",
+      "url": "https://www.jb.com.br/economia/2026/12/amp/1061868-nova-jornada-de-trabalho-o-que-muda-com-o-fim-da-escala-6x1.html"
+    },
+    {
+      "topic": "Extra pay",
+      "text": "Extra hours pay at least 50% more. You also get a 13th salary, paid in two parts by November 30 and December 20.",
+      "url": "https://www.playroll.com/global-hiring-guides/brazil"
+    },
+    {
+      "topic": "FGTS savings",
+      "text": "Your employer puts 8% of your salary into an account in your name each month.",
+      "url": "https://www.playroll.com/global-hiring-guides/brazil"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay nothing if you earn up to R$5,000 a month. Between R$5,000 and R$7,350 you get a discount.",
+      "url": "https://agenciagov.ebc.com.br/noticias/202601/isencao-total-do-ir-passa-a-valer-oficialmente-para-10-milhoes-de-brasileiros-que-ganham-ate-r-5-mil"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last 30 months. You need a CPF, proof of income, and a guarantor, insurance or a deposit of up to three months.",
+      "url": "https://www.expatexchange.com/ctryguide/18265/26/Brazil/Renting-in-Brazil-How-to-Rent-a-Home-in-Brazil"
+    },
+    {
+      "topic": "Driving",
+      "text": "People with a foreign licence need a Brazilian one after 180 days.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "São Paulo",
+        "studio": null,
+        "one": 3300,
+        "three": 7063,
+        "pay": null
+      },
+      {
+        "name": "Rio de Janeiro",
+        "studio": null,
+        "one": 4143,
+        "three": 7665,
+        "pay": null
+      }
+    ],
+    "food": 1187,
+    "utilities": 593,
+    "transport": 249,
+    "transport_label": "São Paulo transit pass",
+    "per_usd": 5.65,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about R$2,140 in São Paulo and R$2,610 in Rio. Food, utilities and transport are São Paulo prices. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "São Paulo prices and exchange rate, December 2026",
+        "url": "https://citycost.org/sao-paulo/"
+      },
+      {
+        "what": "Rio de Janeiro rents, December 2026",
+        "url": "https://citycost.org/rio-de-janeiro/"
+      }
+    ]
+  }
+}

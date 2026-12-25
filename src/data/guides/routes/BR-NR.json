@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa before they travel. One guide says to allow two to four weeks.",
+      "url": "https://entrybrief.com/br-passport/nr/"
+    },
+    "paths": [
+      {
+        "name": "Visitor visa",
+        "who": "Tourists and people visiting family or friends",
+        "text": "It allows one visit of up to three months. It costs 50, 150 or 250 Australian dollars for one, two or three months.",
+        "url": "https://visaatlas.org/visas/nauru/visitors-visa"
+      },
+      {
+        "name": "Employment visa",
+        "who": "People hired by a company there",
+        "text": "It lasts up to 12 months. The full fee is 6,000 Australian dollars, so ask who pays. Some public jobs are free.",
+        "url": "https://visaatlas.org/visas/nauru/business-employment-visa"
+      },
+      {
+        "name": "Local business employment visa",
+        "who": "People hired by a Nauruan or a Nauruan-owned business",
+        "text": "You can only work for that employer, in that job. You must have the visa before you travel.",
+        "url": "https://visaatlas.org/visas/nauru/local-business-employment-visa"
+      },
+      {
+        "name": "Dependant visa",
+        "who": "Family of a worker",
+        "text": "It costs 1,000 Australian dollars and ends with the main visa. You need another visa to work.",
+        "url": "https://visaatlas.org/visas/nauru/dependants-visa"
+      },
+      {
+        "name": "Residence visa",
+        "who": "Husbands, wives and children of citizens",
+        "text": "The visa is free. You can also do the kinds of work a business visa allows.",
+        "url": "https://visaatlas.org/visas/nauru/residence-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Email your request to Immigration",
+      "text": "Send the form, a scan of your passport and a letter from your employer.",
+      "url": "https://visaatlas.org/visas/nauru/business-employment-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your health and police papers",
+      "text": "For several entries, you need a police record, a chest X-ray and a blood test.",
+      "url": "https://visaatlas.org/visas/nauru/business-employment-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your papers into English",
+      "text": "The translations must be certified.",
+      "url": "https://visaatlas.org/visas/nauru/business-employment-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 3 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nauru/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Plants and animals have special rules.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nauru/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "Hospitals are very basic, and serious cases may go to Australia. Call 111 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nauru/health"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your savings payments",
+      "text": "One guide says you and your employer each pay 5% of your salary into a retirement fund.",
+      "url": "https://remotepeople.com/countries/nauru/employer-of-record/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Tell Immigration about changes",
+      "text": "Write to them if your family, passport or job changes.",
+      "url": "https://visaatlas.org/visas/nauru/visitors-visa"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan your next visa early",
+      "text": "It does not renew by itself. You usually have to leave before you ask again.",
+      "url": "https://visaatlas.org/visas/nauru/business-employment-visa"
+    }
+  ]
+}

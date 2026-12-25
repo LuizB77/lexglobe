@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You enter through Italy, and the Schengen rules apply. Brazilians can visit for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Work stay permit",
+        "who": "People with a seasonal, temporary or special job",
+        "text": "Your employer first needs approval from the Labour Office. It lasts up to 12 months and costs 80 euros in total.",
+        "url": "https://visaatlas.org/visas/san-marino/stay-permit-work"
+      },
+      {
+        "name": "Stay permit for family or study",
+        "who": "Spouses, children, students and others with an approved reason",
+        "text": "It lasts from three months to one year and can be renewed.",
+        "url": "https://esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Permessi-di-Soggiorno-e-Residenze.html"
+      },
+      {
+        "name": "Residence by investment",
+        "who": "People who can invest there",
+        "text": "You need a home worth at least 500,000 euros, or a 600,000 euro deposit for ten years. You also need private health insurance.",
+        "url": "https://visaatlas.org/visas/san-marino/elective-residence"
+      },
+      {
+        "name": "Registered residence",
+        "who": "Family of San Marino citizens, business owners and managers",
+        "text": "This is the long-term option. Ask the Foreign Affairs office for the current list of papers.",
+        "url": "https://esteri.sm/pub1/EsteriSM/en/Servizi-per-utenza/Permessi-di-Soggiorno-e-Residenze.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Agree on the permit with your employer",
+      "text": "The job must fit a yearly quota or a special type.",
+      "url": "https://visaatlas.org/visas/san-marino/stay-permit-work"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need police records, photos and family papers from the last six months. Most need an apostille and an official Italian translation.",
+      "url": "https://visaatlas.org/visas/san-marino/stay-permit-work"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask if you need an Italian visa",
+      "text": "Some special jobs need a Schengen visa that is not for tourism.",
+      "url": "https://visaatlas.org/visas/san-marino/stay-permit-work"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get an international driving permit",
+      "text": "Carry the 1968 version and your normal licence. Get it before you travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your passport stamped",
+      "text": "There is no border check at San Marino, so you need a valid stamp from the Schengen country where you arrived.",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Go to the Gendarmerie",
+      "text": "You need a stay permit if you stay more than 30 days or plan to work.",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Learn how to get care",
+      "text": "For urgent care, go to the state hospital. For an ambulance, call 118.",
+      "url": "https://www.gov.uk/foreign-travel-advice/san-marino/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew every year",
+      "text": "You can renew a work stay permit three times in a row. Then you must go home for at least 30 days before you ask again.",
+      "url": "https://visaatlas.org/visas/san-marino/stay-permit-work"
+    }
+  ]
+}

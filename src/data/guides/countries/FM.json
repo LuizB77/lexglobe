@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low, but there is more risk at night, near alcohol and in the state of Chuuk. Avoid quiet places after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "You can get a fine and a long prison sentence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex couples",
+      "text": "Many people do not accept same-sex relationships. Showing affection in public may get unwanted attention.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no national rate for private jobs. In Pohnpei it is 1.75 US dollars an hour for private workers.",
+      "url": "https://remotepeople.com/countries/micronesia/employer-of-record/minimum-wage/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 6% on the first 11,000 dollars of salary a year and 10% on the rest.",
+      "url": "https://remotepeople.com/countries/micronesia/employer-of-record/payroll-tax/"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one month. Owners ask for your passport, permit and a letter from your job.",
+      "url": "https://www.expatexchange.com/article/18330/Renting-in-Micronesia-How-to-Rent-a-Home-in-Micronesia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kolonia",
+        "studio": null,
+        "one": 891,
+        "three": 1592,
+        "pay": null
+      }
+    ],
+    "food": 295,
+    "utilities": 335,
+    "transport": null,
+    "transport_label": "Kolonia transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about $630 and three about $1,200. Utilities are for two people and include internet. We found no monthly pass.",
+    "sources": [
+      {
+        "what": "Kolonia prices, December 2026",
+        "url": "https://citycost.org/kolonia/"
+      }
+    ]
+  }
+}

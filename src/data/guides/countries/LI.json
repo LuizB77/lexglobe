@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low, but there are pickpockets and bag thieves.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Drugs, including cannabis, can mean a long time in prison and a big fine.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/safety-and-security"
+    },
+    {
+      "topic": "Who can move there",
+      "text": "Very few people can. The permit lottery is only for people from the European Economic Area, so most Brazilians need an expert job or close family.",
+      "url": "https://www.liechtenstein-business.li/en/living-in-liechtenstein/life-in-the-principality/residence-permits"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no single national one. Some sectors have their own minimum in a collective agreement.",
+      "url": "https://llv.li/en/business/reporting-requirements-permits/cross-border-services/posting-employees/regulations-to-be-observed-about-working-and-employment-conditions"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 45 hours a week in offices, factories and big shops, and 48 in other jobs. Extra hours give you time off or at least 25% more pay.",
+      "url": "https://www.liechtenstein-business.li/en/economic-area/After-founding-the-company/personnel/working-hours-and-rest-hours"
+    },
+    {
+      "topic": "Income tax",
+      "text": "National and town taxes together go from about 2.5% to 22.4%.",
+      "url": "https://taxsummaries.pwc.com/liechtenstein/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of three months. Owners ask for your passport, permit and proof of income.",
+      "url": "https://expatexchange.com/ctryguide/18321/71/Liechtenstein/How-to-Rent-a-Home-in-Liechtenstein"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Vaduz",
+        "studio": null,
+        "one": 1116,
+        "three": 2406,
+        "pay": null
+      }
+    ],
+    "food": 526,
+    "utilities": 259,
+    "transport": 98,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.864,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about CHF 943 and three about CHF 2,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Vaduz prices and exchange rate, December 2026",
+        "url": "https://citycost.org/vaduz/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Money",
+      "text": "The one cash machine is often empty, and cards are not accepted. Bring enough Australian dollars.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nauru/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Drug crimes can mean prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nauru/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are legal, but showing affection in public may offend people.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nauru/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no legal minimum wage, so agree on your pay in writing.",
+      "url": "https://wageindicator.org/en-nr/work-in-nauru/minimum-wage"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours, and extra hours usually pay 50% more. You get 14 days of paid holiday after one year.",
+      "url": "https://remotepeople.com/countries/nauru/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Most foreign workers who are not residents pay 20% on all their pay. Residents pay only above 9,240 dollars a month.",
+      "url": "https://naurufinance.info/wp-content/uploads/2024/06/QA-Employment-and-Services-Tax-2024-2025-1.pdf"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Nauru (average)",
+        "studio": null,
+        "one": 3974,
+        "three": 7125,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": null,
+    "transport": 124,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 1.53,
+    "note": "Rents are for central homes and are very high. We left food out because the price we found looked too low, and we found no full price for utilities. Internet costs about A$40.",
+    "sources": [
+      {
+        "what": "Nauru prices and exchange rate, December 2026",
+        "url": "https://citycost.org/nauru/"
+      }
+    ]
+  }
+}

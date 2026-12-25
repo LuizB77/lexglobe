@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low, but there have been some armed robberies.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "The penalties for drug crimes are severe.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are legal, but many people do not accept them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/safety-and-security"
+    },
+    {
+      "topic": "Language",
+      "text": "Portuguese is the official language, and about 98% of people speak it.",
+      "url": "https://immigrantinvest.com/blog/living-sao-tome/"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 3,000 dobras a month.",
+      "url": "https://wageindicator.org/pt-st/trabalho-em-sao-tome-e-principe/salario-minimo/"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. One guide says 30 days of holiday a year in one place and 20 in another, so check your contract.",
+      "url": "https://africarrieres.com/sao-tome-and-principe/en/guide/droit-du-travail/working-hours-leave"
+    },
+    {
+      "topic": "Work contracts",
+      "text": "Your contract must be in writing and show your pay, your hours and how long it lasts.",
+      "url": "https://africarrieres.com/sao-tome-and-principe/en/guide/droit-du-travail/labor-code"
+    },
+    {
+      "topic": "Renting",
+      "text": "Deposits are usually one to three months, often in cash. Homes are found by word of mouth and Facebook groups. Get the terms in writing.",
+      "url": "https://immigrantinvest.com/blog/living-sao-tome/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "São Tomé",
+        "studio": null,
+        "one": 6159,
+        "three": 20000,
+        "pay": null
+      }
+    ],
+    "food": 8650,
+    "utilities": 6518,
+    "transport": null,
+    "per_usd": 22.4,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about STN 4,190 and three about STN 9,610. We found no monthly transport pass. One ride costs about STN 30.50. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "São Tomé prices and exchange rate, November 2026",
+        "url": "https://citycost.org/sao-tome/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Serious crime is a high risk in Port Moresby, Lae and Mount Hagen. Robbery with weapons, carjacking and rape are common.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/safety-and-security"
+    },
+    {
+      "topic": "Areas to avoid",
+      "text": "The UK says to visit Hela, Southern Highlands and most of Enga only if you must, because of fighting between tribes.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Sex between men is illegal, with up to 14 years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 5 kina an hour in 2026. One guide says it goes up to 5.25 in 2027.",
+      "url": "https://www.playroll.com/global-hiring-guides/papua-new-guinea"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 44 hours. Extra hours pay 50% more, and Sundays pay double.",
+      "url": "https://www.playroll.com/global-hiring-guides/papua-new-guinea"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay nothing on the first 20,000 kina a year. Then rates go from 30% to 42%.",
+      "url": "https://taxsummaries.pwc.com/papua-new-guinea/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one month. Owners ask for your passport, visa and work contract.",
+      "url": "https://expatexchange.com/article/18346/Renting-in-Papua-New-Guinea-How-to-Rent-a-Home-in-Papua-New-Guinea"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Port Moresby",
+        "studio": null,
+        "one": 6031,
+        "three": 12900,
+        "pay": null
+      }
+    ],
+    "food": 1452,
+    "utilities": 891,
+    "transport": 110,
+    "transport_label": "Port Moresby transit pass",
+    "per_usd": 4.51,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about PGK 2,480 and three about PGK 6,430. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Port Moresby prices and exchange rate, December 2026",
+        "url": "https://citycost.org/port-moresby/"
+      }
+    ]
+  }
+}

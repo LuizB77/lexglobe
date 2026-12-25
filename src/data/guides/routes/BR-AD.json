@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Andorra asks for no visa, but you must pass through France or Spain. Brazilians can stay there for up to 90 days in any 180 without one. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Residence and work permit",
+        "who": "People with a permanent job contract in Andorra",
+        "text": "Places are limited each year. The general ones ran out in November 2026. It starts with one year and costs about 191 euros.",
+        "url": "https://visaatlas.org/visas/andorra/residence-and-work-authorisation"
+      },
+      {
+        "name": "Self-employed residence",
+        "who": "People who start or run a company there",
+        "text": "You need an Andorran company and a payment of 50,000 euros that you do not get back.",
+        "url": "https://www.expatfocus.com/andorra/guide/andorra-visas"
+      },
+      {
+        "name": "Digital nomad residence",
+        "who": "Remote workers",
+        "text": "You must live there at least 90 days a year, and the economy ministry must approve your work. The first permit lasts two years.",
+        "url": "https://visaatlas.org/visas/andorra/digital-nomad-residence"
+      },
+      {
+        "name": "Residence without work",
+        "who": "People who live on money from abroad",
+        "text": "You need to invest about 1 million euros and pay 50,000 that you do not get back. The rules changed in 2026, so older guides show lower numbers.",
+        "url": "https://www.andorra-solutions.com/passive-residency-andorra/"
+      },
+      {
+        "name": "Family reunification",
+        "who": "Close family of citizens and permit holders",
+        "text": "You need proof of the relationship and a home.",
+        "url": "https://visaatlas.org/visas/andorra/family-reunification-residence"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask if places are open",
+      "text": "Your employer usually has to show that nobody local could do the job.",
+      "url": "https://visaatlas.org/visas/andorra/residence-and-work-authorisation"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need police records, civil papers and proof of a home. Most need an apostille, and a translation if they are not in Catalan, Spanish or French.",
+      "url": "https://www.expatfocus.com/andorra/guide/andorra-visas"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be less than 10 years old and valid for 3 months after you leave the Schengen area.",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "Make sure it covers you in Andorra itself.",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/health"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Go to the immigration office in person",
+      "text": "You need an appointment. Some permits also need a medical exam in Andorra.",
+      "url": "https://www.expatfocus.com/andorra/guide/andorra-visas"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Photograph your new home",
+      "text": "Sign a list of its condition with the owner. No public service protects your deposit.",
+      "url": "https://www.expatfocus.com/andorra/guide/andorra-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register with your parish",
+      "text": "Take proof of it to the immigration office within 30 days.",
+      "url": "https://www.expatfocus.com/andorra/guide/andorra-visas"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Save the emergency number",
+      "text": "Call 116 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Learn Catalan",
+      "text": "Under the October 2026 quota, you need level A1 at your first renewal and A2 at the second.",
+      "url": "https://visaatlas.org/visas/andorra/residence-and-work-authorisation"
+    }
+  ]
+}

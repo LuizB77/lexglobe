@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Most crime is theft from cars and homes, but armed robbery happens. Avoid empty beaches after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/safety-and-security"
+    },
+    {
+      "topic": "Camouflage",
+      "text": "Nobody, not even children, may wear camouflage clothes.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Some same-sex acts are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It depends on the job. Shop and office workers get at least EC$1,200 a month.",
+      "url": "https://www.teamed.global/country-hiring-guides/grenada"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The week is 40 to 60 hours, depending on the job. You get two weeks of holiday in the first year, then three.",
+      "url": "https://www.teamed.global/country-hiring-guides/grenada"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay nothing on the first EC$36,000 a year, 10% on the next EC$24,000 and 28% above that.",
+      "url": "https://www.teamed.global/country-hiring-guides/grenada"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one month. Get a receipt for it.",
+      "url": "https://expatexchange.com/article/18294/Renting-in-Grenada-How-to-Rent-a-Home-in-Grenada"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "St. George's",
+        "studio": null,
+        "one": 3122,
+        "three": 5597,
+        "pay": null
+      }
+    ],
+    "food": 1115,
+    "utilities": 809,
+    "transport": 175,
+    "transport_label": "Local transit pass",
+    "per_usd": 2.7,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about EC$1,200 and three about EC$1,930. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "St. George's prices and exchange rate, December 2026",
+        "url": "https://citycost.org/saint-george-s/"
+      }
+    ]
+  }
+}

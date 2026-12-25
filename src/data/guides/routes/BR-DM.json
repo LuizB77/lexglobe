@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa.",
+      "url": "https://entrybrief.com/br-passport/dm/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer",
+        "text": "Your employer must show that no local person could do the job. The listed fee is EC$800.",
+        "url": "https://visaatlas.org/visas/dominica/work-permit"
+      },
+      {
+        "name": "Work in Nature visa",
+        "who": "Remote workers who earn US$50,000 a year or can support themselves",
+        "text": "It lasts 18 months. You pay US$100 to apply, then US$800 for one person or US$1,200 for a family.",
+        "url": "https://www.imidaily.com/dominica-digital-nomad-visa/"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People who have lived or worked there for five years",
+        "text": "You need a police record, a medical certificate, two references and proof of money. The fee is EC$800.",
+        "url": "https://visaatlas.org/visas/dominica/permanent-residence"
+      },
+      {
+        "name": "Citizenship by investment",
+        "who": "People who can give US$200,000 or more",
+        "text": "You do not get the money back, and there are extra fees.",
+        "url": "https://visaatlas.org/visas/dominica/cbi-economic-diversification-fund"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police records",
+      "text": "The remote work visa asks for one from each country where you lived in the last five years.",
+      "url": "https://www.imidaily.com/dominica-digital-nomad-visa/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Book a return or onward ticket",
+      "text": "The border officer may ask to see it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "Do it if you carry EC$10,000 or more.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask to stay longer first",
+      "text": "For your first work permit, you need more time from Immigration before you apply.",
+      "url": "https://visaatlas.org/visas/dominica/work-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a local driving licence",
+      "text": "Show your own licence to get a temporary one. Hire companies usually help.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Save the emergency number",
+      "text": "Call 999 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Follow the rules on your permit",
+      "text": "The minister sets how long it lasts, so check the end date and renew early.",
+      "url": "https://visaatlas.org/visas/dominica/work-permit"
+    }
+  ]
+}

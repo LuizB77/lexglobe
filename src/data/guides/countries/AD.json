@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Street crime is rare. Watch your drink in bars, because some people have had drugs put in theirs.",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "You cannot drink alcohol in the street. Even a tiny amount of drugs can mean a fine, prison or being sent away.",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex marriage is legal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/safety-and-security"
+    },
+    {
+      "topic": "Winter driving",
+      "text": "From November 1 to May 15, your car needs winter tyres, or you must carry snow chains.",
+      "url": "https://www.gov.uk/foreign-travel-advice/andorra/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 8.80 euros an hour in 2026, or about 1,525 euros a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/andorra"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 40% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/andorra"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay nothing on the first 24,000 euros a year, 5% up to 40,000 and 10% above that.",
+      "url": "https://immigrantinvest.com/blog/residence-permit-in-andorra-for-investment"
+    },
+    {
+      "topic": "Renting",
+      "text": "Leases run for at least five years, but you can usually leave with one month's notice. The deposit is two months at most.",
+      "url": "https://www.expatfocus.com/andorra/guide/andorra-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Andorra la Vella",
+        "studio": null,
+        "one": 1486,
+        "three": 2494,
+        "pay": null
+      }
+    ],
+    "food": 266,
+    "utilities": 163,
+    "transport": 15,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.935,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about €1,120 and three about €2,190. Prices were converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Andorra la Vella prices and exchange rate, December 2026",
+        "url": "https://citycost.org/andorra-la-vella/"
+      }
+    ]
+  }
+}

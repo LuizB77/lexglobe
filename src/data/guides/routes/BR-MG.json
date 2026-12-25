@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a tourist visa on arrival or online. One guide lists 30 days for about 35 euros.",
+      "url": "https://entrybrief.com/br-passport/mg/"
+    },
+    "paths": [
+      {
+        "name": "Long-stay work visa",
+        "who": "People with an approved job contract",
+        "text": "You enter with a one-month visa that can be changed, then ask for the long one in Madagascar. You need an approved work permit. Fees go up on January 1, 2027.",
+        "url": "https://visaatlas.org/visas/madagascar/long-stay-worker-visa"
+      },
+      {
+        "name": "Long-stay investor visa",
+        "who": "People who own part of a Malagasy company",
+        "text": "You need the company papers, tax cards and proof of its bank account. No job offer is needed.",
+        "url": "https://visaatlas.org/visas/madagascar/long-stay-investor-visa"
+      },
+      {
+        "name": "Long-stay family visa",
+        "who": "Spouses, and children under 21",
+        "text": "You need a marriage or birth record and your relative's papers.",
+        "url": "https://visaatlas.org/visas/madagascar/long-stay-family-reunification-visa"
+      },
+      {
+        "name": "Long-stay study visa",
+        "who": "Students at an approved college or university",
+        "text": "You need a letter that proves your place, your last diploma and proof of money.",
+        "url": "https://visaatlas.org/visas/madagascar/long-stay-study-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the right entry visa",
+      "text": "To live there you need the one-month visa that can be changed to a long stay. A normal tourist or business visa cannot be changed.",
+      "url": "https://visaatlas.org/visas/madagascar/transformable-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get a police record in Brazil",
+      "text": "It must be an original from the last six months for your first long-stay request.",
+      "url": "https://visaatlas.org/visas/madagascar/long-stay-worker-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have two blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "Do it if you have 7,500 euros or more. You cannot bring in more than 400,000 ariary.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for your long-stay visa within one month",
+      "text": "Take all your original papers.",
+      "url": "https://visaatlas.org/visas/madagascar/transformable-visa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask if resident cards are being made",
+      "text": "A November 2026 report said that new work visas and cards were on hold from November 9.",
+      "url": "https://visaatlas.org/visas/madagascar/long-stay-worker-visa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sort out your driving papers",
+      "text": "You need an international driving permit and your normal licence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know where to get care",
+      "text": "Hospitals in the capital handle routine operations only. For an ambulance, call 117 from a mobile or 17 from a landline.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew with your tax papers ready",
+      "text": "You need a local police record from the last three months and proof that your income tax was paid.",
+      "url": "https://visaatlas.org/visas/madagascar/long-stay-worker-visa"
+    }
+  ]
+}

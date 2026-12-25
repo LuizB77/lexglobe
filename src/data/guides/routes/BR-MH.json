@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians get a free visa on arrival for up to 90 days. You need a return or onward ticket. You cannot extend it, work or study with it.",
+      "url": "https://rmiimmigration.org/wp-content/uploads/2024/04/VOA-MARCH-2024.pdf"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer",
+        "text": "Your employer must show that no local person can do the job. It lasts one year and can be renewed. It costs 50 to 200 dollars.",
+        "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Business visa (B-1)",
+        "who": "People who own or run an approved business",
+        "text": "You need a business licence for foreign investors and a work permit. It costs 300 dollars and lasts up to two years.",
+        "url": "https://visaatlas.org/visas/marshall-islands/business-visa-b1"
+      },
+      {
+        "name": "Family permit",
+        "who": "Family who move with a worker",
+        "text": "It costs 25 to 75 dollars for each person.",
+        "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, diplomas, CV, police clearance and a medical certificate.",
+      "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Wait before you book",
+      "text": "A work permit takes four to eight weeks.",
+      "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after the day you plan to leave the islands.",
+      "url": "https://rmiimmigration.org/?p=658"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Take vaccine papers for small children",
+      "text": "Children aged 4 and under must show they had the measles (MMR) vaccine.",
+      "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check if you need a US visa",
+      "text": "Many trips pass through US territory, which has its own rules for travellers.",
+      "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Show your permit",
+      "text": "Give it to the officer when you land.",
+      "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Buy a local SIM card",
+      "text": "Foreign phone plans do not work there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "Hospitals are very limited. Call 625 4142 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands/health"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your pay slip",
+      "text": "You pay 8% for social security and 3.5% for health.",
+      "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew at least 30 days early",
+      "text": "You need proof of your job and a new medical certificate.",
+      "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

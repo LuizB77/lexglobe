@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians get a free visitor permit on arrival. One guide says up to 60 days and another says 90, so check the date in your stamp.",
+      "url": "https://entrybrief.com/br-passport/ws/"
+    },
+    "paths": [
+      {
+        "name": "Residence permit for work",
+        "who": "People with a job offer in Samoa",
+        "text": "You need this permit and a separate work permit, called FEEP. It costs 900 tala from abroad or 1,800 in Samoa.",
+        "url": "https://visaatlas.org/visas/samoa/temporary-residence-employment"
+      },
+      {
+        "name": "Residence permit for business",
+        "who": "People investing or running a business",
+        "text": "You need an investment certificate and a business licence. The prices are the same as for work.",
+        "url": "https://visaatlas.org/visas/samoa/temporary-residence-business-investment"
+      },
+      {
+        "name": "Residence permit for family",
+        "who": "People joining family",
+        "text": "It costs 200 tala. You need a letter from your host and proof of money.",
+        "url": "https://visaatlas.org/visas/samoa/temporary-residence-family-support-reunion"
+      },
+      {
+        "name": "Residence permit for study",
+        "who": "Students with a place at a school",
+        "text": "You need papers from the school, a sponsor and proof of money.",
+        "url": "https://visaatlas.org/visas/samoa/temporary-residence-study"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check if work permits are open",
+      "text": "The office stopped taking new requests on December 7, 2026. It should open again in 2027.",
+      "url": "https://visaatlas.org/visas/samoa/temporary-residence-employment"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask for your permit from abroad",
+      "text": "It costs half as much as asking in Samoa.",
+      "url": "https://visaatlas.org/visas/samoa/temporary-residence-employment"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need medical and police reports, your signed contract and your employer's form.",
+      "url": "https://visaatlas.org/visas/samoa/temporary-residence-employment"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Show your ticket and your money",
+      "text": "Officers may ask for an onward ticket, a bank statement and where you will stay.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "Do it if you carry 20,000 tala or more.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a driving permit",
+      "text": "A temporary one covers up to 90 days a year. After that you need a Samoan licence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "Serious cases go to Australia, New Zealand or Hawaii. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep your permit and job together",
+      "text": "Your work permit is only for one employer and one role, and lasts up to three years.",
+      "url": "https://mcil.gov.ws/services/employment"
+    }
+  ]
+}

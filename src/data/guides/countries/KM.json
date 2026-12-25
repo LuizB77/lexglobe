@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low, but do not walk alone at night. Always carry your ID.",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with up to five years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/safety-and-security"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "You cannot drink on public roads.",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Ask people before you take their picture. Never photograph the police or the military.",
+      "url": "https://www.gov.uk/foreign-travel-advice/comoros/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "Sources do not agree. One guide gives 55,000 francs a month in one place and says there is none in another. Agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/comoros"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 15% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/comoros"
+    },
+    {
+      "topic": "Income tax",
+      "text": "One payroll guide gives rates from 0% on the first 300,000 francs a year up to 30%. Check them with the tax office.",
+      "url": "https://www.playroll.com/payroll/comoros"
+    },
+    {
+      "topic": "Renting",
+      "text": "Stay somewhere temporary for the first weeks and visit several homes with a local helper before you choose.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-comoros-as-an-expat-practical-guide/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Moroni",
+        "studio": null,
+        "one": 324900,
+        "three": 628400,
+        "pay": null
+      }
+    ],
+    "food": 137000,
+    "utilities": 81900,
+    "transport": 14400,
+    "transport_label": "Moroni transit pass",
+    "per_usd": 461,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about KMF 268,500 and three about KMF 494,400. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Moroni prices and exchange rate, December 2026",
+        "url": "https://citycost.org/moroni/"
+      }
+    ]
+  }
+}

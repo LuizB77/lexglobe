@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a 30-day visa on arrival for US$30 in cash. You also need a return ticket.",
+      "url": "https://entrybrief.com/br-passport/tl/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job or service contract",
+        "text": "It lasts up to one year and can be renewed. It costs US$100 and is tied to your employer and your role.",
+        "url": "https://visaatlas.org/visas/timor-leste/work-visa"
+      },
+      {
+        "name": "Visa to settle, then residence permit",
+        "who": "People with a professional or family reason to live there",
+        "text": "The visa costs US$50 and lasts 90 days. In that time you ask for the residence permit.",
+        "url": "https://visaatlas.org/visas/timor-leste/resident-stay-authorization-visa"
+      },
+      {
+        "name": "Business visa",
+        "who": "Investors and company managers",
+        "text": "One type lasts up to 60 days for US$100. The other is for people who run a company there. It starts at six months for US$150.",
+        "url": "https://visaatlas.org/visas/timor-leste/business-visa"
+      },
+      {
+        "name": "Temporary stay visa",
+        "who": "Students, researchers, specialists and their families",
+        "text": "It costs US$50 and lasts as long as your course or project. Family members cannot work with it.",
+        "url": "https://visaatlas.org/visas/timor-leste/temporary-stay-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask for your work visa early",
+      "text": "It can take up to 30 working days.",
+      "url": "https://visaatlas.org/visas/timor-leste/work-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need a certified contract, a police record and a medical certificate. Papers in other languages need an official translation.",
+      "url": "https://visaatlas.org/visas/timor-leste/work-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months and have two blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pack small US dollar notes",
+      "text": "Few places take cards. Notes from before 2009 are refused.",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare large amounts of cash",
+      "text": "You need permission first if you carry US$20,000 or more.",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Stay somewhere temporary first",
+      "text": "Do not sign a long lease from abroad.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-east-timor-expat-guide/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence permit",
+      "text": "Go in person to the Migration Service in Vila Verde, Dili. The normal permit costs US$100 and lasts two years.",
+      "url": "https://visaatlas.org/visas/timor-leste/residence-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sort out your driving papers",
+      "text": "You need an international driving permit and your normal licence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for medical emergencies",
+      "text": "Call 110, but ambulances are not reliable. Serious cases are flown to Australia or Singapore, so get insurance that covers it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/timor-leste/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "Ask 15 days before a visa ends, or 30 days before a permit ends. Six months away in a row can cost you the permit.",
+      "url": "https://visaatlas.org/visas/timor-leste/residence-permit"
+    }
+  ]
+}

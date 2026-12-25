@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime levels are low, but still look after your things.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and tobacco",
+      "text": "Selling them is illegal. People who are not Muslim can bring in a small amount of alcohol, and must declare it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/safety-and-security"
+    },
+    {
+      "topic": "Ramadan and Fridays",
+      "text": "In Ramadan, nobody may eat or drink in public during the day. Shops and offices close on Fridays from midday to 2 pm.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal. The law allows whipping and even the death penalty, although executions are on hold.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 500 dollars a month for full-time work, or 2.62 dollars an hour for part-time work.",
+      "url": "https://www.niural.com/blog/hiring-in-brunei-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 44 hours. Extra hours pay 50% more. You get 7 days of holiday after three months, and later up to 14.",
+      "url": "https://www.niural.com/blog/hiring-in-brunei-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There is no personal income tax.",
+      "url": "https://taxsummaries.pwc.com/brunei-darussalam/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one or two months. Owners ask for your work pass, a job letter and proof of income.",
+      "url": "https://www.expatexchange.com/article/18267/Renting-in-Brunei-How-to-Rent-a-Home-in-Brunei"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bandar Seri Begawan",
+        "studio": null,
+        "one": 921,
+        "three": 1637,
+        "pay": null
+      }
+    ],
+    "food": 347,
+    "utilities": 138,
+    "transport": 30,
+    "transport_label": "Local transit pass",
+    "per_usd": 1.3,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about BND 600 and three about BND 1,090. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Bandar Seri Begawan prices and exchange rate, December 2026",
+        "url": "https://citycost.org/bandar-seri-begawan/"
+      }
+    ]
+  }
+}

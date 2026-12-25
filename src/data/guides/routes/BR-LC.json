@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 42 days without a visa.",
+      "url": "https://entrybrief.com/br-passport/lc/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer",
+        "text": "Your employer applies. Older official prices are EC$100 to apply and EC$2,000 to EC$5,000 a year, so ask for the current ones.",
+        "url": "https://visaatlas.org/visas/saint-lucia/work-permit"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People who have lived there for five years",
+        "text": "The Cabinet decides, and five years does not guarantee it. The permit costs EC$2,500.",
+        "url": "https://visaatlas.org/visas/saint-lucia/permanent-residence"
+      },
+      {
+        "name": "Citizenship by investment",
+        "who": "People who can give US$200,000 or more",
+        "text": "You do not get the money back, and there are extra fees.",
+        "url": "https://visaatlas.org/visas/saint-lucia/cbi-national-economic-fund"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your work permit early",
+      "text": "Allow at least two months before you want to start.",
+      "url": "https://visaatlas.org/visas/saint-lucia/work-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your passport, a photo, proof of your skills and a police record.",
+      "url": "https://visaatlas.org/visas/saint-lucia/work-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the immigration form online",
+      "text": "Do it in the last three days before you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your passport stamped",
+      "text": "Officers use the stamp to count your days.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for more time if you need it",
+      "text": "Go to the Immigration Department in Castries before your days end.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a driving permit",
+      "text": "It costs EC$54. Take your licence, passport and a photo to the Department of Transport in Union.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check how hospitals want to be paid",
+      "text": "Tapion Hospital does not accept foreign insurance. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep proof of your years there",
+      "text": "You need records of your legal stay and your trips to ask for permanent residence.",
+      "url": "https://visaatlas.org/visas/saint-lucia/permanent-residence"
+    }
+  ]
+}

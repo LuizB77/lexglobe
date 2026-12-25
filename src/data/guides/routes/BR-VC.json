@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa.",
+      "url": "https://entrybrief.com/br-passport/vc/"
+    },
+    "paths": [
+      {
+        "name": "Residence and work permit",
+        "who": "People with a job of more than six months",
+        "text": "Your employer writes a letter and shows it advertised the job locally. Applying costs about EC$200 for each part.",
+        "url": "https://visaatlas.org/visas/saint-vincent-and-the-grenadines/residence-and-work-permit"
+      },
+      {
+        "name": "Short work permit",
+        "who": "People with a job of up to six months",
+        "text": "You can get it only once. Expect to wait six to eight weeks.",
+        "url": "https://visaatlas.org/visas/saint-vincent-and-the-grenadines/work-permit-only"
+      },
+      {
+        "name": "Longer visit",
+        "who": "Visitors who want more time",
+        "text": "You pay EC$75 in cash for each extra month. You cannot work with it.",
+        "url": "https://visaatlas.org/visas/saint-vincent-and-the-grenadines/visitor-permit-extension"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need a police certificate, a medical certificate, a bank statement and two certified photos. Translate them into English.",
+      "url": "https://visaatlas.org/visas/saint-vincent-and-the-grenadines/residence-and-work-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not pack food",
+      "text": "You need a licence to bring it in.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not work before your permit",
+      "text": "Wait until you have the official answer.",
+      "url": "https://visaatlas.org/visas/saint-vincent-and-the-grenadines/work-permit-only"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for more days in time",
+      "text": "Go to the immigration office in Kingstown before your stay ends.",
+      "url": "https://visaatlas.org/visas/saint-vincent-and-the-grenadines/visitor-permit-extension"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a local driving licence",
+      "text": "Show your own licence at the licensing office. People drive on the left.",
+      "url": "https://travel.gc.ca/destinations/saint-vincent-the-grenadines"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Serious cases may need to leave the island. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Give notice before you leave your home",
+      "text": "Two weeks to one month is normal.",
+      "url": "https://www.globalpropertyguide.com/Caribbean/St-Vincent-and-Grenadines/Landlord-and-Tenant"
+    }
+  ]
+}

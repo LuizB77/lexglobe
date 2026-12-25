@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "There is a serious risk of gun crime linked to gangs, sometimes in public places. Avoid empty areas after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/safety-and-security"
+    },
+    {
+      "topic": "Camouflage",
+      "text": "Nobody, not even children, may wear camouflage clothes.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Some same-sex acts are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-lucia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is EC$6.52 an hour, or EC$1,131 a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/saint-lucia"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours pay at least 50% more, and double on Sundays and public holidays.",
+      "url": "https://www.playroll.com/global-hiring-guides/saint-lucia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates on taxable income are 15% up to EC$15,000 a year, 20% up to EC$30,000 and 30% above that.",
+      "url": "https://taxsummaries.pwc.com/saint-lucia/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one month. Some owners also want a police certificate.",
+      "url": "https://www.expatexchange.com/article/18352/Renting-in-Saint-Lucia-How-to-Rent-a-Home-in-Saint-Lucia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Castries",
+        "studio": null,
+        "one": 1252,
+        "three": 3232,
+        "pay": null
+      }
+    ],
+    "food": 1169,
+    "utilities": 467,
+    "transport": null,
+    "per_usd": 2.7,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about EC$944 and three about EC$1,960. We found no monthly transport pass. One bus ride costs about EC$3. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Castries prices and exchange rate, October 2026",
+        "url": "https://citycost.org/castries/"
+      }
+    ]
+  }
+}

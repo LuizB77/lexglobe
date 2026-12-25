@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is generally low, but there have been armed burglaries and attacks near bars in Port Vila.",
+      "url": "https://www.gov.uk/foreign-travel-advice/vanuatu/safety-and-security"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "Supermarkets cannot sell it from midday on Saturday until 7 am on Monday.",
+      "url": "https://www.gov.uk/foreign-travel-advice/vanuatu/safety-and-security"
+    },
+    {
+      "topic": "Local customs",
+      "text": "Ask before you take photos of people. Do not wear beach clothes in town. Most beaches charge a fee.",
+      "url": "https://www.gov.uk/foreign-travel-advice/vanuatu/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are legal, but showing affection in public may get bad reactions.",
+      "url": "https://www.gov.uk/foreign-travel-advice/vanuatu/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 300 vatu an hour.",
+      "url": "https://remotepeople.com/countries/vanuatu/employer-of-record/"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 44 hours. Extra hours pay 50% more. You get 1.25 days of holiday for each month you work.",
+      "url": "https://remotepeople.com/countries/vanuatu/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There is no personal income tax. You do pay 6% of your salary into the VNPF savings fund.",
+      "url": "https://remotepeople.com/countries/vanuatu/employer-of-record/"
+    },
+    {
+      "topic": "Renting",
+      "text": "Owners often ask for two or three months of rent as a deposit. Get the rules for its return in writing.",
+      "url": "https://www.jarniascyril.com/expatriation/vanuatu-expat-installation-guide/find-housing-vanuatu-tips-tricks/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Port Vila",
+        "studio": null,
+        "one": 209200,
+        "three": 298300,
+        "pay": null
+      }
+    ],
+    "food": 59700,
+    "utilities": 117300,
+    "transport": 8259,
+    "transport_label": "Port Vila transit pass",
+    "per_usd": 122,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about VUV 139,900 and three about VUV 234,800. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Port Vila prices and exchange rate, December 2026",
+        "url": "https://citycost.org/port-vila/"
+      }
+    ]
+  }
+}

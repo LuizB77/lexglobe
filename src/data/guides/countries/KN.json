@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Serious crime happens, including armed robbery. Avoid empty areas and beaches after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/safety-and-security"
+    },
+    {
+      "topic": "Camouflage",
+      "text": "Nobody, not even children, may wear camouflage clothes. The fine is EC$250, and you can even go to prison for three months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Penalties are severe. You need a licence to use marijuana.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/safety-and-security"
+    },
+    {
+      "topic": "Drink-driving",
+      "text": "The first time can mean an EC$2,000 fine and 12 months in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is EC$12.50 an hour since July 2025.",
+      "url": "https://www.playroll.com/global-hiring-guides/st-kitts-and-nevis"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours pay 50% more, and Sundays and public holidays pay double. Some sectors have their own rules.",
+      "url": "https://www.playroll.com/global-hiring-guides/st-kitts-and-nevis"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There is no personal income tax. A housing levy is taken from pay above EC$520 a week.",
+      "url": "https://www.playroll.com/minimum-wage/st-kitts-and-nevis"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Basseterre",
+        "studio": null,
+        "one": 1915,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 691,
+    "utilities": 442,
+    "transport": null,
+    "per_usd": 2.7,
+    "note": "The rent is for the centre. Outside it, one bedroom costs about EC$2,220. We found no price for three bedrooms or a monthly transport pass. One bus ride costs about EC$6. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Basseterre prices and exchange rate, December 2026",
+        "url": "https://citycost.org/basseterre/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa.",
+      "url": "https://entrybrief.com/br-passport/gd/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer",
+        "text": "Your employer must first advertise the job locally for three weeks. It lasts one year. Applying costs EC$100, and the permit costs EC$1,000 to EC$5,000.",
+        "url": "https://visaatlas.org/visas/grenada/work-permit"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People who plan to live there for good",
+        "text": "The minister decides. You need police certificates and references. The permit costs EC$5,000 for most people.",
+        "url": "https://visaatlas.org/visas/grenada/permanent-residence"
+      },
+      {
+        "name": "Citizenship by investment",
+        "who": "People who can give US$235,000 or more",
+        "text": "You do not get the money back, and there are extra fees. The programme may close by 2030, so check first.",
+        "url": "https://visaatlas.org/visas/grenada/cbi-national-transformation-fund"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a police certificate, certified copies of your diplomas and two work references. Translate them into English.",
+      "url": "https://visaatlas.org/visas/grenada/work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your passport stamped",
+      "text": "Without a stamp, you count as an illegal visitor.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Pay for your permit fast",
+      "text": "You have 48 hours after you hear that it was approved.",
+      "url": "https://visaatlas.org/visas/grenada/work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Take the permit to Immigration",
+      "text": "They must mark your passport before you can start work.",
+      "url": "https://visaatlas.org/visas/grenada/work-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a local driving licence",
+      "text": "You need a temporary one. Your car hire company can arrange it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Save the hospital number",
+      "text": "Call 434 for the main hospital in St. George's. Serious cases may need to leave the island.",
+      "url": "https://www.gov.uk/foreign-travel-advice/grenada/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew three months early",
+      "text": "A new job or employer needs a new permit.",
+      "url": "https://visaatlas.org/visas/grenada/work-permit"
+    }
+  ]
+}

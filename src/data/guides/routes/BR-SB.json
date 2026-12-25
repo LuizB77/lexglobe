@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Sources do not agree. One guide says Brazilians can get a visa on arrival, and others say everyone applies first. Ask the immigration office before you buy a ticket.",
+      "url": "https://entrybrief.com/br-passport/sb/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and resident visa",
+        "who": "People with a job offer",
+        "text": "You need the work permit first, then the visa. A two-year visa costs US$450 and a six-month one costs US$300.",
+        "url": "https://visaatlas.org/visas/solomon-islands/working-resident-visa"
+      },
+      {
+        "name": "Family visa",
+        "who": "Close family of citizens and visa holders",
+        "text": "It lasts up to two years and costs US$300. Family of citizens cannot work without permission.",
+        "url": "https://visaatlas.org/visas/solomon-islands/dependent-family-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "Full-time students and their families",
+        "text": "It costs US$150 and lasts two years.",
+        "url": "https://visaatlas.org/visas/solomon-islands/student-visa"
+      },
+      {
+        "name": "Visitor visa",
+        "who": "Tourists and people visiting family or friends",
+        "text": "It costs about US$150 with the online fee. It gives 30 days and can be renewed.",
+        "url": "https://visaatlas.org/visas/solomon-islands/visitor-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your work permit from abroad",
+      "text": "People asking for the first time normally wait outside the country.",
+      "url": "https://visaatlas.org/visas/solomon-islands/work-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months and have two blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Print your visa papers",
+      "text": "Carry your visa reference number too. The online system has had delays, so apply early.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring more than one way to pay",
+      "text": "There are cash machines only in Honiara, Gizo, Munda and Auki.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Pack basic medicine",
+      "text": "Hospitals often run out. Call 111 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/health"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "You can use a foreign photo card licence for four months. Roads are bad and dark at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/solomon-islands/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your NPF payments",
+      "text": "You pay 5% of your salary into this savings fund, and your employer pays 7.5%.",
+      "url": "https://remotepeople.com/countries/solomon-islands/employer-of-record/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit",
+      "text": "One permit lasts two years at most. Keep proof that you followed its rules.",
+      "url": "https://visaatlas.org/visas/solomon-islands/work-permit"
+    }
+  ]
+}
