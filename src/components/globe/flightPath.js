@@ -1,13 +1,12 @@
 import * as THREE from 'three'
 import { createAirplane, placeAirplane } from './routeAirplane'
-import { ARC_END_ALT, arcControlPoints, toVec } from './routeGeometry'
 
 // Everything drawn for a route: the glowing line, a dot at each end, and the
 // plane with its shadow. `place(u)` moves all of it to one point of the trip, so
 // the plane can never drift away from the end of its line.
 
 const GLOBE_RADIUS = 100 // globe.gl's world units
-const LINE_POINTS = 160
+const LINE_POINTS = 200
 const LINE_WIDTH = 3.4 // of the whole glow; the bright core is much thinner
 
 // The line is a flat ribbon that turns to face the camera
@@ -93,19 +92,29 @@ const clamp = x => Math.min(1, Math.max(0, x))
 const smooth = x => clamp(x) ** 2 * (3 - 2 * clamp(x))
 const popOut = x => 1 + 2.2 * (clamp(x) - 1) ** 3 + 1.2 * (clamp(x) - 1) ** 2 // grows a little too far, then settles
 
+class RouteCurve extends THREE.Curve {
+  constructor(route) {
+    super()
+    this.route = route
+    this.arcLengthDivisions = 400
+  }
+  getPoint(t, target = new THREE.Vector3()) {
+    return target.set(...this.route.pointAt(t)).multiplyScalar(GLOBE_RADIUS)
+  }
+}
+
 export default class FlightPath {
-  constructor(arc, zoom) {
-    const curve = new THREE.CubicBezierCurve3(...arcControlPoints(arc).map(p => new THREE.Vector3(...p).multiplyScalar(GLOBE_RADIUS)))
-    curve.arcLengthDivisions = 400
+  constructor(route, zoom) {
+    const curve = new RouteCurve(route)
     this.curve = curve
     this.zoom = zoom
     this.group = new THREE.Group()
 
     this.line = createLine(curve, LINE_WIDTH * zoom)
     this.glow = radialTexture([[0, 'rgba(245,250,255,1)'], [0.22, 'rgba(210,228,245,0.95)'], [0.45, 'rgba(107,140,174,0.45)'], [1, 'rgba(107,140,174,0)']])
-    this.dots = [arc.start, arc.end].map(end => {
+    this.dots = [0, 1].map(end => {
       const dot = new THREE.Sprite(new THREE.SpriteMaterial({ map: this.glow, depthWrite: false }))
-      dot.position.set(...toVec(end, GLOBE_RADIUS * (1 + ARC_END_ALT)))
+      curve.getPoint(end, dot.position)
       return dot
     })
 

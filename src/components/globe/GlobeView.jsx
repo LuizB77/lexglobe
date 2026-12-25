@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
 import Globe from 'react-globe.gl'
 import * as THREE from 'three'
-import useRouteArc from './useRouteArc'
+import useRouteFlight from './useRouteFlight'
 import { countryCoords } from './routeGeometry'
 import { borderPositions, countryAt, loadShapes } from './countryShapes'
 import { createEarth, sunDirection } from './earth'
@@ -114,7 +114,7 @@ export default function GlobeView({ onCountryClick, onCountryHover, globeRef: ex
     }
   }, [routeActive, globeRef])
 
-  useRouteArc(globeRef, route, globeReady, zooming, handleLandedChange)
+  useRouteFlight(globeRef, route, globeReady, zooming, handleLandedChange)
 
   // Globe controls
   useEffect(() => {
