@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Violent crime is among the highest in Latin America. Do not walk around Tegucigalpa or San Pedro Sula, avoid night travel, and use hotel taxis or taxis called by radio.",
+      "url": "https://gov.uk/foreign-travel-advice/honduras/safety-and-security"
+    },
+    {
+      "topic": "Risk areas",
+      "text": "The Bay Islands are generally safer than the mainland, but attacks happen there too. Take extra care on the north coast and near the borders.",
+      "url": "https://www.gov.uk/foreign-travel-advice/honduras/regional-risks"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 44 hours by day and 36 by night. Extra daytime hours are paid 25% more.",
+      "url": "https://www.niural.com/blog/hiring-in-honduras-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Extra salaries",
+      "text": "You get two extra salaries a year: one by the end of June and one in December.",
+      "url": "https://www.niural.com/blog/hiring-in-honduras-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 10 working days after 1 year. This grows to 20 days after 4 years.",
+      "url": "https://www.niural.com/blog/hiring-in-honduras-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Limit on foreign workers",
+      "text": "At least 90% of a company’s staff must be Honduran, with few exceptions.",
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The usual deposit is 1 or 2 months’ rent. Under the rent law, you give 60 days’ written notice to leave.",
+      "url": "https://www.globalpropertyguide.com/latin-america/honduras/Landlord-and-Tenant"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tegucigalpa",
+        "studio": null,
+        "one": 10690,
+        "three": 19220,
+        "pay": null
+      }
+    ],
+    "food": 8340,
+    "utilities": 2350,
+    "transport": 700,
+    "transport_label": "Tegucigalpa transit pass",
+    "per_usd": 26.99,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about 7,670 lempiras and three about 13,950. Prices were converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Tegucigalpa prices",
+        "url": "https://livingcost.org/cost/san-salvador/tegucigalpa"
+      },
+      {
+        "what": "Exchange rate, December 22, 2026",
+        "url": "https://www.elheraldo.hn/economia/precio-dolar-honduras-martes-22-de-diciembre-banco-central-lempira-LB32996058"
+      }
+    ]
+  }
+}

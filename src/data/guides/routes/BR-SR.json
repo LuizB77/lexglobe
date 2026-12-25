@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa to visit. Sources say 90 or 180 days, so plan for 90 and ask the officer. You pay an entry fee of about US$50 online before you travel.",
+      "url": "https://visarequirements.info/countries/brazil/suriname/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in Suriname",
+        "text": "The employer asks for it. It lasts 1 year. You must pass a basic language and society test.",
+        "url": "https://gov.sr/wp-content/uploads/2025/06/Guide-For-Immigrants.pdf"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People who will stay more than 3 months",
+        "text": "It lasts up to 2 years and can be renewed. You must show income and local health insurance.",
+        "url": "https://visaatlas.org/visas/suriname/residence-permit-other-foreigners"
+      },
+      {
+        "name": "Card for Surinamese origin (PSA)",
+        "who": "People with Surinamese family roots",
+        "text": "It lasts 5 years. You can stay up to 12 months at a time and work without a permit.",
+        "url": "https://www.riotimesonline.com/suriname-visa-residency/"
+      },
+      {
+        "name": "Married to a Surinamese",
+        "who": "Husbands and wives of Surinamese citizens",
+        "text": "You do not need a work permit. You still need a legal stay.",
+        "url": "https://gov.sr/wp-content/uploads/2025/06/Guide-For-Immigrants.pdf"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Travellers from Brazil need the certificate. If you will go to the forest, ask a doctor about malaria too.",
+      "url": "https://mundialvistos.com.br/guia_vistos/suriname/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask about the long-stay paper",
+      "text": "For more than 90 days, many people need an approval called MKV before travelling. It can take 3 months, so ask the consulate early.",
+      "url": "https://www.riotimesonline.com/suriname-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your papers certified",
+      "text": "You need a birth certificate and a police record, both legalised.",
+      "url": "https://www.riotimesonline.com/suriname-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Report to immigration",
+      "text": "People who arrive to live must report within 8 days, and ask for residence within 14.",
+      "url": "https://www.riotimesonline.com/suriname-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring the residence fee",
+      "text": "It is US$150, or the same value in local money.",
+      "url": "https://visaatlas.org/visas/suriname/residence-permit-other-foreigners"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check the home on a rainy day",
+      "text": "Look at the drainage, confirm who the owner is, and ask if you can register the address.",
+      "url": "https://www.riotimesonline.com/moving-to-suriname-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Choose a bank",
+      "text": "Accounts can be in local or foreign money. Each bank asks for different papers.",
+      "url": "https://www.riotimesonline.com/moving-to-suriname-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew early",
+      "text": "Ask at least 3 months before your residence ends.",
+      "url": "https://visaatlas.org/visas/suriname/residence-permit-other-foreigners"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent stay",
+      "text": "You can ask after at least 5 years of legal residence.",
+      "url": "https://visaatlas.org/visas/suriname/residence-permit-other-foreigners"
+    }
+  ]
+}

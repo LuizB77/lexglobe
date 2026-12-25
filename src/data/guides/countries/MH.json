@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low, but break-ins and small thefts happen.",
+      "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "All drug crimes can mean a long prison sentence and a big fine.",
+      "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are legal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 5 US dollars an hour since October 2026. It goes up to 5.25 in October 2027.",
+      "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours usually pay 50% more. You get 10 days of paid holiday a year.",
+      "url": "https://remotepeople.com/countries/marshall-islands/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "A 2026 guide says the first 8,320 dollars a year are tax-free. The rate is 8% up to 10,400 dollars and 12% above that.",
+      "url": "https://beancount.io/blog/2026/09/20/marshall-islands-wage-tax-brackets-2026-small-employer-guide"
+    },
+    {
+      "topic": "Renting",
+      "text": "Get a written contract with the rent, the deposit and how to end it. Power is often prepaid with a card.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-the-marshall-islands-a-complete-expat-guide/accommodation-in-marshall-islands-complete-guide/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Majuro",
+        "studio": null,
+        "one": 782,
+        "three": 1364,
+        "pay": null
+      }
+    ],
+    "food": 540,
+    "utilities": 326,
+    "transport": null,
+    "transport_label": "Majuro transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre. Outside it, three bedrooms cost about $1,290. Utilities are for two people and include internet. We found no monthly pass.",
+    "sources": [
+      {
+        "what": "Majuro prices, December 2026",
+        "url": "https://citycost.org/majuro/"
+      }
+    ]
+  }
+}

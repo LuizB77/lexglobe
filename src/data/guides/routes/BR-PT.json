@@ -1,0 +1,125 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. Your fingerprints and photo are recorded the first time you enter. The EU travel permit called ETIAS has not started yet.",
+      "url": "https://www.cidadaniaevisto.com.br/blog/entrada-de-brasileiros-em-portugal-2026"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job contract or offer",
+        "text": "You need a contract, a job offer or a letter of interest from the employer, plus an apostilled Federal Police certificate. As a Brazilian you do not need travel insurance or a return ticket.",
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+        "brazilOnly": true
+      },
+      {
+        "name": "Study visa",
+        "who": "Students accepted by a Portuguese institution",
+        "text": "You need proof of admission. Students admitted to a recognised university do not have to prove tuition, income or insurance.",
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf",
+        "brazilOnly": true
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "Remote workers paid from abroad",
+        "text": "Show average income over the last three months of at least four Portuguese minimum wages, which is €3,680 a month in 2026, plus your contract and proof of tax residence.",
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf",
+        "brazilOnly": true
+      },
+      {
+        "name": "Retirement or own-income visa",
+        "who": "Pensioners and people living on rents or investments",
+        "text": "Prove your pension or passive income and that you can use it in Portugal. You need enough to cover at least 12 months.",
+        "url": "https://www.vfsglobal.com/Portugal/Brazil/pdf/RESIDENCE-VISA-FOR-THE-ESTABLISHMENT-OF-RESIDENCE-OF-RELIGIOUS-RETIREES-AND-PEOPLE-LIVING-ON-INCOME-new.pdf"
+      },
+      {
+        "name": "CPLP residence permit",
+        "who": "Brazilians who already hold a residence visa",
+        "text": "The agreement between Portuguese-speaking countries lets you apply to AIMA inside Portugal for a CPLP permit. The residence visa from the consulate has to come first.",
+        "url": "https://files.diariodarepublica.pt/1s/2025/10/20400/0000900017.pdf",
+        "brazilOnly": true
+      },
+      {
+        "name": "Qualified job-search visa",
+        "who": "Specialists without a job yet",
+        "text": "The old job-search visa ended in October 2025. The new one is only for specialised skills, and applications were suspended until the government lists the professions. Check that it is open before you plan around it.",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2025-10/saiba-como-nova-lei-dos-estrangeiros-afeta-brasileiros-em-portugal"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Do not plan to switch from a tourist stay",
+      "text": "Since October 23, 2025, Brazilians can no longer enter as tourists and then apply for residence with a job contract. The visa has to be requested in Brazil.",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2025-10/saiba-como-nova-lei-dos-estrangeiros-afeta-brasileiros-em-portugal",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your Federal Police certificate",
+      "text": "It must be apostilled. The visa checklist says it is valid for 90 days, but the visa centre asks for one issued in the last 30, so request it just before you apply.",
+      "url": "https://www.vfsglobal.com/Portugal/Brazil/longstay-visa.html",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the residence visa in Brazil",
+      "text": "Use the checklist for your visa type at the VFS centre. The fee listed is R$819. Do not buy tickets before the visa is approved.",
+      "url": "https://www.vfsglobal.com/Portugal/Brazil/longstay-visa.html",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Request your PB4 health certificate",
+      "text": "It lets you use Portugal's public health system as a local would. It is free on gov.br, but can take up to 90 days, so ask early.",
+      "url": "https://www.gov.br/pt-br/servicos/obter-certificado-de-direito-a-assistencia-medica",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your tax number (NIF)",
+      "text": "Book a visit to the tax office on 217 206 707 and take your passport with the visa. It is free. Some Citizen Spaces give foreigners with a Portuguese address the tax, social security and health numbers together.",
+      "url": "https://www.gov.pt/guias/como-pedir-o-nif-e-o-niss-para-pessoas-estrangeiras-em-portugal",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your social security number (NISS)",
+      "text": "Fill in the form on the Segurança Social site with your passport, visa and proof of work. Your employer can also request it for you.",
+      "url": "https://www.gov.pt/guias/como-pedir-o-nif-e-o-niss-para-pessoas-estrangeiras-em-portugal"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your health number",
+      "text": "Ask at the health centre nearest your home. It is assigned at your first visit.",
+      "url": "https://www.gov.pt/servicos/pedir-o-numero-de-utente-do-sns"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Declare yourself a tax resident",
+      "text": "Do it within 60 days of meeting the residence test, and update your address with the tax office.",
+      "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Residir_em_Portugal/Alteracao_nao_residente_para_residente/Paginas/default.aspx"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check that your CNH counts",
+      "text": "You can drive on a valid Brazilian licence without exchanging it if you are under 60 and it was issued or renewed in the last 15 years. Driving for ride apps needs a Portuguese licence.",
+      "url": "https://www.imt-ip.pt/condutores/reconhecimento/troca-de-titulo-de-conducao-estrangeiro/cartas-de-conducao-emitidas-pelos-paises-da-ocde-e-cplp/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "File your first tax return",
+      "text": "File online between April 1 and June 30.",
+      "url": "https://www.gov.pt/guias/imposto-sobre-o-rendimento-das-pessoas-singulares-irs-em-portugal"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit before it expires",
+      "text": "AIMA sets the timing and method by permit type, so check its site well before the date on your card.",
+      "url": "https://www.gov.pt/servicos/renovar-a-autorizacao-de-residencia"
+    }
+  ]
+}

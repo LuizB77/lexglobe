@@ -1,0 +1,104 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an online visa before they travel. The single-entry tourist visa allows 30 days and costs about US$60. Apply at least 2 weeks early.",
+      "url": "https://entrybrief.com/br-passport/pk/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job offer from a company registered in Pakistan",
+        "text": "You first get up to 3 months. It can then be extended for up to 2 years.",
+        "url": "https://dgip.gov.pk/visa/categories.php"
+      },
+      {
+        "name": "Business visa",
+        "who": "People going to meetings, site visits or talks",
+        "text": "It can last up to 5 years with many entries. You cannot take a job or a local salary.",
+        "url": "https://remotepeople.com/countries/pakistan/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a school or university",
+        "text": "You need an admission letter and an approval called an NOC. Security checks come first.",
+        "url": "https://dgip.gov.pk/visa/categories.php"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husbands, wives and children of work visa holders",
+        "text": "They can come with you. To work, they need their own permission.",
+        "url": "https://remotepeople.com/countries/pakistan/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Long-term residence for investors",
+        "who": "People who invest at least US$50,000",
+        "text": "It lasts 5, 7 or 10 years. It does not lead to citizenship.",
+        "url": "https://www.jarniascyril.com/expatriation/moving-to-pakistan-as-an-expat-a-practical-guide/administrative-procedures-living-pakistan-complete-guide/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect the employer papers",
+      "text": "You need a job letter with your salary, your CV and the company registration.",
+      "url": "https://remotepeople.com/countries/pakistan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply online",
+      "text": "Use the Pakistan Online Visa System. Work visas from abroad cost about US$100 to US$200.",
+      "url": "https://remotepeople.com/countries/pakistan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your vaccines",
+      "text": "You need a yellow fever certificate if you come from a risk country. A polio certificate is needed in some cases.",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your passport stamped",
+      "text": "Check the stamp before you leave the airport. Without it, leaving the country is hard.",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask if you must register with the police",
+      "text": "Most foreigners are exempt. In Islamabad, people who stay over 30 days must register, usually within 7 days.",
+      "url": "https://remotepeople.com/countries/pakistan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 2 to 3 months of rent, and an agent may charge 1 month.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-pakistan-as-an-expat-a-practical-guide/administrative-procedures-living-pakistan-complete-guide/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "You need your passport, visa, proof of address and proof of income.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-pakistan-as-an-expat-a-practical-guide/administrative-procedures-living-pakistan-complete-guide/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a tax number",
+      "text": "You need an NTN from the tax office if you earn money there.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-pakistan-as-an-expat-a-practical-guide/administrative-procedures-living-pakistan-complete-guide/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Extend before your visa ends",
+      "text": "Apply online while your visa is still valid. The review takes about 4 weeks.",
+      "url": "https://remotepeople.com/countries/pakistan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "No common path to permanent residence",
+      "text": "Most workers stay by renewing their visa.",
+      "url": "https://remotepeople.com/countries/pakistan/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

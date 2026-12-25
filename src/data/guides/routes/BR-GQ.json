@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You must apply online and be approved before you travel.",
+      "url": "https://visarequirements.info/countries/brazil/equatorial-guinea/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and residence card",
+        "who": "People with a job offer in Equatorial Guinea",
+        "text": "You need labour ministry approval before you work. Permits cost 25,000 to 75,000 francs a year, and a 12-month residence card costs 300,000.",
+        "url": "https://visaatlas.org/visas/equatorial-guinea/work-or-residence-authority-check"
+      },
+      {
+        "name": "Self-employed permit",
+        "who": "People who work for themselves",
+        "text": "The listed fee is 75,000 francs, plus the residence card. You need your business papers.",
+        "url": "https://visaatlas.org/visas/equatorial-guinea/work-or-residence-authority-check"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands, wives and children under 18 of foreign residents",
+        "text": "Your family member must show enough housing and money. It lasts as long as their permit.",
+        "url": "https://visaatlas.org/visas/equatorial-guinea/family-study-or-long-stay-authority-check"
+      },
+      {
+        "name": "Study stay",
+        "who": "Students at a recognised school",
+        "text": "It lasts as long as your course, and you can extend it each year.",
+        "url": "https://visaatlas.org/visas/equatorial-guinea/family-study-or-long-stay-authority-check"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa",
+      "text": "It costs US$75 with the service fee and takes up to 72 hours. You need three months of stamped bank statements and a return ticket.",
+      "url": "https://visaatlas.org/visas/equatorial-guinea/tourist-evisa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Everyone needs one. Get the vaccine at least 10 days before you travel.",
+      "url": "https://mundialvistos.com.br/guia_vistos/guine-equatorial/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have a blank page.",
+      "url": "https://visaatlas.org/visas/equatorial-guinea/tourist-evisa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Print your visa approval",
+      "text": "You must show it on arrival. Check that your airport accepts the online visa, because sources disagree about Bata.",
+      "url": "https://visaatlas.org/visas/equatorial-guinea/tourist-evisa",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your passport stamped",
+      "text": "Make sure the officer adds the visa and the stamp. Mistakes have caused delays and threats of detention.",
+      "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your work permission",
+      "text": "A tourist or business visa does not let you do paid work.",
+      "url": "https://visaatlas.org/visas/equatorial-guinea/work-or-residence-authority-check"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about staying more than 90 days",
+      "text": "You must apply at a local police station.",
+      "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/entry-requirements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your residence card",
+      "text": "The listed renewal fee is 200,000 francs. These permits do not lead to permanent residence.",
+      "url": "https://visaatlas.org/visas/equatorial-guinea/family-study-or-long-stay-authority-check"
+    }
+  ]
+}

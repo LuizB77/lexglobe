@@ -1,0 +1,2087 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/andora",
+   "checked": "2026-10-09",
+   "for": [
+    "AD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days within a period of 6 months.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ujedinjeni-arapski-emirati",
+   "checked": "2026-10-09",
+   "for": [
+    "AE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/avganistan",
+   "checked": "2026-10-09",
+   "for": [
+    "AF"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days within a period of 180 days.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/antigva-i-barbuda",
+   "checked": "2026-10-09",
+   "for": [
+    "AG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/albanija",
+   "checked": "2026-10-09",
+   "for": [
+    "AL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a period of 180 days from the date of entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/jermenija",
+   "checked": "2026-10-09",
+   "for": [
+    "AM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/angola",
+   "checked": "2026-10-09",
+   "for": [
+    "AO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for tourist visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/argentina",
+   "checked": "2026-10-09",
+   "for": [
+    "AR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/austrija",
+   "checked": "2026-10-09",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/australija",
+   "checked": "2026-10-09",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "Serbia's Ministry of Foreign Affairs says that for holders of ordinary passports and other travel documents \"No visas required for visits of up to 9o days, within period of 180 days\", as the page writes the figure.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/azerbejdzan",
+   "checked": "2026-10-09",
+   "for": [
+    "AZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/bosna-i-hercegovina",
+   "checked": "2026-10-09",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 30 days within a period of one year.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/barbados",
+   "checked": "2026-10-03",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/banglades",
+   "checked": "2026-10-09",
+   "for": [
+    "BD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/belgija",
+   "checked": "2026-10-09",
+   "for": [
+    "BE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/burkina-faso",
+   "checked": "2026-10-09",
+   "for": [
+    "BF"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/bugarska",
+   "checked": "2026-10-09",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/bahrein",
+   "checked": "2026-10-09",
+   "for": [
+    "BH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/burundi",
+   "checked": "2026-10-09",
+   "for": [
+    "BI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/benin",
+   "checked": "2026-10-09",
+   "for": [
+    "BJ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/brunej-darusalam",
+   "checked": "2026-10-09",
+   "for": [
+    "BN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/bolivija",
+   "checked": "2026-10-09",
+   "for": [
+    "BO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/brazil",
+   "checked": "2026-10-09",
+   "for": [
+    "BR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 30 days within a period of one year.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/bahami",
+   "checked": "2026-10-03",
+   "for": [
+    "BS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/butan",
+   "checked": "2026-10-09",
+   "for": [
+    "BT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/bocvana",
+   "checked": "2026-10-09",
+   "for": [
+    "BW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/belorusija",
+   "checked": "2026-10-07",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/belize",
+   "checked": "2026-10-09",
+   "for": [
+    "BZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kanada",
+   "checked": "2026-10-09",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kongo-demokratska-republika",
+   "checked": "2026-10-09",
+   "for": [
+    "CD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/centralnoafricka-republika",
+   "checked": "2026-10-09",
+   "for": [
+    "CF"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kongo-republika",
+   "checked": "2026-10-09",
+   "for": [
+    "CG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/svajcarska",
+   "checked": "2026-10-09",
+   "for": [
+    "CH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kot-d-ivoar",
+   "checked": "2026-10-09",
+   "for": [
+    "CI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/cile",
+   "checked": "2026-10-09",
+   "for": [
+    "CL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kamerun",
+   "checked": "2026-10-09",
+   "for": [
+    "CM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kina",
+   "checked": "2026-10-07",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 30 days within a period of one year.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kolumbija",
+   "checked": "2026-10-03",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kostarika",
+   "checked": "2026-10-09",
+   "for": [
+    "CR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kuba",
+   "checked": "2026-10-03",
+   "for": [
+    "CU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kabo-verde",
+   "checked": "2026-10-09",
+   "for": [
+    "CV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kipar",
+   "checked": "2026-10-09",
+   "for": [
+    "CY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ceska",
+   "checked": "2026-10-09",
+   "for": [
+    "CZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/nemacka",
+   "checked": "2026-10-09",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/dzibuti",
+   "checked": "2026-10-09",
+   "for": [
+    "DJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/danska",
+   "checked": "2026-10-09",
+   "for": [
+    "DK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/dominika",
+   "checked": "2026-10-03",
+   "for": [
+    "DM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/dominikanska-republika",
+   "checked": "2026-10-09",
+   "for": [
+    "DO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/alzir",
+   "checked": "2026-10-09",
+   "for": [
+    "DZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ekvador",
+   "checked": "2026-10-03",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/estonija",
+   "checked": "2026-10-09",
+   "for": [
+    "EE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/egipat",
+   "checked": "2026-10-09",
+   "for": [
+    "EG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/eritreja",
+   "checked": "2026-10-09",
+   "for": [
+    "ER"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/spanija",
+   "checked": "2026-10-09",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/etiopija",
+   "checked": "2026-10-09",
+   "for": [
+    "ET"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/finska",
+   "checked": "2026-10-09",
+   "for": [
+    "FI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/fidzi",
+   "checked": "2026-10-09",
+   "for": [
+    "FJ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/micronesia",
+   "checked": "2026-10-09",
+   "for": [
+    "FM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/francuska",
+   "checked": "2026-10-09",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gabon",
+   "checked": "2026-10-09",
+   "for": [
+    "GA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ujedinjeno-kraljevstvo",
+   "checked": "2026-10-09",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/grenada",
+   "checked": "2026-10-03",
+   "for": [
+    "GD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a period of 180 days from the date of entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gruzija",
+   "checked": "2026-10-09",
+   "for": [
+    "GE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gana",
+   "checked": "2026-10-09",
+   "for": [
+    "GH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gambija",
+   "checked": "2026-10-09",
+   "for": [
+    "GM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gvineja-republika",
+   "checked": "2026-10-09",
+   "for": [
+    "GN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ekvatorijalna-gvineja",
+   "checked": "2026-10-09",
+   "for": [
+    "GQ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/grcka",
+   "checked": "2026-10-09",
+   "for": [
+    "GR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gvatemala",
+   "checked": "2026-10-09",
+   "for": [
+    "GT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gvineja-bisao",
+   "checked": "2026-10-09",
+   "for": [
+    "GW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/gvajana",
+   "checked": "2026-10-09",
+   "for": [
+    "GY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kina",
+   "checked": "2026-10-03",
+   "for": [
+    "HK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/honduras",
+   "checked": "2026-10-09",
+   "for": [
+    "HN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/hrvatska",
+   "checked": "2026-10-09",
+   "for": [
+    "HR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/haiti",
+   "checked": "2026-10-09",
+   "for": [
+    "HT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/madjarska",
+   "checked": "2026-10-09",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 30 days within a period of one year.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/indonezija",
+   "checked": "2026-10-03",
+   "for": [
+    "ID"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/irska",
+   "checked": "2026-10-09",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/izrael",
+   "checked": "2026-10-09",
+   "for": [
+    "IL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/indija",
+   "checked": "2026-10-09",
+   "for": [
+    "IN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/irak",
+   "checked": "2026-10-09",
+   "for": [
+    "IQ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/iran",
+   "checked": "2026-10-09",
+   "for": [
+    "IR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/island",
+   "checked": "2026-10-09",
+   "for": [
+    "IS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/italija",
+   "checked": "2026-10-09",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 30 days within a period of one year.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/jamajka",
+   "checked": "2026-10-03",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/jordan",
+   "checked": "2026-10-09",
+   "for": [
+    "JO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/japan",
+   "checked": "2026-10-09",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kenija",
+   "checked": "2026-10-09",
+   "for": [
+    "KE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kirgiska-republika",
+   "checked": "2026-10-03",
+   "for": [
+    "KG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kambodza",
+   "checked": "2026-10-09",
+   "for": [
+    "KH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kiribati",
+   "checked": "2026-10-09",
+   "for": [
+    "KI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/unija-komora",
+   "checked": "2026-10-09",
+   "for": [
+    "KM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sent-kits-i-nevis",
+   "checked": "2026-10-03",
+   "for": [
+    "KN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/korea-dpr",
+   "checked": "2026-10-09",
+   "for": [
+    "KP"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/koreja-republika",
+   "checked": "2026-10-09",
+   "for": [
+    "KR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kuvajt",
+   "checked": "2026-10-03",
+   "for": [
+    "KW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kazahstan",
+   "checked": "2026-10-07",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/laos",
+   "checked": "2026-10-09",
+   "for": [
+    "LA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/liban",
+   "checked": "2026-10-09",
+   "for": [
+    "LB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days within a period of 180 days.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sveta-lucija",
+   "checked": "2026-10-09",
+   "for": [
+    "LC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/lihtenstajn",
+   "checked": "2026-10-09",
+   "for": [
+    "LI"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sri-lanka",
+   "checked": "2026-10-09",
+   "for": [
+    "LK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/liberija",
+   "checked": "2026-10-09",
+   "for": [
+    "LR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/lesoto",
+   "checked": "2026-10-09",
+   "for": [
+    "LS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/litvanija",
+   "checked": "2026-10-09",
+   "for": [
+    "LT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/luksemburg",
+   "checked": "2026-10-09",
+   "for": [
+    "LU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/letonija",
+   "checked": "2026-10-09",
+   "for": [
+    "LV"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/libija",
+   "checked": "2026-10-09",
+   "for": [
+    "LY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/maroko",
+   "checked": "2026-10-09",
+   "for": [
+    "MA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/monako",
+   "checked": "2026-10-09",
+   "for": [
+    "MC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry (biometric passports only).",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/moldavija",
+   "checked": "2026-10-09",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/crna-gora",
+   "checked": "2026-10-09",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/madagaskar",
+   "checked": "2026-10-09",
+   "for": [
+    "MG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/marshall-islands",
+   "checked": "2026-10-09",
+   "for": [
+    "MH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/severna-makedonija",
+   "checked": "2026-10-09",
+   "for": [
+    "MK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/mali",
+   "checked": "2026-10-09",
+   "for": [
+    "ML"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/mjanmar",
+   "checked": "2026-10-09",
+   "for": [
+    "MM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/mongolija",
+   "checked": "2026-10-03",
+   "for": [
+    "MN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/kina",
+   "checked": "2026-10-03",
+   "for": [
+    "MO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/mauritania",
+   "checked": "2026-10-09",
+   "for": [
+    "MR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/malta",
+   "checked": "2026-10-09",
+   "for": [
+    "MT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/mauritius",
+   "checked": "2026-10-09",
+   "for": [
+    "MU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/maldives",
+   "checked": "2026-10-09",
+   "for": [
+    "MV"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/malavi",
+   "checked": "2026-10-09",
+   "for": [
+    "MW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/meksiko",
+   "checked": "2026-10-09",
+   "for": [
+    "MX"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/malezija",
+   "checked": "2026-10-03",
+   "for": [
+    "MY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/mozambik",
+   "checked": "2026-10-09",
+   "for": [
+    "MZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/namibija",
+   "checked": "2026-10-09",
+   "for": [
+    "NA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/niger",
+   "checked": "2026-10-09",
+   "for": [
+    "NE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/nigerija",
+   "checked": "2026-10-09",
+   "for": [
+    "NG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/nikaragva",
+   "checked": "2026-10-09",
+   "for": [
+    "NI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/holandija",
+   "checked": "2026-10-09",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/norveska",
+   "checked": "2026-10-09",
+   "for": [
+    "NO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/nepal",
+   "checked": "2026-10-09",
+   "for": [
+    "NP"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/nauru",
+   "checked": "2026-10-09",
+   "for": [
+    "NR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/novi-zeland",
+   "checked": "2026-10-09",
+   "for": [
+    "NZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/oman",
+   "checked": "2026-10-03",
+   "for": [
+    "OM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days within a period of 180 days.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/panama",
+   "checked": "2026-10-09",
+   "for": [
+    "PA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days within a period of 6 months.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/peru",
+   "checked": "2026-10-09",
+   "for": [
+    "PE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/papua-nova-gvineja",
+   "checked": "2026-10-09",
+   "for": [
+    "PG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/filipini",
+   "checked": "2026-10-09",
+   "for": [
+    "PH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/pakistan",
+   "checked": "2026-10-09",
+   "for": [
+    "PK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/poljska",
+   "checked": "2026-10-09",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/palestina",
+   "checked": "2026-10-09",
+   "for": [
+    "PS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/portugalija",
+   "checked": "2026-10-09",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/palau",
+   "checked": "2026-10-03",
+   "for": [
+    "PW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 30 days within a period of one year.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/paragvaj",
+   "checked": "2026-10-03",
+   "for": [
+    "PY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/katar",
+   "checked": "2026-10-03",
+   "for": [
+    "QA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/rumunija",
+   "checked": "2026-10-09",
+   "for": [
+    "RO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ruska-federacija",
+   "checked": "2026-10-07",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ruanda",
+   "checked": "2026-10-09",
+   "for": [
+    "RW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/saudijska-arabija",
+   "checked": "2026-10-03",
+   "for": [
+    "SA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/solomonova-ostrva",
+   "checked": "2026-10-09",
+   "for": [
+    "SB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sejseli",
+   "checked": "2026-10-09",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sudan",
+   "checked": "2026-10-09",
+   "for": [
+    "SD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/svedska",
+   "checked": "2026-10-09",
+   "for": [
+    "SE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/singapur",
+   "checked": "2026-10-09",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/slovenija",
+   "checked": "2026-10-09",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/slovacka",
+   "checked": "2026-10-09",
+   "for": [
+    "SK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sijera-leone",
+   "checked": "2026-10-09",
+   "for": [
+    "SL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/san-marino",
+   "checked": "2026-10-09",
+   "for": [
+    "SM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/senegal",
+   "checked": "2026-10-09",
+   "for": [
+    "SN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/somalija",
+   "checked": "2026-10-09",
+   "for": [
+    "SO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/surinam",
+   "checked": "2026-10-03",
+   "for": [
+    "SR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/juzni-sudan",
+   "checked": "2026-10-09",
+   "for": [
+    "SS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sao-tome-i-prinsipe",
+   "checked": "2026-10-09",
+   "for": [
+    "ST"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/el-salvador",
+   "checked": "2026-10-09",
+   "for": [
+    "SV"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sirija",
+   "checked": "2026-10-09",
+   "for": [
+    "SY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/esvatini",
+   "checked": "2026-10-09",
+   "for": [
+    "SZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/cad",
+   "checked": "2026-10-09",
+   "for": [
+    "TD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/togo",
+   "checked": "2026-10-09",
+   "for": [
+    "TG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/tajland",
+   "checked": "2026-10-09",
+   "for": [
+    "TH"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/tadzikistan",
+   "checked": "2026-10-09",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/istocni-timor",
+   "checked": "2026-10-09",
+   "for": [
+    "TL"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/turkmenistan",
+   "checked": "2026-10-09",
+   "for": [
+    "TM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/tunis",
+   "checked": "2026-10-09",
+   "for": [
+    "TN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/tonga",
+   "checked": "2026-10-09",
+   "for": [
+    "TO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/turska",
+   "checked": "2026-10-09",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/trinidad-i-tobago",
+   "checked": "2026-10-09",
+   "for": [
+    "TT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days within a period of 180 days.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/tuvalu",
+   "checked": "2026-10-09",
+   "for": [
+    "TV"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Taiwan's Bureau of Consular Affairs says that under Serbian government rules, holders of Republic of China passports must apply for a Serbian visa in advance, with or without an EU residence permit, a US residence permit (green card) or a visa, whether entering, transiting or changing planes in Serbia.",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-202-6687c-02-1.html",
+   "checked": "2026-10-08",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/tanzanija",
+   "checked": "2026-10-09",
+   "for": [
+    "TZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days within a period of 180 days.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/ukrajina",
+   "checked": "2026-10-09",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/uganda",
+   "checked": "2026-10-09",
+   "for": [
+    "UG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sjedinjene-americke-drzave",
+   "checked": "2026-10-09",
+   "for": [
+    "US"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in a 6-month period starting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/urugvaj",
+   "checked": "2026-10-09",
+   "for": [
+    "UY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/uzbekistan-republika",
+   "checked": "2026-10-09",
+   "for": [
+    "UZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sveta-stolica",
+   "checked": "2026-10-09",
+   "for": [
+    "VA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 30 days within a period of one year.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/sveti-vinsent-i-grenadini",
+   "checked": "2026-10-03",
+   "for": [
+    "VC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Serbia's Ministry of Foreign Affairs says holders of ordinary passports need no visa for visits of up to 90 days in 180 days counting from the date of first entry.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/venecuela",
+   "checked": "2026-10-09",
+   "for": [
+    "VE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/vijetnam",
+   "checked": "2026-10-09",
+   "for": [
+    "VN"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/vanuatu",
+   "checked": "2026-10-09",
+   "for": [
+    "VU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/samoa",
+   "checked": "2026-10-09",
+   "for": [
+    "WS"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime",
+   "checked": "2026-10-03",
+   "for": [
+    "XK"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/jemen",
+   "checked": "2026-10-09",
+   "for": [
+    "YE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/juzna-afrika",
+   "checked": "2026-10-09",
+   "for": [
+    "ZA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/zambija",
+   "checked": "2026-10-09",
+   "for": [
+    "ZM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-stay visa (Visa C)"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-regime/zimbabve",
+   "checked": "2026-10-09",
+   "for": [
+    "ZW"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay: 50 EUR per day.",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/general-entry-requirements"
+  }
+ ]
+}

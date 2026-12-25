@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. Get it online or from the embassy in Brasília. Some sites say you can get it on arrival, but do not count on it.",
+      "url": "https://mundialvistos.com.br/guia_vistos/guine-bissau/"
+    },
+    "paths": [
+      {
+        "name": "Work contract approval",
+        "who": "People with an employer in Guinea-Bissau",
+        "text": "Your employer files the contract. If there is no answer in 30 days, it counts as approved. A new job needs a new request.",
+        "url": "https://remotepeople.com/countries/guinea-bissau/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Visa with several entries",
+        "who": "People who travel there often",
+        "text": "It can last 3 months, 6 months or one year. One guide lists about 73, 91 and 103 euros.",
+        "url": "https://visaatlas.org/visas/guinea-bissau/multiple-or-long-stay-biometric-visa"
+      },
+      {
+        "name": "Permit to work for yourself",
+        "who": "People who work alone or in a profession",
+        "text": "Ask the labour ministry which papers you need, because prices are not published.",
+        "url": "https://remotepeople.com/countries/guinea-bissau/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever vaccine",
+      "text": "You need it at least 10 days before you travel. Bring the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/guine-bissau/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Arrange your visa first",
+      "text": "Ask the embassy in Brasília if you should apply there or online.",
+      "url": "https://mundialvistos.com.br/guia_vistos/guine-bissau/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, diplomas, a police record and a medical certificate. The form is in Portuguese.",
+      "url": "https://remotepeople.com/countries/guinea-bissau/employer-of-record/work-visa-permit/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Print your visa confirmation",
+      "text": "The airline and the border officers will ask for it.",
+      "url": "https://visaatlas.org/visas/guinea-bissau/multiple-or-long-stay-biometric-visa"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "The rules on goods are strict. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register with immigration",
+      "text": "You need a residence authorisation linked to your work permit.",
+      "url": "https://remotepeople.com/countries/guinea-bissau/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "Roads are poor, so avoid driving at night, and take care in the rainy season from June to October.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask about permanent residence",
+      "text": "It may be possible after five years. Each case is decided on its own.",
+      "url": "https://remotepeople.com/countries/guinea-bissau/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

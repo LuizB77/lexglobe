@@ -1,0 +1,66 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "Each region sets its own. In Metro Manila it was 695 pesos a day in July 2025, so check for a newer amount.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 8 hours a day and 48 a week. Overtime pays 25% more on normal days.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "The law gives only 5 days a year, after your first year. Ask for more in your contract.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-employment-terms-and-conditions"
+    },
+    {
+      "topic": "13th salary",
+      "text": "Regular staff get an extra month of basic pay by December 24. It is smaller if you did not work the full year.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first 250,000 pesos a year are free of tax. The highest rate is 35%.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "For cheaper homes covered by the rent law, the limit is 2 months’ deposit and 1 month in advance. Others may ask for more.",
+      "url": "https://www.expatfocus.com/philippines/guide/philippines-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Manila",
+        "studio": null,
+        "one": 32000,
+        "three": 110000,
+        "pay": null
+      }
+    ],
+    "food": 14000,
+    "utilities": 8800,
+    "transport": 900,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 64.14,
+    "note": "Rents are for the centre in February 2026. Outside it, one bedroom costs about 16,000 pesos and three about 44,000. Food and transport were converted from British pounds. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Manila rents and bills, February 2026",
+        "url": "https://expatarrivals.com/asia-pacific/philippines/cost-living-philippines"
+      },
+      {
+        "what": "Food and transport, 2026",
+        "url": "https://wise.com/gb/cost-of-living/philippines/manila"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

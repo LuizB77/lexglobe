@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a visa when they land. It costs JOD 40, about US$56, and lets you stay up to 30 days.",
+      "url": "https://entrybrief.com/br-passport/jo/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People with a job offer in Jordan",
+        "text": "Your employer gets a work permit first, usually for 1 year. You then need a residence permit too.",
+        "url": "https://remotepeople.com/countries/jordan/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Live on your savings",
+        "who": "People with JOD 20,000 in a Jordanian bank",
+        "text": "JOD 10,000 is enough if you also own a home there. It lasts 1 year and can be renewed. To work, you need a separate approval.",
+        "url": "https://visaatlas.org/visas/jordan/self-funded-residency"
+      },
+      {
+        "name": "Property buyers",
+        "who": "People who buy a home worth at least JOD 150,000",
+        "text": "It lasts 5 years and can be renewed. In the capital area, the minimum is higher.",
+        "url": "https://visaatlas.org/visas/jordan"
+      },
+      {
+        "name": "Family residence",
+        "who": "Family of a Jordanian or of a foreigner with a yearly permit",
+        "text": "It normally lasts 1 year. To work, you need a separate permit.",
+        "url": "https://visaatlas.org/visas/jordan/family-residency"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students at a Jordanian school or university",
+        "text": "The school applies for you. It lasts 1 year at a time.",
+        "url": "https://visaatlas.org/visas/jordan"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply before you travel to work or study",
+      "text": "You need the right visa in advance. You ask for it online.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your vaccine certificate",
+      "text": "You need a yellow fever certificate when you arrive from Brazil.",
+      "url": "https://entrybrief.com/br-passport/jo/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Look at the Jordan Pass",
+      "text": "If you visit for at least 3 nights, it includes the visa fee and entry to Petra.",
+      "url": "https://mundialvistos.com.br/guia_vistos/jordania/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with the police",
+      "text": "If you stay more than 14 days, check if you must register. Tourists are exempt. The fine is JOD 200.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Do the health test",
+      "text": "You need an HIV test if you stay more than 30 days. The certificate costs JOD 20.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for the rent",
+      "text": "Most contracts last 1 year. Landlords often want the full year paid at the start.",
+      "url": "https://www.expatarrivals.com/middle-east/jordan/accommodation-jordan"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your social security",
+      "text": "You pay 7.5% of your salary, and your employer pays 14.25%.",
+      "url": "https://www.playroll.com/global-hiring-guides/jordan"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "Late renewal can cost JOD 90 a month.",
+      "url": "https://visaatlas.org/visas/jordan/self-funded-residency"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "After ten years",
+      "text": "Foreigners with 10 years of legal residence can ask for a 5-year permit.",
+      "url": "https://visaatlas.org/visas/jordan/family-residency"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Violent crime is high and can happen in tourist areas. Avoid public buses. Use Uber, a hotel taxi or a taxi called by radio, and never stop one on the street.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security"
+    },
+    {
+      "topic": "Carry your ID",
+      "text": "The law says you must carry ID. A copy of your passport photo page is usually accepted.",
+      "url": "https://www.gov.uk/foreign-travel-advice/guatemala/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "In 2026 it is 4,252 quetzales a month in Guatemala department and 4,067 elsewhere, for most jobs.",
+      "url": "https://www.niural.com/blog/hiring-in-guatemala-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 44 paid hours a week in most jobs. Extra hours are paid at 150%.",
+      "url": "https://www.niural.com/blog/hiring-in-guatemala-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Holiday and extra pay",
+      "text": "You get 15 working days of holiday, and two extra salaries: one in July and one at the end of the year.",
+      "url": "https://www.niural.com/blog/hiring-in-guatemala-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Guatemala taxes only income earned there. Employees pay 5% up to 300,000 quetzales a year, and 7% above that.",
+      "url": "https://www.riotimesonline.com/moving-to-guatemala-2026/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Plan for one month’s deposit and one month in advance. Some agencies ask for a local guarantor.",
+      "url": "https://livinginguatemala.com/guides/renting-an-apartment-in-guatemala-as-a-foreigner/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Guatemala City",
+        "studio": null,
+        "one": 6307,
+        "three": 11803,
+        "pay": null
+      },
+      {
+        "name": "Antigua",
+        "studio": null,
+        "one": 6700,
+        "three": 14501,
+        "pay": null
+      }
+    ],
+    "food": 1960,
+    "utilities": 927,
+    "transport": 140,
+    "transport_label": "Guatemala City transit pass",
+    "per_usd": 7.628,
+    "note": "Rents are for the centre in 2026. Outside it, in Guatemala City, one bedroom costs about 4,156 quetzales and three about 6,249. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Guatemala City rent and utilities, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-guatemala-city-expats-2026/"
+      },
+      {
+        "what": "Antigua rent, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-antigua-guatemala-expats-2026/"
+      },
+      {
+        "what": "Transit pass",
+        "url": "https://livingcost.org/cost/guatemala-city/panama-city"
+      },
+      {
+        "what": "Food in Guatemala, 2026",
+        "url": "https://citycost.org/guatemala/"
+      }
+    ]
+  }
+}

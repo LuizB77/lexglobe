@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an e-visa before travelling. It is a tourist visa for 30 days, and sources disagree about whether you can extend it. Have at least 6 months left on your passport.",
+      "url": "https://entrybrief.com/br-passport/cu/"
+    },
+    "paths": [
+      {
+        "name": "Work visa (D-2)",
+        "who": "People hired by a Cuban body or an approved foreign company",
+        "text": "The employer usually asks for the permit. The visa lasts as long as the contract.",
+        "url": "https://www.rivermate.com/guides/cuba/work-permits-and-visas"
+      },
+      {
+        "name": "Study residence",
+        "who": "People enrolled in a course in Cuba",
+        "text": "You must show proof of enrolment.",
+        "url": "https://www.expatfocus.com/?p=25272"
+      },
+      {
+        "name": "Family visit visa (A-2)",
+        "who": "Close family of a Cuban who lives in Cuba",
+        "text": "Close relatives can get up to 180 days, and extend once. The visa costs about US$75, plus US$30 for the service.",
+        "url": "https://visaatlas.org/visas/cuba/family-visa-a2"
+      },
+      {
+        "name": "Permanent residence by family",
+        "who": "Husband, wife, parents or children of a Cuban",
+        "text": "They can ask directly. Other foreigners need special approval.",
+        "url": "https://www.expatfocus.com/?p=25272"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the D’Viajeros form",
+      "text": "It is required. Do it online, ideally in the 72 hours before your flight. You get a QR code to show on arrival.",
+      "url": "https://mundialvistos.com.br/guia_vistos/cuba/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the right visa first",
+      "text": "You cannot change from a tourist visit to residence.",
+      "url": "https://www.expatfocus.com/?p=25272"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pack your yellow fever certificate",
+      "text": "It is not officially required for Brazilians, but carrying it is recommended.",
+      "url": "https://mundialvistos.com.br/guia_vistos/cuba/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register if you came to live",
+      "text": "People with a long-stay visa register with immigration within 72 hours. Bring your visa, a medical certificate and your address.",
+      "url": "https://www.expatfocus.com/?p=25272"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your identity card",
+      "text": "You receive a Cuban card after you register.",
+      "url": "https://www.expatfocus.com/?p=25272"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Put the rent in writing",
+      "text": "The deposit is usually 1 or 2 months. Contracts are in Spanish. Keep every receipt.",
+      "url": "https://www.expatfocus.com/cuba/guide/cuba-finding-property-to-rent"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Know the new permanent residence rule",
+      "text": "Since November 1, 2026, each foreigner who asks must pay US$1,000. You do not get it back, even if the answer is no.",
+      "url": "https://www.directoriocubano.info/cuba/desde-ahora-cuba-deposito-residencia-permanente-extranjeros/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Know when you count as a resident",
+      "text": "Under the new law, more than 180 days a year in Cuba can make you a resident.",
+      "url": "https://www.directoriocubano.info/acontecer/cuba-publica-nuevas-leyes-de-migracion-extranjeria-y-ciudadania-que-cambia-para-residentes-y-emigrados/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your residence",
+      "text": "Temporary residence usually lasts up to 2 years and can be renewed.",
+      "url": "https://www.expatfocus.com/?p=25272"
+    }
+  ]
+}

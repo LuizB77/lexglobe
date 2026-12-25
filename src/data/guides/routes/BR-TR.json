@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. Your passport must be valid for at least 6 months.",
+      "url": "https://mundialvistos.com.br/guia_vistos/turquia/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Turkey",
+        "text": "The first permit lasts up to 1 year and is tied to one employer. The company usually needs 5 Turkish workers for each foreigner.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice"
+      },
+      {
+        "name": "Tech visa",
+        "who": "Technology founders and talents",
+        "text": "It is by invitation and lasts up to 3 years. You do not need to hire Turkish workers.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice"
+      },
+      {
+        "name": "Student permit",
+        "who": "People enrolled at a recognised school or university",
+        "text": "It lets you live there while you study, but it does not give you free access to work.",
+        "url": "https://dda-realestate.com/turkey/posts/types-of-residence-permits-in-turkey-and-how-to-obtain-them-in-2026-a-complete-guide-for-foreigners"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husband, wife and children under 18 of a legal resident",
+        "text": "It does not allow work. After 6 months, you can apply for a work permit from inside Turkey.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice"
+      },
+      {
+        "name": "Short-term permit",
+        "who": "People who want to stay longer or own a home there",
+        "text": "You must explain why you want to stay and show your money. Owning a home does not guarantee approval.",
+        "url": "https://dda-realestate.com/turkey/posts/types-of-residence-permits-in-turkey-and-how-to-obtain-them-in-2026-a-complete-guide-for-foreigners"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Do not plan on the digital nomad visa",
+      "text": "When it launched, Brazil was not on the list of accepted countries. Ask the Turkish consulate if that has changed.",
+      "url": "https://assets.ey.com/content/dam/ey-sites/ey-com/tr_tr/pdf/ey-tr-turkiye-new-digital-nomad-visa.pdf",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check that the company qualifies",
+      "text": "It needs at least 5 full-time Turkish employees and 500,000 lira in paid capital.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for work at the consulate",
+      "text": "From Brazil, work permit requests start at a Turkish consulate. You can only apply inside Turkey with a residence permit of at least 6 months.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "You have 20 working days from when you arrive or get your residence permit.",
+      "url": "https://www.gov.uk/guidance/living-in-turkey"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Budget for the agent",
+      "text": "An official guide puts the agent’s fee at 10% of the yearly rent, plus tax. Renting from the owner has no fee.",
+      "url": "https://en.goc.gov.tr/kurumlar/en.goc/Brosurler/4_BARINMA_BROSURU_ENG-2.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "You can join the general public insurance only after 1 year of living there. Before that, get private cover unless your employer registers you for social security.",
+      "url": "https://www.gov.uk/guidance/living-in-turkey"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Have the lease notarised",
+      "text": "This is not always asked for, but it is strongly recommended. The Turkish text is the one that counts.",
+      "url": "https://www.expatfocus.com/?p=24205"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Exchange your driving licence",
+      "text": "Do it within 6 months of becoming a resident. You need a Turkish translation and an eye exam.",
+      "url": "https://www.expatfocus.com/turkey/guide/turkey-driving-licenses"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Be careful when changing jobs",
+      "text": "A new employer means a new permit, and you start again with a 1-year limit.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/turkey/law-and-practice"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Belgium and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Single permit for highly skilled workers",
+        "who": "People with a qualified job offer",
+        "text": "The minimum pay depends on the region. For 2027 it is €50,278 a year in Flanders, €54,709 in Wallonia and about €4,015 a month in Brussels. Some workers under 30 need less.",
+        "url": "https://multischolar.com/belgium-work-visa-salary-2027-eu-blue-card-thresholds/"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "For 2027 the pay must be at least €65,362 a year in Flanders, €70,741 in Wallonia or €5,148 a month in Brussels.",
+        "url": "https://multischolar.com/belgium-work-visa-salary-2027-eu-blue-card-thresholds/"
+      },
+      {
+        "name": "Student visa",
+        "who": "People enrolled in full-time higher education",
+        "text": "For 2026-27, show €1,062 a month, or about €12,700 for the year.",
+        "url": "https://www.belganewsagency.eu/higher-financial-threshold-for-non-eu-students-seeking-belgian-study-visas"
+      },
+      {
+        "name": "Family visa",
+        "who": "Partners and children of people living in Belgium",
+        "text": "The person in Belgium needs to earn about €2,300 a month, plus 10% for each extra dependant. Partners must be at least 21.",
+        "url": "https://www.brusselstimes.com/1710159/belgium-cracks-down-on-family-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check which region your job is in",
+      "text": "Flanders, Wallonia and Brussels each set their own minimum pay. New amounts apply from January 1, 2027, and Brussels still had to confirm its own.",
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-312.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Legalise your documents early",
+      "text": "Start about 2 months before you move. You may need your birth and marriage certificates and criminal record.",
+      "url": "https://housinganywhere.com/Belgium/moving-to-belgium"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Students: prove a full year of money",
+      "text": "The amount went up from €835 to €1,062 a month for 2026-27.",
+      "url": "https://www.belganewsagency.eu/higher-financial-threshold-for-non-eu-students-seeking-belgian-study-visas"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register at the town hall",
+      "text": "Go to your local commune within 8 days of arriving.",
+      "url": "https://housinganywhere.com/Belgium/moving-to-belgium"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join a health insurance fund",
+      "text": "Do it as soon as you have registered, because cover is compulsory.",
+      "url": "https://housinganywhere.com/Belgium/moving-to-belgium"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about your driving licence",
+      "text": "In Brussels you can request an exchange after 185 days of registration, if your country is recognised. It costs about €43 and takes around 2 months.",
+      "url": "https://www.brussels.be/non-european-driving-licence-exchange"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "File your tax return",
+      "text": "It opens at the end of April. In most cases paper returns are due in June and online ones in July.",
+      "url": "https://www.expatica.com/be/finance/taxes/expat-tax-incentives-belgium-103422/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Working as a student",
+      "text": "You can work up to 20 hours a week in term time and without a limit in school holidays. Graduates can ask to stay up to 12 more months to find a job or start a company.",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en"
+    }
+  ]
+}

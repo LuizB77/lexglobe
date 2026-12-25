@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa for Mauritius. You can stay up to 90 days as a tourist.",
+      "url": "https://entrybrief.com/br-passport/mu/"
+    },
+    "paths": [
+      {
+        "name": "Premium visa",
+        "who": "Remote workers and retired people with income from abroad",
+        "text": "You need US$1,500 a month for each adult and US$500 for each child. It is free, lasts up to one year and can be renewed.",
+        "url": "https://visaatlas.org/visas/mauritius/premium-visa"
+      },
+      {
+        "name": "Occupation permit for workers",
+        "who": "People with a job offer in Mauritius",
+        "text": "The job must pay at least 50,000 rupees a month. It lasts as long as your contract, up to 10 years.",
+        "url": "https://visaatlas.org/visas/mauritius/occupation-permit-professional"
+      },
+      {
+        "name": "Occupation permit for investors",
+        "who": "People who start and run a business in Mauritius",
+        "text": "It covers both work and residence, and it can lead to permanent residence.",
+        "url": "https://visaatlas.org/visas/mauritius"
+      },
+      {
+        "name": "Self-employed permit",
+        "who": "People who offer a professional service alone",
+        "text": "It covers both work and residence. You do not need a sponsor.",
+        "url": "https://visaatlas.org/visas/mauritius"
+      },
+      {
+        "name": "Retired residence permit",
+        "who": "People aged 50 or over with regular income",
+        "text": "You must send your income to Mauritius. It can lead to permanent residence.",
+        "url": "https://visaatlas.org/visas/mauritius"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the travel form",
+      "text": "Complete the All in One form online before you arrive. Print the page with the QR code.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pack your yellow fever certificate",
+      "text": "The guide we used gives mixed advice for travellers from Brazil, so it is safer to carry it.",
+      "url": "https://entrybrief.com/br-passport/mu/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for your whole stay and have a blank page. You also need a ticket out.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your permit papers",
+      "text": "You need a birth certificate, a signed contract and your diplomas, with translations if needed.",
+      "url": "https://visaatlas.org/visas/mauritius/occupation-permit-professional"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Mauritius has strict rules on goods. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Take your medical exam",
+      "text": "You need one after your work permit is approved in principle.",
+      "url": "https://visaatlas.org/visas/mauritius/occupation-permit-professional"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Agree on the agency fee",
+      "text": "It is usually one month of rent plus 15% tax, shared between you and the owner.",
+      "url": "https://www.expat.com/en/guide/africa/mauritius/120-find-an-accommodation-in-mauritius.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check the home before you sign",
+      "text": "Take photos and ask for a written list of what is inside.",
+      "url": "https://www.expat.com/en/guide/africa/mauritius/120-find-an-accommodation-in-mauritius.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "You can renew the premium visa if you still meet the rules.",
+      "url": "https://visaatlas.org/visas/mauritius/premium-visa"
+    }
+  ]
+}

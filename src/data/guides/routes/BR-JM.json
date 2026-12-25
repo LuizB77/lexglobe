@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need a return ticket, a yellow fever certificate and the online form called Enter Jamaica.",
+      "url": "https://mundialvistos.com.br/guia_vistos/jamaica/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in Jamaica",
+        "text": "The employer applies and must show that no Jamaican fits the job. It lasts up to 3 years. You also need a work visa.",
+        "url": "https://www.expatfocus.com/jamaica/guide/jamaica-work-permits-and-working-legally"
+      },
+      {
+        "name": "Student stay",
+        "who": "People accepted by a school or university",
+        "text": "You need a visa before you travel. You then ask to stay for the length of the course.",
+        "url": "https://utech.edu.jm/admissions/international-students-office/new-students/immigration-requirements"
+      },
+      {
+        "name": "Marriage exemption",
+        "who": "People married to a Jamaican for at least 6 months",
+        "text": "It lets you work without a work permit. It costs J$17,250.",
+        "url": "https://www.riotimesonline.com/jamaica-visa-residency/"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "People who can support themselves",
+        "text": "You must show pension and bank statements. It gives permanent residence.",
+        "url": "https://www.expatfocus.com/jamaica/guide/jamaica-residency"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Take it at least 10 days before you travel, and carry the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/jamaica/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police record",
+      "text": "Work permits need one less than a year old.",
+      "url": "https://www.riotimesonline.com/jamaica-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not start work early",
+      "text": "Wait until you have the work permit card in your hand.",
+      "url": "https://www.expatfocus.com/jamaica/guide/jamaica-work-permits-and-working-legally"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check the date in your passport",
+      "text": "The officer’s stamp shows your last legal day. Staying longer costs J$50,000.",
+      "url": "https://www.riotimesonline.com/jamaica-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Students: ask for your student status",
+      "text": "Go to the immigration agency, PICA, within 2 weeks. It costs J$10,000.",
+      "url": "https://utech.edu.jm/admissions/international-students-office/new-students/immigration-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register as a foreigner",
+      "text": "You must do this if you stay 6 months or more. It costs J$2,000.",
+      "url": "https://www.riotimesonline.com/jamaica-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign a clear lease",
+      "text": "Most last 1 year. Write down when the deposit comes back.",
+      "url": "https://www.expatfocus.com/jamaica/guide/jamaica-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent residence",
+      "text": "You can ask after more than 3 years of work. It costs J$100,000 and takes 3 to 6 months.",
+      "url": "https://www.riotimesonline.com/jamaica-visa-residency/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Citizenship",
+      "text": "You can ask after 5 years of living there. It takes about 2 years.",
+      "url": "https://www.riotimesonline.com/jamaica-visa-residency/"
+    }
+  ]
+}

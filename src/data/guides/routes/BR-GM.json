@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. Get it from a Gambian embassy before you travel. Sites disagree about a visa on arrival, so do not count on it.",
+      "url": "https://visarequirements.info/countries/brazil/gambia/"
+    },
+    "paths": [
+      {
+        "name": "Residential Permit B",
+        "who": "People who will live and work in Gambia",
+        "text": "Immigration lists 7,700 dalasi, and 2,500 for the foreigner card. Ask if the first price already includes the card.",
+        "url": "https://gid.gov.gm/residential-permit/"
+      },
+      {
+        "name": "Residential Permit A",
+        "who": "Students, retired people and others who will not work",
+        "text": "Immigration lists 5,700 dalasi, and 2,500 for the foreigner card. You must show you can support yourself.",
+        "url": "https://visaatlas.org/visas/gambia/residential-permit-a"
+      },
+      {
+        "name": "Business residence",
+        "who": "People who start or invest in a business",
+        "text": "Get written approval from Immigration first. If you will work in the business, you normally need Permit B.",
+        "url": "https://visaatlas.org/visas/gambia"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa",
+      "text": "Ask the embassy for the current price and papers.",
+      "url": "https://visarequirements.info/countries/brazil/gambia/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "One guide says travellers from Brazil need it.",
+      "url": "https://entrybrief.com/br-passport/gm/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for your whole stay. One guide asks for 6 months, so aim for that.",
+      "url": "https://entrybrief.com/br-passport/gm/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You may need your contract, a police record, school certificates and a letter from your employer.",
+      "url": "https://remotepeople.com/countries/gambia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Pay the airport security fee",
+      "text": "It is US$20 when you arrive and US$20 when you leave.",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check the date in your stamp",
+      "text": "You normally get 28 days. You can extend it twice, for 28 days each time.",
+      "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your permit",
+      "text": "Ask Immigration when you can apply and which form to use. There is no single website for it.",
+      "url": "https://visaatlas.org/visas/gambia/residential-permit-b-work"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign your lease",
+      "text": "Set up power, water and internet yourself, because rent does not include them.",
+      "url": "https://expatexchange.com/article/18289/Renting-in-Gambia-How-to-Rent-a-Home-in-Gambia"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit on time",
+      "text": "The law says permits end on 31 January, but some guides say 31 December. Follow the date on yours.",
+      "url": "https://visaatlas.org/visas/gambia/residential-permit-a"
+    }
+  ]
+}

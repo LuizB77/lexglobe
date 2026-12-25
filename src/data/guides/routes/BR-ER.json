@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa from the Eritrean embassy before you travel. The tourist visa allows 30 days.",
+      "url": "https://entrybrief.com/br-passport/er/"
+    },
+    "paths": [
+      {
+        "name": "Employment visa",
+        "who": "People with an employer in Eritrea",
+        "text": "Your employer must get approval from immigration in Asmara first. The visa usually gives one month, and you arrange the rest there.",
+        "url": "https://visaatlas.org/visas/eritrea/employment-entry-visa"
+      },
+      {
+        "name": "Work permit",
+        "who": "Workers who have arrived in Eritrea",
+        "text": "You need the card within three months of arriving, and you must carry it. You also register every year with the labour ministry.",
+        "url": "https://remotepeople.com/countries/eritrea/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Student visa",
+        "who": "People with a letter from a school in Eritrea",
+        "text": "You need proof of funds. It usually gives one month, and immigration in Asmara can extend it.",
+        "url": "https://visaatlas.org/visas/eritrea/student-entry-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "Your insurance may not be valid if you go against it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa early",
+      "text": "It can take two to four weeks. Start at least six weeks before you travel.",
+      "url": "https://entrybrief.com/br-passport/er/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive, with 2 blank pages side by side.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get an international driving permit",
+      "text": "You need the 1949 version. Then ask for a local permit in Asmara.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your electronics and cash",
+      "text": "List your laptop, phone and camera, and any US$10,000 or more. They can take items you did not declare.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Always carry ID",
+      "text": "A copy of your passport photo page is enough.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your work card and residence permit",
+      "text": "Do it within three months of arriving.",
+      "url": "https://remotepeople.com/countries/eritrea/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for travel permits early",
+      "text": "You must list the car you will use. Checkpoints look at the permit.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eritrea/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Register again every year",
+      "text": "Do it in the first month of the year to avoid a penalty.",
+      "url": "https://remotepeople.com/countries/eritrea/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

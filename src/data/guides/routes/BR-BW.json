@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa for Botswana. You can stay up to 90 days for tourism or business visits.",
+      "url": "https://entrybrief.com/br-passport/bw/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Botswana",
+        "text": "A board checks whether a citizen could do the job. You also need a residence permit to live there.",
+        "url": "https://visaatlas.org/visas/botswana/work-permit"
+      },
+      {
+        "name": "Investor work permit",
+        "who": "People who invest in or run a business in Botswana",
+        "text": "You also need a residence permit, which costs 2,500 pula. For investors, it can last up to ten years.",
+        "url": "https://visaatlas.org/visas/botswana/residence-permit"
+      },
+      {
+        "name": "Family residence",
+        "who": "Children and other family who depend on a resident",
+        "text": "It can also cover family aged 18 to 25 or over 65. You need a sponsor.",
+        "url": "https://visaatlas.org/visas/botswana"
+      },
+      {
+        "name": "Married to a citizen",
+        "who": "Husbands and wives of Botswana citizens",
+        "text": "You need a support letter from your spouse and proof of your marriage.",
+        "url": "https://visaatlas.org/visas/botswana/residence-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it when you arrive from Brazil.",
+      "url": "https://entrybrief.com/br-passport/bw/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have 3 blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get papers for children",
+      "text": "Carry the full birth certificate. A child who travels with one parent also needs written consent from the other.",
+      "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your job contract, passport and proof of your studies and experience.",
+      "url": "https://visaatlas.org/visas/botswana/work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Make sure your passport is stamped",
+      "text": "A passport with no stamp can look like illegal entry.",
+      "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare cash",
+      "text": "You must declare 10,000 pula or more, in any currency.",
+      "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence permit",
+      "text": "It costs 1,500 pula for workers and 2,500 for investors. Allow 30 working days.",
+      "url": "https://visaatlas.org/visas/botswana/residence-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign a lease",
+      "text": "Landlords usually ask for your passport, permit, employer letter and payslips.",
+      "url": "https://expatexchange.com/article/18264/Renting-in-Botswana-How-to-Rent-a-Home-in-Botswana"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew six months early",
+      "text": "Apply six months before your permit ends. A late renewal costs a 500 pula fine plus 20 pula a day.",
+      "url": "https://visaatlas.org/visas/botswana/residence-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply for permanent residence",
+      "text": "You can usually apply after five years in a row of legal residence. The new fee is 6,000 pula.",
+      "url": "https://visaatlas.org/visas/botswana/permanent-residence"
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://inm.gob.hn/",
+   "checked": "2026-08-26",
+   "for": [
+    "AD",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BA",
+    "BD",
+    "BE",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CN",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "CZ",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "EG",
+    "ER",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "FR",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GW",
+    "GY",
+    "HK",
+    "HR",
+    "HT",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SE",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mofa.gov.ae/en/MediaHub/News/2019/2018/4/26/26-04-2018-UAE-Honduras",
+   "checked": "2026-10-03",
+   "for": [
+    "AE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.smartraveller.gov.au/destinations/americas/honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.bg/bg/embassyinfo/honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://travel.gc.ca/destinations/honduras",
+   "checked": "2026-10-07",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/honduras-node/hondurassicherheit-221078",
+   "checked": "2026-10-10",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.gov.uk/foreign-travel-advice/honduras/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "days": 90,
+   "url": "https://inm.gob.hn/visas.html",
+   "checked": "2026-10-03",
+   "for": [
+    "GT",
+    "NI",
+    "SV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent/honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/honduras/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.viaggiaresicuri.it/find-country/country/HND",
+   "checked": "2026-10-07",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_263.html",
+   "checked": "2026-10-10",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.gov.me/diplomatske-misije/strane-misije-u-crnoj-gori/honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/honduras",
+   "checked": "2026-10-07",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://odyseusz.gov.pl/HN",
+   "checked": "2026-10-10",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes/america/honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/honduras",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kdmid.ru/docs/honduras/information-about-the-country/",
+   "checked": "2026-10-07",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/honduras/",
+   "checked": "2026-10-10",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.gov.si/drzave/honduras/",
+   "checked": "2026-10-10",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-10",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Taiwan's Bureau of Consular Affairs says holders of ordinary Republic of China passports can in principle enter Honduras visa-free and stay up to 90 days for short activities that need no permit, such as tourism, family visits, business talks, study visits, exhibitions and international exchanges; those planning paid work, a stay of more than 90 days or anything else outside these conditions must apply for a visa in advance.",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-82-f35fa-02-1.html",
+   "checked": "2026-10-07",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Honduras.html",
+   "checked": "2026-10-15",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.gov.uk/foreign-travel-advice/honduras/entry-requirements"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Regional Traveller's Sworn Declaration (Declaración Jurada Regional de Viajero, DJRV)",
+   "text": "Before entering or leaving the country. Do it on the official site.",
+   "url": "https://sisglobal.aduanas.gob.hn/Pech/#/plataforma/otra_gestiones/formularioDJRV"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://inm.gob.hn/visas.html",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

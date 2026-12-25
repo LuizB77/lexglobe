@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Dangerous drinks",
+      "text": "People have died from drinks with methanol, even in licensed bars and hotels. Get medical help fast if you feel ill.",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security"
+    },
+    {
+      "topic": "Bombs from old wars",
+      "text": "They still kill people every year. Stay on main paths and never pick up metal objects.",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security"
+    },
+    {
+      "topic": "Renting a motorbike",
+      "text": "Never leave your passport as a deposit. Some shops keep it and ask for a lot of money.",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security"
+    },
+    {
+      "topic": "Relationships",
+      "text": "A relationship with a Lao person can lead to a fine if you are not married or have not registered it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security"
+    },
+    {
+      "topic": "Vapes",
+      "text": "Electronic cigarettes are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The last figure we found is 2.5 million kip a month, from October 2024. Check if it has gone up.",
+      "url": "https://www.playroll.com/global-hiring-guides/laos"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 48 hours over 6 days. Extra hours are paid at least 1.5 times.",
+      "url": "https://www.playroll.com/global-hiring-guides/laos"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 15 days a year, after your first year.",
+      "url": "https://www.playroll.com/global-hiring-guides/laos"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first 2.5 million kip a month are tax-free. Then rates go from 5% to 25%.",
+      "url": "https://taxsummaries.pwc.com/lao-pdr/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Vientiane",
+        "studio": null,
+        "one": 13700000,
+        "three": 26300000,
+        "pay": null
+      }
+    ],
+    "food": 5650000,
+    "utilities": 2300000,
+    "transport": 1100000,
+    "transport_label": "Vientiane transit pass",
+    "per_usd": 22515,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 10 million kip and three about 15 million. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Vientiane prices and exchange rate, December 2026",
+        "url": "https://citycost.org/vientiane/"
+      }
+    ]
+  }
+}

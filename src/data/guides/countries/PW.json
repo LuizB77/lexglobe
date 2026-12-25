@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low. Watch your things, and check cash machines for card copying.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/safety-and-security"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "You must be 21 to drink. Drinking in public is illegal, except in licensed places.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/safety-and-security"
+    },
+    {
+      "topic": "Sunscreen",
+      "text": "Sunscreen that harms coral is illegal. Look for one with zinc oxide or titanium dioxide.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palau/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 5 US dollars an hour since October 2025. Some jobs, such as work in homes, are not covered.",
+      "url": "https://remotepeople.com/countries/palau/employer-of-record/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours pay at least 50% more.",
+      "url": "https://remotepeople.com/countries/palau/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 6% on the first 8,000 dollars a year, 10% up to 40,000 and 12% above that.",
+      "url": "https://remotepeople.com/countries/palau/employer-of-record/"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last six months or one year. The deposit can be up to two months of rent.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-palau-as-an-expat-complete-guide/find-housing-palau-tips-prices-advice/"
+    },
+    {
+      "topic": "Buying a home",
+      "text": "Foreigners cannot own land, but they can sign a lease of up to 99 years.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-palau-as-an-expat-complete-guide/find-housing-palau-tips-prices-advice/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Koror",
+        "studio": null,
+        "one": 732,
+        "three": 2125,
+        "pay": null
+      }
+    ],
+    "food": 516,
+    "utilities": null,
+    "transport": null,
+    "transport_label": "Koror transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about $520 and three about $940. We found no full price for utilities and no monthly pass. Internet costs about $200.",
+    "sources": [
+      {
+        "what": "Koror prices, December 2026",
+        "url": "https://citycost.org/koror/"
+      }
+    ]
+  }
+}

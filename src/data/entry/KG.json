@@ -1,0 +1,323 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Kyrgyzstan's Regulation on the stay of foreign citizens says citizens of the countries listed in its Annex 1 may stay visa-free, without documents granting the right of stay, for 30 days in total in each 60-day period from entry, unless international treaties provide otherwise.",
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "AD",
+    "AL",
+    "AR",
+    "AT",
+    "AU",
+    "BA",
+    "BE",
+    "BG",
+    "BN",
+    "BR",
+    "CA",
+    "CH",
+    "CL",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IL",
+    "IS",
+    "IT",
+    "JP",
+    "KR",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "ME",
+    "MK",
+    "MT",
+    "MX",
+    "NL",
+    "NO",
+    "NZ",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "TH",
+    "US",
+    "VA",
+    "VN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 180,
+   "note": "Kyrgyzstan's Regulation on the stay of foreign citizens says citizens of Saudi Arabia, the United Arab Emirates, Qatar, Kuwait, Oman and Bahrain may stay visa-free, without documents granting the right of stay, for 180 days in total in each 360-day period from entry, unless international treaties in force provide otherwise.",
+   "url": "https://cbd.minjust.gov.kg/160476/edition/2095/ru",
+   "checked": "2026-10-09",
+   "for": [
+    "AE",
+    "BH",
+    "KW",
+    "OM",
+    "QA",
+    "SA"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "AF"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourist eVisa",
+    "apply": "https://www.evisa.e-gov.kg/"
+   },
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "AG",
+    "AO",
+    "BB",
+    "BD",
+    "BF",
+    "BI",
+    "BJ",
+    "BO",
+    "BS",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CN",
+    "CO",
+    "CR",
+    "CU",
+    "CV",
+    "DJ",
+    "DM",
+    "DO",
+    "DZ",
+    "EC",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HN",
+    "HT",
+    "ID",
+    "IN",
+    "IQ",
+    "IR",
+    "JM",
+    "JO",
+    "KE",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "LA",
+    "LB",
+    "LC",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "MH",
+    "ML",
+    "MM",
+    "MR",
+    "MU",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NP",
+    "NR",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "RW",
+    "SB",
+    "SC",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "UY",
+    "VC",
+    "VE",
+    "VU",
+    "WS",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Kyrgyzstan's Regulation on the stay of foreign citizens says citizens of Eurasian Economic Union member states (Armenia, Belarus, Kazakhstan, Russia) may stay without documents granting the right of stay for up to 90 days in total in each 180-day period from entry.",
+   "url": "https://cbd.minjust.gov.kg/160476/edition/2095/ru",
+   "checked": "2026-10-09",
+   "for": [
+    "AM",
+    "BY",
+    "KZ",
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "AZ",
+    "GE",
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Kyrgyzstan's Regulation on the stay of foreign citizens says permanent residents (holders of a valid travel document) of the Macao and Hong Kong Special Administrative Regions of China may stay visa-free for up to 30 days, with the right to re-enter visa-free once 30 days have passed since leaving Kyrgyzstan.",
+   "url": "https://cbd.minjust.gov.kg/160476/edition/2095/ru",
+   "checked": "2026-10-09",
+   "for": [
+    "HK",
+    "MO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Kyrgyzstan's Regulation on the stay of foreign citizens says citizens of Serbia, Türkiye, Ukraine, Mongolia and Moldova may stay visa-free, without documents granting the right of stay, for 90 days in total in each 180-day period from entry, unless international treaties provide otherwise.",
+   "url": "https://cbd.minjust.gov.kg/160476/edition/2095/ru",
+   "checked": "2026-10-09",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Kyrgyzstan's Regulation on the stay of foreign citizens says citizens of Serbia, Türkiye, Ukraine, Mongolia and Moldova may stay visa-free, without documents granting the right of stay, for 90 days in total in each 180-day period from entry, unless international treaties provide otherwise.",
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "MN",
+    "RS",
+    "TR",
+    "UA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "MV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-10",
+   "for": [
+    "MY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist Visa (type TS)"
+   },
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-138-788aa-02-1.html",
+   "checked": "2026-10-07",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "note": "Kyrgyzstan's Regulation on the stay of foreign citizens says citizens of Uzbekistan may stay visa-free, without documents granting the right of stay, for 60 days in total in each 120-day period from entry, unless international treaties provide otherwise.",
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "UZ"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+   "checked": "2026-10-09",
+   "for": [
+    "XK"
+   ]
+  }
+ ]
+}

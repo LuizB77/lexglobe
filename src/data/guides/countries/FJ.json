@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Serious crime is generally low. Be careful at night, watch your drink and check cash machines for card copying.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Even a small amount can mean prison. Any marijuana carries three months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Going topless or naked in public is illegal. Cover your shoulders and knees in villages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/fiji/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The latest rate we found is 5 dollars an hour since April 2025. Some sectors have their own rate.",
+      "url": "https://www.playroll.com/global-hiring-guides/fiji"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 45 hours over five days or 48 over six. Extra hours usually pay 50% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/fiji"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay nothing on the first 30,000 dollars a year. Then rates go from 18% up to 39%.",
+      "url": "https://taxsummaries.pwc.com/fiji/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one month. Owners ask for your passport, permit and proof of income.",
+      "url": "https://expatexchange.com/article/18286/Renting-in-Fiji-How-to-Rent-a-Home-in-Fiji"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Suva",
+        "studio": null,
+        "one": 1817,
+        "three": 5124,
+        "pay": null
+      }
+    ],
+    "food": 582,
+    "utilities": 215,
+    "transport": 55,
+    "transport_label": "Suva transit pass",
+    "per_usd": 2.32,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about FJD 1,170 and three about FJD 2,790. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Suva prices and exchange rate, December 2026",
+        "url": "https://citycost.org/suva/"
+      }
+    ]
+  }
+}

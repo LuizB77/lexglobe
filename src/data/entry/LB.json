@@ -1,0 +1,325 @@
+{
+ "rules": [
+  {
+   "need": "visa-on-arrival",
+   "days": 30,
+   "visa": {
+    "name": "Tourist Visa on Arrival",
+    "fee": "free"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/38",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AG",
+    "AM",
+    "AR",
+    "AT",
+    "AU",
+    "AZ",
+    "BB",
+    "BE",
+    "BG",
+    "BR",
+    "BS",
+    "BT",
+    "BY",
+    "BZ",
+    "CA",
+    "CH",
+    "CL",
+    "CN",
+    "CR",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GE",
+    "GR",
+    "HK",
+    "HR",
+    "HU",
+    "IE",
+    "IQ",
+    "IS",
+    "IT",
+    "JP",
+    "KG",
+    "KN",
+    "KR",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MD",
+    "ME",
+    "MK",
+    "MO",
+    "MT",
+    "MX",
+    "MY",
+    "NL",
+    "NO",
+    "NZ",
+    "PA",
+    "PE",
+    "PL",
+    "PT",
+    "PY",
+    "RO",
+    "RS",
+    "RU",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "TJ",
+    "TM",
+    "UA",
+    "US",
+    "UY",
+    "UZ",
+    "VE",
+    "WS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 180,
+   "url": "https://www.general-security.gov.lb/en/posts/38",
+   "checked": "2026-10-03",
+   "for": [
+    "AE",
+    "BH",
+    "KW",
+    "OM",
+    "QA",
+    "SA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist or visit visa",
+    "fee": "2000000 LBP"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/38",
+   "checked": "2026-10-03",
+   "for": [
+    "AF",
+    "AL",
+    "AO",
+    "BA",
+    "BI",
+    "BN",
+    "BO",
+    "BW",
+    "CG",
+    "CO",
+    "CU",
+    "CV",
+    "DM",
+    "DO",
+    "ER",
+    "FJ",
+    "FM",
+    "GD",
+    "GN",
+    "GQ",
+    "GT",
+    "GY",
+    "HN",
+    "HT",
+    "IR",
+    "JM",
+    "KH",
+    "KI",
+    "KP",
+    "KZ",
+    "LA",
+    "LC",
+    "LS",
+    "MH",
+    "MN",
+    "MV",
+    "NA",
+    "NE",
+    "NI",
+    "NR",
+    "PG",
+    "PW",
+    "RW",
+    "SB",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SZ",
+    "TH",
+    "TL",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "VC",
+    "VN",
+    "VU",
+    "XK",
+    "ZA",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "General Security lists this country among the labour-supplying countries whose nationals must receive prior authorization from General Security, in accordance with current regulations.",
+   "visa": {
+    "name": "Tourist or visit visa",
+    "fee": "2000000 LBP"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/38",
+   "checked": "2026-10-03",
+   "for": [
+    "BD",
+    "BF",
+    "BJ",
+    "CF",
+    "CM",
+    "EC",
+    "ET",
+    "GA",
+    "GM",
+    "GW",
+    "ID",
+    "IN",
+    "KE",
+    "LK",
+    "LR",
+    "MG",
+    "ML",
+    "MM",
+    "MU",
+    "MW",
+    "MZ",
+    "NP",
+    "PH",
+    "PK",
+    "SC",
+    "SL",
+    "SN",
+    "TD",
+    "TG",
+    "ZM"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist or visit visa",
+    "fee": "2000000 LBP"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/552",
+   "checked": "2026-10-03",
+   "for": [
+    "CD",
+    "UG"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist or visit visa",
+    "fee": "2000000 LBP"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/37",
+   "checked": "2026-10-03",
+   "for": [
+    "CI",
+    "GH",
+    "NG"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 30,
+   "note": "General Security says a one-month visa, extendable to three months, is granted to citizens of Algeria, Djibouti, Egypt, Comoros, Jordan, Libya, Morocco, Mauritania, Somalia, Sudan, Tunisia, Yemen, Ivory Coast, Ghana and Nigeria on these conditions: a round-trip air ticket; a hotel reservation or residential address, and a phone number; and a sum equivalent to USD 2,000, or a cheque for the same amount certified by the bank concerned.",
+   "visa": {
+    "name": "One-month tourist visa at the airport"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/38",
+   "checked": "2026-10-03",
+   "for": [
+    "DJ",
+    "DZ",
+    "EG",
+    "KM",
+    "LY",
+    "MA",
+    "MR",
+    "SD",
+    "SO",
+    "TN",
+    "YE"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.general-security.gov.lb/en/posts/38",
+   "checked": "2026-10-03",
+   "for": [
+    "IL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.general-security.gov.lb/en/posts/38",
+   "checked": "2026-10-03",
+   "for": [
+    "JO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "General Security says holders of Palestinian travel documents issued by the Palestinian Authority, and Jordanians without a national number residing in the occupied Palestinian territories, must submit a recently issued return permit.",
+   "visa": {
+    "name": "Tourist or visit visa",
+    "fee": "2000000 LBP"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/61",
+   "checked": "2026-10-06",
+   "for": [
+    "PS"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "note": "General Security's table of entry criteria for Syrian nationals says that, for tourism (groups or individuals) and religious delegations, applications are filed only through tourist offices licensed in Lebanon, and an entry permit is granted for the period set in the tourist or religious programme, together with an exit certificate.",
+   "url": "https://www.general-security.gov.lb/uploads/syrian-entrance2026.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "SY"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist or visit visa",
+    "fee": "2000000 LBP"
+   },
+   "url": "https://www.general-security.gov.lb/en/posts/557",
+   "checked": "2026-10-03",
+   "for": [
+    "VA"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Austria and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Red-White-Red Card for key workers",
+        "who": "People with a job offer in Austria",
+        "text": "You need 55 points for things like studies, experience, age and languages. The job must pay at least €3,465 a month in 2026, and the card lasts 24 months.",
+        "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-key-workers/"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "From January 1, 2027 the job must pay at least €57,791 a year. In 2026 the minimum was €55,678.",
+        "url": "https://taxnews.ey.com/news/2026-2728-austria-increases-minimum-salary-requirements-for-certain-categories-of-foreign-employees"
+      },
+      {
+        "name": "Red-White-Red Card for shortage jobs",
+        "who": "Skilled workers in jobs Austria is short of",
+        "text": "Austria publishes lists of these jobs, for the whole country and for each region. The card lasts 24 months.",
+        "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/index.html"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted at a university",
+        "text": "In 2026, show €722.58 a month if you are under 24, or €1,308.39 if you are older, for a full year. You can work up to 20 hours a week.",
+        "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme"
+      },
+      {
+        "name": "Red-White-Red Card Plus",
+        "who": "Families of card holders",
+        "text": "Family members of people with a Red-White-Red Card can apply for this one.",
+        "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/index.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Count your points",
+      "text": "Do it before you look for a job. You get up to 30 for studies, 20 for experience, 25 for languages and 15 for age.",
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-key-workers/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the new pay limits",
+      "text": "On January 1, 2027 the minimum for the key worker card goes up to €3,705 a month.",
+      "url": "https://taxnews.ey.com/news/2026-2728-austria-increases-minimum-salary-requirements-for-certain-categories-of-foreign-employees"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your diplomas and work letters",
+      "text": "Papers that are not in German or English need a translation.",
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-key-workers/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Decide who sends the application",
+      "text": "You can apply at the Austrian embassy, or your employer can apply in Austria. The fee is €218.",
+      "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-key-workers/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Students: apply early",
+      "text": "Send your request at least 3 months before you travel, and 6 months ahead if you can.",
+      "url": "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address within 3 days",
+      "text": "It is free. Your landlord has to sign the form, called the Meldezettel, so take it with you when you move in.",
+      "url": "https://housinganywhere.com/Vienna--Austria/moving-to-austria-relocation-checklist"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your health insurance",
+      "text": "Employees are signed up by the employer. Students from outside the EU need private cover.",
+      "url": "https://housinganywhere.com/Vienna--Austria/moving-to-austria-relocation-checklist"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Convert your driving licence",
+      "text": "You have 6 months from your first registration. Your Brazilian licence must still be valid, and you must bring a car for the test.",
+      "url": "https://www.oesterreich.gv.at/en/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein/3/Seite.040500.html",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for a tax refund",
+      "text": "Even if you do not have to file, a voluntary return can get you money back. You have 5 years to send it.",
+      "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians who fly in can visit for up to 90 days without a visa. Your passport must be valid for 6 months. By land the rule can be different, so ask the consulate.",
+      "url": "https://entrybrief.com/br-passport/ve/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People hired by a company in Venezuela",
+        "text": "The labour ministry must approve the job. The visa lasts 1 year and can be renewed.",
+        "url": "https://www.expatfocus.com/venezuela/guide/venezuela-visas"
+      },
+      {
+        "name": "Fixed income visa",
+        "who": "People with income from abroad",
+        "text": "You need about US$1,200 a month, plus $500 for each dependant.",
+        "url": "https://www.expatfocus.com/venezuela/guide/venezuela-visas"
+      },
+      {
+        "name": "Family visa",
+        "who": "Close family of a resident",
+        "text": "It lasts 1 year. It does not give the right to work by itself.",
+        "url": "https://www.expatfocus.com/venezuela/guide/venezuela-visas"
+      },
+      {
+        "name": "Investor visa",
+        "who": "People who invest in the country",
+        "text": "The minimum is about US$100,000. It lasts 3 years.",
+        "url": "https://www.expatfocus.com/venezuela/guide/venezuela-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "Rules and risks change fast. Some areas, such as Amazonas and parts of Bolívar, are marked as no-go.",
+      "url": "https://www.gov.uk/foreign-travel-advice/venezuela?ta=entryRequirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply at the consulate",
+      "text": "You must apply for a long visa in person.",
+      "url": "https://www.expatfocus.com/venezuela/guide/venezuela-visas"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Sites disagree about the rule, but one recent guide says travellers from Brazil need the certificate.",
+      "url": "https://www.riotimesonline.com/venezuela-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apostille your papers",
+      "text": "Do it in Brazil before you leave.",
+      "url": "https://www.riotimesonline.com/venezuela-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your stay",
+      "text": "People who come to live there must register within 30 days.",
+      "url": "https://www.riotimesonline.com/venezuela-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for power and water cuts",
+      "text": "Power cuts and water limits are common. Ask what the building has before you sign. Canada advises against all travel to the country.",
+      "url": "https://www.riotimesonline.com/moving-to-venezuela-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for a written lease",
+      "text": "If the contract gives no term, it lasts 1 year. Rent cannot go up before it ends.",
+      "url": "https://www.riotimesonline.com/renting-in-venezuela-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Extending a visit",
+      "text": "A visitor can ask once for 90 more days.",
+      "url": "https://www.riotimesonline.com/venezuela-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Getting your deposit back",
+      "text": "The owner has 15 days to return it after you leave.",
+      "url": "https://www.riotimesonline.com/renting-in-venezuela-2026/"
+    }
+  ]
+}

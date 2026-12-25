@@ -1,0 +1,313 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Tourist Visa (B2), eVisa",
+    "fee": "260 USD",
+    "apply": "https://evisa.immigration.gov.gh/"
+   },
+   "url": "https://evisa.immigration.gov.gh/visa-information",
+   "checked": "2026-10-08",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AL",
+    "AM",
+    "AR",
+    "AT",
+    "AZ",
+    "BA",
+    "BE",
+    "BG",
+    "BH",
+    "BO",
+    "BR",
+    "BT",
+    "BY",
+    "CH",
+    "CL",
+    "CN",
+    "CO",
+    "CR",
+    "CU",
+    "CZ",
+    "DE",
+    "DK",
+    "DO",
+    "EC",
+    "EE",
+    "ES",
+    "FI",
+    "FM",
+    "FR",
+    "GE",
+    "GR",
+    "GT",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IE",
+    "IL",
+    "IQ",
+    "IR",
+    "IS",
+    "IT",
+    "JO",
+    "JP",
+    "KG",
+    "KH",
+    "KP",
+    "KR",
+    "KW",
+    "KZ",
+    "LA",
+    "LB",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MD",
+    "ME",
+    "MH",
+    "MK",
+    "MM",
+    "MN",
+    "MO",
+    "MX",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "OM",
+    "PA",
+    "PE",
+    "PH",
+    "PL",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RU",
+    "SA",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "SR",
+    "SV",
+    "SY",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TR",
+    "TW",
+    "UA",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "VN",
+    "YE"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://evisa.immigration.gov.gh/visa-information",
+   "checked": "2026-10-08",
+   "for": [
+    "AG",
+    "BB",
+    "BD",
+    "BN",
+    "BS",
+    "BZ",
+    "CY",
+    "DM",
+    "FJ",
+    "GD",
+    "GY",
+    "IN",
+    "JM",
+    "KI",
+    "KN",
+    "LC",
+    "LK",
+    "MT",
+    "MV",
+    "MY",
+    "NR",
+    "NZ",
+    "PG",
+    "PK",
+    "RS",
+    "SB",
+    "TO",
+    "TV",
+    "VC",
+    "VU",
+    "WS"
+   ]
+  },
+  {
+   "need": "eta",
+   "days": 90,
+   "visa": {
+    "name": "Electronic Travel Authorization (ETA)",
+    "fee": "free",
+    "apply": "https://evisa.immigration.gov.gh/apply/eta"
+   },
+   "url": "https://evisa.immigration.gov.gh/eta-applicant-guide.html",
+   "checked": "2026-10-05",
+   "for": [
+    "AO",
+    "BI",
+    "BW",
+    "CD",
+    "CF",
+    "CG",
+    "CM",
+    "DJ",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "GA",
+    "GQ",
+    "KE",
+    "KM",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "MR",
+    "MU",
+    "MW",
+    "MZ",
+    "NA",
+    "RW",
+    "SC",
+    "SD",
+    "SO",
+    "SS",
+    "ST",
+    "SZ",
+    "TD",
+    "TN",
+    "TZ",
+    "UG",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 60,
+   "visa": {
+    "name": "Tourist Visa (B2), eVisa",
+    "fee": "260 USD",
+    "apply": "https://evisa.immigration.gov.gh/"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/africa/ghana",
+   "checked": "2026-10-10",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.immigration.gov.gh/visa-information",
+   "checked": "2026-10-05",
+   "for": [
+    "BF",
+    "ML",
+    "NE"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "url": "https://evisa.immigration.gov.gh/visa-information",
+   "checked": "2026-10-05",
+   "for": [
+    "BJ",
+    "CI",
+    "CV",
+    "GM",
+    "GN",
+    "GW",
+    "LR",
+    "NG",
+    "SL",
+    "SN",
+    "TG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 60,
+   "visa": {
+    "name": "Tourist Visa (B2), eVisa",
+    "fee": "260 USD",
+    "apply": "https://evisa.immigration.gov.gh/"
+   },
+   "url": "https://travel.gc.ca/destinations/ghana",
+   "checked": "2026-10-10",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 60,
+   "note": "The UK government says British citizens must have a visa to visit Ghana.",
+   "visa": {
+    "name": "Tourist Visa (B2), eVisa",
+    "fee": "260 USD",
+    "apply": "https://evisa.immigration.gov.gh/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/ghana/entry-requirements",
+   "checked": "2026-10-10",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "url": "https://gis.gov.gh/visas/",
+   "checked": "2026-10-07",
+   "for": [
+    "SG",
+    "TT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://evisa.immigration.gov.gh/visa-information",
+   "checked": "2026-10-08",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after the end of your stay.",
+   "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://evisa.immigration.gov.gh/applicant-guide.html"
+ }
+}

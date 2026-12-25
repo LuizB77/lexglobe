@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. One guide says Brazilians can get it on arrival for up to 90 days, for US$50. You can also apply online first.",
+      "url": "https://entrybrief.com/br-passport/tz/"
+    },
+    "paths": [
+      {
+        "name": "Residence permit class B",
+        "who": "People with a job offer in Tanzania",
+        "text": "Your employer needs a work permit for you first. It lasts up to two years, and the usual fee is US$2,000.",
+        "url": "https://visaatlas.org/visas/tanzania/residence-permit-class-b"
+      },
+      {
+        "name": "Residence permit class A",
+        "who": "People who own a business or invest in Tanzania",
+        "text": "You need company papers and proof of your money. Ask for the current fee and minimum amount.",
+        "url": "https://visaatlas.org/visas/tanzania/residence-permit-class-a"
+      },
+      {
+        "name": "Residence permit class C",
+        "who": "Researchers, volunteers and retired people",
+        "text": "Retired people must be at least 55. You cannot take a local job with it.",
+        "url": "https://visaatlas.org/visas/tanzania"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it when you arrive from Brazil.",
+      "url": "https://entrybrief.com/br-passport/tz/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have a blank page.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy the required insurance",
+      "text": "Visitors must buy travel insurance from the Tanzanian government. You may be refused entry without it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Leave plastic bags at home",
+      "text": "They are banned.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, your diplomas and the work approval.",
+      "url": "https://visaatlas.org/visas/tanzania/residence-permit-class-b"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry copies of your papers",
+      "text": "Keep copies of your passport and visa with you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign a lease",
+      "text": "Landlords usually ask for your passport, your permit and a letter from your employer.",
+      "url": "https://expatexchange.com/article/18367/Renting-in-Tanzania-How-to-Rent-a-Home-in-Tanzania"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your social security",
+      "text": "You pay 10% of your gross pay, and your employer pays another 10%.",
+      "url": "https://www.playroll.com/global-hiring-guides/tanzania"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sort out your driving licence",
+      "text": "UK visitors can use their own licence for 6 months. Zanzibar also asks for a local permit. Ask what applies to a Brazilian licence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit",
+      "text": "Class B can be renewed, but it does not lead to permanent residence.",
+      "url": "https://visaatlas.org/visas/tanzania/residence-permit-class-b"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Muggers often target visitors in Windhoek, at any time of day. Keep valuables out of sight, and ask your hotel for a trusted taxi instead of stopping one on the street.",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security"
+    },
+    {
+      "topic": "Driving",
+      "text": "Accidents are common on gravel roads. In the rainy season, January to April, stay under 80 km/h and carry two spare tyres. Avoid driving at night outside towns.",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security"
+    },
+    {
+      "topic": "ID and photos",
+      "text": "Always carry photo ID, because police may ask for it. Check before you photograph government buildings.",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The national rate is N$18 an hour. Farm, home and security workers have their own rates until 2027.",
+      "url": "https://www.playroll.com/global-hiring-guides/namibia"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra hours pay 50% more, and Sundays pay double. You get at least four weeks of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/namibia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first N$100,000 a year was tax free in the 2025 to 2026 tax year. Above that, rates went from 18% to 37%.",
+      "url": "https://taxsummaries.pwc.com/republic-of-namibia/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year. The deposit is usually one or two months of rent. Electricity, water and internet are usually extra.",
+      "url": "https://expatexchange.com/article/18336/Renting-in-Namibia-How-to-Rent-a-Home-in-Namibia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Windhoek",
+        "studio": null,
+        "one": 11100,
+        "three": 23100,
+        "pay": null
+      }
+    ],
+    "food": 3700,
+    "utilities": 3390,
+    "transport": 800,
+    "transport_label": "Windhoek transit pass",
+    "per_usd": 17.77,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about N$8,400 and three about N$16,500. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Windhoek prices and exchange rate, December 2026",
+        "url": "https://citycost.org/windhoek/"
+      }
+    ]
+  }
+}

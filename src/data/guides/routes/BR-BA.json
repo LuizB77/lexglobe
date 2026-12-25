@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. Plan for a passport valid for 6 months.",
+      "url": "https://entrybrief.com/br-passport/ba/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by an employer in Bosnia",
+        "text": "The employer gets the work permit first. Then you ask for temporary residence of up to 1 year.",
+        "url": "https://sps.gov.ba/en/information-for-foreigners/faq/"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students",
+        "text": "You need an enrolment paper, insurance, a police record and proof of money. The permit costs 150 marks.",
+        "url": "https://cis.unsa.ba/wp-content/uploads/2026/04/Navigating-the-Residence-Permit-Process-in-Bosnia-and-Herzegovina.pdf"
+      },
+      {
+        "name": "Property residence",
+        "who": "People who own a home there and have a real link to the country",
+        "text": "It lasts up to 1 year and can be renewed. It does not let you work.",
+        "url": "https://visaatlas.org/visas/bosnia-and-herzegovina/temporary-residence-real-estate"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands, wives, partners and family",
+        "text": "Marriage or a stable union with a Bosnian counts, and so does joining family.",
+        "url": "https://sps.gov.ba/en/information-for-foreigners/stay-of-aliens-in-bih/"
+      },
+      {
+        "name": "Business owner",
+        "who": "People who open and run a company there",
+        "text": "You register the company, then ask for residence as its owner or director.",
+        "url": "https://www.atozserwisplus.com/blog/bosnia-and-herzegovina-work-permit-types-in-2026"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need a police record and proof of money. Papers must be translated by a court translator.",
+      "url": "https://cis.unsa.ba/wp-content/uploads/2026/04/Navigating-the-Residence-Permit-Process-in-Bosnia-and-Herzegovina.pdf"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get health insurance",
+      "text": "It must cover your whole stay, including emergencies.",
+      "url": "https://cis.unsa.ba/wp-content/uploads/2026/04/Navigating-the-Residence-Permit-Process-in-Bosnia-and-Herzegovina.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within 48 hours",
+      "text": "Hotels do it for you. In a private home, go to the police or the foreigners’ office. The paper is called the White Card.",
+      "url": "https://entrybrief.com/br-passport/ba/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply inside the country",
+      "text": "Brazilians do not need a visa, so you can ask for your first residence after you arrive.",
+      "url": "https://sps.gov.ba/en/information-for-foreigners/stay-of-aliens-in-bih/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Do not wait until day 90",
+      "text": "One university tells students to apply within 60 days of arriving, and best in the first month.",
+      "url": "https://cis.unsa.ba/wp-content/uploads/2026/04/Navigating-the-Residence-Permit-Process-in-Bosnia-and-Herzegovina.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Do not start work early",
+      "text": "You can work only after your residence is granted, and only in the job on your permit.",
+      "url": "https://sps.gov.ba/en/information-for-foreigners/faq/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 or 2 months.",
+      "url": "https://expatexchange.com/article/18263/Renting-in-Bosnia--Herzegovina-How-to-Rent-a-Home-in-Bosnia--Herzegovina"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "For property residence, ask between 60 and 15 days before it ends.",
+      "url": "https://visaatlas.org/visas/bosnia-and-herzegovina/temporary-residence-real-estate"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after 5 years of residence in a row. You must know a local language, and years as a student count half.",
+      "url": "https://sps.gov.ba/en/information-for-foreigners/stay-of-aliens-in-bih/"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. You can get it on arrival or online first. It usually lasts 30 days, and one guide lists US$30 for one entry.",
+      "url": "https://entrybrief.com/br-passport/zw/"
+    },
+    "paths": [
+      {
+        "name": "Temporary employment permit",
+        "who": "People with a job offer in Zimbabwe",
+        "text": "The usual permit lasts up to one year and can be renewed, for up to five years in total. The listed fee is US$500.",
+        "url": "https://visaatlas.org/visas/zimbabwe/temporary-employment-permit"
+      },
+      {
+        "name": "Investor residence permit",
+        "who": "People with an approved business project",
+        "text": "You need a project plan, police and medical papers, and proof of money. The page lists no fixed minimum amount.",
+        "url": "https://visaatlas.org/visas/zimbabwe/investor-residence-permit"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students at an approved college or university",
+        "text": "The fee is US$200, for the first permit or an extension.",
+        "url": "https://visaatlas.org/visas/zimbabwe"
+      },
+      {
+        "name": "Married to a Zimbabwean",
+        "who": "Foreign husbands and wives",
+        "text": "Your spouse must give a guarantee and papers. It can lead to permanent residence.",
+        "url": "https://visaatlas.org/visas/zimbabwe"
+      },
+      {
+        "name": "KAZA visa",
+        "who": "Tourists who visit both Zimbabwe and Zambia",
+        "text": "It costs US$50, lasts 30 days and also covers day trips to Botswana. Check that Brazilians can get it before you travel.",
+        "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements",
+        "brazilOnly": true
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it when you arrive from Brazil.",
+      "url": "https://mundialvistos.com.br/guia_vistos/zimbabue/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have 3 blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get health insurance",
+      "text": "Choose one that covers medical evacuation. Private clinics may ask for a large cash payment first.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/health"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a police record and a chest scan report, both less than 6 months old, plus certified diplomas.",
+      "url": "https://visaatlas.org/visas/zimbabwe/temporary-employment-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Pay for the visa in cash",
+      "text": "Bring small US dollar notes.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare cash",
+      "text": "Declare US$10,000 or more. You cannot leave with more than US$2,000 in cash.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign a lease",
+      "text": "Landlords ask for ID, proof of income and references. Keep a receipt for every payment.",
+      "url": "https://www.property.co.zw/blog/how-do-rentals-work-in-zimbabwe-2025-guide-for-tenants-and-landlords"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Carry copies of your papers",
+      "text": "Keep a copy of your passport and visa with you, and the original in a safe place.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit",
+      "text": "Work permits do not lead to permanent residence, so plan the next step early.",
+      "url": "https://visaatlas.org/visas/zimbabwe/temporary-employment-permit"
+    }
+  ]
+}

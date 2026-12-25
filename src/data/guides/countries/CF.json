@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel outside the capital, Bangui. In Bangui, it says to go only if you must.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic"
+    },
+    {
+      "topic": "Crime",
+      "text": "Theft and robbery are common. Armed gangs work in the outer parts of Bangui, mostly in PK5. Do not walk alone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security"
+    },
+    {
+      "topic": "Papers",
+      "text": "Always carry ID, such as a certified passport copy or residence permit. Police can hold you without it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "You often need permission. Photos of police, soldiers or government buildings can mean arrest.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security"
+    },
+    {
+      "topic": "Diamonds",
+      "text": "Buy diamonds and precious stones only from sellers approved by the government.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are not illegal, but people can be arrested for showing affection in public.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Cards do not work in most places and cash machines are rare. Euros are easier to change than US dollars.",
+      "url": "https://www.gov.uk/foreign-travel-advice/central-african-republic/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide shows two amounts, 29,000 and 35,000 francs a month. Agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/central-african-republic"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 25% more. You get 30 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/central-african-republic"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bangui",
+        "studio": null,
+        "one": 123000,
+        "three": 224000,
+        "pay": null
+      }
+    ],
+    "food": 126000,
+    "utilities": 38200,
+    "transport": 6400,
+    "transport_label": "Bangui transit pass",
+    "per_usd": 613,
+    "note": "These are rough estimates, converted from US dollars. Rents are for the centre. Outside it, one bedroom costs about XAF 81,500 and three about XAF 150,000. Utilities are for one person and include internet.",
+    "sources": [
+      {
+        "what": "Bangui prices, June 2026",
+        "url": "https://livingcost.org/cost/central-african-republic/bangui"
+      },
+      {
+        "what": "Exchange rate, December 2026",
+        "url": "https://citycost.org/bangui/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Terrorist attacks are very likely. Hotels, transport hubs and places of worship can be targets. Avoid large crowds and do not walk after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+    },
+    {
+      "topic": "Risky areas",
+      "text": "Armed groups are a threat near the border with DR Congo. Be extra careful near South Sudan, and avoid night travel in Karamoja.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/regional-risks"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex activity is illegal and can mean life in prison. Some cases can bring the death penalty. Supporting LGBT rights is also a crime.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+    },
+    {
+      "topic": "Surprising laws",
+      "text": "Camouflage clothes, red berets, e-cigarettes and shisha are illegal. Do not photograph military or official sites.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no working minimum wage. The old rate is 6,000 shillings a month, from 1984, so agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/uganda"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 50% more. You get 21 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/uganda"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay nothing on the first 4.02 million shillings a year. Above that, rates go from 20% to 40%.",
+      "url": "https://taxsummaries.pwc.com/uganda/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Rent cannot go up more than 10% a year unless you agree. Rent in advance is limited to 3 months, unless you agree to more. Get a written contract.",
+      "url": "https://uploads-ssl.webflow.com/5c4c5e6cc49ea6918baff0fb/62b8d624013435e26629788d_ALP_Compliance%20Memo_Key%20Provisions%20of%20the%20Landlord%20and%20Tenant%20Act%202022%20%2824.06.pdf"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kampala",
+        "studio": null,
+        "one": 2000000,
+        "three": 5000000,
+        "pay": null
+      }
+    ],
+    "food": 587000,
+    "utilities": 422000,
+    "transport": 159000,
+    "transport_label": "Kampala transit pass",
+    "per_usd": 4380,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about UGX 660,000 and three about UGX 1.2 million. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Kampala prices and exchange rate, October 2026",
+        "url": "https://citycost.org/kampala/"
+      }
+    ]
+  }
+}

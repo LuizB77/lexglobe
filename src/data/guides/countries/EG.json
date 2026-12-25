@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to North Sinai and near the border with Libya. Avoid most of the Western Desert too. Resorts such as Sharm El Sheikh and Hurghada are seen as lower risk.",
+      "url": "https://www.gov.uk/foreign-travel-advice/egypt/regional-risks"
+    },
+    {
+      "topic": "Limit on foreign workers",
+      "text": "In general, foreigners can be at most 10% of the number of Egyptian workers in a company. Some exceptions exist.",
+      "url": "https://www.mondaq.com/work-visas/1836960/work-permits-and-residency-for-foreign-employees-in-egypt"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 15 working days in the first year and 21 after that. After 10 years it is 30.",
+      "url": "https://taxnews.ey.com/news/2025-1555-egypt-enacts-new-labor-law-with-changes-affecting-employers-beginning-1-september-2025"
+    },
+    {
+      "topic": "Work contract",
+      "text": "It must be in writing and in Arabic. If you do not speak Arabic, it can also be in your language.",
+      "url": "https://taxnews.ey.com/news/2025-1555-egypt-enacts-new-labor-law-with-changes-affecting-employers-beginning-1-september-2025"
+    },
+    {
+      "topic": "Leaving a job",
+      "text": "You must give 3 months’ notice.",
+      "url": "https://taxnews.ey.com/news/2025-1555-egypt-enacts-new-labor-law-with-changes-affecting-employers-beginning-1-september-2025"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 or 2 months’ rent and the owner keeps it. No law protects it, so write the refund rules in the lease.",
+      "url": "https://www.expatfocus.com/egypt/guide/egypt-finding-property-to-rent"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Cairo",
+        "studio": null,
+        "one": 13500,
+        "three": 25000,
+        "pay": null
+      },
+      {
+        "name": "Alexandria",
+        "studio": null,
+        "one": 11520,
+        "three": 21504,
+        "pay": null
+      }
+    ],
+    "food": 7300,
+    "utilities": 1440,
+    "transport": 444,
+    "transport_label": "Cairo transit pass",
+    "per_usd": 53.85,
+    "note": "Cairo rents are for the centre in December 2026. Furnished homes in areas popular with foreigners cost more. Food was converted from dollars. Utilities are for two people and do not include internet.",
+    "sources": [
+      {
+        "what": "Cairo prices and exchange rate, December 2026",
+        "url": "https://citycost.org/cairo/"
+      },
+      {
+        "what": "Alexandria rents, 2026",
+        "url": "https://lifeindexed.com/cost/africa/egypt/alexandria/2026/"
+      },
+      {
+        "what": "Rents in areas popular with foreigners",
+        "url": "https://www.riotimesonline.com/cost-of-living-cairo-expats-2026/"
+      }
+    ]
+  }
+}

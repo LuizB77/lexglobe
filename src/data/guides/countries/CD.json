@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to much of the east, where armed groups hold Goma and Bukavu. Some parts of Kinshasa are also risky.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
+    },
+    {
+      "topic": "Ebola",
+      "text": "There is an active Ebola outbreak. Some countries check or refuse travellers who have been in DR Congo, so look at the rules for your next stop.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
+    },
+    {
+      "topic": "Crime",
+      "text": "Street robbery is common in Kinshasa, and some robbers pretend to be police. Book taxis in advance. At checkpoints, stay in the car and show papers through the window.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph government or military buildings, borders or protests.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Few places take cards. US dollars are widely used, but notes must be clean and from after 2001.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 21,500 francs a day from January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/democratic-republic-of-congo"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 45 hours a week. Extra hours pay at least 30% more. You get 12 working days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/democratic-republic-of-congo"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates on salaries go from 3% to 40%, but the total cannot pass 30% of your taxable pay.",
+      "url": "https://taxsummaries.pwc.com/democratic-republic-of-the-congo/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Owners usually ask for three months of rent as a deposit. Power cuts are frequent, so ask about a generator.",
+      "url": "https://expatarrivals.com/africa/democratic-republic-congo/accommodation-democratic-republic-congo"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kinshasa",
+        "studio": null,
+        "one": 2600000,
+        "three": 6300000,
+        "pay": null
+      }
+    ],
+    "food": 834000,
+    "utilities": 326000,
+    "transport": 50200,
+    "transport_label": "Kinshasa transit pass",
+    "per_usd": 2265,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about CDF 896,000 and three about CDF 2.1 million. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Kinshasa prices and exchange rate, December 2026",
+        "url": "https://citycost.org/kinshasa/"
+      }
+    ]
+  }
+}

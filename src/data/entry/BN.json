@@ -1,0 +1,376 @@
+{
+ "rules": [
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Social visit visa (through a Brunei mission abroad)",
+    "fee": "20 BND"
+   },
+   "url": "https://www.mfa.gov.bn/Pages/Visa-Information.aspx",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BF",
+    "BI",
+    "BJ",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CL",
+    "CM",
+    "CO",
+    "CU",
+    "CV",
+    "DJ",
+    "DM",
+    "DO",
+    "DZ",
+    "EC",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HN",
+    "HT",
+    "IN",
+    "IQ",
+    "IR",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KZ",
+    "LB",
+    "LC",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MN",
+    "MR",
+    "MU",
+    "MW",
+    "MX",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NP",
+    "NR",
+    "PA",
+    "PG",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "RS",
+    "RW",
+    "SB",
+    "SC",
+    "SD",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VU",
+    "WS",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.bn/Pages/D2---D30.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "AE",
+    "JP",
+    "KR",
+    "LA",
+    "MY",
+    "NZ",
+    "OM",
+    "SG",
+    "TR",
+    "UA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.bn/Pages/D1---D90.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CA",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 30,
+   "visa": {
+    "name": "Visa on arrival (Category C1)",
+    "fee": "20 BND"
+   },
+   "url": "https://www.mfa.gov.bn/Pages/C1---CS30.aspx",
+   "checked": "2026-10-02",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 14,
+   "visa": {
+    "name": "Visa on arrival (Category C4)",
+    "fee": "20 BND"
+   },
+   "url": "https://www.mfa.gov.bn/pages/c4.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "BH"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.mfa.gov.bn/Pages/Visa-Information.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "BO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://www.mfa.gov.bn/Pages/D3---D14.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "CN",
+    "CR",
+    "HK",
+    "ID",
+    "KH",
+    "MM",
+    "MO",
+    "MV",
+    "PE",
+    "PH",
+    "RU",
+    "TH",
+    "TW",
+    "VN",
+    "XK"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.mfa.gov.bn/Pages/visa-information.aspx",
+   "checked": "2026-08-26",
+   "for": [
+    "IL"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 30,
+   "visa": {
+    "name": "Visa on arrival (Category C1)",
+    "fee": "20 BND"
+   },
+   "url": "https://www.mfa.gov.bn/Pages/C1---CS30.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "KW"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 14,
+   "visa": {
+    "name": "Visa on arrival (Category C3)",
+    "fee": "20 BND"
+   },
+   "url": "https://www.mfa.gov.bn/Pages/C3---CE14.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "QA"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 14,
+   "visa": {
+    "name": "Visa on arrival (Category C2)",
+    "fee": "20 BND"
+   },
+   "url": "https://www.mfa.gov.bn/Pages/C2---CM30.aspx",
+   "checked": "2026-10-07",
+   "for": [
+    "SA"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements"
+  },
+  {
+   "title": "Travel insurance",
+   "text": "You must have travel insurance.",
+   "url": "https://travel.gc.ca/destinations/brunei"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Brunei E-Arrival Card",
+   "text": "Before arrival; it can also be done at the immigration control post on your phone. It is free. Do it on the official site.",
+   "url": "https://www.imm.gov.bn/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

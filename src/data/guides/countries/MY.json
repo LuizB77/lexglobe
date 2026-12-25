@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Pay for foreign workers",
+      "text": "The limits went up on June 1, 2026. An Employment Pass now needs at least 5,000 ringgit a month.",
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-017.html"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 1,700 ringgit a month, and it covers most foreigners too.",
+      "url": "https://www.expatfocus.com/malaysia/guide/malaysia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The limit is 45 hours a week. You get only 8 days of paid holiday a year at first, and 12 after 2 years.",
+      "url": "https://www.expatfocus.com/malaysia/guide/malaysia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Pension",
+      "text": "Foreigners on work passes pay 2% of their salary into the pension fund, and the employer pays another 2%.",
+      "url": "https://www.expatfocus.com/malaysia/guide/malaysia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 1% to 30%. If you spend less than 182 days a year there, you usually pay one flat rate.",
+      "url": "https://www.expatfocus.com/malaysia/guide/malaysia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Expect to pay about 3.5 months’ rent at the start: 2 for the deposit, 1 in advance and half for the bills.",
+      "url": "https://www.expatfocus.com/malaysia/guide/malaysia-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kuala Lumpur",
+        "studio": null,
+        "one": 2600,
+        "three": 4900,
+        "pay": null
+      },
+      {
+        "name": "Penang",
+        "studio": null,
+        "one": 2105,
+        "three": 2985,
+        "pay": null
+      }
+    ],
+    "food": 800,
+    "utilities": 370,
+    "transport": 50,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 4.186,
+    "note": "Rents are for central areas in October and December 2026. Outside the centre of Kuala Lumpur, one bedroom costs about 1,500 ringgit. Food is an estimate for one person. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Kuala Lumpur rents and bills, October 2026",
+        "url": "https://expatarrivals.com/malaysia/cost-of-living-in-malaysia"
+      },
+      {
+        "what": "Penang rents and transit pass, December 2026",
+        "url": "https://citycost.org/compare/kuala-lumpur-vs-penang/"
+      },
+      {
+        "what": "Food, June 2026",
+        "url": "https://affordwhere.com/compare/kuala-lumpur-vs-singapore-city"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

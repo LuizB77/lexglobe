@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Transnistria. Drones and debris from the war in Ukraine have reached Moldova, so never touch them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
+    },
+    {
+      "topic": "Street safety",
+      "text": "Watch for pickpockets and card fraud, above all in Chisinau. Some Black and Asian visitors have reported abuse.",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
+    },
+    {
+      "topic": "Police checks",
+      "text": "They are common. Carry a copy of your passport photo page.",
+      "url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 6,300 lei a month since January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/moldova"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. The first 2 extra hours pay 1.5 times, and later ones pay double.",
+      "url": "https://www.playroll.com/global-hiring-guides/moldova"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 28 calendar days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/moldova"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 12%. Another 9% goes to health insurance.",
+      "url": "https://www.playroll.com/global-hiring-guides/moldova"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Chisinau",
+        "studio": null,
+        "one": 12600,
+        "three": 21700,
+        "pay": null
+      }
+    ],
+    "food": 3550,
+    "utilities": 4475,
+    "transport": 272,
+    "transport_label": "Chisinau transit pass",
+    "per_usd": 18.58,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 8,409 lei and three about 14,700. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Chisinau prices and exchange rate, December 2026",
+        "url": "https://citycost.org/chisinau/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It goes from 780 to 820 euros a month before tax on January 1, 2027.",
+      "url": "https://finorum.com/cost-of-living-in-latvia/"
+    },
+    {
+      "topic": "Pay for foreign workers",
+      "text": "For most work permits, you must earn at least 1,815 euros a month since April 1, 2026.",
+      "url": "https://www.pmlp.gov.lv/en/necessary-subsistence-0"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get at least 4 weeks of paid holiday a year.",
+      "url": "https://vdi.gov.lv/en/article/information-employment-requirements-latvia"
+    },
+    {
+      "topic": "Your work contract",
+      "text": "It must be in Latvian. If you do not speak it well, the employer has to give you the terms in writing in a language you understand.",
+      "url": "https://vdi.gov.lv/en/article/information-employment-requirements-latvia"
+    },
+    {
+      "topic": "Trial period",
+      "text": "A new job can have a trial period of up to 3 months.",
+      "url": "https://vdi.gov.lv/en/article/information-employment-requirements-latvia"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The law sets no limit on the deposit for private homes. One or two months’ rent is normal.",
+      "url": "https://www.globalpropertyguide.com/europe/latvia/landlord-and-tenant"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Riga",
+        "studio": null,
+        "one": 550,
+        "three": 1150,
+        "pay": null
+      },
+      {
+        "name": "Liepāja",
+        "studio": null,
+        "one": 335,
+        "three": 625,
+        "pay": null
+      }
+    ],
+    "food": 300,
+    "utilities": 212,
+    "transport": 30,
+    "transport_label": "Riga monthly transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are the middle of a range for central areas in 2026. Food and utilities are for one person in Riga. Utilities include internet, and heating costs more in winter.",
+    "sources": [
+      {
+        "what": "Rents, food, bills and transit pass, 2026",
+        "url": "https://finorum.com/cost-of-living-in-latvia/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

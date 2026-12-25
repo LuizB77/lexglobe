@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is very low. Always carry ID.",
+      "url": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security"
+    },
+    {
+      "topic": "Typhoons and earthquakes",
+      "text": "Typhoon season runs from May to November. Earthquakes also happen, so follow local alerts.",
+      "url": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Even a small amount, including cannabis, can mean a long prison sentence. Never carry a bag for someone else.",
+      "url": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is NT$29,500 a month in 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/taiwan"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. The first 2 extra hours in a day pay 34% more, and the next 2 pay 67% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/taiwan"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 3 days after 6 months, 7 days after 1 year and 10 days after 2 years. It keeps growing.",
+      "url": "https://www.playroll.com/global-hiring-guides/taiwan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "If you stay 183 days or more in a year, you pay from 5% to 40%. If you stay less, you usually pay 18%.",
+      "url": "https://taxsummaries.pwc.com/taiwan/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Taipei",
+        "studio": null,
+        "one": 33200,
+        "three": 48800,
+        "pay": null
+      }
+    ],
+    "food": 12930,
+    "utilities": 3214,
+    "transport": 1189,
+    "transport_label": "Taipei monthly pass",
+    "per_usd": 33.06,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about NT$17,600 and three about NT$35,300. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Taipei prices and exchange rate, December 2026",
+        "url": "https://citycost.org/taipei/"
+      }
+    ]
+  }
+}

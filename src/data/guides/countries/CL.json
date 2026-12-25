@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage has been 553,553 pesos a month since May 2026. The normal week is 42 hours and drops to 40 in April 2028.",
+      "url": "https://employsome.com/blog/minimum-wage-chile/"
+    },
+    {
+      "topic": "Holidays",
+      "text": "You get 15 working days of paid holiday after a year in the job.",
+      "url": "https://employsome.com/blog/minimum-wage-chile/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Expect to pay one month's rent as a deposit. An agent usually charges half of the first month plus tax. Building charges of 50,000 to 100,000 pesos a month come on top.",
+      "url": "https://cuantomecuesta.com/cl/arriendo-santiago/"
+    },
+    {
+      "topic": "Health care",
+      "text": "You can join the public system, Fonasa, even while your residence request is open. Take your passport and the stamped request to a Fonasa branch.",
+      "url": "https://www.superdesalud.gob.cl/preguntas-frecuentes/cuales-son-los-antecedentes-que-se-requieren-para-incorporarse-a-fonasa"
+    },
+    {
+      "topic": "Driving",
+      "text": "Tourists can drive on a valid Brazilian licence. Residents need a Chilean one and must take the tests. A Brazil and Chile exchange deal was signed but was not in force in October 2026.",
+      "url": "https://practicatest.cl/blog/licencias-de-conducir/licencia-conduccion-brasilena-canje"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Santiago Centro",
+        "studio": 295000,
+        "one": 420000,
+        "three": 590000,
+        "pay": null
+      },
+      {
+        "name": "Ñuñoa",
+        "studio": 385000,
+        "one": 550000,
+        "three": 770000,
+        "pay": null
+      },
+      {
+        "name": "Providencia",
+        "studio": 475000,
+        "one": 680000,
+        "three": 950000,
+        "pay": null
+      },
+      {
+        "name": "Las Condes",
+        "studio": 525000,
+        "one": 750000,
+        "three": 1050000,
+        "pay": null
+      }
+    ],
+    "food": 183000,
+    "utilities": 105000,
+    "transport": 37500,
+    "transport_label": "Santiago metro and bus",
+    "per_usd": 1009.79,
+    "note": "These are four areas of Santiago, in April 2026. Studio and three-bedroom rents are estimates based on the one-bedroom price. Building charges are extra. Food, utilities and transport are for one person, and heating costs more in winter.",
+    "sources": [
+      {
+        "what": "Santiago rents by area, April 2026",
+        "url": "https://cuantomecuesta.com/cl/arriendo-santiago/"
+      },
+      {
+        "what": "Food, utilities and transport, September 2026",
+        "url": "https://www.riotimesonline.com/chile-cost-of-living-santiago/"
+      },
+      {
+        "what": "Exchange rate, December 17, 2026",
+        "url": "https://www.sii.cl/valores_y_fechas/dolar/dolar2026.htm"
+      }
+    ]
+  }
+}

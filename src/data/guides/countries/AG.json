@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Violent crime happens, including armed robbery. Stay away from empty beaches and streets after dark, and use only licensed taxis.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/safety-and-security"
+    },
+    {
+      "topic": "Camouflage and smoking",
+      "text": "Nobody, not even children, may wear camouflage clothes. Smoking in public places is also illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are no longer illegal, but showing affection in public may get bad reactions.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is EC$11.50 an hour since April 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/antigua-and-barbuda"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The legal week is 48 hours, but most employers use 40. Extra hours pay at least 50% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/antigua-and-barbuda"
+    },
+    {
+      "topic": "Income tax",
+      "text": "There has been no personal income tax since April 2016.",
+      "url": "https://www.playroll.com/global-hiring-guides/antigua-and-barbuda"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one month. Owners ask for ID, proof of income and a letter from your last landlord.",
+      "url": "https://expatexchange.com/article/18248/Renting-in-Antigua--Barbuda-How-to-Rent-a-Home-in-Antigua--Barbuda"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Saint John's",
+        "studio": null,
+        "one": 2885,
+        "three": 4463,
+        "pay": null
+      }
+    ],
+    "food": 1012,
+    "utilities": 917,
+    "transport": null,
+    "per_usd": 2.7,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about EC$1,800 and three about EC$3,950. We found no monthly transport pass. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Saint John's prices and exchange rate, November 2026",
+        "url": "https://citycost.org/saint-john-s/"
+      }
+    ]
+  }
+}

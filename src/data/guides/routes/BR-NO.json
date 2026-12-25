@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Norway and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Skilled worker permit",
+        "who": "People with a job offer that needs a degree",
+        "text": "If no union agreement applies, the pay must be at least 545,400 kroner a year for a job that needs a bachelor’s degree, or 624,700 for a master’s.",
+        "url": "https://udi.no/en/word-definitions/pay-and-working-conditions-in-norway"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted on a course in Norway",
+        "text": "You need about 170,368 kroner a year for most courses. You can work 20 hours a week, and full time in the holidays.",
+        "url": "https://www.udi.no/en/want-to-apply/studies/studietillatelse/?c=ind"
+      },
+      {
+        "name": "Job seeker permit",
+        "who": "People who just finished a degree or research in Norway",
+        "text": "You can stay up to one year to look for skilled work. You need at least 28,448 kroner a month.",
+        "url": "https://udi.no/en/want-to-apply/work-immigration/job-seekers/"
+      },
+      {
+        "name": "Family permit",
+        "who": "Close family of someone living in Norway",
+        "text": "The person in Norway normally needs to earn at least 436,957 kroner a year before tax. Some cases are exempt.",
+        "url": "https://udi.no/incomerequirement"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Find a job before you apply",
+      "text": "You normally need a job offer first. The job seeker permit is only for people who already studied or did research in Norway.",
+      "url": "https://udi.no/en/want-to-apply/work-immigration/job-seekers/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your pay against the rules",
+      "text": "Ask your employer whether a union agreement covers the job. If it does, that pay rate applies instead of the general minimum.",
+      "url": "https://udi.no/en/word-definitions/pay-and-working-conditions-in-norway"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your residence permit before moving",
+      "text": "You need one to work or to stay more than 90 days.",
+      "url": "https://www.nyinorge.no/en/arrival/checklist/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get a tax card",
+      "text": "Apply as soon as you can work. If you do not have a Norwegian ID number yet, you get a temporary one with it.",
+      "url": "https://www.nyinorge.no/en/arrival/checklist/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your move",
+      "text": "If you will stay more than 6 months, book an identity check at a tax office. The whole family must go.",
+      "url": "https://www.norden.org/en/info-norden/guide-moving-norway"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "You need to live in Norway and have an ID number. You also need the account to pay a rental deposit safely.",
+      "url": "https://www.nyinorge.no/en/arrival/checklist/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your work contract in writing",
+      "text": "It must be signed within 7 days of starting if the job lasts more than a month.",
+      "url": "https://www.arbeidstilsynet.no/en/knowyourrights/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for driving early",
+      "text": "Your licence normally works for only 3 months after you are registered as a resident.",
+      "url": "https://www.vegvesen.no/en/driving-licences/driving-licence-holders/foreign-driving-licence-in-norway/using-a-non-eueea-driving-licence-in-norway/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Check your tax return each spring",
+      "text": "It arrives already filled in. Check it, and you will later see whether you get money back or owe some.",
+      "url": "https://www.oslo.kommune.no/english/welcome-to-oslo/work-business/workers-rights-obligations/"
+    }
+  ]
+}

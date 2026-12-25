@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa before they travel. Some sites say you can get it online, and others say only at an embassy. Ask the embassy first.",
+      "url": "https://entrybrief.com/br-passport/kw/"
+    },
+    "paths": [
+      {
+        "name": "Work residence (Article 18)",
+        "who": "People with a job in a private company in Kuwait",
+        "text": "Your employer applies for you. It lasts 1 to 2 years and can be renewed.",
+        "url": "https://remotepeople.com/countries/kuwait/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Government work (Article 17)",
+        "who": "People hired by a public office in Kuwait",
+        "text": "The office that hires you is your sponsor.",
+        "url": "https://visaatlas.org/visas/kuwait"
+      },
+      {
+        "name": "Family residence (Article 22)",
+        "who": "Husbands, wives and children of residents",
+        "text": "To bring family from abroad, the worker usually needs to earn KWD 800 a month.",
+        "url": "https://visaatlas.org/visas/kuwait"
+      },
+      {
+        "name": "Student residence (Article 23)",
+        "who": "Students accepted by a university in Kuwait",
+        "text": "The school applies for you. You finish the papers within 2 months of arriving.",
+        "url": "https://visaatlas.org/visas/kuwait"
+      },
+      {
+        "name": "Property owners",
+        "who": "Foreigners who own property in Kuwait",
+        "text": "It can last up to 10 years. The government decides case by case.",
+        "url": "https://visaatlas.org/visas/kuwait"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the job first",
+      "text": "You need a sponsor. A visit visa does not let you work.",
+      "url": "https://remotepeople.com/countries/kuwait/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "For a residence visa, it must be valid for at least 2 years.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check what you pack",
+      "text": "You cannot bring alcohol, pork or pornography.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "You must declare KWD 3,000 or more. Keep the paper they give you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kuwait/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do your medical exam",
+      "text": "Workers do it within 30 days of arriving, at an approved centre.",
+      "url": "https://remotepeople.com/countries/kuwait/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your Civil ID",
+      "text": "All residents need this card. Carry it with you.",
+      "url": "https://remotepeople.com/countries/kuwait/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is at least 1 to 2 months. You must give 3 months of notice to leave.",
+      "url": "https://www.expatarrivals.com/middle-east/kuwait/accommodation-kuwait"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Turn on water and power",
+      "text": "Do it at least a week before you move in. Bring your Civil ID and rental contract.",
+      "url": "https://www.expatarrivals.com/middle-east/kuwait/accommodation-kuwait"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Changing jobs",
+      "text": "You need your sponsor to agree, or a government approval.",
+      "url": "https://remotepeople.com/countries/kuwait/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "No path to permanent residence",
+      "text": "You stay by renewing your visa.",
+      "url": "https://remotepeople.com/countries/kuwait/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

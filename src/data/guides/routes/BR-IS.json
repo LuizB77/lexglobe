@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Iceland and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Expert work permit",
+        "who": "People whose job needs special knowledge",
+        "text": "You need a job offer first. You may stay in Iceland during the process if your stay is legal.",
+        "url": "https://island.is/en/permit-based-on-work"
+      },
+      {
+        "name": "Labour shortage permit",
+        "who": "People hired because no local worker was found",
+        "text": "It is tied to one employer. If you lose the job, you can get a 6-month permit to find another.",
+        "url": "https://www.atozserwisplus.com/blog/iceland-work-permit-types-in-2026"
+      },
+      {
+        "name": "Remote work visa",
+        "who": "People who work online for a company abroad",
+        "text": "You need 1,000,000 krónur a month. It lasts up to 180 days if you apply from home before you travel.",
+        "url": "https://island.is/en/get-long-term-visa-for-remote-workers"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted for full-time study",
+        "text": "You need about 239,895 krónur a month before tax, plus private health insurance for the first 6 months.",
+        "url": "https://island.is/en/residence-permit-students/requirements"
+      },
+      {
+        "name": "Permit for a husband, wife or partner",
+        "who": "People whose partner lives legally in Iceland",
+        "text": "You need to be married, or to have lived together for at least 1 year. Your partner’s permit must also allow it.",
+        "url": "https://island.is/en/residence-permit-for-spouse/requirements"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the job offer first",
+      "text": "You have to apply for the work permit before you travel to live there.",
+      "url": "https://guidetoiceland.is/history-culture/how-to-move-to-iceland-a-comprehensive-guide"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Send the application on paper",
+      "text": "Post it or deliver it to the Directorate of Immigration. The normal fee is 16,000 krónur, paid by bank transfer.",
+      "url": "https://island.is/en/permit-based-on-work"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "For a student or family permit, it must cover at least 2,000,000 krónur for the first 6 months.",
+      "url": "https://island.is/en/residence-permit-for-spouse/requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your ID number",
+      "text": "It is called a kennitala. People from outside Europe cannot ask for it alone, so your employer or another organisation does it.",
+      "url": "https://guidetoiceland.is/history-culture/how-to-move-to-iceland-a-comprehensive-guide"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Open a bank account",
+      "text": "Bring your passport, kennitala and proof of address. Salaries are paid by bank transfer.",
+      "url": "https://guidetoiceland.is/history-culture/how-to-move-to-iceland-a-comprehensive-guide"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check that your lease is registered",
+      "text": "It must be in the public rent register. If the landlord does not do it, you can.",
+      "url": "https://www.expatfocus.com/iceland/guide/iceland-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Find out which union covers you",
+      "text": "Its agreement sets your lowest pay and extra holiday, even if you are not a member.",
+      "url": "https://www.expatfocus.com/iceland/guide/iceland-employment-terms-and-conditions"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep up your studies",
+      "text": "Student permits are renewed only if you complete at least 75% of a full course load. You can work up to 60% of full time.",
+      "url": "https://island.is/en/news/new-residence-and-work-permit-rules-take-effect"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for permanent residence",
+      "text": "You can usually apply after 4 years in a row, and you need some Icelandic.",
+      "url": "https://www.atozserwisplus.com/blog/iceland-work-permit-types-in-2026"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to areas near Somalia, such as Mandera and most of Garissa and Lamu counties. Check the latest advice before you book.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya?emtrck=KTKfyuTMiTTKyufdMd"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "Since May 2026 it starts at 18,047 shillings a month for general workers. It is higher for skilled jobs.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/kenya/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is up to 45 hours, and Saturday can be a working day. Overtime pays 1.5 times on weekdays.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/kenya/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 21 days a year after 12 months of work.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/kenya/"
+    },
+    {
+      "topic": "Trial period",
+      "text": "It can last up to 6 months, and up to 6 more if both sides agree. Either side can end it with 7 days’ notice.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/kenya/"
+    },
+    {
+      "topic": "Money taken from your pay",
+      "text": "You pay 2.75% for health, 1.5% for housing and 6% for the pension fund, plus income tax.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/kenya/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Nairobi",
+        "studio": null,
+        "one": 58000,
+        "three": 148000,
+        "pay": null
+      },
+      {
+        "name": "Mombasa",
+        "studio": null,
+        "one": 55806,
+        "three": 106031,
+        "pay": null
+      }
+    ],
+    "food": 27200,
+    "utilities": 12000,
+    "transport": 6123,
+    "transport_label": "Nairobi transit pass",
+    "per_usd": 130,
+    "note": "Nairobi rents are for the centre in September 2026. Outside it, one bedroom costs about 28,000 shillings and three about 65,000. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Nairobi rents and bills, September 2026",
+        "url": "https://www.expatarrivals.com/kenya/cost-of-living-in-kenya"
+      },
+      {
+        "what": "Mombasa rents, 2026",
+        "url": "https://lifeindexed.com/cost/africa/kenya/mombasa/"
+      },
+      {
+        "what": "Food, transit pass and exchange rate, December 2026",
+        "url": "https://citycost.org/nairobi/"
+      }
+    ]
+  }
+}

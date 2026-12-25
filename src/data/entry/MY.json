@@ -1,0 +1,391 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "note": "Malaysia's eVISA portal says the eVISA is compulsory only for 31 specific nationalities, and applies only to entry for social visit purposes such as tourism, family visits or short business trips.",
+   "url": "https://malaysiavisa.imi.gov.my/faq",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AE",
+    "AL",
+    "AM",
+    "AR",
+    "AT",
+    "AZ",
+    "BA",
+    "BE",
+    "BG",
+    "BH",
+    "BJ",
+    "BO",
+    "BR",
+    "BY",
+    "CL",
+    "CR",
+    "CU",
+    "CV",
+    "CZ",
+    "DE",
+    "DK",
+    "DO",
+    "DZ",
+    "EC",
+    "EE",
+    "EG",
+    "ES",
+    "FI",
+    "FM",
+    "FR",
+    "GA",
+    "GE",
+    "GN",
+    "GR",
+    "GT",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "IQ",
+    "IR",
+    "IS",
+    "IT",
+    "JO",
+    "JP",
+    "KG",
+    "KM",
+    "KR",
+    "KW",
+    "KZ",
+    "LB",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MD",
+    "MG",
+    "MH",
+    "MK",
+    "MN",
+    "MO",
+    "MR",
+    "NI",
+    "NO",
+    "OM",
+    "PA",
+    "PE",
+    "PL",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "SA",
+    "SD",
+    "SE",
+    "SI",
+    "SK",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "TD",
+    "TG",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "TR",
+    "TW",
+    "UA",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "XK",
+    "YE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Malaysia's eVISA portal says Afghan passport holders must obtain a Visa with Reference (VDR) before applying for an eVISA.",
+   "visa": {
+    "name": "eVISA — Single Entry Visa (SEV)",
+    "apply": "https://malaysiavisa.imi.gov.my/"
+   },
+   "url": "https://malaysiavisa.imi.gov.my/faq",
+   "checked": "2026-10-13",
+   "for": [
+    "AF"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+   "checked": "2026-10-13",
+   "for": [
+    "AG",
+    "AU",
+    "BB",
+    "BS",
+    "BW",
+    "BZ",
+    "CA",
+    "CH",
+    "CY",
+    "DM",
+    "FJ",
+    "GD",
+    "GM",
+    "GY",
+    "IE",
+    "JM",
+    "KE",
+    "KI",
+    "KN",
+    "LC",
+    "LI",
+    "LS",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "NA",
+    "NL",
+    "NR",
+    "NZ",
+    "PG",
+    "SB",
+    "SC",
+    "SL",
+    "SM",
+    "SZ",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UG",
+    "VC",
+    "VU",
+    "WS",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVISA — Single Entry Visa (SEV)",
+    "apply": "https://malaysiavisa.imi.gov.my/"
+   },
+   "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+   "checked": "2026-10-13",
+   "for": [
+    "AO",
+    "BD",
+    "BF",
+    "BI",
+    "BT",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "DJ",
+    "ER",
+    "ET",
+    "GH",
+    "GQ",
+    "GW",
+    "LK",
+    "LR",
+    "ML",
+    "NE",
+    "NP",
+    "RW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "The Immigration Department says ASEAN nationals, except Myanmar, do not need a visa for a stay of less than one month, and that a visa is required for a stay exceeding one month, except for Brunei and Singapore nationals.",
+   "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+   "checked": "2026-10-13",
+   "for": [
+    "BN",
+    "ID",
+    "KH",
+    "LA",
+    "PH",
+    "SG",
+    "TH",
+    "VN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://malaysiavisa.imi.gov.my/faq",
+   "checked": "2026-10-13",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVISA — Single Entry Visa (SEV)",
+    "apply": "https://malaysiavisa.imi.gov.my/"
+   },
+   "url": "https://malaysiavisa.imi.gov.my/faq",
+   "checked": "2026-10-13",
+   "for": [
+    "CO",
+    "ME",
+    "MZ",
+    "NG",
+    "PK",
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.gov.uk/foreign-travel-advice/malaysia/entry-requirements",
+   "checked": "2026-10-13",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://malaysiavisa.imi.gov.my/faq",
+   "checked": "2026-10-13",
+   "for": [
+    "IL",
+    "KP"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "Malaysia's eVISA portal says that from 1 December 2023 until 31 December 2026, Indian nationals are exempted from the visa requirement (Single Entry Visa) for social visit purposes when travelling to Malaysia.",
+   "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/",
+   "checked": "2026-10-13",
+   "for": [
+    "IN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://malaysiavisa.imi.gov.my/faq",
+   "checked": "2026-10-13",
+   "for": [
+    "MM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.kln.gov.my/web/mex_mexico-city/requirement_foreigner",
+   "checked": "2026-10-13",
+   "for": [
+    "MX"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.kln.gov.my/web/rus_moscow/requirement_foreigner",
+   "checked": "2026-10-13",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kln.gov.my/web/zaf_pretoria/requirement_foreigner",
+   "checked": "2026-10-13",
+   "for": [
+    "ZA"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://malaysiavisa.imi.gov.my/faq"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://www.imi.gov.my/wp-content/uploads/2023/02/2023-CR-Portal-JIM-24022023-BI.pdf"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://www.imi.gov.my/wp-content/uploads/2023/02/2023-CR-Portal-JIM-24022023-BI.pdf"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Malaysia Digital Arrival Card (MDAC)",
+   "text": "Within 3 days before arrival, including the day you submit it. It is free. Do it on the official site.",
+   "url": "https://imigresen-online.imi.gov.my/mdac/main"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

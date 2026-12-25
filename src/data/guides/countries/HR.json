@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It rises from 1,050 to 1,130 euros a month before tax in 2027. That is about 844 euros after tax for a single worker in Zagreb.",
+      "url": "https://www.croatiaweek.com/croatia-minimum-wage-2027/"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours, and 50 with overtime. You get at least 4 weeks of paid holiday a year.",
+      "url": "https://www.expatfocus.com/?p=22949"
+    },
+    {
+      "topic": "Trial period",
+      "text": "A new job can have a trial period of up to 6 months.",
+      "url": "https://www.expatfocus.com/?p=22949"
+    },
+    {
+      "topic": "Changing jobs",
+      "text": "You can change employer after 6 months without a new permit.",
+      "url": "https://investcroatia.gov.hr/en/investment-guide/stay-and-work-permits-and-visas/"
+    },
+    {
+      "topic": "Croatian language",
+      "text": "From June 4, 2027, a basic A1.1 Croatian exam becomes a condition for renewing a work permit.",
+      "url": "https://investcroatia.gov.hr/en/investment-guide/stay-and-work-permits-and-visas/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The law sets no limit on the deposit. One or two months’ rent is normal.",
+      "url": "https://www.globalpropertyguide.com/europe/croatia/landlord-and-tenant"
+    },
+    {
+      "topic": "Health insurance",
+      "text": "It is compulsory for everyone who lives in Croatia.",
+      "url": "https://gov.uk/guidance/living-in-croatia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Zagreb",
+        "studio": null,
+        "one": 808,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Split",
+        "studio": null,
+        "one": 951,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 283,
+    "utilities": 230,
+    "transport": null,
+    "transport_label": "Transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are the middle of a range from June 2026. Food is for Zagreb. Utilities include building fees, phone and internet.",
+    "sources": [
+      {
+        "what": "Rents and food in Zagreb and Split, June 2026",
+        "url": "https://affordwhere.com/compare/split-vs-zagreb"
+      },
+      {
+        "what": "Bills and internet",
+        "url": "https://croatiawise.com/croatia-cost-of-living-zagreb-dubrovnik-split-etc.html"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

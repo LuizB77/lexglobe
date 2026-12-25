@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can enter with a passport or a physical RG in good condition, and stay up to 90 days without a visa. A digital RG or a CNH is not accepted. You also need medical travel insurance.",
+      "url": "https://argentina.travel/pt/novidades/requisitos-para-entrar-na-argentina-documentos-necessarios"
+    },
+    "paths": [
+      {
+        "name": "Mercosur residence",
+        "who": "Any Brazilian, with or without a job",
+        "text": "You can live and work in Argentina for 2 years just by being Brazilian. You do not have to show a job, studies or family there.",
+        "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/",
+        "brazilOnly": true
+      },
+      {
+        "name": "Permanent residence",
+        "who": "Brazilians finishing 2 years of Mercosur residence",
+        "text": "You can apply in the 90 days before the 2 years end if you spent more than half of the time in Argentina. You also need to show enough income and a clean record.",
+        "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/",
+        "brazilOnly": true
+      },
+      {
+        "name": "Citizenship by residence",
+        "who": "Adults with 2 years of legal residence",
+        "text": "The 2 years have to be continuous, right before you apply, with no trips abroad.",
+        "url": "https://argentina.gob.ar/normativa/nacional/norma-413297/texto"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Have your documents apostilled in Brazil",
+      "text": "You need your criminal record certificate and birth certificate. Under the Mercosur agreement they normally do not need a sworn translation.",
+      "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your RG",
+      "text": "The border needs the physical card in good condition, or your passport.",
+      "url": "https://argentina.travel/pt/novidades/requisitos-para-entrar-na-argentina-documentos-necessarios",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance for the first months",
+      "text": "Keep it until you have your Argentine ID and a formal job, because public care may be charged.",
+      "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Make sure your entry is recorded",
+      "text": "You need proof that you entered legally to apply for residence.",
+      "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for residence online",
+      "text": "Use the RaDEX system from inside Argentina, with proof of address in your name. The fee was about 50,000 pesos in late 2025 and changes often.",
+      "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your DNI and CUIL",
+      "text": "The CUIL, which you need for a job, is issued automatically with the ID card. To send invoices you need a CUIT instead.",
+      "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Do it once you have your DNI.",
+      "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Mark the date to go permanent",
+      "text": "Temporary residence lasts 2 years. The window to switch opens 90 days before it ends.",
+      "url": "https://www.derechoenzapatillas.com/2026/guia-pratico-para-brasileiros-que-se-mudam-para-a-argentina-2025-2026/",
+      "brazilOnly": true
+    }
+  ]
+}

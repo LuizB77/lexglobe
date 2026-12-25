@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa for Eswatini. You can stay up to 30 days as a tourist.",
+      "url": "https://visarequirements.info/countries/brazil/eswatini/"
+    },
+    "paths": [
+      {
+        "name": "Residence permit for workers",
+        "who": "People with a job offer in Eswatini",
+        "text": "Your employer must sponsor you and show that it advertised the job. Ask for the current fee.",
+        "url": "https://visaatlas.org/visas/eswatini/temporary-residence-employee-permit"
+      },
+      {
+        "name": "Residence permit for business owners",
+        "who": "People who own or direct a company in Eswatini",
+        "text": "You do not need a sponsor. Two official price lists disagree, so ask before you pay.",
+        "url": "https://visaatlas.org/visas/eswatini/temporary-residence-business-person-permit"
+      },
+      {
+        "name": "Student residence permit",
+        "who": "Students at a school in Eswatini",
+        "text": "Your school must support the application.",
+        "url": "https://visaatlas.org/visas/eswatini"
+      },
+      {
+        "name": "Family residence permit",
+        "who": "People who depend on a resident",
+        "text": "It is linked to the residence permit of your guardian.",
+        "url": "https://visaatlas.org/visas/eswatini"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it when you arrive from Brazil.",
+      "url": "https://entrybrief.com/br-passport/sz/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 3 months after you arrive and have 2 blank pages. You need 2 more pages if you go through South Africa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a police record, a medical certificate and certified copies of your diplomas.",
+      "url": "https://visaatlas.org/visas/eswatini/temporary-residence-employee-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check your entry stamp",
+      "text": "Make sure the date in your passport is correct.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your car",
+      "text": "A car from another country needs a customs form and a E150 road fee at the border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for more time if you need it",
+      "text": "You can ask the Ministry of Home Affairs for 30 more days. After 60 days, you need a residence permit.",
+      "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your pension payments",
+      "text": "You and your employer must both pay into the national fund.",
+      "url": "https://www.playroll.com/global-hiring-guides/eswatini"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan your renewals",
+      "text": "Business permits can be issued for 12 or 24 months. They do not lead to permanent residence.",
+      "url": "https://visaatlas.org/visas/eswatini/temporary-residence-business-person-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask about citizenship",
+      "text": "There are routes for adults over 21 and for women married to a citizen by birth.",
+      "url": "https://visaatlas.org/visas/eswatini/citizenship-by-registration"
+    }
+  ]
+}

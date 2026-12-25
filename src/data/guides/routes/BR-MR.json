@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need an online visa before you travel. It lasts 30 days. You pay about 55 euros or US$60 when you arrive.",
+      "url": "https://visaatlas.org/visas/mauritania/tourism-evisa"
+    },
+    "paths": [
+      {
+        "name": "Work permit A",
+        "who": "People with an employer in Mauritania",
+        "text": "Your employer must show that no local worker can do the job. It lasts up to one year and can be renewed once.",
+        "url": "https://visaatlas.org/visas/mauritania/work-permit-a"
+      },
+      {
+        "name": "Residence card",
+        "who": "Workers, company owners, students and close family",
+        "text": "It lasts one to five years. You need proof for your group, such as a certified contract.",
+        "url": "https://visaatlas.org/visas/mauritania/biometric-residence-card"
+      },
+      {
+        "name": "Work permit B",
+        "who": "People who have lived and worked there for five years",
+        "text": "You ask for it yourself. It lasts four years.",
+        "url": "https://visaatlas.org/visas/mauritania"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the online visa",
+      "text": "Do it well before you travel and print the approval.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "One guide says travellers from Brazil will probably be asked for it.",
+      "url": "https://entrybrief.com/br-passport/mr/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring the exact visa money",
+      "text": "Pay in cash, in euros or US dollars. They do not give change.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your work papers",
+      "text": "You need a CV, diplomas and references in Arabic or French.",
+      "url": "https://visaatlas.org/visas/mauritania/work-permit-a"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry copies of your ID",
+      "text": "Police checkpoints are common outside Nouakchott.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence card early",
+      "text": "Do it at least 15 days before your visa ends.",
+      "url": "https://visaatlas.org/visas/mauritania/biometric-residence-card"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Avoid driving at night",
+      "text": "Roads are often bad. Outside cities, travel with a guide and other cars.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan your next work permit",
+      "text": "Permit A can be renewed only once, so ask early what comes next.",
+      "url": "https://visaatlas.org/visas/mauritania/work-permit-a"
+    }
+  ]
+}

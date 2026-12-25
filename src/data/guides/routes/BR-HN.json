@@ -1,0 +1,101 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need a passport valid for 6 months, a yellow fever certificate and an online form filled in before you fly.",
+      "url": "https://mundialvistos.com.br/guia_vistos/honduras/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by an employer in Honduras",
+        "text": "You need permission to work as well as residence.",
+        "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "People with a pension from abroad",
+        "text": "You need at least US$1,500 a month. You cannot take a paid job.",
+        "url": "https://www.riotimesonline.com/moving-to-honduras-2026/"
+      },
+      {
+        "name": "Fixed income residence",
+        "who": "People with steady income that is not a salary",
+        "text": "You need at least US$2,500 a month. You cannot take a paid job.",
+        "url": "https://www.riotimesonline.com/moving-to-honduras-2026/"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest in Honduras",
+        "text": "You need at least US$50,000, plus a US$5,000 guarantee at the central bank.",
+        "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husband, wife, children or parents of a Honduran",
+        "text": "You must prove the family link with official papers.",
+        "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Take it at least 10 days before you travel, and carry the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/honduras/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the entry form",
+      "text": "It is called Prechequeo Migratorio. Do it online in the 72 hours before boarding.",
+      "url": "https://mundialvistos.com.br/guia_vistos/honduras/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your papers ready",
+      "text": "You need a police record and a medical certificate less than 6 months old. Papers from Brazil need an apostille and a Spanish translation.",
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Count your days across 4 countries",
+      "text": "The 90 days are shared with Guatemala, El Salvador and Nicaragua.",
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Need more time as a visitor?",
+      "text": "You can extend up to 120 days in total. It costs US$20 a month. Ask 3 days before your time ends.",
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Be ready to wait",
+      "text": "Residence usually takes 5 to 9 months. A lawyer or other representative files it for you.",
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get private health insurance",
+      "text": "The public system has been under a national emergency since February 2026. Most foreigners use private care.",
+      "url": "https://www.riotimesonline.com/moving-to-honduras-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your card",
+      "text": "Residence cards are usually renewed every year.",
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Citizenship",
+      "text": "People from Latin America can usually ask after 2 years of residence. Ask first if you must give up your Brazilian nationality.",
+      "url": "https://www.riotimesonline.com/honduras-visa-residency/",
+      "brazilOnly": true
+    }
+  ]
+}

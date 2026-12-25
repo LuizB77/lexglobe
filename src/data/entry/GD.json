@@ -1,0 +1,388 @@
+{
+ "rules": [
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Visa prior to arrival",
+    "fee": "200 USD"
+   },
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AF",
+    "AL",
+    "AM",
+    "AO",
+    "BF",
+    "BH",
+    "BI",
+    "BO",
+    "BT",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CO",
+    "CV",
+    "DJ",
+    "DZ",
+    "ER",
+    "ET",
+    "FJ",
+    "GA",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "HN",
+    "ID",
+    "IQ",
+    "IR",
+    "JO",
+    "KH",
+    "KM",
+    "KP",
+    "KW",
+    "LA",
+    "LB",
+    "LR",
+    "LY",
+    "MG",
+    "MH",
+    "ML",
+    "MM",
+    "MN",
+    "MR",
+    "NE",
+    "NG",
+    "NP",
+    "OM",
+    "PA",
+    "PH",
+    "PK",
+    "PY",
+    "QA",
+    "SA",
+    "SD",
+    "SN",
+    "SO",
+    "SS",
+    "ST",
+    "SY",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TN",
+    "TR",
+    "TW",
+    "VN",
+    "XK",
+    "YE",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "AE",
+    "AU",
+    "BD",
+    "BN",
+    "BW",
+    "CH",
+    "CL",
+    "CM",
+    "CR",
+    "DO",
+    "EC",
+    "FM",
+    "GE",
+    "GM",
+    "HK",
+    "IE",
+    "IL",
+    "IN",
+    "IS",
+    "JP",
+    "KE",
+    "KI",
+    "KR",
+    "LI",
+    "LK",
+    "LS",
+    "MA",
+    "MC",
+    "MO",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NI",
+    "NO",
+    "NR",
+    "NZ",
+    "PE",
+    "PG",
+    "PW",
+    "RS",
+    "RU",
+    "RW",
+    "SB",
+    "SC",
+    "SG",
+    "SL",
+    "SM",
+    "SV",
+    "SZ",
+    "TO",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "VA",
+    "VE",
+    "VU",
+    "WS",
+    "ZA",
+    "ZM"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "days": 180,
+   "url": "https://caricom.org/communique-issued-at-the-conclusion-of-the-nineteenth-inter-sessional-meeting-of-the-conference-of-heads-of-government-of-the-caribbean-community-caricom-7-8-march-2008-nassau-the-bahamas/",
+   "checked": "2026-10-03",
+   "for": [
+    "AG",
+    "BB",
+    "BS",
+    "BZ",
+    "DM",
+    "GY",
+    "HT",
+    "JM",
+    "KN",
+    "LC",
+    "SR",
+    "TT",
+    "VC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Grenada's visa list says Argentine nationals need no visa for 30 days, as a visitor only.",
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "AR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The EU–Grenada visa waiver agreement says citizens of the Union may stay in Grenada for a maximum of 90 days in any 180-day period.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22015A0703(04)",
+   "checked": "2026-10-03",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "visa": {
+    "name": "Visa at Port of Entry (pre-clearance letter)",
+    "fee": "200 XCD"
+   },
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "AZ",
+    "BA",
+    "BY",
+    "EG",
+    "KG",
+    "KZ",
+    "MD",
+    "ME",
+    "MK",
+    "TJ",
+    "TM",
+    "UZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Grenada's Prime Minister's Office says nationals of Grenada and Benin holding diplomatic, official, service or ordinary passports may enter, leave, transit and stay without a visa in either territory for no more than 90 days in any 180-day period from the date of their first entry.",
+   "url": "https://www.gov.gd/component/edocman/grenada-signs-visa-free-waiver-agreements-with-governments-of-the-republic-of-ghana-and-the-republic-of-benin/download",
+   "checked": "2026-10-03",
+   "for": [
+    "BJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Grenada's visa list says Brazilian nationals need no visa for 90 days, as a visitor only.",
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "BR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://travel.gc.ca/destinations/grenada",
+   "checked": "2026-10-03",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "CU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.gov.uk/foreign-travel-advice/grenada/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Grenada's Prime Minister's Office says the visa waiver agreement exempts citizens of Grenada and Ghana from visa requirements to enter, stay in, transit through and depart, for a period of no more than 30 days in any 180-day period from the date of first entry.",
+   "url": "https://www.gov.gd/component/edocman/grenada-signs-visa-free-waiver-agreements-with-governments-of-the-republic-of-ghana-and-the-republic-of-benin/download",
+   "checked": "2026-10-03",
+   "for": [
+    "GH"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "PS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://grenadaembassyusa.org/wp-content/uploads/2024/07/Visa-Requirements-for-Grenada-final-UPDATED-April-2024-Approved1.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.puregrenada.com/travel-requirements/"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://www.puregrenada.com/travel-requirements/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/vaccination-requirements-and-who-recommendations-ith-2022-country-list.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

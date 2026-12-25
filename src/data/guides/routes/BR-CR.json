@@ -1,0 +1,104 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa. The immigration list allows up to 180 days, but some travel sites say 90. Check the date the officer gives you, because that is the one that counts.",
+      "url": "https://laccei.org/LACCEI_uploads/DirectricesGeneralesdeVisas-Octubre_2023.pdf"
+    },
+    "paths": [
+      {
+        "name": "Retirement residence",
+        "who": "People with a lifetime pension",
+        "text": "You need at least US$1,000 a month. You cannot take a salaried job.",
+        "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+      },
+      {
+        "name": "Fixed income residence",
+        "who": "People with steady income that is not a pension",
+        "text": "You need US$2,500 a month for 2 years. You cannot take a salaried job.",
+        "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+      },
+      {
+        "name": "Remote work stay",
+        "who": "People who work online for a company or clients abroad",
+        "text": "You need US$3,000 a month and health insurance of $50,000. It lasts 1 year and can be extended once.",
+        "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest in the country",
+        "text": "The usual figure is US$150,000. Confirm it before you invest, because some lawyers now quote more.",
+        "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands and wives of Costa Ricans",
+        "text": "You need a legalised marriage certificate.",
+        "url": "https://www.riotimesonline.com/costa-rica-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Travellers coming from Brazil must show the certificate.",
+      "url": "https://visarequirements.info/countries/brazil/costa-rica/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prove your income",
+      "text": "Most routes depend on it. Collect papers that show the full monthly amount.",
+      "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Plan for a long wait",
+      "text": "Residence requests can take about a year.",
+      "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Note your last legal day",
+      "text": "If you were given fewer than 90 days, you can ask to extend up to 90. Longer stays cannot be extended.",
+      "url": "https://laccei.org/LACCEI_uploads/DirectricesGeneralesdeVisas-Octubre_2023.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join public health",
+      "text": "You must join the public system, called CCSS, before you get your residence card.",
+      "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence card",
+      "text": "After approval, you have 90 days to go to the document office.",
+      "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a receipt for the deposit",
+      "text": "Ask for the amount and the return conditions in writing.",
+      "url": "https://www.expatfocus.com/costa-rica/guide/costa-rica-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "Temporary residence is renewed every 2 years. Late renewal costs $3 a month.",
+      "url": "https://www.riotimesonline.com/costa-rica-visa-residency/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent residence",
+      "text": "You can ask after 3 years as a temporary resident.",
+      "url": "https://www.riotimesonline.com/residency-costa-rica-foreigners-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Leaving a home early",
+      "text": "Give the owner 3 months’ notice in writing.",
+      "url": "https://www.expatfocus.com/costa-rica/guide/costa-rica-lease-agreements"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa before you travel. You can apply online. Sites disagree on the stay, 30 days or 3 months, so check your approval.",
+      "url": "https://entrybrief.com/br-passport/lr/"
+    },
+    "paths": [
+      {
+        "name": "Resident permit",
+        "who": "People who will stay more than 90 days",
+        "text": "It costs US$750 for people who are not African. It usually lasts one year. It does not let you work.",
+        "url": "https://visaatlas.org/visas/liberia/resident-permit-authority-check"
+      },
+      {
+        "name": "Work permit",
+        "who": "People with an employer in Liberia",
+        "text": "You need the resident permit first. It lasts one year. After approval, you have 48 hours to pay.",
+        "url": "https://visaatlas.org/visas/liberia/work-permit"
+      },
+      {
+        "name": "Family or study stay",
+        "who": "Students, and close family of a resident",
+        "text": "Each person needs a permit. Students show their admission and funds. Family members show proof of the relationship.",
+        "url": "https://visaatlas.org/visas/liberia/family-study-or-long-stay-authority-check"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it to apply for the visa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months when you apply for the visa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the online visa",
+      "text": "One guide lists a fee of US$100.",
+      "url": "https://entrybrief.com/br-passport/lr/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your diplomas, a CV, a police record and a medical certificate.",
+      "url": "https://remotepeople.com/countries/liberia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare large amounts of cash",
+      "text": "You must declare US$10,000 or more.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a photo ID",
+      "text": "Keep one with you at all times.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Extend your stay if you need time",
+      "text": "An immigration office can add up to 60 days for US$25.",
+      "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your resident permit",
+      "text": "Do it online before your current stay ends. Then bring your originals to the appointment.",
+      "url": "https://visaatlas.org/visas/liberia/resident-permit-authority-check"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permits every year",
+      "text": "Start at least 30 days before they end.",
+      "url": "https://remotepeople.com/countries/liberia/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

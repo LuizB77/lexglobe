@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Holidays",
+      "text": "Every employee gets 25 days of holiday a year. Your contract or a union agreement can give you more.",
+      "url": "https://arbetsformedlingen.se/other-languages/english-engelska/working-in-sweden/rights-and-obligations"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The rent must be close to what similar homes in the area cost. With a normal open-ended contract you leave with 3 months’ notice, unless you agree on less.",
+      "url": "https://konsumentverket.se/en/articles/your-rights-as-a-tenant"
+    },
+    {
+      "topic": "Rental deposit",
+      "text": "If you rent from a private person, a deposit of one to two months’ rent is typical. Make sure the contract says when you get it back.",
+      "url": "https://www.thelocal.se/20200128/how-to-get-your-deposit-back-as-a-tenant-in-sweden"
+    },
+    {
+      "topic": "Health care",
+      "text": "Once you are in the population register, you choose a local health centre. For advice when it is closed, call 1177.",
+      "url": "https://www.norden.org/en/info-norden/moving-sweden-abroad"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a Brazilian licence for one year after you register as a resident. Brazil is not on the exchange list, so you then need to get a Swedish licence.",
+      "url": "https://transportstyrelsen.se/en/road/driving-licences/i-have-a-driving-licence"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Stockholm",
+        "studio": null,
+        "one": 15000,
+        "three": 23500,
+        "pay": null
+      },
+      {
+        "name": "Gothenburg",
+        "studio": null,
+        "one": 11750,
+        "three": 17500,
+        "pay": null
+      },
+      {
+        "name": "Malmö",
+        "studio": null,
+        "one": 10500,
+        "three": 15000,
+        "pay": null
+      }
+    ],
+    "food": 3500,
+    "utilities": 925,
+    "transport": 1060,
+    "transport_label": "Stockholm transit pass",
+    "per_usd": 10.541,
+    "note": "Rents are the middle of the estimated range for central areas. The one-bedroom price also covers studios, and the three-bedroom price also covers two-bedroom flats. Utilities are electricity and internet for a small flat. The Gothenburg pass costs 890 kronor.",
+    "sources": [
+      {
+        "what": "Rents, food, bills and passes, December 2026",
+        "url": "https://finorum.com/cost-of-living-in-sweden/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

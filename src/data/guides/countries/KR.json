@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It rises to 10,700 won an hour on January 1, 2027. That is about 2,236,300 won a month for a 40-hour week.",
+      "url": "https://www.koreajoongangdaily.com/korea/govt-sets-2027-minimum-wage-at-10700-won-per-hour/12809786"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours, and 52 is the limit with overtime. You get 15 days of paid holiday after a year, plus public holidays.",
+      "url": "https://www.expatfocus.com/south-korea/guide/south-korea-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Leaving a job",
+      "text": "You get at least 30 days’ pay for each year you worked without a break, even if you resign.",
+      "url": "https://www.expatfocus.com/south-korea/guide/south-korea-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "With monthly rent, called wolse, the deposit is often 10 to 20 times the rent. With jeonse you pay one very large deposit instead, and get it back at the end.",
+      "url": "https://seoulstart.com/guides/renting-apartment-korea"
+    },
+    {
+      "topic": "Health care",
+      "text": "You join the national health insurance from your first day if you have a job. Most other residents must join after 6 months.",
+      "url": "https://seoulstart.com/guides/moving-to-korea-checklist"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Foreign workers can choose one flat rate of 19%, but then lose most deductions. Compare both options each year.",
+      "url": "https://www.expatfocus.com/south-korea/guide/south-korea-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use an international permit for one year. Brazil is not on the exchange list, so after that you take the written, course and road tests.",
+      "url": "https://seoulstart.com/guides/korea-drivers-license-guide"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Seoul",
+        "studio": null,
+        "one": 1100000,
+        "three": 3300000,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": 313000,
+    "transport": 68200,
+    "transport_label": "44 Seoul metro rides",
+    "per_usd": 1345,
+    "note": "Rents are for central Seoul. Outside the centre a one-bedroom costs about 850,000 won and a three-bedroom about 1,800,000. You also need money for the deposit. Utilities are for a standard home with internet.",
+    "sources": [
+      {
+        "what": "Seoul rents, bills and fares, October 2026",
+        "url": "https://www.expatarrivals.com/asia-pacific/south-korea/seoul/cost-living-seoul"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

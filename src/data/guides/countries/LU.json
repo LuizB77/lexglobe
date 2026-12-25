@@ -1,0 +1,75 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "Since June 1, 2026 the minimum is €2,771.33 a month, or €3,325.59 for skilled workers.",
+      "url": "https://www.pwc.lu/en/newsletter/2026/social-parameters-june-2026.html"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The limit is 8 hours a day and 40 a week. You get 26 working days of paid holiday a year, plus 11 public holidays.",
+      "url": "https://lalux.lu/fileadmin/mediatheque/expats/guide-pratique-nouveaux-arrivants-luxembourg-2025-en.pdf"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be at most 2 months’ rent. Some banks offer newcomers a guarantee of up to €5,000, so you do not have to pay it upfront.",
+      "url": "https://lalux.lu/fileadmin/mediatheque/expats/guide-pratique-nouveaux-arrivants-luxembourg-2025-en.pdf"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Tax is taken from your pay. You usually need to file a return if your household earns more than €100,000 a year, or if you have several incomes.",
+      "url": "https://lalux.lu/fileadmin/mediatheque/expats/guide-pratique-nouveaux-arrivants-luxembourg-2025-en.pdf"
+    },
+    {
+      "topic": "Health care",
+      "text": "Your employer signs you up for public health insurance, called CNS. Your card arrives by post.",
+      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg"
+    },
+    {
+      "topic": "Public transport",
+      "text": "Buses, trams and trains are free across the country, except in first class on trains.",
+      "url": "https://www.expatarrivals.com/europe/luxembourg/cost-living-luxembourg"
+    },
+    {
+      "topic": "Driving",
+      "text": "A Brazilian licence is valid for one year after you move. Exchange it in that time, or you have to take the tests again.",
+      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Luxembourg City",
+        "studio": 1280,
+        "one": 1925,
+        "three": 3850,
+        "pay": null
+      }
+    ],
+    "food": 424,
+    "utilities": 320,
+    "transport": 0,
+    "transport_label": "Public transport",
+    "per_usd": 0.934,
+    "note": "Rents are the middle of the asking prices in October 2026. Across the whole country, a studio averages about €1,100 and a one-bedroom about €1,700. Utilities are for a standard household with internet. Public transport is free.",
+    "sources": [
+      {
+        "what": "Rents, October 2026",
+        "url": "https://investropa.com/blogs/news/luxembourg-rents"
+      },
+      {
+        "what": "Food, June 2026",
+        "url": "https://www.expatica.com/lu/cost-of-living/luxembourg/"
+      },
+      {
+        "what": "Utilities, September 2026",
+        "url": "https://www.expatarrivals.com/europe/luxembourg/cost-living-luxembourg"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

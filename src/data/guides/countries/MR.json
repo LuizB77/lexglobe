@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to the east of the country and within 25 km of the border with Mali.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania"
+    },
+    {
+      "topic": "Crime",
+      "text": "Crime is rising. Thieves use knives at night on dark beaches in Nouakchott, and homes of foreigners are robbed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "topic": "Religion",
+      "text": "Islam is the only recognised religion. It is illegal to try to convert people, and insulting Islam can mean death.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and pork",
+      "text": "Both are illegal for everyone. They check your bags when you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal. The maximum penalty for men is death.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph government or military sites. Ask before you photograph or film people.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Most places take only cash. It is illegal to take ouguiyas out of the country.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritania/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It was 4,500 ouguiyas a month. A 12% rise was approved in April 2026, so ask for the new amount.",
+      "url": "https://www.playroll.com/global-hiring-guides/mauritania"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 15% more. You get 18 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/mauritania"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Nouakchott",
+        "studio": null,
+        "one": 12000,
+        "three": 19000,
+        "pay": null
+      }
+    ],
+    "food": 6380,
+    "utilities": 7465,
+    "transport": 859,
+    "transport_label": "Nouakchott transit pass",
+    "per_usd": 40.91,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about MRU 7,000 and three about MRU 12,500. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Nouakchott prices and exchange rate, December 2026",
+        "url": "https://citycost.org/nouakchott/"
+      }
+    ]
+  }
+}

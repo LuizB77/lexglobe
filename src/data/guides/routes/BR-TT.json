@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. To work or study, you need a permit, which the company or school helps you get.",
+      "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/embassy-brasilia-brazil/faq-embassy-brasila-brazil/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired for more than 30 days",
+        "text": "The employer applies. It is tied to that employer. It costs TT$900 a month, plus TT$1,200 to apply.",
+        "url": "https://www.riotimesonline.com/moving-to-trinidad-and-tobago-2026/"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted for full-time study",
+        "text": "It costs TT$400. It does not let you work.",
+        "url": "https://visaatlas.org/visas/trinidad-and-tobago/student-permit"
+      },
+      {
+        "name": "Short work visit",
+        "who": "People who work there for 30 days or less in a year",
+        "text": "You do not need a work permit.",
+        "url": "https://ttconnect.gov.tt/work-permit"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "People aged 50 or over",
+        "text": "You need at least US$2,500 a month of guaranteed income.",
+        "url": "https://expatfocus.com/?p=25325"
+      },
+      {
+        "name": "Family residence",
+        "who": "People married to a citizen or resident",
+        "text": "The guide says you can ask for permanent residence after 3 years of marriage.",
+        "url": "https://expatfocus.com/?p=25325"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Travellers from Brazil need the certificate. Take the vaccine at least 10 days before you fly.",
+      "url": "https://entrybrief.com/br-passport/tt/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Start the work permit early",
+      "text": "It takes about 2 to 3 months, so the employer should apply at least 3 months ahead.",
+      "url": "https://www.expatfocus.com/?p=26125"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the arrival card",
+      "text": "It is free and online at travel.gov.tt. You can do it in the 72 hours before you travel.",
+      "url": "https://www.riotimesonline.com/trinidad-tobago-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not work as a visitor",
+      "text": "A tourist stamp does not let you take a job. The only exception is work of up to 30 days.",
+      "url": "https://www.riotimesonline.com/trinidad-tobago-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your tax number",
+      "text": "You need a BIR number for your job and tax forms. Start by getting a ttconnect ID.",
+      "url": "https://www.riotimesonline.com/moving-to-trinidad-and-tobago-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Bring your passport, work permit, proof of address and a letter from your employer.",
+      "url": "https://www.riotimesonline.com/moving-to-trinidad-and-tobago-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check if you can drive",
+      "text": "Ask the Licensing Division if your Brazilian licence is accepted before you drive.",
+      "url": "https://www.riotimesonline.com/moving-to-trinidad-and-tobago-2026/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit",
+      "text": "You can apply up to 2 months before it ends.",
+      "url": "https://www.expatfocus.com/?p=26125"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent residence",
+      "text": "One route opens after 5 years of living there without a break.",
+      "url": "https://expatfocus.com/?p=25325"
+    }
+  ]
+}

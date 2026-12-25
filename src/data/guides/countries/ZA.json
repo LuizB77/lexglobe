@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The minimum is 30.23 rand an hour since March 1, 2026.",
+      "url": "https://www.mondaq.com/southafrica/employee-benefits-compensation/1743548/a-snapshot-of-the-national-minimum-wage-for-2026"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is up to 45 hours. You get 21 days in a row of paid holiday a year, plus 12 public holidays.",
+      "url": "https://www.expatfocus.com/?p=22996"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 to 2 months’ rent. The landlord must keep it in an account that earns interest, and the interest is yours.",
+      "url": "https://www.riotimesonline.com/renting-in-south-africa-foreigners-2026/"
+    },
+    {
+      "topic": "Eviction",
+      "text": "A landlord cannot make you leave without a court order.",
+      "url": "https://www.riotimesonline.com/renting-in-south-africa-foreigners-2026/"
+    },
+    {
+      "topic": "Health care",
+      "text": "There is a public system, but most foreign workers use private hospitals and pay for a medical aid plan.",
+      "url": "https://www.riotimesonline.com/moving-to-south-africa-2026/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 18% to 45%. If South Africa is your real home, you pay tax there on income from everywhere.",
+      "url": "https://www.expatfocus.com/south-africa/guide/south-africa-taxation"
+    },
+    {
+      "topic": "Power and water cuts",
+      "text": "They still happen in parts of the country. Ask about backup power and water before you sign a lease.",
+      "url": "https://www.riotimesonline.com/moving-to-south-africa-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Cape Town",
+        "studio": null,
+        "one": 16000,
+        "three": 27000,
+        "pay": null
+      },
+      {
+        "name": "Johannesburg",
+        "studio": null,
+        "one": 7900,
+        "three": 19350,
+        "pay": null
+      }
+    ],
+    "food": 6035,
+    "utilities": 3600,
+    "transport": 1207,
+    "transport_label": "Cape Town transit pass",
+    "per_usd": 17.72,
+    "note": "Rents are for central areas in February 2026. Safety changes a lot from street to street, so the cheapest central area may not suit you. Food, utilities and transport are for Cape Town.",
+    "sources": [
+      {
+        "what": "Cape Town rents and bills, February 2026",
+        "url": "https://expatarrivals.com/africa/south-africa/cape-town/cost-living-cape-town"
+      },
+      {
+        "what": "Johannesburg rents, February 2026",
+        "url": "https://www.expatarrivals.com/africa/south-africa/johannesburg/cost-living-johannesburg"
+      },
+      {
+        "what": "Food and transit pass, September 2026",
+        "url": "https://www.riotimesonline.com/cape-town-cost-of-living-expats-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

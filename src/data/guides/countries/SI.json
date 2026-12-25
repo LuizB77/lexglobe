@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "In 2026 the minimum is about 1,482 euros a month before tax, or around 1,000 euros after tax. Check for a new amount in 2027.",
+      "url": "https://arlettipartners.com/minimum-wage-increase-in-slovenia-in-2026/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 4 weeks a year, plus 1 extra day for each child under 15.",
+      "url": "https://sibiz.eu/mandatory-annual-leave-and-holiday-allowance-in-slovenia-2026-the-complete-guide-for-employees/"
+    },
+    {
+      "topic": "Holiday bonus",
+      "text": "Employers must pay a yearly holiday bonus, usually by July 1. In 2026 it was at least 1,481.88 euros for a full year of work.",
+      "url": "https://sibiz.eu/mandatory-annual-leave-and-holiday-allowance-in-slovenia-2026-the-complete-guide-for-employees/"
+    },
+    {
+      "topic": "Changing jobs",
+      "text": "Your permit is tied to your job. You need written approval before you change.",
+      "url": "https://www.ess.gov.si/en/jobseekers/employment-of-non-eu-migrant-workers/work-in-slovenia/single-permit"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The law sets no limit on the deposit. One or two months’ rent is normal, but some landlords ask foreigners for more.",
+      "url": "https://www.globalpropertyguide.com/europe/slovenia/landlord-and-tenant"
+    },
+    {
+      "topic": "Rent increases",
+      "text": "On a fixed lease, the rent cannot go up unless you agree or the contract links it to inflation.",
+      "url": "https://www.globalpropertyguide.com/europe/slovenia/landlord-and-tenant"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Ljubljana",
+        "studio": null,
+        "one": 950,
+        "three": 1950,
+        "pay": null
+      },
+      {
+        "name": "Maribor",
+        "studio": null,
+        "one": 625,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 325,
+    "utilities": 243,
+    "transport": 37,
+    "transport_label": "One-zone transit pass",
+    "per_usd": 0.934,
+    "note": "Ljubljana rents are from 2025, so expect to pay a little more now. The Maribor rent, food and bills are the middle of a range. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Rents, food, bills and transit pass",
+        "url": "https://finorum.com/cost-of-living-in-slovenia/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

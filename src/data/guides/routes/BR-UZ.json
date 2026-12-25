@@ -1,0 +1,100 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days without a visa. This stay cannot be extended.",
+      "url": "https://entrybrief.com/br-passport/uz/"
+    },
+    "paths": [
+      {
+        "name": "Work visa (E)",
+        "who": "People hired by an employer in Uzbekistan",
+        "text": "The employer gets a confirmation of your right to work. It lasts 1 year, or up to 3 for highly qualified people.",
+        "url": "https://www.remofirst.com/visa-guide/uzbekistan"
+      },
+      {
+        "name": "IT visa",
+        "who": "IT workers who earned US$30,000 in the last 12 months, and IT investors",
+        "text": "It lasts up to 3 years and can be renewed.",
+        "url": "https://visaatlas.org/visas/uzbekistan/it-visa"
+      },
+      {
+        "name": "Study visa",
+        "who": "Students accepted by a school or university there",
+        "text": "The school asks for it. It lasts up to 1 year.",
+        "url": "https://visaatlas.org/visas/uzbekistan"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husbands, wives and some relatives of residents or citizens",
+        "text": "The usual route for couples asks for at least 3 years of living together.",
+        "url": "https://visaatlas.org/visas/uzbekistan"
+      },
+      {
+        "name": "Residence by contribution",
+        "who": "People who pay the state US$250,000",
+        "text": "It gives 5 years of residence. Each family member costs US$150,000.",
+        "url": "https://visaatlas.org/visas/uzbekistan"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the right visa for work or study",
+      "text": "The visa-free visit is for tourism and business trips only.",
+      "url": "https://entrybrief.com/br-passport/uz/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your medicines",
+      "text": "Some common ones, such as codeine, can cause problems. Carry the prescription and declare them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring some cash",
+      "text": "Foreign cards are rarely accepted outside the main cities. Change money only at official exchange offices.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within 3 days",
+      "text": "Your hotel or host does it. Some websites say Brazilians do not need this, but the new rules cover all foreigners.",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-approves-new-rules-for-registering-foreigners/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry your passport",
+      "text": "Police often check it, and you can be fined without it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register again when you move",
+      "text": "If you change address, you have 3 working days, or 1 if you stay in the same region.",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-approves-new-rules-for-registering-foreigners/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 to 3 months.",
+      "url": "https://www.expatexchange.com/ctryguide/18377/116/Uzbekistan/Renting-in-Uzbekistan-How-to-Rent-a-Home-in-Uzbekistan"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work papers",
+      "text": "Most workers renew every year with an updated contract.",
+      "url": "https://www.remofirst.com/visa-guide/uzbekistan"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Buying a home to get residence?",
+      "text": "Only some nationalities can use this route. Check that Brazil is on the official list before you pay.",
+      "url": "https://visaatlas.org/visas/uzbekistan/real-estate-residency",
+      "brazilOnly": true
+    }
+  ]
+}

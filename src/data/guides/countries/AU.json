@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage has been $26.44 an hour since July 2026, for a normal week of 38 hours.",
+      "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/australian-minimum-wage-increase"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit, called a bond, is usually four weeks' rent. It is held by a state office, not the landlord. Rent can go up once a year, with written notice.",
+      "url": "https://www.expatica.com/au/housing/renting/renting-in-australia-2173826/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The tax year runs from July 1 to June 30, and your return is due by October 31.",
+      "url": "https://taxsummaries.pwc.com/australia/individual/tax-administration"
+    },
+    {
+      "topic": "Health care",
+      "text": "Brazil has no health agreement with Australia, so temporary residents need private insurance. Permanent residents can use the public system, Medicare.",
+      "url": "https://blog.orbitremit.com/moving-to-australia-from-brazil/"
+    },
+    {
+      "topic": "Driving",
+      "text": "Each state has its own rules. In New South Wales, permanent residents must get a local licence within 3 months, and visitors within 6 months. You may have to take tests.",
+      "url": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/visiting-moving-nsw/moving-overseas-licence"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Sydney",
+        "studio": null,
+        "one": 3500,
+        "three": 7000,
+        "pay": null
+      },
+      {
+        "name": "Melbourne",
+        "studio": null,
+        "one": 2600,
+        "three": 4500,
+        "pay": null
+      },
+      {
+        "name": "Brisbane",
+        "studio": null,
+        "one": 2850,
+        "three": 4900,
+        "pay": null
+      },
+      {
+        "name": "Perth",
+        "studio": null,
+        "one": 2750,
+        "three": 4000,
+        "pay": null
+      }
+    ],
+    "food": 425,
+    "utilities": 150,
+    "transport": 150,
+    "transport_label": "Monthly travel",
+    "per_usd": 1.546,
+    "note": "Rents are for homes in the city centre, in July and August 2026. A one-bedroom further out costs about $2,400 in Sydney and $2,000 in Melbourne or Brisbane. Food, utilities and travel are estimates for a student living alone. Brisbane buses cost only 50 cents.",
+    "sources": [
+      {
+        "what": "Sydney prices, July 2026",
+        "url": "https://www.expatarrivals.com/asia-pacific/australia/sydney/cost-living-sydney"
+      },
+      {
+        "what": "Melbourne prices, August 2026",
+        "url": "https://expatarrivals.com/asia-pacific/australia/melbourne/cost-living-melbourne"
+      },
+      {
+        "what": "Brisbane prices, August 2026",
+        "url": "https://expatarrivals.com/asia-pacific/australia/brisbane/cost-living-brisbane"
+      },
+      {
+        "what": "Perth prices, August 2026",
+        "url": "https://expatarrivals.com/asia-pacific/australia/perth/cost-living-perth"
+      },
+      {
+        "what": "Food, utilities and travel for a student",
+        "url": "https://www.careerlauncher.com/blogs/study-abroad/cost-of-living-in-australia-for-international-students-2027/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

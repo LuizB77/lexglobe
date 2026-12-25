@@ -1,0 +1,72 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "ID",
+      "text": "Always carry your passport or another official ID. Police usually accept a printed copy.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Being naked in public and wearing very small swimwear are banned.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with up to 14 years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/safety-and-security"
+    },
+    {
+      "topic": "Swimming and dogs",
+      "text": "Do not swim in the south Tarawa lagoon, which is very dirty. Street dogs bite, so get medical help at once if it happens.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 1.30 Australian dollars an hour in private jobs and 3 dollars on building projects paid for by donors.",
+      "url": "https://remotepeople.com/countries/kiribati/employer-of-record/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "Normal hours are up to 8 a day and 40 a week. The law sets no extra pay for overtime, so put it in your contract.",
+      "url": "https://remotepeople.com/countries/kiribati/employer-of-record/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay nothing on the first 5,000 dollars a year. Then rates are 20%, 25% and 30%.",
+      "url": "https://remotepeople.com/countries/kiribati/employer-of-record/payroll-tax/"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last about one year, with a deposit of one or two months. Owners ask for your passport, permit and a letter from your job.",
+      "url": "https://expatexchange.com/article/18311/Renting-in-Kiribati-How-to-Rent-a-Home-in-Kiribati"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "South Tarawa",
+        "studio": null,
+        "one": 327,
+        "three": 589,
+        "pay": null
+      }
+    ],
+    "food": 340,
+    "utilities": 63,
+    "transport": 23,
+    "transport_label": "South Tarawa transit pass",
+    "per_usd": 1.53,
+    "note": "Prices are averages for the centre in June 2026, converted from US dollars. Utilities are for one person. There is little data, so real prices may be different.",
+    "sources": [
+      {
+        "what": "South Tarawa prices, June 2026",
+        "url": "https://livingcost.org/cost/majuro/south-tarawa"
+      },
+      {
+        "what": "Australian dollar exchange rate, December 2026",
+        "url": "https://citycost.org/nauru/"
+      }
+    ]
+  }
+}

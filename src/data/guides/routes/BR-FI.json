@@ -1,0 +1,105 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Finland and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Specialist permit",
+        "who": "Experts, usually with a degree",
+        "text": "You need a job offer that pays at least €3,937 a month in 2026. The first permit lasts up to 2 years, and the fast track takes about 2 weeks.",
+        "url": "https://migri.fi/en/specialist"
+      },
+      {
+        "name": "Permit for an employed person",
+        "who": "People with other kinds of job offer",
+        "text": "The job must pay at least €1,600 a month in 2026, or more if the union agreement says so.",
+        "url": "https://migri.fi/working-in-finland/income-requirement"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "The job must pay at least €3,937 a month in 2026, the same as for a specialist.",
+        "url": "https://migri.fi/working-in-finland/income-requirement"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted on a course in Finland",
+        "text": "For a year or more, show €9,600 in the bank, plus tuition if you have not paid it yet.",
+        "url": "https://migri.fi/en/income-requirement-for-students"
+      },
+      {
+        "name": "Permit to look for work",
+        "who": "People who finished a degree or research in Finland",
+        "text": "It lasts up to 2 years and lets you do any work. You need €800 a month to live on.",
+        "url": "https://migri.fi/en/extended-permit-to-look-for-work"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check the amounts for the new year",
+      "text": "The pay limits for work permits are updated, and those listed here are for 2026.",
+      "url": "https://migri.fi/working-in-finland/income-requirement"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Budget for the application",
+      "text": "In 2026, a first online application costs €530 for a specialist, €750 for an employed person and €600 for a student.",
+      "url": "https://vialtopartners.com/regional-alerts/finland-immigration-2026-income-requirements-updated-fees-and-brexit-permit-renewals"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your CNH translated",
+      "text": "Finnish police may ask for an international permit or an official translation if your licence is not clear.",
+      "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get a Finnish ID code",
+      "text": "You may already have one on your residence card. If not, book a visit to the population office, called DVV.",
+      "url": "https://uef.fi/en/after-arrival"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your tax card quickly",
+      "text": "Your employer needs it about two weeks before payday. Without it, 60% of your pay can go in tax that month.",
+      "url": "https://uef.fi/en/after-arrival"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your home town",
+      "text": "Do this in person at DVV. It gives you access to public health care.",
+      "url": "https://uef.fi/en/after-arrival"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply to Kela",
+      "text": "Kela runs social security. Fill in its form, and it will send you a written decision on whether you are covered.",
+      "url": "https://uef.fi/en/after-arrival"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Book a visit and take your passport, residence permit, work contract and ID code. Ask for online banking codes.",
+      "url": "https://uef.fi/en/after-arrival"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Exchange your licence",
+      "text": "Your Brazilian licence works for up to 2 years after you move, or until it expires if that is sooner.",
+      "url": "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-finland-foreign-driving-licence",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Students: watch your working hours",
+      "text": "You can work 30 hours a week on average. Some weeks can go over if the average for the year stays within that.",
+      "url": "https://migri.fi/working-and-internships-during-studies"
+    }
+  ]
+}

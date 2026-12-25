@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Lithuania and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Lithuania",
+        "text": "You need the right qualifications, experience, or a salary equal to the national average. The yearly limit usually applies.",
+        "url": "https://ecovis.lt/employing-foreign-nationals-new-rules-2026/"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Professionals with a degree or long experience",
+        "text": "You need 3,617.10 euros a month, or 2,893.68 for jobs on the priority list. Five years of experience can replace the degree. No yearly limit applies.",
+        "url": "https://workinlithuania.com/app/uploads/2026/07/Blue-card_Roadmap_Process-in-Lithuania_WIL_07.10.pdf"
+      },
+      {
+        "name": "Work permit with a high salary",
+        "who": "People paid at least the average salary",
+        "text": "A salary of 2,411.40 euros a month lets you get a permit even after the yearly places run out.",
+        "url": "https://workinlithuania.com/app/uploads/2026/07/2026.07.10-WIL-Quota.pdf"
+      },
+      {
+        "name": "Study permit",
+        "who": "People accepted at a Lithuanian school or university",
+        "text": "In the first 2 years of a bachelor’s degree, you can work up to 20 hours a week.",
+        "url": "https://www.deloitte.com/lt/en/services/legal/analysis/Regarding-the-amendments-to-the-law-on-the-legal-status-of-foreigners.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask your employer about the yearly limit",
+      "text": "Find out if there are places left, or if your salary or job takes you out of the limit.",
+      "url": "https://workinlithuania.com/app/uploads/2026/07/2026.07.10-WIL-Quota.pdf"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your employer’s letter number",
+      "text": "For the Blue Card, the company files a mediation letter online. You need its number for your application.",
+      "url": "https://workinlithuania.com/app/uploads/2026/07/Blue-card_Roadmap_Process-in-Lithuania_WIL_07.10.pdf"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "If you are not covered by the public system, you need private cover of at least 6,000 euros for at least a year.",
+      "url": "https://investlithuania.com/wp-content/uploads/Relocating-to-Lithuania.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply for work papers inside Lithuania",
+      "text": "People who entered without a visa can still do this. Since November 2026, people on a Schengen visa cannot.",
+      "url": "https://www.deloitte.com/lt/en/services/legal/perspectives/changes-lithuanian-trp-application-rules.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring your original documents",
+      "text": "For the Blue Card, you show them and give fingerprints at the Migration Department. It takes about 1 to 2 months.",
+      "url": "https://workinlithuania.com/app/uploads/2026/07/Blue-card_Roadmap_Process-in-Lithuania_WIL_07.10.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your address",
+      "text": "You have 1 month from the day you collect your permit.",
+      "url": "https://investlithuania.com/wp-content/uploads/Relocating-to-Lithuania.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your landlord’s papers",
+      "text": "To register, you need a signed lease or a permission from the landlord, signed before a notary.",
+      "url": "https://investlithuania.com/wp-content/uploads/Relocating-to-Lithuania.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Exchange your driving licence",
+      "text": "The UK guide says residents must do this after 185 days. Ask if a Brazilian licence can be exchanged or if you need a test.",
+      "url": "https://gov.uk/guidance/living-in-lithuania",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "If you apply to renew, you can stay and keep working for the same employer until the decision.",
+      "url": "https://ecovis.lt/employing-foreign-nationals-new-rules-2026/"
+    }
+  ]
+}

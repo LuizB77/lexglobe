@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Protests and strikes can start with little notice and turn violent. Avoid them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security"
+    },
+    {
+      "topic": "Flights and roads",
+      "text": "No Nepali airline meets international safety standards, according to the UK. Mountain roads are poor, above all in the rainy season.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Even a little marijuana can mean more than 5 years in prison. CBD products are also illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security"
+    },
+    {
+      "topic": "Trekking",
+      "text": "You need a permit, a TIMS card, and a local guide or porter in national parks.",
+      "url": "https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been NPR 19,550 a month since July 2025. It is reviewed every two years.",
+      "url": "https://www.playroll.com/global-hiring-guides/nepal"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours over six days. Extra hours pay 50% more. You earn about 18 days off a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/nepal"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay 1% on the first NPR 1 million a year. After that, rates go from 10% to 29%.",
+      "url": "https://notarynepal.com/blog/nepal-income-tax-slabs-fy-2083-84"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kathmandu",
+        "studio": null,
+        "one": 35400,
+        "three": 67300,
+        "pay": null
+      }
+    ],
+    "food": 22500,
+    "utilities": 6130,
+    "transport": 1498,
+    "transport_label": "Kathmandu transit pass",
+    "per_usd": 152,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about NPR 16,500 and three about NPR 31,400. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Kathmandu prices and exchange rate, October 2026",
+        "url": "https://citycost.org/kathmandu/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa for visits of up to 3 months, but must get an online travel permit called NZeTA before flying. It costs NZ$17 in the app or NZ$23 online, plus a NZ$100 visitor levy. Ask at least 72 hours ahead.",
+      "url": "https://visarun.ai/b2c/new-zealand/brazilian"
+    },
+    "paths": [
+      {
+        "name": "Accredited Employer Work Visa",
+        "who": "People with a job offer from an approved employer",
+        "text": "You need 2 years of experience or a relevant qualification, and a job of at least 30 hours a week. It lasts up to 5 years, or 3 for lower-skilled jobs.",
+        "url": "https://immigration.govt.nz/visas/accredited-employer-work-visa"
+      },
+      {
+        "name": "Working Holiday visa",
+        "who": "People aged 18 to 30 without children coming along",
+        "text": "There are 300 places a year for Brazilians, for a stay of up to 12 months. You can only have this visa once.",
+        "url": "https://www.mfat.govt.nz/fr/countries-and-regions/americas/brazil/new-zealand-embassy-to-brazil/brazil-new-zealand-working-holidays",
+        "brazilOnly": true
+      },
+      {
+        "name": "Student visa",
+        "who": "People on a course longer than 3 months",
+        "text": "Show NZ$20,000 for a year of living costs. Some graduates can then stay and work for up to 3 years.",
+        "url": "https://www.studywithnewzealand.govt.nz/pt/how-to-apply/visas"
+      },
+      {
+        "name": "Skilled Migrant residence",
+        "who": "Skilled workers who want to stay for good",
+        "text": "Your pay is compared with the median wage. Since August 2026, trades workers and people with long experience in New Zealand have their own routes.",
+        "url": "https://www.immigration.govt.nz/about-us/news-centre/further-changes-to-the-skilled-migrant-category-to-come-into-effect-in-august-2026"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check that your employer is accredited",
+      "text": "Only an accredited employer with an approved job check can hire you on this work visa.",
+      "url": "https://immigration.govt.nz/visas/accredited-employer-work-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect proof of your experience",
+      "text": "Get letters, payslips or tax papers from past employers. A CV alone is not enough.",
+      "url": "https://immigration.govt.nz/visas/accredited-employer-work-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your licence",
+      "text": "Get an English translation of your CNH or an international driving permit before you go.",
+      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Working holiday: get insurance",
+      "text": "You need medical and full hospital cover for the whole stay.",
+      "url": "https://www.mfat.govt.nz/fr/countries-and-regions/americas/brazil/new-zealand-embassy-to-brazil/brazil-new-zealand-working-holidays"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Open a bank account",
+      "text": "You need one to get a tax number, unless you fill in a separate form. Some banks let you start before you travel.",
+      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your IRD tax number",
+      "text": "It is free. Give it to your employer before your first pay, or 45% is taken in tax.",
+      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for a written job agreement",
+      "text": "Every worker should have one. Read the part about how much notice you must give.",
+      "url": "https://lifetimes.co.nz/blog/employment/new-zealand-employment-law-2026-holidays-sick-leave-and-resignation-rights-for-migrants"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Students: know your work limit",
+      "text": "Eligible students can work up to 25 hours a week in term time.",
+      "url": "https://www.immigration.govt.nz/about-us/news-centre/upcoming-changes-to-student-visa-work-rights"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get a New Zealand licence",
+      "text": "You can drive on your foreign one for 12 months, so start before the year is over.",
+      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Check your pay before applying for residence",
+      "text": "The Skilled Migrant route compares your pay with the median wage, which rose to NZ$35 an hour in March 2026.",
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-056.html"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-25",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit without a visa for 30 days in any 60. Your passport should be valid for at least 6 months.",
+      "url": "https://www.evisa.e-gov.kg/get_information.php?lng=en"
+    },
+    "paths": [
+      {
+        "name": "Unified work and residence permit",
+        "who": "People hired by an employer in Kyrgyzstan",
+        "text": "One permit covers living and working. These rules last until December 31, 2026, so ask what comes next.",
+        "url": "https://24.kg/english/373482_Kyrgyzstan_changes_rules_for_foreigners_and_labour_migrants/"
+      },
+      {
+        "name": "Digital nomad status",
+        "who": "People who work online in technology or creative jobs",
+        "text": "You apply online. It starts with 60 days, then 1 year, and can be renewed for up to 10 years.",
+        "url": "https://timesca.com/kyrgyzstan-launches-online-platform-for-digital-nomad-applications/"
+      },
+      {
+        "name": "Business visa",
+        "who": "People invited for short business trips",
+        "text": "It lasts up to 90 days and does not let you earn money there. You need a local invitation.",
+        "url": "https://visaatlas.org/visas/kyrgyzstan"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check the rules just before you go",
+      "text": "The current permit rules are temporary and end on December 31, 2026.",
+      "url": "https://24.kg/english/373482_Kyrgyzstan_changes_rules_for_foreigners_and_labour_migrants/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Is there a place for you?",
+      "text": "Foreign workers fall under a yearly quota. Ask your employer if it has a place.",
+      "url": "https://invest.gov.kg/en/invest-compass/people/labor"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy a return ticket",
+      "text": "You may be asked for it, and for proof of a place to stay and money.",
+      "url": "https://mundialvistos.com.br/guia_vistos/quirguistao/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Staying more than 30 days? Register",
+      "text": "Some countries now have 30 days without registration, not 60. Sources differ for Brazil, so register early.",
+      "url": "https://24.kg/en/article/389965",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Have the owner’s consent",
+      "text": "If your host does not own the home, you need the owner’s consent signed at a notary.",
+      "url": "https://24.kg/en/article/389965"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Use the digital nomad benefits",
+      "text": "You do not need a work permit or local registration, and you can open a bank account.",
+      "url": "https://timesca.com/kyrgyzstan-launches-online-platform-for-digital-nomad-applications/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 month, and an agent can cost 1 month more.",
+      "url": "https://expatexchange.com/article/18315/Renting-in-Kyrgyzstan-How-to-Rent-a-Home-in-Kyrgyzstan"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Register again after changes",
+      "text": "You have 10 working days after a new address, passport or reason to stay.",
+      "url": "https://24.kg/en/article/389965"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Follow the new law",
+      "text": "A plan to make residence easier was opened for comments in April 2026. Check if it has passed.",
+      "url": "https://24.kg/en/article/372023"
+    }
+  ]
+}

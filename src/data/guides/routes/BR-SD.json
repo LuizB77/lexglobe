@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa from a Sudanese embassy before you travel. One guide lists about US$100 for 30 days.",
+      "url": "https://entrybrief.com/br-passport/sd/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and employment visa",
+        "who": "People with an employer in Sudan",
+        "text": "The labour ministry approves your employer first. Then you ask the embassy for the visa. Both last one year and can be renewed.",
+        "url": "https://remotepeople.com/countries/sudan/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Business or aid work visa",
+        "who": "People sent by a company or an aid group",
+        "text": "You need a letter from your organisation. Aid workers also need a certificate from the Sudanese aid office.",
+        "url": "https://visaatlas.org/visas/sudan/business-work-humanitarian-entry-visa"
+      },
+      {
+        "name": "Private visit visa",
+        "who": "People with a host in Sudan",
+        "text": "Your host or travel agency must get the entry approval first.",
+        "url": "https://visaatlas.org/visas/sudan/tourist-private-visit-entry-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Think very hard before you go. Your insurance may not be valid.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive. One guide also asks for two blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa early",
+      "text": "Start at least three to four weeks before you travel.",
+      "url": "https://entrybrief.com/br-passport/sd/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your work papers",
+      "text": "Your CV and diplomas must be in Arabic. You also need a police record and a medical certificate.",
+      "url": "https://remotepeople.com/countries/sudan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within three days",
+      "text": "Go to the Aliens Department with two photos and pay the fee. Some big hotels do it for you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a photo ID",
+      "text": "Keep it with you at all times.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence permit",
+      "text": "It is linked to your work permit, so you renew both every year.",
+      "url": "https://remotepeople.com/countries/sudan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Check if you need an exit visa",
+      "text": "You may need one to leave if your visa was for one entry.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime against foreigners is rare, but watch for pickpockets. Avoid protests in central Tirana, as some have turned violent.",
+      "url": "https://gov.uk/foreign-travel-advice/albania/safety-and-security"
+    },
+    {
+      "topic": "Driving",
+      "text": "Roads are dangerous, and road deaths are among the highest in Europe. If you have an accident, stay at the scene.",
+      "url": "https://gov.uk/foreign-travel-advice/albania/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Having drugs can mean 5 to 10 years in prison, even if you are only changing planes.",
+      "url": "https://gov.uk/foreign-travel-advice/albania/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 50,000 lek a month since January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/albania"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours, and the limit is 48. Extra hours are paid at least 25% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/albania"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 22 working days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/albania"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tirana",
+        "studio": null,
+        "one": 64100,
+        "three": 127400,
+        "pay": null
+      }
+    ],
+    "food": 23400,
+    "utilities": 9570,
+    "transport": 1598,
+    "transport_label": "Tirana transit pass",
+    "per_usd": 83.7,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 40,900 lek and three about 78,900. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Tirana prices and exchange rate",
+        "url": "https://citycost.org/compare/tirana-vs-yerevan/"
+      }
+    ]
+  }
+}

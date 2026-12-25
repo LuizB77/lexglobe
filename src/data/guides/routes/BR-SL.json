@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. You can get it online or when you arrive. It allows 30 days and costs US$80.",
+      "url": "https://visarequirements.info/countries/brazil/sierra-leone/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with an employer in Sierra Leone",
+        "text": "It lasts one year. The employer must advertise the job for a month first. One guide lists US$1,500 for most foreign workers in 2026.",
+        "url": "https://visaatlas.org/visas/sierra-leone/work-permit"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People who will stay more than 90 days",
+        "text": "It lasts up to one year. One guide lists US$200 to US$1,000, depending on your category.",
+        "url": "https://visaatlas.org/visas/sierra-leone/residence-permit"
+      },
+      {
+        "name": "Investor residence permit",
+        "who": "People with an approved investment",
+        "text": "You need a national ID number, a foreigner ID card and proof of your business.",
+        "url": "https://visaatlas.org/visas/sierra-leone/investor-residence-permit"
+      },
+      {
+        "name": "Student residence permit",
+        "who": "Students who will stay more than 90 days",
+        "text": "You need proof of admission from your school. It does not let you work.",
+        "url": "https://visaatlas.org/visas/sierra-leone/student-residence-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa or bring cash",
+      "text": "If you get the visa on arrival, bring US$80 in cash.",
+      "url": "https://entrybrief.com/br-passport/sl/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Buy health insurance",
+      "text": "Choose one that pays to fly you to a hospital abroad. Local public care is weak.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-sierra-leone-as-an-expat-complete-guide/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Cross to Freetown safely",
+      "text": "The airport is across the water. Use a well-known water taxi company.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry some cash",
+      "text": "Cash machines in Freetown often fail and have low limits.",
+      "url": "https://www.jarniascyril.com/expatriation/moving-to-sierra-leone-as-an-expat-complete-guide/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your national number and foreigner ID",
+      "text": "You need both before you can ask for a residence permit.",
+      "url": "https://visaatlas.org/visas/sierra-leone/residence-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your permits online",
+      "text": "Use the Unified Permit website. Do not start work before your permit is approved.",
+      "url": "https://visaatlas.org/visas/sierra-leone/work-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew every year",
+      "text": "You need the new biometric card. Paper permits stopped being valid in April 2026.",
+      "url": "https://visaatlas.org/visas/sierra-leone/residence-permit"
+    }
+  ]
+}

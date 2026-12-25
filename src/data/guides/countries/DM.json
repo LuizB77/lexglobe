@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low, but do not walk alone away from main roads, above all after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/safety-and-security"
+    },
+    {
+      "topic": "Camouflage",
+      "text": "Nobody, not even children, may wear camouflage clothes.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Some same-sex acts are illegal, and many people do not accept them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/dominica/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It starts at EC$9 an hour since December 2025. Some jobs have their own rate.",
+      "url": "https://www.playroll.com/global-hiring-guides/dominica"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 40 hours a week. Extra hours pay at least 50% more. You get two weeks of holiday, and three after five years.",
+      "url": "https://www.playroll.com/global-hiring-guides/dominica"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first EC$30,000 a year is free of tax. Then rates are 15%, 25% and 35%. A flat 10% is planned for 2027, so check if it is law yet.",
+      "url": "https://imidaily.com/caribbean/dominica-flat-tax-10-percent-2027"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of about one month. Owners ask for ID, proof of income and references.",
+      "url": "https://www.expatexchange.com/ctryguide/18280/377/Dominica/Renting-in-Dominica-How-to-Rent-a-Home-in-Dominica"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Roseau",
+        "studio": null,
+        "one": 775,
+        "three": 2362,
+        "pay": null
+      }
+    ],
+    "food": 1010,
+    "utilities": 574,
+    "transport": 145,
+    "transport_label": "Roseau transit pass",
+    "per_usd": 2.7,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about EC$554 and three about EC$1,770. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Roseau prices and exchange rate, November 2026",
+        "url": "https://citycost.org/roseau/"
+      }
+    ]
+  }
+}

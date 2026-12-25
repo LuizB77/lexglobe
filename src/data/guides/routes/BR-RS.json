@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. A passport valid for 6 months is advised.",
+      "url": "https://entrybrief.com/br-passport/rs/"
+    },
+    "paths": [
+      {
+        "name": "Single permit",
+        "who": "People hired by an employer in Serbia",
+        "text": "It joins residence and work in one permit. The decision takes 15 days.",
+        "url": "https://welcometoserbia.gov.rs/information-about-the-single-permit"
+      },
+      {
+        "name": "Self-employed or company owner",
+        "who": "People who open a business there",
+        "text": "Residence can last up to 3 years and can be renewed.",
+        "url": "https://zuniclaw.com/en/temporary-residence-serbia/"
+      },
+      {
+        "name": "Property owner",
+        "who": "People who own a home in Serbia",
+        "text": "The law sets no minimum price for the home.",
+        "url": "https://www.globalcitizensolutions.com/pt/serbia-residence-permit/"
+      },
+      {
+        "name": "Study",
+        "who": "Students",
+        "text": "You need proof of your studies, insurance, an address and enough money.",
+        "url": "https://zuniclaw.com/en/temporary-residence-serbia/"
+      },
+      {
+        "name": "Family",
+        "who": "Family of a Serbian or of a legal resident",
+        "text": "You must prove the family link.",
+        "url": "https://zuniclaw.com/en/temporary-residence-serbia/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "For residence you will need health insurance, an address in Serbia and proof of money.",
+      "url": "https://zuniclaw.com/en/temporary-residence-serbia/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "Aim for at least 6 months left on it.",
+      "url": "https://entrybrief.com/br-passport/rs/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get registered in 24 hours",
+      "text": "Your hotel or host must register you with the police. The paper is called the white card.",
+      "url": "https://entrybrief.com/br-passport/rs/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry your passport",
+      "text": "You may be asked to show it.",
+      "url": "https://gov.uk/foreign-travel-advice/serbia/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for the single permit",
+      "text": "Brazilians do not need a visa, so you can apply after you arrive.",
+      "url": "https://welcometoserbia.gov.rs/information-about-the-single-permit",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "The deposit is usually 1 or 2 months. Notice is usually 30 days.",
+      "url": "https://cityexpert.rs/blog/en/advices/renting-an-apartment-in-serbia-know-your-rights-and-responsibilities"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Budget for the fees",
+      "text": "Residence costs about 23,000 dinars in fees. The marriage route costs about half of that.",
+      "url": "https://www.globalcitizensolutions.com/pt/serbia-residence-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after 3 years of legal residence.",
+      "url": "https://zuniclaw.com/en/temporary-residence-serbia/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Watch your time away",
+      "text": "For permanent residence, you can be away 10 months in total, and no more than 6 in a row.",
+      "url": "https://www.globalcitizensolutions.com/pt/serbia-residence-permit/"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel, even with a tour group. Foreigners can be kidnapped, or detained for months or years.",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan"
+    },
+    {
+      "topic": "Rules for women",
+      "text": "Foreign women must cover their body, hair and face in public. They cannot travel more than 72 km without a male relative.",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/safety-and-security"
+    },
+    {
+      "topic": "Religion",
+      "text": "Only Islam is accepted. Trying to convert people brings severe penalties.",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/safety-and-security"
+    },
+    {
+      "topic": "Alcohol, drugs and relationships",
+      "text": "Alcohol, drugs and pork are banned. Same-sex activity is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph government buildings, military sites or checkpoints. You can be detained.",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/safety-and-security"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay 25% more. You get 20 paid days off after one year.",
+      "url": "https://www.neeyamo.com/global-guide/afghanistan"
+    },
+    {
+      "topic": "Pay and income tax",
+      "text": "Private companies have no minimum wage. Income tax goes from 0% to 20%.",
+      "url": "https://www.neeyamo.com/global-guide/afghanistan"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kabul",
+        "studio": null,
+        "one": 8163,
+        "three": 18100,
+        "pay": null
+      }
+    ],
+    "food": 6790,
+    "utilities": 6570,
+    "transport": 510,
+    "transport_label": "Kabul transit pass",
+    "per_usd": 67.22,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about AFN 7,100 and three about AFN 11,700. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Kabul prices and exchange rate, December 2026",
+        "url": "https://citycost.org/kabul/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The murder rate is one of the highest in the world, mostly from gangs in the south of Belize City. Thefts happen in tourist towns. Use only taxis with green plates.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belize/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been BZ$5 an hour since January 1, 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/belize"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 9 hours a day and 45 a week. Extra hours are paid 50% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/belize"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 2 weeks a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/belize"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The usual deposit is one month’s rent, and leases last 6 months or 1 year. Write down how you get the deposit back.",
+      "url": "https://www.expatfocus.com/belize/guide/belize-lease-agreements"
+    },
+    {
+      "topic": "Storm season",
+      "text": "Hurricanes can come from June to November.",
+      "url": "https://www.gov.uk/foreign-travel-advice/belize/safety-and-security"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Belmopan",
+        "studio": null,
+        "one": 814,
+        "three": 1442,
+        "pay": null
+      }
+    ],
+    "food": 790,
+    "utilities": 261,
+    "transport": 58,
+    "transport_label": "Belmopan transit pass",
+    "per_usd": 2.02,
+    "note": "Rents are for the centre of the capital. In cheaper areas, one bedroom costs about BZ$592 and three about BZ$1,081. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Belmopan prices",
+        "url": "https://livingcost.org/cost/belmopan/georgetown"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

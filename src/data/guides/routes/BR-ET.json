@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. Apply online before you travel. The tourist visa lasts 30 days, costs about US$52 and does not let you work.",
+      "url": "https://entrybrief.com/br-passport/et/"
+    },
+    "paths": [
+      {
+        "name": "Employment visa",
+        "who": "People hired by a foreign-owned company in Ethiopia",
+        "text": "It costs US$402 for 30 days or US$1,002 for 90 days. Your employer must have your work permit approved first.",
+        "url": "https://visaatlas.org/visas/ethiopia/foreign-business-firm-employment-visa"
+      },
+      {
+        "name": "Work permit and residence card",
+        "who": "People who will work for a longer time",
+        "text": "The permit is for one type of work and is renewed every year. One guide lists US$1,500 a year for the residence card.",
+        "url": "https://remotepeople.com/countries/ethiopia/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence visa",
+        "who": "Family of an Ethiopian or permanent resident, or people who can support themselves",
+        "text": "It starts at about US$202 for 30 days. You must then ask for a residence permit.",
+        "url": "https://visaatlas.org/visas/ethiopia/residence-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a school in Ethiopia",
+        "text": "It costs about US$62 for 30 days. Longer courses need a residence permit, which lasts up to one year at a time.",
+        "url": "https://visaatlas.org/visas/ethiopia/student-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "The list of dangerous areas changes often.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Legalise your diplomas",
+      "text": "Ethiopia does not accept the apostille, so papers must go through a consulate.",
+      "url": "https://remotepeople.com/countries/ethiopia/employer-of-record/work-visa-permit/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "You must declare more than US$10,000 in cash.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry copies of your papers",
+      "text": "Bring a copy of your passport photo page, visa and entry stamp.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence card",
+      "text": "Apply at the immigration office after your work permit is approved.",
+      "url": "https://remotepeople.com/countries/ethiopia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign your lease",
+      "text": "You need your passport, your visa or permit and proof of income. Set up power, water and internet yourself.",
+      "url": "https://expatexchange.com/article/18285/Renting-in-Ethiopia-How-to-Rent-a-Home-in-Ethiopia"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Never stay past your date",
+      "text": "The fine is US$30 a day, and you cannot leave until you pay it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements"
+    }
+  ]
+}

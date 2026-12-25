@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Robberies are common. Violent ones happen on empty beaches, such as in Nosy Be and Toliara, and on main roads at night. Stay away from crowds and protests.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security"
+    },
+    {
+      "topic": "Police checks",
+      "text": "Always carry your original passport. Some criminals pretend to be police.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security"
+    },
+    {
+      "topic": "Protected nature",
+      "text": "It is illegal to take or trade protected animals, plants or rosewood.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are legal from age 21, but many people do not accept them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide gives 300,000 ariary a month for 2026. Ask for the current official number.",
+      "url": "https://www.playroll.com/global-hiring-guides/madagascar"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. The first 8 extra hours pay 30% more, then 50% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/madagascar"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Salaries up to 350,000 ariary are not taxed. Rates then go up to 20% on the part above 600,000.",
+      "url": "https://taxsummaries.pwc.com/madagascar/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one or two months. Power, water and internet are usually extra.",
+      "url": "https://expatexchange.com/article/18326/Renting-in-Madagascar-How-to-Rent-a-Home-in-Madagascar"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Antananarivo",
+        "studio": null,
+        "one": 1700000,
+        "three": 3000000,
+        "pay": null
+      }
+    ],
+    "food": 684000,
+    "utilities": 556900,
+    "transport": null,
+    "per_usd": 4623,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about MGA 899,000 and three about MGA 1,900,000. We found no monthly transport pass. One ride costs about MGA 660. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Antananarivo prices and exchange rate, December 2026",
+        "url": "https://citycost.org/antananarivo/"
+      }
+    ]
+  }
+}

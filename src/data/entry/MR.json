@@ -1,0 +1,383 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.diplomatie.gov.mr/fr/node/50",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BA",
+    "BB",
+    "BD",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CL",
+    "CM",
+    "CN",
+    "CO",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "CZ",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "EC",
+    "EE",
+    "EG",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "FR",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JM",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "KZ",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "MA",
+    "MC",
+    "MD",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "MM",
+    "MN",
+    "MO",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PS",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RS",
+    "RU",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SL",
+    "SM",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SZ",
+    "TG",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/mauretanien",
+   "checked": "2026-10-09",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/africa/mauritania",
+   "checked": "2026-10-09",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://diplomatie.belgium.be/fr/pays/mauritanie/voyager-en-mauritanie-conseils-aux-voyageurs/informations-pratiques-pour-la-mauritanie",
+   "checked": "2026-10-09",
+   "for": [
+    "BE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.diplomatie.gov.mr/fr/node/50",
+   "checked": "2026-10-07",
+   "for": [
+    "BF",
+    "CI",
+    "DZ",
+    "GM",
+    "GW",
+    "LY",
+    "ML",
+    "NE",
+    "SN",
+    "TD",
+    "TN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://travel.gc.ca/destinations/mauritania",
+   "checked": "2026-10-09",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/mauretanien-node/mauretaniensicherheit-219190",
+   "checked": "2026-10-09",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements",
+   "checked": "2026-10-09",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/mauritania/",
+   "checked": "2026-10-09",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.viaggiaresicuri.it/find-country/country/MRT",
+   "checked": "2026-10-09",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/mauritanie",
+   "checked": "2026-10-09",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "e-Visa",
+    "apply": "https://anrpts.gov.mr/visa/requestvisa"
+   },
+   "url": "https://www.diplomatie.gov.mr/fr/node/50",
+   "checked": "2026-10-03",
+   "for": [
+    "SY"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.gov.uk/foreign-travel-advice/mauritania/entry-requirements"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

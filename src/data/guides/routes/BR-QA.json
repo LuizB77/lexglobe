@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit without a visa. Sources disagree on whether the limit is 30 or 90 days, so plan for 30 and ask Qatar’s Interior Ministry. Your passport must be valid for at least 6 months.",
+      "url": "https://entrybrief.com/br-passport/qa/"
+    },
+    "paths": [
+      {
+        "name": "Work residence permit",
+        "who": "People hired by a company in Qatar",
+        "text": "The employer gets the labour approval and your work visa before you travel.",
+        "url": "https://www.qatarliving.com/article/how-to-apply-qatar-residency-permit-rp"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husband, wife and children of a resident",
+        "text": "In private companies, the resident usually needs a skilled job and about 10,000 riyals a month, or 6,000 with family housing in the contract.",
+        "url": "https://www.qatarliving.com/en/article/family-sponsorship-qatar-spouse-children"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a university",
+        "text": "At Qatar University, scholarship winners get the visa through the university. Students who pay for themselves apply online.",
+        "url": "https://qu.edu.qa/students/international-students/students-visa"
+      },
+      {
+        "name": "Entrepreneur residence",
+        "who": "People opening a business or working for themselves",
+        "text": "You need a good business plan or an investment. The first permit lasts up to 5 years.",
+        "url": "https://www.expatica.com/qa/visa-requirements/"
+      },
+      {
+        "name": "Property owner residence",
+        "who": "People who invest in property in Qatar",
+        "text": "You need an investment that qualifies. Check the current amount with the Interior Ministry.",
+        "url": "https://www.expatica.com/qa/visa-requirements/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the safety advice",
+      "text": "The situation in the region changes fast, and flights can be cancelled.",
+      "url": "https://travel.gc.ca/destinations/Qatar"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Legalise your papers",
+      "text": "Diplomas and birth and marriage certificates usually need to be legalised to be used in Qatar.",
+      "url": "https://www.gov.uk/living-in-qatar"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Enter with the right visa",
+      "text": "Your employer must get your work visa before you fly.",
+      "url": "https://www.qatarliving.com/article/how-to-apply-qatar-residency-permit-rp"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do the medical exam",
+      "text": "You have 30 days after you arrive. It costs 100 riyals.",
+      "url": "https://www.qatarliving.com/article/how-to-apply-qatar-residency-permit-rp"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Give your fingerprints",
+      "text": "You do this after the medical result, unless you already did it at a Qatar visa centre.",
+      "url": "https://www.qatarliving.com/article/how-to-apply-qatar-residency-permit-rp"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your Qatar ID",
+      "text": "You need it for the bank, for housing and for medical care.",
+      "url": "https://www.gov.uk/living-in-qatar"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask who pays the fees",
+      "text": "The employer normally pays for the permit, the ID and the exam. Ask the company if someone sends you the bill.",
+      "url": "https://www.qatarliving.com/article/how-to-apply-qatar-residency-permit-rp"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a health card",
+      "text": "You may need a card from your local health centre to use public care. Private insurance is also a good idea.",
+      "url": "https://www.gov.uk/living-in-qatar"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Close everything before you leave",
+      "text": "Cancel your residence and pay your debts. Ask if you need an exit permit.",
+      "url": "https://www.gov.uk/living-in-qatar"
+    }
+  ]
+}

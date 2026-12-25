@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa from an embassy before you travel. One guide lists US$100 for 30 days. Niger has no embassy in Brazil.",
+      "url": "https://entrybrief.com/br-passport/ne/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Niger",
+        "text": "Your employer asks the labour ministry and shows they looked for a local worker. It is only for that employer.",
+        "url": "https://remotepeople.com/countries/niger/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Long-stay visa",
+        "who": "People who will stay more than 90 days",
+        "text": "You get it from an embassy before you travel. You need your approved permit, contract, police record and medical certificate.",
+        "url": "https://remotepeople.com/countries/niger/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence card",
+        "who": "Workers who are already in Niger",
+        "text": "You must apply within 30 days of arriving and renew it every year.",
+        "url": "https://remotepeople.com/countries/niger/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Think hard before you go. Your insurance may not be valid.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must cover your whole stay. One guide asks for 6 months and a blank page, so aim for that.",
+      "url": "https://entrybrief.com/br-passport/ne/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Contact an embassy near Brazil",
+      "text": "Ask about the price, the papers and how to send your passport.",
+      "url": "https://entrybrief.com/br-passport/ne/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get an international driving permit",
+      "text": "The 1968 version lets you drive for up to three months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Be ready for long checks",
+      "text": "Officials have kept some passports for several days.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry ID at all times",
+      "text": "Use your passport or residence card.",
+      "url": "https://www.gov.uk/foreign-travel-advice/niger/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence card",
+      "text": "Do it within 30 days of arriving.",
+      "url": "https://remotepeople.com/countries/niger/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Start your renewal early",
+      "text": "Your employer should start at least 60 days before your papers end.",
+      "url": "https://remotepeople.com/countries/niger/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

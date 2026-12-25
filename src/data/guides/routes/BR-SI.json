@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Slovenia and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Single permit",
+        "who": "People with a job offer in Slovenia",
+        "text": "It covers living and working, and you need an employer first. It lasts up to 2 years and can be extended for up to 3.",
+        "url": "https://www.ess.gov.si/en/jobseekers/employment-of-non-eu-migrant-workers/work-in-slovenia/single-permit"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "Since July 2025, your salary only needs to match the average Slovenian gross salary. Ask for the current amount.",
+        "url": "https://www.atozserwisplus.com/blog/new-regulations-for-foreign-workers-in-slovenia-in-2026"
+      },
+      {
+        "name": "Digital nomad permit",
+        "who": "People who work online for a company abroad",
+        "text": "You need twice the average net salary, or about 3,200 euros a month. It lasts up to 1 year and cannot be extended. Your family can join at once.",
+        "url": "https://slovenia.si/inside-view/how-to-become-a-digital-nomad-in-slovenia"
+      },
+      {
+        "name": "Student permit",
+        "who": "People enrolled at a Slovenian university",
+        "text": "You need proof of enrolment, health insurance, a criminal record certificate and 507.43 euros a month.",
+        "url": "https://www.uni-lj.si/en/study/international-students/temporary-residence-permit/non-eu-citizens/temporary-residence-permit-for-studies"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply at a Slovenian consulate",
+      "text": "This is where you ask for a single permit from abroad. Inside Slovenia, it is done at an administrative unit.",
+      "url": "https://www.ess.gov.si/en/jobseekers/employment-of-non-eu-migrant-workers/work-in-slovenia/single-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Show you can support yourself",
+      "text": "For a single permit, the amount is 507.43 euros a month since April 1, 2026.",
+      "url": "https://www.atozserwisplus.com/blog/new-regulations-for-foreign-workers-in-slovenia-in-2026"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Time your criminal record certificate",
+      "text": "For the student permit, it must be less than 3 months old and translated into Slovene.",
+      "url": "https://www.uni-lj.si/en/study/international-students/temporary-residence-permit/non-eu-citizens/temporary-residence-permit-for-studies"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "Do this within 8 days of moving in, or within 8 days of getting the permit if you already live there.",
+      "url": "https://www.ess.gov.si/en/jobseekers/employment-of-non-eu-migrant-workers/entry-and-residence-in-slovenia/registration-and-de-registration-of-residence"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read the lease end date",
+      "text": "A fixed lease ends on its date unless you both agree to renew it.",
+      "url": "https://www.globalpropertyguide.com/europe/slovenia/landlord-and-tenant"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask when the holiday bonus is paid",
+      "text": "If you did not work the full year, you should get a share for each month.",
+      "url": "https://sibiz.eu/mandatory-annual-leave-and-holiday-allowance-in-slovenia-2026-the-complete-guide-for-employees/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Give notice in time",
+      "text": "You can leave a rented home without giving a reason, with 90 days’ notice.",
+      "url": "https://www.globalpropertyguide.com/europe/slovenia/landlord-and-tenant"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your address registration",
+      "text": "It lasts up to 2 years, or less if your permit ends sooner. Renew before it expires.",
+      "url": "https://www.ess.gov.si/en/jobseekers/employment-of-non-eu-migrant-workers/entry-and-residence-in-slovenia/registration-and-de-registration-of-residence"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Think about working for yourself",
+      "text": "This becomes possible after 1 year of living in Slovenia.",
+      "url": "https://www.ess.gov.si/en/jobseekers/employment-of-non-eu-migrant-workers/work-in-slovenia/single-permit"
+    }
+  ]
+}

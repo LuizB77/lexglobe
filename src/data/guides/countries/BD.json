@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against non-essential travel to the Chittagong Hill Tracts, in the southeast.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh"
+    },
+    {
+      "topic": "Protests and terrorism",
+      "text": "Rallies and strikes can quickly turn violent, so stay away. The UK says terrorist attacks are very likely.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security"
+    },
+    {
+      "topic": "Local laws",
+      "text": "Same-sex sexual activity is illegal. Some drug crimes carry life in prison or death. Dress modestly, and cover shoulders and legs.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no single national rate. It is set for each industry. In clothing factories it is BDT 12,500 a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/bangladesh"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 48 hours. Extra hours pay double.",
+      "url": "https://www.playroll.com/global-hiring-guides/bangladesh"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "After one year, you earn 1 day for every 18 days worked. That is about 17 days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/bangladesh"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay from 0% to 30%. Foreigners who are not residents pay a flat 30%.",
+      "url": "https://taxsummaries.pwc.com/bangladesh/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Dhaka",
+        "studio": null,
+        "one": 18300,
+        "three": 56200,
+        "pay": null
+      }
+    ],
+    "food": 15000,
+    "utilities": 7115,
+    "transport": 2511,
+    "transport_label": "Dhaka transit pass",
+    "per_usd": 125,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about BDT 9,600 and three about BDT 29,300. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Dhaka prices and exchange rate, November 2026",
+        "url": "https://citycost.org/dhaka/"
+      }
+    ]
+  }
+}

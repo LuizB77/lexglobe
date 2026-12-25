@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an online visa before they travel. It costs about US$160 for one entry, for a stay of up to 90 days. You also need a yellow fever certificate.",
+      "url": "https://entrybrief.com/br-passport/ng/"
+    },
+    "paths": [
+      {
+        "name": "Work visa and residence card (CERPAC)",
+        "who": "People hired by a company in Nigeria",
+        "text": "The company needs approval to hire foreigners. You enter within 90 days and then get a 2-year card that can be renewed.",
+        "url": "https://immigration.gov.ng/info-center/employment-visa-expatriate-r2a/"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted by a recognised school or university",
+        "text": "You enter within 90 days and then ask for a 2-year permit that can be renewed.",
+        "url": "https://www.uni2study.com/articles/nigeria-student-visa-residence-permit-requirements"
+      },
+      {
+        "name": "Spouse visa",
+        "who": "Husbands and wives",
+        "text": "It does not allow you to work.",
+        "url": "https://www.uni2study.com/articles/nigeria-student-visa-residence-permit-requirements"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Do it at least 10 days before the flight and carry the certificate.",
+      "url": "https://entrybrief.com/br-passport/ng/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa before you fly",
+      "text": "You can no longer get a visa at the airport. That ended in May 2025.",
+      "url": "https://www.riotimesonline.com/nigeria-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect papers for the work visa",
+      "text": "You need the contract, your acceptance letter, diplomas, a CV and the company’s approval to hire foreigners.",
+      "url": "https://immigration.gov.ng/info-center/employment-visa-expatriate-r2a/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Fill in the arrival card",
+      "text": "Nigeria uses it to count your days. You fill in another one when you leave.",
+      "url": "https://www.riotimesonline.com/nigeria-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not stay too long",
+      "text": "The fine is US$15 for each extra day.",
+      "url": "https://www.riotimesonline.com/nigeria-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your CERPAC card",
+      "text": "Foreigners who stay more than 56 days need it. The online card costs US$2,000, so ask your employer who pays.",
+      "url": "https://www.riotimesonline.com/nigeria-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Save for the rent",
+      "text": "Owners usually want a full year paid in advance, and sometimes two.",
+      "url": "https://www.expatarrivals.com/africa/nigeria/abuja/cost-living-abuja"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan for power cuts",
+      "text": "Many homes use a generator or batteries. Ask what they cost to run.",
+      "url": "https://www.riotimesonline.com/lagos-cost-of-living-expats-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep health insurance",
+      "text": "You can buy a plan from a Nigerian or an international company.",
+      "url": "https://www.gov.uk/guidance/living-in-nigeria"
+    }
+  ]
+}

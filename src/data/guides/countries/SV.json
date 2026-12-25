@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime has fallen a lot, but robberies still happen. Avoid public buses and use taxis booked by phone or by your hotel. The sea has strong currents and few lifeguards.",
+      "url": "https://gov.uk/foreign-travel-advice/el-salvador/safety-and-security"
+    },
+    {
+      "topic": "Police powers",
+      "text": "A state of emergency has been in place since 2022. Police can arrest people with little evidence. Carry a copy of your passport photo page.",
+      "url": "https://gov.uk/foreign-travel-advice/el-salvador/safety-and-security"
+    },
+    {
+      "topic": "Protests",
+      "text": "Foreigners cannot join protests. You can be detained and deported.",
+      "url": "https://gov.uk/foreign-travel-advice/el-salvador/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is US$408.80 a month in shops, services and industry. It is lower on farms.",
+      "url": "https://www.niural.com/blog/hiring-in-el-salvador-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 44 hours. Extra hours are paid at double.",
+      "url": "https://www.niural.com/blog/hiring-in-el-salvador-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Holiday and extra pay",
+      "text": "After a year you get 15 days off with 30% extra pay. In December you also get a bonus of at least 15 days’ pay.",
+      "url": "https://www.niural.com/blog/hiring-in-el-salvador-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Deductions from pay",
+      "text": "About 3% goes to health cover and 7.25% to your pension.",
+      "url": "https://www.niural.com/blog/hiring-in-el-salvador-minimum-wage-and-employment-guide"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "San Salvador",
+        "studio": null,
+        "one": 960,
+        "three": 1640,
+        "pay": null
+      }
+    ],
+    "food": 265,
+    "utilities": 166,
+    "transport": 15,
+    "transport_label": "San Salvador transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about $782 and three about $1,341. El Salvador uses the US dollar. Utilities include internet.",
+    "sources": [
+      {
+        "what": "San Salvador prices, December 2026",
+        "url": "https://citycost.org/san-salvador/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can stay for up to 1 year without a visa. You must have health and accident insurance of at least 30,000 lari for the whole visit. This does not let you work.",
+      "url": "https://yen.com.gh/world/europe/317328-georgia-visa-free-entry-full-list-94-countries-eligible-year-stay/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People with a job or their own company in Georgia",
+        "text": "You need a work permit first. Residence starts with 6 to 12 months and can be renewed.",
+        "url": "https://expathub.ge/georgian-residency-permits/"
+      },
+      {
+        "name": "IT residence",
+        "who": "IT workers who earned US$25,000 in the last 12 months",
+        "text": "It lasts 3 years and can be renewed. You also need a work permit.",
+        "url": "https://expathub.ge/georgian-residency-permits/"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students at a Georgian university or college",
+        "text": "It starts with 6 to 12 months and can be renewed. You must show income.",
+        "url": "https://expathub.ge/georgian-residency-permits/"
+      },
+      {
+        "name": "Property residence",
+        "who": "People who own a home worth more than US$150,000",
+        "text": "It lasts 1 year and can be renewed while you own the home.",
+        "url": "https://expathub.ge/georgian-residency-permits/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands, wives and children of residents or Georgians",
+        "text": "With a Georgian husband or wife, it starts with 1 year.",
+        "url": "https://expathub.ge/georgian-residency-permits/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Buy the right insurance",
+      "text": "The policy must be in Georgian or English, name Georgia and show the dates and amount.",
+      "url": "https://ge.andersen.com/georgia-travel-insurance/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask for the work permit early",
+      "text": "It costs 200 lari for an answer in 30 days, or 400 lari for 10 working days.",
+      "url": "https://oc-media.org/explainer-what-foreign-nationals-need-to-know-about-georgias-new-labour-laws"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check if your job is allowed",
+      "text": "The quota for foreign delivery riders, taxi drivers and tour guides is zero.",
+      "url": "https://oc-media.org/explainer-what-foreign-nationals-need-to-know-about-georgias-new-labour-laws"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not start work without the permit",
+      "text": "The first fine is 2,000 lari, and it grows if it happens again.",
+      "url": "https://oc-media.org/explainer-what-foreign-nationals-need-to-know-about-georgias-new-labour-laws"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for residence in time",
+      "text": "If you are already in Georgia, apply within 10 days of getting the work permit.",
+      "url": "https://oc-media.org/explainer-what-foreign-nationals-need-to-know-about-georgias-new-labour-laws"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Working online for clients abroad?",
+      "text": "The law is not clear about remote workers. Ask a lawyer before you count on it.",
+      "url": "https://oc-media.org/explainer-what-foreign-nationals-need-to-know-about-georgias-new-labour-laws"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know your rental rights",
+      "text": "The deposit cannot be more than 3 months of rent. Ending the contract must be done in writing.",
+      "url": "https://madloba.info/en/faq/housing/long-term-rental-contract-in-georgia/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Extend your work permit",
+      "text": "Ask at least 30 days before it ends.",
+      "url": "https://ge.andersen.com/georgia-work-permits/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Know when you pay tax",
+      "text": "You become a tax resident after 183 days in Georgia.",
+      "url": "https://www.atlashxm.com/countries/georgia.md"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after 10 years, or 5 years with a Georgian husband or wife.",
+      "url": "https://expathub.ge/georgian-residency-permits/"
+    }
+  ]
+}

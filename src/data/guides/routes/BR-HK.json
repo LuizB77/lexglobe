@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. This does not cover mainland China, which has its own rules.",
+      "url": "https://mundialvistos.com.br/guia_vistos/hong-kong/"
+    },
+    "paths": [
+      {
+        "name": "Work visa (GEP)",
+        "who": "People with a job offer that is hard to fill locally",
+        "text": "It lasts up to 3 years, or as long as your contract. Pay must match the market.",
+        "url": "https://uppersetup.com/en/article/hong-kong-work-and-relocation-visas-2026-gep-the-top-talent"
+      },
+      {
+        "name": "Top Talent Pass",
+        "who": "People who earned HK$2.5 million in a year, or graduates of top universities",
+        "text": "You do not need a job offer. It lasts 2 or 3 years, and your family can come and work.",
+        "url": "https://www.immd.gov.hk/eng/services/visas/TTPS.html"
+      },
+      {
+        "name": "Quality Migrant scheme",
+        "who": "Skilled people who score enough points",
+        "text": "You do not need a job offer. Points come from age, studies, languages and work.",
+        "url": "https://uppersetup.com/en/article/hong-kong-work-and-relocation-visas-2026-gep-the-top-talent"
+      },
+      {
+        "name": "Study, then work (IANG)",
+        "who": "Graduates of a Hong Kong university",
+        "text": "After a full-time course, you can stay 2 years to look for work or work.",
+        "url": "https://uppersetup.com/en/article/hong-kong-work-and-relocation-visas-2026-gep-the-top-talent"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husbands, wives and children under 18 of visa holders",
+        "text": "They can work or study. Partners who are not legally registered cannot use it.",
+        "url": "https://uppersetup.com/en/article/hong-kong-work-and-relocation-visas-2026-gep-the-top-talent"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply before you travel to work",
+      "text": "Visitors cannot work, study or open a business.",
+      "url": "https://www.expatfocus.com/hong-kong/guide/hong-kong-visas"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Budget for the fees",
+      "text": "The application costs HK$600 for each person. If approved, a visa for more than 180 days costs HK$1,300.",
+      "url": "https://uppersetup.com/en/article/hong-kong-work-and-relocation-visas-2026-gep-the-top-talent"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 1 month after your stay. Six months is safer.",
+      "url": "https://mundialvistos.com.br/guia_vistos/hong-kong/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Book your ID card",
+      "text": "If you can stay more than 180 days, you must apply within 30 days of arriving. You need an appointment.",
+      "url": "https://www.cedars.hku.hk/ssi/international-student-support/HKID"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 2 years, with a chance to leave after 1. The deposit is usually 2 months.",
+      "url": "https://www.expatfocus.com/hong-kong/guide/hong-kong-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get the contract stamped",
+      "text": "It must be stamped by the tax office within 30 days, or it will not count in court.",
+      "url": "https://www.expatfocus.com/hong-kong/guide/hong-kong-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join the pension fund",
+      "text": "Your employer must sign you up within 60 days. You each pay 5% of your salary, up to a limit.",
+      "url": "https://www.playroll.com/global-hiring-guides/hong-kong"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Extend on time",
+      "text": "For the Top Talent Pass, apply in the last 3 months, and at least 6 weeks before it ends.",
+      "url": "https://www.immd.gov.hk/eng/services/visas/TTPS.html"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after 7 years of living there in a row.",
+      "url": "https://uppersetup.com/en/article/hong-kong-work-and-relocation-visas-2026-gep-the-top-talent"
+    }
+  ]
+}

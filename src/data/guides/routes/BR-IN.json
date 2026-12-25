@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. For tourism or business you can ask for an e-Visa online before you travel. You also need a yellow fever certificate and a passport valid for at least 6 months.",
+      "url": "https://mundialvistos.com.br/guia_vistos/india/"
+    },
+    "paths": [
+      {
+        "name": "Employment visa",
+        "who": "People hired for a skilled job in India",
+        "text": "An Indian company must sponsor you. The first visa lasts up to 2 years, or 3 for technology jobs, with a limit of 5 years in total.",
+        "url": "https://aniday.com/en/india-employment-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted at a recognised school or university",
+        "text": "It lasts as long as the course, up to 5 years.",
+        "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/sites/default/files/2022-07/student_visa_faq.pdf"
+      },
+      {
+        "name": "Entry visa for family",
+        "who": "Husband, wife and children of an employment visa holder",
+        "text": "It lasts as long as the main visa. It does not allow work.",
+        "url": "https://aniday.com/en/india-employment-visa"
+      },
+      {
+        "name": "Business e-Visa",
+        "who": "People who go for meetings or business visits",
+        "text": "It is for visits only. For a job, you need the employment visa.",
+        "url": "https://mundialvistos.com.br/guia_vistos/india/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Do it at least 10 days before the flight and get the international certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/india/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the company’s papers",
+      "text": "You need an appointment letter, a signed undertaking and a text explaining why your skills are needed.",
+      "url": "https://aniday.com/en/india-employment-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa",
+      "text": "Fill in the form online, then go to the Indian visa office. It usually takes 1 to 7 working days after your fingerprints.",
+      "url": "https://aniday.com/en/india-employment-visa"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within 14 days",
+      "text": "With an employment visa, do this online with the foreigners’ office, called FRRO. Family members aged 16 or more must do it too.",
+      "url": "https://aniday.com/en/india-employment-visa"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your tax number",
+      "text": "It is called PAN. You need it before your first salary and to open a bank account.",
+      "url": "https://aniday.com/en/india-employment-visa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register the lease",
+      "text": "If it is not registered, it does not protect you in a dispute. Many leases last only 11 months.",
+      "url": "https://www.expatfocus.com/india/guide/india-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check the lock-in period",
+      "text": "Many contracts charge a penalty if you leave in the first 2 or 3 months.",
+      "url": "https://www.expatfocus.com/india/guide/india-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Buy health insurance",
+      "text": "Private care is expensive. You can use an Indian or an international company.",
+      "url": "https://www.gov.uk/living-in-india"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get an Indian driving licence",
+      "text": "If you stay more than a year, you can exchange a valid foreign licence without a driving test.",
+      "url": "https://www.expatfocus.com/guide/india-driving-licenses"
+    }
+  ]
+}

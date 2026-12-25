@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You cannot extend this stay. Your passport must be valid for at least 6 months from the day you enter.",
+      "url": "https://entrybrief.com/br-passport/ae/"
+    },
+    "paths": [
+      {
+        "name": "Employment visa",
+        "who": "People with a job offer in the Emirates",
+        "text": "Your employer sponsors the visa and gets your work permit, which usually takes 5 to 14 working days.",
+        "url": "https://www.hrstacks.com/uae/"
+      },
+      {
+        "name": "Virtual work visa",
+        "who": "People who work online for a company abroad",
+        "text": "You need an income of at least US$3,500 a month. It lasts one year and can be renewed. You cannot work for a local employer.",
+        "url": "https://www.stashaway.ae/r/dubai-visa-types"
+      },
+      {
+        "name": "Green visa for skilled workers",
+        "who": "People with a degree and a good salary",
+        "text": "No employer sponsor is needed, and it lasts 5 years. You need a salary of at least 15,000 dirhams a month and a contract with a government or free-zone employer.",
+        "url": "https://www.stashaway.ae/r/dubai-visa-types"
+      },
+      {
+        "name": "Green visa for freelancers",
+        "who": "Self-employed people with a degree or diploma",
+        "text": "You need a freelance permit and an income of at least 360,000 dirhams a year over the last 2 years.",
+        "url": "https://www.stashaway.ae/r/dubai-visa-types"
+      },
+      {
+        "name": "Golden visa",
+        "who": "Investors, entrepreneurs and recognised talents",
+        "text": "It lasts 10 years. One way is to own Dubai property worth at least 2 million dirhams.",
+        "url": "https://www.stashaway.ae/r/dubai-visa-types"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check the security situation",
+      "text": "Flights can be cancelled at short notice. See the current advice and make sure your travel insurance covers it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/warnings-and-insurance"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the salary split in writing",
+      "text": "Your final payment is based only on the basic salary, not on allowances for housing or transport.",
+      "url": "https://www.zoho.com/en-ae/payroll/academy/payroll-compliance/uae-labour-laws.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Save for the first rent",
+      "text": "Many landlords want the year’s rent in 1 to 4 cheques. Monthly payment has been possible in Dubai since late 2024, so ask for it.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-lease-agreements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do the medical test",
+      "text": "Everyone aged 18 or more has to pass it to get the residence visa.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-residency"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your Emirates ID",
+      "text": "You cannot live there legally without it. Your entry permit gives you 30 days while the visa is arranged.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-residency"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your lease",
+      "text": "In Dubai this is called Ejari and costs about 220 dirhams. Without it, your contract does not protect you.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Never write a cheque you cannot cover",
+      "text": "If a rent cheque bounces, you can face serious legal trouble.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not stay away too long",
+      "text": "More than 180 days in a row outside the country cancels most residence visas. Golden and Green visas are exceptions.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-residency"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Warn early if you will leave the flat",
+      "text": "You need to give 90 days’ notice if you do not want to renew, or the lease usually continues.",
+      "url": "https://www.expatfocus.com/united-arab-emirates/guide/united-arab-emirates-lease-agreements"
+    }
+  ]
+}

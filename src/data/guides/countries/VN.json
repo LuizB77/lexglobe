@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours",
+      "text": "The limit is 48 hours a week, with at least 24 hours of rest in a row. Overtime pays 150% on weekdays and 200% on weekends.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 12 days a year after one year of work, plus about 11 public holidays.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Trial period",
+      "text": "It can last up to 60 days for specialists and managers. You must get at least 85% of the agreed pay.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay from 5% to 35%. If you are not a resident, you pay a flat 20% on what you earn from work in Vietnam. You usually become a resident after 183 days.",
+      "url": "https://www.china-briefing.com/china-outbound-news/working-in-vietnam-as-a-foreign-employee"
+    },
+    {
+      "topic": "Social insurance",
+      "text": "With a Vietnamese employer and a contract of at least 12 months, you usually pay 8% for social insurance and 1.5% for health.",
+      "url": "https://www.china-briefing.com/china-outbound-news/working-in-vietnam-as-a-foreign-employee"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 to 3 months’ rent. The law sets no limit, so check when and how you get it back.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-finding-property-to-rent"
+    },
+    {
+      "topic": "Driving",
+      "text": "Tourists can use an international permit from the 1968 convention together with their own licence. With a residence card, you must change to a Vietnamese licence.",
+      "url": "https://www.expatfocus.com/vietnam/guide/vietnam-driving-licenses"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Ho Chi Minh City",
+        "studio": null,
+        "one": 15000000,
+        "three": 30500000,
+        "pay": null
+      },
+      {
+        "name": "Hanoi",
+        "studio": null,
+        "one": 11000000,
+        "three": 22000000,
+        "pay": null
+      }
+    ],
+    "food": 4516000,
+    "utilities": 2850000,
+    "transport": 344000,
+    "transport_label": "Ho Chi Minh City transit pass",
+    "per_usd": 25882,
+    "note": "Rents are for the centre in June 2026. Outside it, one bedroom costs about 7 million dong in Ho Chi Minh City and 7.5 million in Hanoi. Food and utilities are for Ho Chi Minh City. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Ho Chi Minh City rents and bills, June 2026",
+        "url": "https://www.expatarrivals.com/vietnam/ho-chi-minh-city/cost-of-living-in-ho-chi-minh-city"
+      },
+      {
+        "what": "Hanoi rents, June 2026",
+        "url": "https://expatarrivals.com/asia-pacific/vietnam/hanoi/cost-living-hanoi"
+      },
+      {
+        "what": "Food and transit pass, 2026",
+        "url": "https://lifeindexed.com/cost/asia/vietnam/ho-chi-minh-city/2026/"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

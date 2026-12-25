@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days at a time, and 90 days a year, without a tourist visa. Your passport must be valid for more than 6 months.",
+      "url": "https://governo.gov.ao/noticias/1046/governo/decreto-presidencial/angola-isenta-cidadaos-de-98-paises-de-vistos-de-turismo"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People hired by a company in Angola",
+        "text": "It lasts 1 year and can be renewed while your contract lasts. You apply at an Angolan consulate before you travel.",
+        "url": "https://remotepass.com/country/angola/work-visas"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husband, wife and children of a worker",
+        "text": "They can live in Angola during the job, but cannot work without their own permit.",
+        "url": "https://remotepass.com/country/angola/work-visas"
+      },
+      {
+        "name": "Study visa",
+        "who": "People enrolled in a recognised school in Angola",
+        "text": "You can stay 1 year, and extend it until the course ends. Paid work is not allowed, except training linked to the course.",
+        "url": "https://consuladogeralangola-uk.org/wp-content/uploads/2023/03/VISTO_ESTUDO.pdf"
+      },
+      {
+        "name": "Investor visa",
+        "who": "Investors and people who represent an investing company",
+        "text": "It is not for normal jobs. Ask the consulate about the amount.",
+        "url": "https://remotepass.com/country/angola/work-visas"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Everyone needs the certificate. Take the vaccine at least 10 days before you arrive.",
+      "url": "https://mundialvistos.com.br/guia_vistos/angola/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect papers for the work visa",
+      "text": "You need the contract, a medical certificate, a police record and your vaccine certificate.",
+      "url": "https://remotepass.com/country/angola/work-visas"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the right visa first",
+      "text": "You cannot work as a tourist. Angola repeated this rule in March 2026.",
+      "url": "https://taxnews.ey.com/news/2026-0868-angola-announces-stricter-immigration-controls-for-foreign-workers"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Plan safe transport",
+      "text": "Avoid minibuses and night driving. The UK also advises against taxi apps when you have another choice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for a residence permit",
+      "text": "For long stays, you apply after you arrive with the work visa.",
+      "url": "https://remotepass.com/country/angola/work-visas"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check the home before you move in",
+      "text": "Make a list of its condition with the owner. Without it, you can lose part of the deposit.",
+      "url": "https://expatarrivals.com/africa/angola/accommodation-angola"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about power and water",
+      "text": "Both often fail, so check if the building has a generator and water tanks.",
+      "url": "https://expatarrivals.com/africa/angola/accommodation-angola"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit early",
+      "text": "Ask at least 60 days before it ends. The permit is for one employer only.",
+      "url": "https://africarrieres.com/angola/en/guide/employeur-entreprise/foreign-workers"
+    }
+  ]
+}

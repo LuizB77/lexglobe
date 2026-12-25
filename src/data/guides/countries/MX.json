@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The general minimum is 315.04 pesos a day in 2026, or 440.87 near the northern border.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/mexico/law-and-practice"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The full week is 48 hours in 2026 and drops to 46 in 2027, on the way to 40 by 2030. You get 12 working days of holiday after a year, and more each year after.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/mexico/law-and-practice"
+    },
+    {
+      "topic": "Christmas bonus",
+      "text": "Your employer must pay you at least 15 days’ wages before December 20. It is called the aguinaldo.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/mexico/law-and-practice"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Expect a deposit of about one month’s rent. Many landlords also want a guarantor who owns property in Mexico. A rental insurance bond is a common substitute.",
+      "url": "https://www.expatfocus.com/mexico/guide/mexico-property-rental-prices"
+    },
+    {
+      "topic": "Health care",
+      "text": "Foreigners can buy a yearly plan from the public system, IMSS. The price rises with age, and several existing illnesses mean you cannot join.",
+      "url": "https://www.riotimesonline.com/healthcare-mexico-expats-2026/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "More than 183 days in a year can make you a tax resident. Residents pay tax on income from everywhere, not only from Mexico.",
+      "url": "https://www.riotimesonline.com/mexico-183-day-tax-residency-rule-expats-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Mexico City",
+        "studio": null,
+        "one": 24000,
+        "three": 30423,
+        "pay": null
+      },
+      {
+        "name": "Guadalajara",
+        "studio": null,
+        "one": 15400,
+        "three": 29862,
+        "pay": null
+      }
+    ],
+    "food": 5500,
+    "utilities": 1850,
+    "transport": 560,
+    "transport_label": "Guadalajara transit pass",
+    "per_usd": 19.99,
+    "note": "The Mexico City one-bedroom is the middle of the range for Roma and Condesa, two of the most expensive areas. The three-bedroom price there is the city average for October 2026. Food and utilities are for one person in central Mexico City.",
+    "sources": [
+      {
+        "what": "Mexico City one-bedroom, food and bills, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-in-mexico-for-expats-2026/"
+      },
+      {
+        "what": "Mexico City three-bedroom average, October 2026",
+        "url": "https://www.inmuebles24.com/blog/wp-content/uploads/2026/11/INDEX_CDMX_REPORTE_2026-10.pdf"
+      },
+      {
+        "what": "Guadalajara rents and pass, September 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-guadalajara-expats-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The weekly limit is 45 hours for most staff and 50 for others. You get at least 4 weeks of holiday. There is no national minimum wage, but a few cantons, such as Geneva and Basel-City, set their own.",
+      "url": "https://dlapiperintelligence.com/goingglobal/employment/?c=CH"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Expect to pay a deposit of two to three months of rent before you move in.",
+      "url": "https://www.ubs.com/ch/en/services/guide/accounts-and-cards/articles/switzerland-checklist.html"
+    },
+    {
+      "topic": "Health care",
+      "text": "Everyone must buy basic health insurance from a Swiss insurer within 3 months of arriving. An adult pays roughly CHF 350 to 550 a month.",
+      "url": "https://freenance.io/cost-of-living/cost-of-living-switzerland-2026/"
+    },
+    {
+      "topic": "Driving",
+      "text": "You have 12 months from arrival to convert your licence into a Swiss one.",
+      "url": "https://en.comparis.ch/neu-in-der-schweiz/auswandern/checkliste"
+    },
+    {
+      "topic": "Things that surprise newcomers",
+      "text": "Every household pays a radio and TV fee of CHF 335 a year.",
+      "url": "https://freenance.io/cost-of-living/cost-of-living-switzerland-2026/"
+    },
+    {
+      "topic": "Permanent residence",
+      "text": "Brazilians can usually get the permanent C permit after 10 years. Until then, the B permit is renewed every year.",
+      "url": "https://www.eurodicas.com.br/morar-na-suica/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Zurich",
+        "studio": 1675,
+        "one": 2400,
+        "three": 3500,
+        "pay": null
+      },
+      {
+        "name": "Geneva",
+        "studio": null,
+        "one": 2400,
+        "three": 3650,
+        "pay": null
+      },
+      {
+        "name": "Lugano",
+        "studio": null,
+        "one": 1550,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 550,
+    "utilities": 155,
+    "transport": 90,
+    "transport_label": "Monthly city pass",
+    "per_usd": 0.868,
+    "note": "All figures are the middle of the range the source gives. One-bedroom rents are for the city centre, and three-bedroom rents for outside it. Utilities are electricity and internet. Health insurance is not included and adds about CHF 450 a month. Basel and Bern are missing because no reliable figures were found.",
+    "sources": [
+      {
+        "what": "Rents by city, December 2026 estimate",
+        "url": "https://investropa.com/blogs/news/switzerland-rents"
+      },
+      {
+        "what": "Food, utilities and city pass, 2026",
+        "url": "https://freenance.io/cost-of-living/cost-of-living-switzerland-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

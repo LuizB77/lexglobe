@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Sweden and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Sweden",
+        "text": "The pay must be at least 90% of the median salary, which was 34,470 kronor a month from June 16, 2026. Some jobs are exempt and need 75%.",
+        "url": "https://www.migrationsverket.se/en/employers/highly-qualified-workers.html"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "The job must pay at least 53,625 kronor a month and last 6 months or more. You need a 3-year degree or 5 years of relevant experience.",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/eu-blue-cards.html"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted at a university",
+        "text": "Show at least 10,656 kronor a month, the figure for 2026. You can work up to 15 hours a week in term time and without a limit from June to August.",
+        "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+      },
+      {
+        "name": "Seasonal work permit",
+        "who": "People doing seasonal jobs",
+        "text": "Since June 2026 you can work for up to 9 months in any 12. The pay must match the union agreement or what is normal for the job.",
+        "url": "https://www.migrationsverket.se/en/news/2026-06-01-new-rules-for-work-permits-now-apply.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your salary offer",
+      "text": "The minimum follows the median salary, so it changes. Look up the amount for the day you apply.",
+      "url": "https://www.migrationsverket.se/en/news/2026-06-01-new-rules-for-work-permits-now-apply.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get health insurance for a short stay",
+      "text": "If you will stay a year or less, you must show full health insurance or proof that you have applied for it.",
+      "url": "https://www.migrationsverket.se/en/news/2026-06-01-new-rules-for-work-permits-now-apply.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring your family papers",
+      "text": "To register, you may need your marriage certificate or divorce decree, and birth certificates for your children.",
+      "url": "https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/movingtosweden.4.5a85666214dbad743ffff54.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with the Swedish Tax Agency",
+      "text": "If you will stay a year or more, report your move online and then visit a state service centre for an identity check. You need your residence permit card.",
+      "url": "https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/movingtosweden.4.5a85666214dbad743ffff54.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Put your name on your door",
+      "text": "Your name must be on the door or postbox of the address you register. A “care of” address is not accepted.",
+      "url": "https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/movingtosweden.4.5a85666214dbad743ffff54.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Choose a health centre",
+      "text": "Do this once you are registered. It is called a vårdcentral.",
+      "url": "https://www.norden.org/en/info-norden/moving-sweden-abroad"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your tax card",
+      "text": "Your employer needs it to take the right amount of tax from your pay.",
+      "url": "https://www.norden.org/en/info-norden/moving-sweden-abroad"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "You need a Swedish account for your salary. A letter from your bank in Brazil may help with your credit history.",
+      "url": "https://www.norden.org/en/info-norden/moving-sweden-abroad",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Start on a Swedish licence",
+      "text": "Your Brazilian licence stops being valid one year after you register, so begin well before that.",
+      "url": "https://transportstyrelsen.se/en/road/driving-licences/i-have-a-driving-licence",
+      "brazilOnly": true
+    }
+  ]
+}

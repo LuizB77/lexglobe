@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Most crime is theft without violence. Be careful at Beau Vallon, in the back streets of Victoria and in quiet places at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/seychelles/safety-and-security"
+    },
+    {
+      "topic": "Swimming",
+      "text": "Some beaches are never safe, and others change with the season. Lifeguards are rare, so ask local people first.",
+      "url": "https://www.gov.uk/foreign-travel-advice/seychelles/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Having or selling drugs can mean life in prison. Never carry a bag for someone else.",
+      "url": "https://www.gov.uk/foreign-travel-advice/seychelles/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The last rate we found is 40.95 rupees an hour, from April 2025. Casual workers get 47.19 rupees.",
+      "url": "https://www.playroll.com/global-hiring-guides/seychelles"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 35 to 40 hours. Extra hours pay 50% more, and Sundays pay double. You get 21 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/seychelles"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Foreign workers pay a flat 15%.",
+      "url": "https://www.playroll.com/global-hiring-guides/seychelles"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last at least one year, with one or two months of rent as the deposit. Water, power and internet are usually extra.",
+      "url": "https://www.jarniascyril.com/expatriation/seychelles-expat-installation-guide/find-accommodation-seychelles-tips-tricks/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Victoria",
+        "studio": null,
+        "one": 12900,
+        "three": 32000,
+        "pay": null
+      }
+    ],
+    "food": 6380,
+    "utilities": 3010,
+    "transport": 627,
+    "transport_label": "Victoria transit pass",
+    "per_usd": 14.47,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about SCR 11,500 and three about SCR 23,900. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Victoria prices and exchange rate, December 2026",
+        "url": "https://citycost.org/victoria-sc/"
+      }
+    ]
+  }
+}

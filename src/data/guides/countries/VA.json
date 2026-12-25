@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Who can live there",
+      "text": "You need a job or role there, or close family or an employer who lives there. The Vatican decides each case.",
+      "url": "https://visaatlas.org/visas/holy-see/authorised-residence"
+    },
+    {
+      "topic": "Living in Rome",
+      "text": "Most workers who are not clergy live in Italy and travel in each day. They need the right to live in Italy too.",
+      "url": "https://visaatlas.org/move/holy-see"
+    },
+    {
+      "topic": "Closed areas",
+      "text": "Going into a closed area without permission can mean a fine of up to 25,000 euros and one to four years in prison.",
+      "url": "https://www.yahoo.com/news/trespassing-vatican-tourists-now-face-155718246.html"
+    },
+    {
+      "topic": "Dress",
+      "text": "In the museums, cover your shoulders and knees, and do not wear a hat.",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html"
+    },
+    {
+      "topic": "Photos",
+      "text": "You can take photos in the museums without flash. No photos or videos are allowed in the Sistine Chapel.",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/consigli-utili.html"
+    },
+    {
+      "topic": "Citizenship",
+      "text": "It comes with your role, not with birth. You usually lose it when the role ends, and children lose it at 18.",
+      "url": "https://visaatlas.org/visas/holy-see/office-service-citizenship"
+    },
+    {
+      "topic": "Problems at work",
+      "text": "The Labour Office, called ULSA, helps to settle disputes. You must try to reach an agreement there before you go to court.",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2025-12/pope-leo-xiv-statute-ulsa-labour-office-apostolic-see-work.print.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Rome (outside the Vatican)",
+        "studio": 1096,
+        "one": 1429,
+        "three": 2385,
+        "pay": null
+      }
+    ],
+    "food": 307,
+    "utilities": 246,
+    "transport": 35,
+    "transport_label": "Rome transit pass",
+    "per_usd": 0.935,
+    "note": "Homes in the Vatican are assigned, not rented on the open market, so these are prices for Rome. The three-bedroom rent is for the centre. Food and utilities were converted from US dollars. Utilities are for one person and include internet.",
+    "sources": [
+      {
+        "what": "Studio and one-bedroom rents in Rome, 2026",
+        "url": "https://www.idealista.it/news/node/467083"
+      },
+      {
+        "what": "Other Rome prices and exchange rate, December 2026",
+        "url": "https://citycost.org/rome/"
+      }
+    ]
+  }
+}

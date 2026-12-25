@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Attacks on foreigners are very rare. Watch for pickpockets late at night in shopping and nightlife areas.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia/safety-and-security"
+    },
+    {
+      "topic": "Driving",
+      "text": "Accidents are common. You can be fined for using your phone or not wearing a seat belt.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-macedonia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 38,507 denars a month before tax since March 2026. The same source also lists 26,046, which looks like the pay after tax.",
+      "url": "https://playroll.com/global-hiring-guides/north-macedonia"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid at least 35% more.",
+      "url": "https://playroll.com/global-hiring-guides/north-macedonia"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 20 working days a year. New workers get all of it after 6 months.",
+      "url": "https://playroll.com/global-hiring-guides/north-macedonia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 10% after a fixed discount. Another 28% goes to pension, health and other contributions.",
+      "url": "https://playroll.com/global-hiring-guides/north-macedonia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Skopje",
+        "studio": null,
+        "one": 23200,
+        "three": 41300,
+        "pay": null
+      }
+    ],
+    "food": 11650,
+    "utilities": 9245,
+    "transport": 1422,
+    "transport_label": "Skopje monthly pass",
+    "per_usd": 57.37,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 18,700 denars and three about 26,900. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Skopje prices and exchange rate, December 2026",
+        "url": "https://citycost.org/skopje/"
+      }
+    ]
+  }
+}

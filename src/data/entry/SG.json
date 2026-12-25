@@ -1,0 +1,369 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "url": "https://canberra.mfa.gov.sg/consular-services/visa-information/",
+   "checked": "2026-10-13",
+   "for": [
+    "AD",
+    "AE",
+    "AG",
+    "AL",
+    "AO",
+    "AR",
+    "AT",
+    "AU",
+    "BA",
+    "BB",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CO",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "CZ",
+    "DE",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "EC",
+    "EE",
+    "ER",
+    "ES",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "FR",
+    "GA",
+    "GD",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IL",
+    "IS",
+    "IT",
+    "JM",
+    "KE",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KW",
+    "LA",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NI",
+    "NL",
+    "NO",
+    "NP",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PL",
+    "PT",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RS",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SE",
+    "SI",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SR",
+    "ST",
+    "SV",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UG",
+    "UY",
+    "VA",
+    "VC",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+   "checked": "2026-10-13",
+   "for": [
+    "AF",
+    "AM",
+    "AZ",
+    "BD",
+    "BY",
+    "DZ",
+    "EG",
+    "GE",
+    "IN",
+    "IQ",
+    "IR",
+    "JO",
+    "KG",
+    "KP",
+    "LB",
+    "LY",
+    "MA",
+    "MD",
+    "ML",
+    "NG",
+    "PK",
+    "PS",
+    "SD",
+    "SO",
+    "SS",
+    "SY",
+    "TJ",
+    "TM",
+    "TN",
+    "UZ",
+    "XK",
+    "YE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://travel.gc.ca/destinations/singapore",
+   "checked": "2026-10-13",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Singapore's Embassy in Beijing says that with effect from 9 February 2024, holders of ordinary passports issued by the People's Republic of China are exempted from visa requirements for a stay of up to 30 days in Singapore.",
+   "url": "https://beijing.mfa.gov.sg/consular-services/visa-information/",
+   "checked": "2026-10-13",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.gov.uk/foreign-travel-advice/singapore/entry-requirements",
+   "checked": "2026-10-13",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/singapore/",
+   "checked": "2026-10-13",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_005.html",
+   "checked": "2026-10-13",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://seoul.mfa.gov.sg/consular-services/visa-information/",
+   "checked": "2026-10-13",
+   "for": [
+    "KR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/visa-detail-page/kazakhstan",
+   "checked": "2026-10-13",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+   "checked": "2026-10-13",
+   "for": [
+    "MM",
+    "NR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/visa-detail-page/russia",
+   "checked": "2026-10-13",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements/visa-detail-page/ukraine",
+   "checked": "2026-10-13",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Singapore.html",
+   "checked": "2026-10-15",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the SG Arrival Card (SGAC)",
+   "text": "Within 3 days before arrival. It is free. Do it on the official site.",
+   "url": "https://eservices.ica.gov.sg/sgarrivalcard/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/yellow-fever-vaccination-certificate",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa before you travel. There is an online visa, but ask first if it works for your passport and at your border.",
+      "url": "https://visaatlas.org/visas/democratic-republic-of-the-congo"
+    },
+    "paths": [
+      {
+        "name": "Long-term work visa",
+        "who": "People with a job offer in DR Congo",
+        "text": "It lasts up to two years, based on your contract. Your employer may need to show that no local worker was available.",
+        "url": "https://www.playroll.com/work-permit-visas/democratic-republic-of-congo"
+      },
+      {
+        "name": "Short work visa",
+        "who": "People sent for a temporary job",
+        "text": "It usually lasts one year and cannot be renewed.",
+        "url": "https://www.playroll.com/work-permit-visas/democratic-republic-of-congo"
+      },
+      {
+        "name": "Investor permit",
+        "who": "Owners who manage an approved business",
+        "text": "One guide lists an application fee of US$400.",
+        "url": "https://remotepeople.com/countries/democratic-republic-of-the-congo/employer-of-record/work-visa-permit/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "The conflict in the east changes fast, and your insurance may not be valid there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Everyone needs one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Set aside the visa fee",
+      "text": "One guide lists about US$100 for one entry and US$200 for several.",
+      "url": "https://entrybrief.com/br-passport/cd/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa early",
+      "text": "Allow at least two to three weeks if you use an embassy. A stamped invitation letter can help.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your diplomas, a police record, a medical certificate and French translations.",
+      "url": "https://remotepeople.com/countries/democratic-republic-of-the-congo/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Use arranged transport",
+      "text": "Ask your hotel or employer to send a driver. Do not stop a taxi on the street.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your lease",
+      "text": "Contracts are often informal. Use a trusted agent and get a translation if it is in French.",
+      "url": "https://expatarrivals.com/africa/democratic-republic-congo/accommodation-democratic-republic-congo"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit",
+      "text": "Many permits last one year and are tied to one employer.",
+      "url": "https://remotepeople.com/countries/democratic-republic-of-the-congo/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep money for the exit tax",
+      "text": "You pay US$55 at the airport for an international flight. Keep the receipt.",
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/entry-requirements"
+    }
+  ]
+}

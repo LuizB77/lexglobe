@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa, with a passport or a physical RG in good condition. Fill in the free Check-Mig form online between 72 hours and 1 hour before the flight.",
+      "url": "https://mundialvistos.com.br/guia_vistos/colombia/"
+    },
+    "paths": [
+      {
+        "name": "Mercosur visa",
+        "who": "Most Brazilians moving to Colombia",
+        "text": "It lasts 2 years and usually lets you do any work. You can only get it once, and then you can apply for a resident visa.",
+        "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+        "brazilOnly": true
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for companies abroad",
+        "text": "You need income of 3 Colombian minimum wages a month and health insurance. You cannot work for a Colombian company.",
+        "url": "https://nexo.legal/es/colombian-visa-2026-requirements-foreigners/"
+      },
+      {
+        "name": "Partner or owner visa",
+        "who": "People who invest in a Colombian company",
+        "text": "You need a share worth at least 100 minimum wages, about 192.8 million pesos at the 2027 rate.",
+        "url": "https://riotimesonline.com/colombia-visa-income-tests-rise-2027-minimum-wage"
+      },
+      {
+        "name": "Property investor visa",
+        "who": "People who buy a home in Colombia",
+        "text": "The property must be worth at least 350 minimum wages, about 674.7 million pesos at the 2027 rate.",
+        "url": "https://riotimesonline.com/colombia-visa-income-tests-rise-2027-minimum-wage"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your criminal records",
+      "text": "For the Mercosur visa you need one from each country you lived in during the last 3 years, with an apostille.",
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months when you apply for the Mercosur visa.",
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Carry a yellow fever certificate",
+      "text": "A January 2026 guide lists it as required for Brazilians, while others only recommend it. Carry the international certificate to be safe.",
+      "url": "https://www.itatiaia.com.br/turismo/vacinas-exigidas-para-brasileiros-entrarem-em-paises-da-america-do-sul/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your cédula within 15 days",
+      "text": "You need this ID card if your visa is longer than 90 days. The first one costs 294,000 pesos, and being late can mean a fine.",
+      "url": "https://nexo.legal/es/colombian-visa-2026-requirements-foreigners/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "You typically need your cédula, proof of income, a tax registration called RUT and a local address.",
+      "url": "https://www.riotimesonline.com/moving-to-colombia-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join a health provider",
+      "text": "It is called an EPS. Bring your cédula, passport with visa, proof of address and work contract.",
+      "url": "https://www.riotimesonline.com/moving-to-colombia-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Line up a co-signer or insurance",
+      "text": "You will need one of them to rent. Offer this if a landlord asks for a cash deposit.",
+      "url": "https://colombiamove.com/blog/es/are-security-deposits-legal-colombia-rental-guarantees/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Watch your time abroad",
+      "text": "You lose the Mercosur visa if you spend more than 180 days in a row outside Colombia.",
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply for the resident visa",
+      "text": "You can ask for it after 2 years on the Mercosur visa.",
+      "url": "https://colombiamove.com/blog/visa-mercosur-colombia-residencia-sudamericanos",
+      "brazilOnly": true
+    }
+  ]
+}

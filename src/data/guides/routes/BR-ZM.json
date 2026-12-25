@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. You can get it on arrival or online first. Tourists can stay up to 90 days a year, but another guide says the visa lasts 30 days, so check the date you are given.",
+      "url": "https://visarequirements.info/countries/brazil/zambia/"
+    },
+    "paths": [
+      {
+        "name": "Employment permit",
+        "who": "People with a job of more than six months in Zambia",
+        "text": "Your employer or a lawyer must apply. You wait outside Zambia for the first approval. The private sector fee is 24,000 kwacha.",
+        "url": "https://visaatlas.org/visas/zambia/employment-permit"
+      },
+      {
+        "name": "Investor permit",
+        "who": "People who start or join a business in Zambia",
+        "text": "Expect to show US$250,000 for a new business or US$150,000 to join one. Ask first, because these amounts are disputed.",
+        "url": "https://visaatlas.org/visas/zambia/investors-permit"
+      },
+      {
+        "name": "Study permit",
+        "who": "Students accepted by a school in Zambia",
+        "text": "The sponsor rules depend on your type of course.",
+        "url": "https://visaatlas.org/visas/zambia"
+      },
+      {
+        "name": "Spouse permit",
+        "who": "Husbands and wives of citizens or residents",
+        "text": "Your spouse sponsors you, and it can lead to permanent residence.",
+        "url": "https://visaatlas.org/visas/zambia"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need it when you arrive from Brazil. Get the vaccine at least 10 days before you travel.",
+      "url": "https://entrybrief.com/br-passport/zm/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have 2 blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Set aside the visa fee",
+      "text": "A single entry costs US$50. Two or more entries cost US$80.",
+      "url": "https://visaatlas.org/visas/zambia/visitor-evisa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a police record, your CV, certified diplomas and your contract.",
+      "url": "https://visaatlas.org/visas/zambia/employment-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Zambia has strict rules on goods. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Set up your electricity",
+      "text": "ZESCO asks for a passport copy, proof of address and a form. Going in person is often faster.",
+      "url": "https://expatarrivals.com/africa/zambia/accommodation-zambia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get everything in writing",
+      "text": "Some landlords prefer a spoken deal. Ask for a written lease.",
+      "url": "https://expatarrivals.com/africa/zambia/accommodation-zambia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sort out your driving licence",
+      "text": "UK visitors can use their own licence for 90 days, then need an international permit or a Zambian licence. Ask if the same applies to yours.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get approval before you change jobs",
+      "text": "You need permission before you change your job or your employer.",
+      "url": "https://visaatlas.org/visas/zambia/employment-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Look at permanent residence",
+      "text": "Investors can apply for residence after more than three years with the permit.",
+      "url": "https://visaatlas.org/visas/zambia/investors-permit"
+    }
+  ]
+}

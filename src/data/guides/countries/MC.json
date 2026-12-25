@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Street crime is rare in Monaco. Thieves do work on the trains and at Nice airport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "You can be fined for walking around in swimwear, without a shirt or barefoot away from the beach.",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security"
+    },
+    {
+      "topic": "Who gets hired first",
+      "text": "Employers must first offer jobs to Monaco citizens and their families, then to residents, then to people from nearby towns.",
+      "url": "https://cms.law/en/mco/publication/recruiting-foreign-talent-in-monaco"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 12.31 euros an hour since June 2026, or about 2,080 euros a month.",
+      "url": "https://topsourceworldwide.com/insights/employing-staff-in-monaco-social-contributions-ccss-eor/"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 39 hours. The first 8 extra hours pay 25% more, then 50% more. You get 30 working days of holiday a year.",
+      "url": "https://topsourceworldwide.com/insights/employing-staff-in-monaco-social-contributions-ccss-eor/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Monaco has no personal income tax. French citizens, and people who live in France, still pay French tax.",
+      "url": "https://topsourceworldwide.com/insights/employing-staff-in-monaco-social-contributions-ccss-eor/"
+    },
+    {
+      "topic": "Renting",
+      "text": "Expect to pay three months of rent, a deposit of three more months, and an agency fee of about 12% of the first year.",
+      "url": "https://www.valeri-agency.com/en/rental-guide-monaco.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Monaco",
+        "studio": null,
+        "one": 8036,
+        "three": 12342,
+        "pay": null
+      }
+    ],
+    "food": 439,
+    "utilities": 449,
+    "transport": 22,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.935,
+    "note": "Rents change a lot by building. The same source also gives about €5,320 for one bedroom in another part of its page. Prices were converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Monaco prices and exchange rate, December 2026",
+        "url": "https://citycost.org/monaco/"
+      }
+    ]
+  }
+}

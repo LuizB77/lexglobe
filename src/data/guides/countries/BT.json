@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Road accidents are one of the biggest dangers. Avoid travel at night. Rain can close roads for days.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Sentences start at 3 years in prison and can reach life.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/safety-and-security"
+    },
+    {
+      "topic": "Smoking and dress",
+      "text": "Smoking is frowned on, so avoid it near religious sites. Dress respectfully at temples and fortresses.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bhutan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The guide we used lists BTN 3,750 a month. Check the current rate with the labour department.",
+      "url": "https://www.usemultiplier.com/bhutan"
+    },
+    {
+      "topic": "Paid holiday and extra hours",
+      "text": "You get at least 18 days a year. Extra work is limited to 2 hours a day and 12 a week.",
+      "url": "https://www.usemultiplier.com/bhutan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first BTN 300,000 a year is free. After that, rates go from 10% to 30%.",
+      "url": "https://www.usemultiplier.com/bhutan"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Thimphu",
+        "studio": null,
+        "one": 12000,
+        "three": 18200,
+        "pay": null
+      }
+    ],
+    "food": 13400,
+    "utilities": 5500,
+    "transport": 510,
+    "transport_label": "Thimphu transit pass",
+    "per_usd": 94.26,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about BTN 8,300 and three about BTN 14,700. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Thimphu prices and exchange rate, November 2026",
+        "url": "https://citycost.org/thimphu/"
+      }
+    ]
+  }
+}

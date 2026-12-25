@@ -1,11 +1,7 @@
-const COUNTRIES = [
-  { code: 'BR', name: 'Brazil', label: '🇧🇷 Brazil' },
-  { code: 'PT', name: 'Portugal', label: '🇵🇹 Portugal' },
-  { code: 'ES', name: 'Spain', label: '🇪🇸 Spain' },
-  { code: 'US', name: 'US', label: '🇺🇸 US' },
-]
+import CountryOptions from '../ui/CountryOptions'
+import { getCountry, inSentence } from '../../utils/guides'
 
-function CountrySelect({ label, value, taken, onChange }) {
+function CountrySelect({ label, value, taken, byLevel, onChange }) {
   return (
     <label className="block flex-1 min-w-0">
       <span className="block text-[10px] uppercase tracking-widest text-white/50 mb-1">
@@ -19,20 +15,18 @@ function CountrySelect({ label, value, taken, onChange }) {
           focus:border-[#6B8CAE]"
       >
         <option value="" className="bg-[#0d1117]">Choose…</option>
-        {COUNTRIES.map(c => (
-          <option key={c.code} value={c.code} disabled={c.code === taken} className="bg-[#0d1117]">
-            {c.label}
-          </option>
-        ))}
+        <CountryOptions taken={taken} byLevel={byLevel} />
       </select>
     </label>
   )
 }
 
-export default function RoutePicker({ from, to, onChange, showAction = false, onOpenPacket }) {
-  const fromName = COUNTRIES.find(c => c.code === from)?.name
-  const toName = COUNTRIES.find(c => c.code === to)?.name
-  const canOpenPacket = Boolean(showAction && fromName && toName && from !== to)
+export default function RoutePicker({ from, to, onChange, showAction = false, onOpenRoute }) {
+  const fromName = getCountry(from)?.name
+  const toName = getCountry(to)?.name
+  const canOpenRoute = Boolean(showAction && fromName && toName && from !== to)
+  // With only a destination there is no flight to wait for
+  const canOpenGuide = Boolean(toName && !fromName)
 
   return (
     // Wrapper ignores pointer events so the globe stays draggable around the card
@@ -50,7 +44,7 @@ export default function RoutePicker({ from, to, onChange, showAction = false, on
       >
         <CountrySelect label="From" value={from} taken={to} onChange={code => onChange({ from: code, to })} />
         <span aria-hidden="true" className="hidden min-[360px]:inline pb-3 text-[#6B8CAE]">→</span>
-        <CountrySelect label="To" value={to} taken={from} onChange={code => onChange({ from, to: code })} />
+        <CountrySelect label="To" value={to} taken={from} byLevel onChange={code => onChange({ from, to: code })} />
         {(from || to) && (
           <button
             type="button"
@@ -64,10 +58,10 @@ export default function RoutePicker({ from, to, onChange, showAction = false, on
         )}
       </div>
 
-      {canOpenPacket && (
+      {(canOpenRoute || canOpenGuide) && (
         <button
           type="button"
-          onClick={onOpenPacket}
+          onClick={onOpenRoute}
           className="pointer-events-auto px-4 py-2 rounded-full text-xs sm:text-sm font-semibold
             text-[#6B8CAE] border border-[#6B8CAE] transition-colors"
           style={{
@@ -77,7 +71,7 @@ export default function RoutePicker({ from, to, onChange, showAction = false, on
           onMouseEnter={e => (e.currentTarget.style.background = 'rgba(107,140,174,0.22)')}
           onMouseLeave={e => (e.currentTarget.style.background = 'rgba(5,10,20,0.82)')}
         >
-          See what you need: {fromName} → {toName}
+          {canOpenRoute ? `See what you need: ${fromName} → ${toName}` : `Open the guide to ${inSentence(getCountry(to))}`}
         </button>
       )}
     </div>

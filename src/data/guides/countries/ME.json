@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Watch for pickpockets on beaches, at airports and on public transport. Always carry ID.",
+      "url": "https://www.gov.uk/foreign-travel-advice/montenegro/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Taking photos of police or military places is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/montenegro/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 600 euros a month after tax, or 800 for jobs that need higher qualifications.",
+      "url": "https://www.playroll.com/global-hiring-guides/montenegro"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid 40% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/montenegro"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 20 working days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/montenegro"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Pay up to 700 euros a month is tax-free. Above that you pay 9%, then 15%.",
+      "url": "https://www.playroll.com/global-hiring-guides/montenegro"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Podgorica",
+        "studio": null,
+        "one": 585,
+        "three": 1187,
+        "pay": null
+      }
+    ],
+    "food": 212,
+    "utilities": 142,
+    "transport": 30,
+    "transport_label": "Podgorica transit pass",
+    "per_usd": 0.935,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 416 euros and three about 882. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Podgorica prices and exchange rate, December 2026",
+        "url": "https://citycost.org/podgorica/"
+      }
+    ]
+  }
+}

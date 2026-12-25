@@ -1,0 +1,96 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit without a visa, usually for up to 90 days, with a passport or a physical RG. The RG should be less than 10 years old and in good condition. A CNH does not count as ID at the border.",
+      "url": "https://ncnews.com.br/2026/12/10/vai-viajar-para-argentina-paraguai-ou-uruguai-veja-quando-o-rg-substitui-o-passaporte-e-quais-documentos-nao-sao-aceitos/"
+    },
+    "paths": [
+      {
+        "name": "Temporary residence for Mercosur citizens",
+        "who": "Most Brazilians moving to Paraguay",
+        "text": "It lasts 2 years and lets you work or open a company. It cannot be extended, so you move on to permanent residence. The fee is 2,341,540 guaranis.",
+        "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/",
+        "brazilOnly": true
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People finishing their 2 years of temporary residence",
+        "text": "You must apply within the set deadlines. The Paraguayan ID card comes only after this step.",
+        "url": "https://www.ip.gov.py/ip/?p=580020"
+      },
+      {
+        "name": "Investor Pass",
+        "who": "People investing in Paraguay",
+        "text": "It skips the 2 temporary years. It starts at US$70,000 for a business with at least five formal jobs, US$150,000 for tourism and US$200,000 for property or shares.",
+        "url": "https://www.riotimesonline.com/paraguay-visa-residency/"
+      },
+      {
+        "name": "General temporary residence",
+        "who": "People who do not use the Mercosur route",
+        "text": "It lasts up to 2 years and, unlike the Mercosur one, can be extended.",
+        "url": "https://www.ip.gov.py/ip/?p=580020"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Gather your documents",
+      "text": "You need your RG or passport, birth certificate, criminal record certificate and, if it applies, your marriage or divorce certificate. Portuguese papers need no translation.",
+      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your birth certificate apostilled",
+      "text": "A cartório in Brazil can do this. It is easier to sort out before you leave.",
+      "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Keep proof of your entry",
+      "text": "Make sure your entry is recorded at the border. The residence request asks for proof of it.",
+      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get a Paraguayan police certificate",
+      "text": "Foreigners need this local certificate as well as the Brazilian one.",
+      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for residence in person",
+      "text": "You have to go yourself. The temporary fee is 2,341,540 guaranis and the permanent one is 2,926,925. The immigration office also runs MigraMóvil events.",
+      "url": "https://www.band.com.br/nacional/pr/como-morar-no-paraguai-veja-documentos-custos-e-onde-pedir-residencia"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Banks usually ask for a Paraguayan ID card, proof of address and proof of where your money comes from.",
+      "url": "https://www.riotimesonline.com/moving-to-paraguay-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Tell the Brazilian tax office you left",
+      "text": "If you move for good, send the exit notice by the end of February of the following year.",
+      "url": "https://www.facilite.co/como-morar-no-paraguai",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply for permanent residence on time",
+      "text": "Your temporary residence cannot be extended, so put the end date in your calendar.",
+      "url": "https://www.ip.gov.py/ip/?p=580020"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not stay away too long",
+      "text": "More than a year away without a good reason can end temporary residence. For permanent residence the limit is 3 years.",
+      "url": "https://www.riotimesonline.com/paraguay-visa-residency/"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Serious crime is low. Do not leave your things alone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/safety-and-security"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "You must be 21 to drink. Drinking in public is illegal, except in bars and restaurants.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Having illegal drugs can mean up to 14 years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Wear modest clothes in towns and villages. Swimwear is fine at the beach.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/samoa/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 5.24 tala an hour since July 2026.",
+      "url": "https://wageindicator.org/ai/work/minimum-wage/updates/2026/minimum-wage-increased-in-samoa-from-01-july-2026-september-03-2026/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay nothing on the first 15,000 tala a year, 20% up to 25,000 and 27% above that.",
+      "url": "https://remotepeople.com/countries/samoa/employer-of-record/payroll-tax/"
+    },
+    {
+      "topic": "Pay deductions",
+      "text": "About 10% of your salary goes to the national savings fund, plus 1% for accident cover. Your employer pays the same.",
+      "url": "https://remotepeople.com/countries/samoa/employer-of-record/payroll-tax/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Samoa (average)",
+        "studio": null,
+        "one": 744,
+        "three": 1468,
+        "pay": null
+      }
+    ],
+    "food": 1092,
+    "utilities": null,
+    "transport": 68,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 2.85,
+    "note": "Prices are country averages for central homes in June 2026, converted from US dollars. Big homes for foreigners cost much more. We left utilities out because the prices we found looked too low.",
+    "sources": [
+      {
+        "what": "Rent, food and transport in Samoa, June 2026",
+        "url": "https://livingcost.org/cost/samoa"
+      },
+      {
+        "what": "Exchange rate, December 2026",
+        "url": "https://citycost.org/apia/"
+      }
+    ]
+  }
+}

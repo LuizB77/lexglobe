@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Russia. It warns of drone attacks, a high risk of terrorism and foreigners being detained.",
+      "url": "https://www.gov.uk/foreign-travel-advice/russia"
+    },
+    {
+      "topic": "What you post or say",
+      "text": "People can be detained for posts that support Ukraine or for showing LGBT+ symbols.",
+      "url": "https://www.gov.uk/foreign-travel-advice/russia/safety-and-security"
+    },
+    {
+      "topic": "Bank cards and apps",
+      "text": "Visa and Mastercard from abroad do not work there. Facebook, Instagram, X and LinkedIn are blocked.",
+      "url": "https://www.gov.uk/foreign-travel-advice/russia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 27,093 rubles a month in 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/russia"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. The first 2 extra hours pay 1.5 times, and later ones pay double.",
+      "url": "https://www.playroll.com/global-hiring-guides/russia"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 28 calendar days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/russia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 13% to 22%, depending on how much you earn.",
+      "url": "https://www.playroll.com/global-hiring-guides/russia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Moscow",
+        "studio": null,
+        "one": 119400,
+        "three": 244100,
+        "pay": null
+      }
+    ],
+    "food": 21400,
+    "utilities": 15980,
+    "transport": 3439,
+    "transport_label": "Moscow transit pass",
+    "per_usd": 82.69,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 66,700 rubles and three about 125,500. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Moscow prices and exchange rate",
+        "url": "https://citycost.org/moscow/"
+      }
+    ]
+  }
+}

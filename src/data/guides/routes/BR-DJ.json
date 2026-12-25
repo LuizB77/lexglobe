@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. Apply online before you travel. One guide lists US$90 for 30 days. Official UK advice also mentions a visa on arrival.",
+      "url": "https://entrybrief.com/br-passport/dj/"
+    },
+    "paths": [
+      {
+        "name": "Work or study visa",
+        "who": "People who will work or study in Djibouti",
+        "text": "You need a sponsor and must apply at an embassy. You cannot use the online visa for this.",
+        "url": "https://visaatlas.org/visas/djibouti/traditional-work-or-study-visa"
+      },
+      {
+        "name": "Work authorisation",
+        "who": "People with a job contract in Djibouti",
+        "text": "You and your employer file it with the job agency, called ANEFIP. Bring four copies of the contract.",
+        "url": "https://visaatlas.org/visas/djibouti/work-authorization"
+      },
+      {
+        "name": "Business visa",
+        "who": "People on a short business trip",
+        "text": "One guide lists US$150 for up to 30 days. You need an invitation from a local company.",
+        "url": "https://entrybrief.com/br-passport/dj/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "One guide says you need it if you fly straight from Brazil.",
+      "url": "https://entrybrief.com/br-passport/dj/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa",
+      "text": "Do it at least 7 to 10 days before you leave. You need a return or onward ticket.",
+      "url": "https://entrybrief.com/br-passport/dj/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask the embassy for the work visa list",
+      "text": "Papers and prices are not published, so ask before you pay.",
+      "url": "https://visaatlas.org/visas/djibouti/traditional-work-or-study-visa"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring enough cash",
+      "text": "Few places take cards. Most cash machines are in Djibouti City.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "File your work authorisation",
+      "text": "You need photos, your passport copy and your hiring papers.",
+      "url": "https://visaatlas.org/visas/djibouti/work-authorization"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check the home with the owner",
+      "text": "Take dated photos and write down any damage before you pay the deposit.",
+      "url": "https://www.cyriljarnias.com/expatriation/sinstaller-a-djibouti-en-tant-que-expatrie-guide-complet/trouver-logement-djibouti-conseils-pratiques-chiffres/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sort out your driving licence",
+      "text": "You can use a foreign photo card licence for up to 12 months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work authorisation",
+      "text": "Your employer does it in the last two months. It costs 50,000 to 200,000 francs, depending on your job.",
+      "url": "https://visaatlas.org/visas/djibouti/work-authorization-renewal"
+    }
+  ]
+}

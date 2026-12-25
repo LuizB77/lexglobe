@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need an online visa before you travel. It costs 50 euros for 30 days, or 100 euros for 90 days with several entries.",
+      "url": "https://entrybrief.com/br-passport/bj/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a signed job contract in Benin",
+        "text": "It usually lasts one year and can be renewed. You need a police record, a medical certificate and proof of where you will live.",
+        "url": "https://remotepeople.com/countries/benin/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Work or study visa",
+        "who": "People who will work or study for more than 90 days",
+        "text": "It lasts up to 12 months and can be renewed once. You need a foreigner ID certificate first.",
+        "url": "https://beninwebtv.bj/visas-et-cartes-de-resident-au-benin-un-nouveau-cadre-pour-encadrer-lentree-et-le-sejour-des-etrangers/"
+      },
+      {
+        "name": "Resident card",
+        "who": "People who can support themselves in Benin",
+        "text": "The normal card lasts three years. People with strong ties can later ask for a ten-year card.",
+        "url": "https://beninwebtv.bj/visas-et-cartes-de-resident-au-benin-un-nouveau-cadre-pour-encadrer-lentree-et-le-sejour-des-etrangers/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "The risk in the north changes, and your insurance may not be valid there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "For the online visa, it must be valid for more than 6 months after you apply.",
+      "url": "https://visaatlas.org/visas/benin/evisa-90-day-multiple-entry",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the online visa",
+      "text": "Do it at least seven days ahead. You need a photo, a ticket out of Benin and a hotel booking or invitation.",
+      "url": "https://visaatlas.org/visas/benin/evisa-90-day-multiple-entry",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Benin has strict rules on goods. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry the right driving licence",
+      "text": "Keep your own licence and an international permit in the car.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your foreigner ID certificate",
+      "text": "You need it if you stay more than 90 days in total. There is a fine if you do not have it.",
+      "url": "https://beninwebtv.bj/visas-et-cartes-de-resident-au-benin-un-nouveau-cadre-pour-encadrer-lentree-et-le-sejour-des-etrangers/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign your lease",
+      "text": "Refuse a deposit of more than three months.",
+      "url": "https://lanouvelletribune.info/2026/07/benin-le-gouvernement-rappelle-la-limite-de-3-mois-de-caution-face-a-la-flambee-des-loyers/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit on time",
+      "text": "Ask before the old one ends.",
+      "url": "https://remotepeople.com/countries/benin/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

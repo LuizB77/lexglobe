@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians get a free tourist visa on arrival for up to 30 days. A passport with an Israeli stamp can be refused.",
+      "url": "https://mundialvistos.com.br/guia_vistos/libano/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and residence",
+        "who": "People with a job offer in Lebanon",
+        "text": "You need both papers. Each lasts 1 year. Your employer must show that no Lebanese person was available.",
+        "url": "https://remotepeople.com/countries/lebanon/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Family of a Lebanese citizen or of a foreigner with a permit",
+        "text": "It usually lasts 1 year. Many people must sign a promise not to work.",
+        "url": "https://visaatlas.org/visas/lebanon/annual-residence-family-members"
+      },
+      {
+        "name": "Married to a Lebanese woman",
+        "who": "Foreign husbands of Lebanese women",
+        "text": "You must show that you have been married for at least one year.",
+        "url": "https://visaatlas.org/visas/lebanon/annual-residence-family-members"
+      },
+      {
+        "name": "Residence with a bank guarantee",
+        "who": "People who can leave a large deposit with the state",
+        "text": "It can last 3 years. Sources disagree on the amount, so ask General Security first.",
+        "url": "https://visaatlas.org/visas/lebanon/permanent-residence-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Start your work papers early",
+      "text": "The work permit takes 4 to 10 weeks. You need a police certificate and a medical certificate.",
+      "url": "https://remotepeople.com/countries/lebanon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your vaccine certificate",
+      "text": "Sources disagree on yellow fever. Bring the certificate if you come from Brazil.",
+      "url": "https://entrybrief.com/br-passport/lb/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring proof of your parents' names",
+      "text": "Officers check names against a list of wanted people. A birth certificate can help if a name matches.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for your residence permit",
+      "text": "Go to General Security with your work permit, contract and proof of address.",
+      "url": "https://remotepeople.com/countries/lebanon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 to 2 months. Some landlords want a Lebanese guarantor.",
+      "url": "https://expatexchange.com/article/18318/Renting-in-Lebanon-How-to-Rent-a-Home-in-Lebanon"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about electricity",
+      "text": "Power cuts are common. Ask if the building has a generator and who pays for it.",
+      "url": "https://expatexchange.com/article/18318/Renting-in-Lebanon-How-to-Rent-a-Home-in-Lebanon"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your social security",
+      "text": "Your employer must register you before your first salary.",
+      "url": "https://remotepeople.com/countries/lebanon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew every year",
+      "text": "Both the work permit and the residence permit last 1 year.",
+      "url": "https://remotepeople.com/countries/lebanon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Pay fines before you leave",
+      "text": "If you overstay, you pay at the airport, in Lebanese money only.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon/entry-requirements"
+    }
+  ]
+}

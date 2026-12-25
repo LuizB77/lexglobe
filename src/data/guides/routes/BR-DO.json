@@ -1,0 +1,105 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days without a visa, and ask for more time. Fill in the online form called E-Ticket before you fly.",
+      "url": "https://mundialvistos.com.br/guia_vistos/republica-dominicana/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People with a signed contract from a registered employer",
+        "text": "It lasts 1 year and can be renewed.",
+        "url": "https://www.expatfocus.com/dominican-republic/guide/dominican-republic-visas"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted by a school in the country",
+        "text": "It lasts 1 year and can be renewed for up to 6 years.",
+        "url": "https://www.expatfocus.com/dominican-republic/guide/dominican-republic-visas"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "People with a pension",
+        "text": "You need about US$1,500 a month.",
+        "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/"
+      },
+      {
+        "name": "Fixed income residence",
+        "who": "People with steady income that is not a pension",
+        "text": "You need about US$2,000 a month.",
+        "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husband, wife and children of a resident",
+        "text": "Each person files a separate request. A husband or wife usually needs their own work permit.",
+        "url": "https://www.expatfocus.com/dominican-republic/guide/dominican-republic-visas"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest in the country",
+        "text": "The minimum is US$200,000.",
+        "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the residence visa first",
+      "text": "Ask for it at a Dominican consulate. It is called RS, and you must enter the country with it.",
+      "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your papers",
+      "text": "They must be apostilled and translated into Spanish.",
+      "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the yellow fever rule",
+      "text": "Sites disagree about whether Brazilians need the certificate. It is safer to take it with you.",
+      "url": "https://mundialvistos.com.br/guia_vistos/republica-dominicana/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "File for residence",
+      "text": "After you enter with the visa, you file with the immigration office, DGM. You also do a medical exam.",
+      "url": "https://www.riotimesonline.com/dominican-republic-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get private health insurance",
+      "text": "You will need it for the first months, before you can join the local system.",
+      "url": "https://www.riotimesonline.com/moving-to-dominican-republic-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your ID card",
+      "text": "After approval, ask for the card called cédula at the electoral office, JCE.",
+      "url": "https://www.riotimesonline.com/moving-to-dominican-republic-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Banks usually ask for your passport and residence card.",
+      "url": "https://www.riotimesonline.com/moving-to-dominican-republic-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your residence",
+      "text": "You can start up to 45 days before the card ends.",
+      "url": "https://www.expatfocus.com/dominican-republic/guide/dominican-republic-visas"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Prepare for storms",
+      "text": "Hurricane season goes from June to November. The government app AlertaCOE sends warnings.",
+      "url": "https://gov.uk/foreign-travel-advice/dominican-republic/safety-and-security"
+    }
+  ]
+}

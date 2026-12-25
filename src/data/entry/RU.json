@@ -1,0 +1,315 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "AE",
+    "AG",
+    "AR",
+    "BO",
+    "BR",
+    "BZ",
+    "CL",
+    "CO",
+    "CR",
+    "CU",
+    "DM",
+    "EC",
+    "FJ",
+    "GD",
+    "GT",
+    "GY",
+    "HN",
+    "IL",
+    "JM",
+    "KN",
+    "MV",
+    "NA",
+    "NI",
+    "PA",
+    "PE",
+    "PY",
+    "QA",
+    "SA",
+    "SR",
+    "SV",
+    "UY",
+    "VC",
+    "VE",
+    "VU",
+    "ZA"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa"
+   },
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "AF",
+    "AL",
+    "AO",
+    "AU",
+    "BD",
+    "BF",
+    "BI",
+    "BJ",
+    "CA",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "DJ",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FM",
+    "GA",
+    "GB",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GW",
+    "HT",
+    "IQ",
+    "KI",
+    "KM",
+    "LB",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "MH",
+    "ML",
+    "MR",
+    "MW",
+    "MZ",
+    "NE",
+    "NG",
+    "NP",
+    "NZ",
+    "PK",
+    "PS",
+    "RW",
+    "SB",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SS",
+    "ST",
+    "SY",
+    "TD",
+    "TG",
+    "TL",
+    "TN",
+    "TV",
+    "TZ",
+    "UG",
+    "US",
+    "YE",
+    "ZM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-03",
+   "for": [
+    "AM",
+    "AZ",
+    "GE",
+    "KG",
+    "KZ",
+    "MD",
+    "TJ",
+    "UA",
+    "UZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Unified e-Visa",
+    "apply": "https://evisa.kdmid.ru/"
+   },
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "AT",
+    "BB",
+    "BE",
+    "BG",
+    "BH",
+    "BT",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "ID",
+    "IE",
+    "IN",
+    "IR",
+    "IS",
+    "IT",
+    "JP",
+    "KE",
+    "KH",
+    "KP",
+    "KW",
+    "LC",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MC",
+    "MK",
+    "MT",
+    "MX",
+    "MY",
+    "NL",
+    "NO",
+    "PG",
+    "PH",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SG",
+    "SI",
+    "SK",
+    "SM",
+    "SZ",
+    "TM",
+    "TO",
+    "TR",
+    "TT",
+    "TW",
+    "VA",
+    "VN",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "BA",
+    "BW",
+    "JO",
+    "LA",
+    "ME",
+    "MM",
+    "MN",
+    "MO",
+    "PW",
+    "SC",
+    "TH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 14,
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "BN",
+    "HK",
+    "NR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Tourist visa"
+   },
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-03",
+   "for": [
+    "BS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Russia's Foreign Ministry Consular Department table says Chinese citizens travel without visas on ordinary passports for up to 30 days (until 31 December 2027).",
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 60,
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "CV",
+    "DO",
+    "KR",
+    "MU",
+    "WS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Russia's Foreign Ministry Consular Department table says Omani citizens travel without visas on ordinary passports for up to 30 days, with a total stay of no more than 90 days in a calendar year.",
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "OM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Russia's Foreign Ministry Consular Department table lists a visa-free regime for Serbia on biometric ordinary passports for up to 30 days.",
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://www.kdmid.ru/cons/visas/conditions-of-entry-foreign-citizens-in-russian-federation/",
+   "checked": "2026-10-07",
+   "for": [
+    "XK"
+   ]
+  }
+ ]
+}

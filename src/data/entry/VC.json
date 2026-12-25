@@ -1,0 +1,408 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://security.gov.vc/security/index.php?option=com_content&view=article&id=56&Itemid=112",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "AE",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AU",
+    "AZ",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CR",
+    "CU",
+    "CV",
+    "DJ",
+    "DM",
+    "DZ",
+    "EC",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "ID",
+    "IL",
+    "IN",
+    "IS",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "LA",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MC",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Entry Visa",
+    "fee": "200 XCD",
+    "apply": "https://security.gov.vc/security/index.php?option=com_content&view=article&id=708:entry-visa-application-form&catid=70&Itemid=426"
+   },
+   "url": "https://security.gov.vc/security/index.php?option=com_content&view=article&id=708:entry-visa-application-form&catid=70&Itemid=426",
+   "checked": "2026-10-03",
+   "for": [
+    "AF",
+    "CM",
+    "CN",
+    "DO",
+    "HT",
+    "IQ",
+    "IR",
+    "LB",
+    "NG",
+    "SY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22015A0703%2805%29",
+   "checked": "2026-10-11",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mvp.gov.ba/en/vize",
+   "checked": "2026-10-10",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 180,
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://security.gov.vc/security/index.php?option=com_content&view=article&id=56&Itemid=112",
+   "checked": "2026-10-09",
+   "for": [
+    "BY",
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Under the EU–Saint Vincent and the Grenadines visa waiver agreement, citizens of the Union may stay for a maximum of 90 days in any 180-day period.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22015A0703%2805%29",
+   "checked": "2026-10-09",
+   "for": [
+    "CY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 180,
+   "url": "https://security.gov.vc/security/index.php?option=com_content&view=article&id=56&Itemid=112",
+   "checked": "2026-10-09",
+   "for": [
+    "GB",
+    "US"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/saint-vincent-and-the-grenadines/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Serbia's Foreign Ministry says holders of Serbian passports do not need a visa for visits of up to 30 days.",
+   "url": "https://www.mfa.gov.rs/gradjani/putovanje-u-inostranstvo/vize-i-informacije-o-drzavama/sveti-vinsent-i-grenadini",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/saint-vincent-and-the-grenadines/",
+   "checked": "2026-10-10",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-09",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.boca.gov.tw/dl-4250-bc7da479a4d2418ab92b51a6dae38019.html",
+   "checked": "2026-10-10",
+   "for": [
+    "TW"
+   ]
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Electronic Travel Authorization (ETA) or electronic border form",
+   "text": "Do it on the official site.",
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/SaintVincentandtheGrenadines.html"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/entry-requirements",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

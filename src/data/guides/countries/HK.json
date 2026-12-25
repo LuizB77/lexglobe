@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Violent crime is low, but watch for pickpockets. Typhoon season runs from May to November, and the city stops at signal 8.",
+      "url": "https://www.gov.uk/foreign-travel-advice/hong-kong/safety-and-security"
+    },
+    {
+      "topic": "What you post or say",
+      "text": "National security laws are broad, and some crimes can mean life in prison. They also cover things you post online or do abroad.",
+      "url": "https://www.gov.uk/foreign-travel-advice/hong-kong/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been HK$43.10 an hour since May 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/hong-kong"
+    },
+    {
+      "topic": "Working hours",
+      "text": "There is no legal limit for most adults. The normal week is 40 to 48 hours, and extra pay depends on your contract.",
+      "url": "https://www.playroll.com/global-hiring-guides/hong-kong"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 7 days after your first year. This grows to 14 days.",
+      "url": "https://www.playroll.com/global-hiring-guides/hong-kong"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 2% to 17%. Your employer does not take it from your pay, so save for the bill.",
+      "url": "https://www.playroll.com/global-hiring-guides/hong-kong"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Hong Kong",
+        "studio": null,
+        "one": 19500,
+        "three": 42000,
+        "pay": null
+      }
+    ],
+    "food": 3390,
+    "utilities": 2090,
+    "transport": 638,
+    "transport_label": "Hong Kong transit pass",
+    "per_usd": 7.83,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about HK$14,400 and three about HK$29,200. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Hong Kong prices and exchange rate, December 2026",
+        "url": "https://citycost.org/hong-kong/"
+      }
+    ]
+  }
+}

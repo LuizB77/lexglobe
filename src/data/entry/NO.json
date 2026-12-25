@@ -1,0 +1,322 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "AD",
+    "AE",
+    "AG",
+    "AR",
+    "AU",
+    "BB",
+    "BN",
+    "BR",
+    "BS",
+    "CA",
+    "CL",
+    "CO",
+    "CR",
+    "DM",
+    "GB",
+    "GD",
+    "GT",
+    "HK",
+    "HN",
+    "IL",
+    "JP",
+    "KI",
+    "KN",
+    "KR",
+    "LC",
+    "MC",
+    "MH",
+    "MO",
+    "MU",
+    "MX",
+    "MY",
+    "NI",
+    "NZ",
+    "PA",
+    "PE",
+    "PW",
+    "PY",
+    "SB",
+    "SC",
+    "SG",
+    "SM",
+    "SV",
+    "TL",
+    "TO",
+    "TT",
+    "TV",
+    "TW",
+    "US",
+    "UY",
+    "VA",
+    "VC",
+    "VE",
+    "WS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa",
+    "fee": "90 EUR",
+    "apply": "https://www.udi.no/en/"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "AF",
+    "AM",
+    "AO",
+    "AZ",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BO",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CN",
+    "CU",
+    "CV",
+    "DJ",
+    "DO",
+    "DZ",
+    "EC",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "GA",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GW",
+    "GY",
+    "HT",
+    "ID",
+    "IN",
+    "IQ",
+    "IR",
+    "JM",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KM",
+    "KP",
+    "KW",
+    "KZ",
+    "LA",
+    "LB",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "ML",
+    "MM",
+    "MN",
+    "MR",
+    "MV",
+    "MW",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NP",
+    "OM",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "QA",
+    "RU",
+    "RW",
+    "SA",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TJ",
+    "TM",
+    "TN",
+    "TR",
+    "TZ",
+    "UG",
+    "UZ",
+    "VN",
+    "VU",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Regulation (EU) 2018/1806 says the exemption from the visa requirement applies only to holders of biometric passports.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "AL",
+    "BA",
+    "ME",
+    "MK"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A22007D0158",
+   "checked": "2026-10-08",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02016R0399-20251012",
+   "checked": "2026-10-08",
+   "for": [
+    "CH"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-08",
+   "for": [
+    "FM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Regulation (EU) 2018/1806 limits the exemption from the visa requirement to holders of biometric passports issued by Georgia in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "GE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Regulation (EU) 2018/1806 limits the exemption from the visa requirement to holders of biometric passports issued by Moldova in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Schengen short-stay visa",
+    "fee": "90 EUR",
+    "apply": "https://www.udi.no/en/"
+   },
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-08",
+   "for": [
+    "NR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Regulation (EU) 2018/1806 says the exemption from the visa requirement applies only to holders of biometric passports issued in line with International Civil Aviation Organization (ICAO) standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Regulation (EU) 2018/1806 limits the exemption from the visa requirement to holders of biometric passports issued by Ukraine in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Regulation (EU) 2018/1806 says the exemption from the visa requirement applies only to holders of biometric passports issued by Kosovo in line with International Civil Aviation Organisation (ICAO) standards.",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02018R1806-20251230",
+   "checked": "2026-10-02",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 3 months after the day you leave.",
+   "url": "https://www.gov.uk/foreign-travel-advice/norway/entry-requirements"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay: 1,300 NOK per day.",
+   "url": "https://home-affairs.ec.europa.eu/document/download/9bf9a98f-3bd1-4e14-9b39-c9087a08a32f_en?filename=Reference_amounts_table.pdf"
+  }
+ ]
+}

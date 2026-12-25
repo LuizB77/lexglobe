@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is low. Do not take photos of military sites, and learn what to do in an earthquake.",
+      "url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security"
+    },
+    {
+      "topic": "Border areas",
+      "text": "The UK advises against all travel within 5 km of the eastern border with Azerbaijan. The borders with Azerbaijan and Turkey are closed.",
+      "url": "https://gov.uk/foreign-travel-advice/armenia/regional-risks"
+    },
+    {
+      "topic": "New rules for foreigners",
+      "text": "The law changed on November 1, 2026. Guides written before that may be wrong.",
+      "url": "https://www.ey.com/en_am/technical/tax-and-law-alerts/amendments-to-the-ra-law-on-foreigners"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 75,000 drams a month in 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/armenia"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid 50% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/armenia"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 20 working days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/armenia"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 20%.",
+      "url": "https://www.atlashxm.com/countries/armenia.md"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Yerevan",
+        "studio": null,
+        "one": 402100,
+        "three": 555900,
+        "pay": null
+      }
+    ],
+    "food": 87800,
+    "utilities": 49200,
+    "transport": 8963,
+    "transport_label": "Yerevan transit pass",
+    "per_usd": 357,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 288,300 drams and three about 359,900. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Yerevan prices and exchange rate",
+        "url": "https://citycost.org/compare/tirana-vs-yerevan/"
+      }
+    ]
+  }
+}

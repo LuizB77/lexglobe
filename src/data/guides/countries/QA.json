@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 Canada asks travellers to be very careful in Qatar. Fighting in the region has brought missiles and drones and can cancel flights. Check the latest advice before you book.",
+      "url": "https://travel.gc.ca/destinations/Qatar"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 1,000 riyals a month. If the employer does not give you housing and food, it must add 500 and 300 riyals.",
+      "url": "https://www.qatarliving.com/en/article/labour-law-changes-qatar-expat-workers"
+    },
+    {
+      "topic": "Changing jobs",
+      "text": "You do not need your employer’s permission. You must work the notice period in your contract.",
+      "url": "https://www.qatarliving.com/en/article/labour-law-changes-qatar-expat-workers"
+    },
+    {
+      "topic": "Money when you leave a job",
+      "text": "You get at least 21 days of basic pay for each full year you worked.",
+      "url": "https://www.qatarliving.com/en/article/labour-law-changes-qatar-expat-workers"
+    },
+    {
+      "topic": "If your permit is cancelled",
+      "text": "Since June 2026 you have only 14 days to leave the country. Before, it was 30.",
+      "url": "https://taxnews.ey.com/news/2026-1308-qatar-reduces-post-cancelation-stay-period-for-residence-permits-to-14-days"
+    },
+    {
+      "topic": "Photos",
+      "text": "Taking pictures of military places or government buildings can bring heavy penalties.",
+      "url": "https://travel.gc.ca/destinations/Qatar"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Doha",
+        "studio": null,
+        "one": 7606,
+        "three": 13624,
+        "pay": null
+      }
+    ],
+    "food": 851,
+    "utilities": 674,
+    "transport": 110,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 3.64,
+    "note": "Rents are for the centre in June 2026. Outside it, one bedroom costs about 4,800 riyals and three about 9,800. Food is for one person. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Doha prices, June 2026",
+        "url": "https://www.expatica.com/qa/cost-of-living/doha/"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

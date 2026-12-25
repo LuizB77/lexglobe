@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You can ask for the eVisa (ASAN Visa) online. It allows one entry and up to 30 days.",
+      "url": "https://mundialvistos.com.br/guia_vistos/azerbaijao/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in Azerbaijan",
+        "text": "The employer asks for it. It lasts up to 1 year and can be renewed. You also need temporary residence.",
+        "url": "https://migration.gov.az/en/page/75"
+      },
+      {
+        "name": "Property residence",
+        "who": "People who own a home worth at least 100,000 manats",
+        "text": "Temporary residence lasts up to 1 year. Each renewal can last up to 2 years.",
+        "url": "https://migration.gov.az/en/page/73"
+      },
+      {
+        "name": "Investor residence",
+        "who": "People who invest at least 500,000 manats",
+        "text": "It lasts up to 3 years and can be renewed.",
+        "url": "https://www.migration.gov.az/en/questions"
+      },
+      {
+        "name": "Study residence",
+        "who": "Full-time students",
+        "text": "Temporary residence lasts up to 1 year and can be renewed.",
+        "url": "https://migration.gov.az/en/page/73"
+      },
+      {
+        "name": "Family residence",
+        "who": "Close family of a citizen or of a resident",
+        "text": "You must prove the family link. Some cases need the relative’s consent signed at a notary.",
+        "url": "https://migration.gov.az/en/page/73"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask for the eVisa early",
+      "text": "Apply at least 3 days before you travel. Print it and carry it with your passport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "Sources ask for 3 or 6 months of extra time on it, so aim for more than 6.",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Plan to arrive by plane",
+      "text": "The land borders are not open to normal travellers.",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "If you stay more than 15 days, you must register. Hotels often do it. In a private home, check that it is done.",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for residence in time",
+      "text": "Apply at least 30 days before your legal stay ends.",
+      "url": "https://migration.gov.az/en/page/73"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Collect the residence papers",
+      "text": "You need a health certificate, 2 photos, proof of your address and proof of your reason to stay.",
+      "url": "https://migration.gov.az/en/page/73"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year, and the deposit is usually 1 month.",
+      "url": "https://www.expatexchange.com/ctryguide/18253/17/Azerbaijan/Renting-in-Azerbaijan-How-to-Rent-a-Home-in-Azerbaijan"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit",
+      "text": "Your employer must ask at least 30 days before it ends.",
+      "url": "https://migration.gov.az/en/page/75"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence",
+      "text": "You can ask after 2 years of temporary residence in a row, for some types of stay. It lasts 5 years.",
+      "url": "https://www.migration.gov.az/en/questions"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You cannot work at all during a visit. To work or stay longer, you need a permit from the canton first.",
+      "url": "https://www.eurodicas.com.br/morar-na-suica/"
+    },
+    "paths": [
+      {
+        "name": "Work permit (B or L)",
+        "who": "Specialists with a job offer",
+        "text": "The employer must show that nobody suitable was found in Switzerland or the EU. Permits are capped at 8,500 for 2027, and only about half were used by September 2026.",
+        "url": "https://www.iamexpat.ch/career/employment-news/switzerland-keeps-2027-non-eu-work-permit-quota-8500-amid-low-uptake"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students accepted by a recognised school",
+        "text": "Apply at the Swiss consulate in Brazil with proof that you can pay your costs. After 6 months you can work up to 15 hours a week, if the school and canton agree.",
+        "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html",
+        "brazilOnly": true
+      },
+      {
+        "name": "Self-employed permit",
+        "who": "Founders and business owners",
+        "text": "You must show that the business will have a lasting good effect on the Swiss job market, with a business plan and financial forecasts.",
+        "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+      },
+      {
+        "name": "Family permit",
+        "who": "Partners and children of permit holders",
+        "text": "Family of a foreign worker with a permit can join. Whether they can work depends on the type of permit held by the person they join.",
+        "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Let the employer apply to the canton",
+      "text": "The employer files the request, then the federal office approves it. It usually takes 6 to 8 weeks before the visa is issued.",
+      "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Save for the deposit and first bills",
+      "text": "Set aside two to three months of rent for the deposit, on top of the first month and your insurance.",
+      "url": "https://www.ubs.com/ch/en/services/guide/accounts-and-cards/articles/switzerland-checklist.html"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register within 14 days",
+      "text": "Go to the residents’ office of your commune before you start work, and apply for your residence permit at the same time.",
+      "url": "https://en.comparis.ch/neu-in-der-schweiz/auswandern/checkliste"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Buy basic health insurance",
+      "text": "You have 3 months from arrival. Compare insurers first, because prices differ a lot.",
+      "url": "https://en.comparis.ch/neu-in-der-schweiz/auswandern/checkliste"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "You usually need your permit. If it has not arrived, a residence certificate and proof that you applied are often enough.",
+      "url": "https://en.comparis.ch/neu-in-der-schweiz/auswandern/checkliste"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Convert your driving licence",
+      "text": "Do it within 12 months of arriving. Ask your canton whether you will need a test drive.",
+      "url": "https://en.comparis.ch/neu-in-der-schweiz/auswandern/checkliste"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Students: plan the job search",
+      "text": "After graduating from a Swiss university you have 6 months to find work that matches your degree.",
+      "url": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+    }
+  ]
+}

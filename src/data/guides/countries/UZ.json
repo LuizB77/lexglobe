@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Watch for pickpockets in bazaars and on public transport. Use licensed taxis or a taxi app.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security"
+    },
+    {
+      "topic": "What you post or say",
+      "text": "Criticising the government online can lead to a fine or detention.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security"
+    },
+    {
+      "topic": "LGBT+ people",
+      "text": "Same-sex relationships are illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 1,360,000 soms a month since September 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/uzbekistan"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid double or given back as time off.",
+      "url": "https://www.playroll.com/global-hiring-guides/uzbekistan"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 21 calendar days a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/uzbekistan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 12%. People who work for IT Park companies pay 7.5%.",
+      "url": "https://www.playroll.com/global-hiring-guides/uzbekistan"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Tashkent",
+        "studio": null,
+        "one": 7562000,
+        "three": 14243000,
+        "pay": null
+      }
+    ],
+    "food": 2340000,
+    "utilities": 888000,
+    "transport": 147000,
+    "transport_label": "Tashkent transit pass",
+    "per_usd": 12060,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 4.9 million soms and three about 8.7 million. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Tashkent prices and exchange rate, December 2026",
+        "url": "https://citycost.org/tashkent/"
+      }
+    ]
+  }
+}

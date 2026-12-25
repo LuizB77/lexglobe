@@ -1,0 +1,72 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Theft is common in city centres after dark. Robbers also break car windows on the airport road. Avoid driving at night outside the main towns.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security"
+    },
+    {
+      "topic": "Politics",
+      "text": "Avoid protests and political talk, also online. Insulting the president is illegal, and protests can turn violent.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security"
+    },
+    {
+      "topic": "Photos and posts",
+      "text": "Do not photograph government offices, airports, police or protests. Journalism needs a permit, and posting photos or comments can count as journalism.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "US dollars are widely used. Bring small, clean notes. It is illegal to change money outside licensed banks and exchange offices.",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no single national rate. Each industry sets its own minimum pay.",
+      "url": "https://www.playroll.com/global-hiring-guides/zimbabwe"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "Most industry agreements set 44 to 48 hours a week. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/zimbabwe"
+    },
+    {
+      "topic": "Income tax",
+      "text": "For pay in US dollars, the first $1,200 a year is tax free. Above that, rates go from 20% to 40%. A 3% levy is added to the tax.",
+      "url": "https://taxsummaries.pwc.com/zimbabwe/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Rents are quoted in US dollars. Most leases last 12 months, with one month of rent as the deposit. Check water and power before you sign.",
+      "url": "https://www.property.co.zw/blog/how-do-rentals-work-in-zimbabwe-2025-guide-for-tenants-and-landlords"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Harare",
+        "studio": null,
+        "one": 11600,
+        "three": 26500,
+        "pay": null
+      }
+    ],
+    "food": 5600,
+    "utilities": 3900,
+    "transport": 1570,
+    "transport_label": "Harare transit pass",
+    "per_usd": 26.36,
+    "note": "We converted these prices from US dollars, which most rents use. A central one bedroom is about $440 and a three bedroom about $1,000. Outside the centre, they are about $460 and $870. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Harare prices, November 2026",
+        "url": "https://citycost.org/harare/"
+      },
+      {
+        "what": "Exchange rate, December 24, 2026",
+        "url": "https://tradingeconomics.com/zimbabwe/currency"
+      }
+    ]
+  }
+}

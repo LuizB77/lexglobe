@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "There has been fighting since the 2021 coup. The UK advises against all travel to many regions, and says to visit most others only if you must.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar"
+    },
+    {
+      "topic": "Fake job offers",
+      "text": "Criminals use false job offers to trap people in scam centres, such as in Myawaddy and Tachileik. Check any offer very carefully.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security"
+    },
+    {
+      "topic": "Protests and photos",
+      "text": "Stay away from protests. Do not photograph protests, the police or the military.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with penalties up to life in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 7,800 kyats a day.",
+      "url": "https://www.playroll.com/global-hiring-guides/myanmar"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 44 hours a week in factories and 48 in shops and offices. Extra hours pay double. You get 10 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/myanmar"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Salaries are taxed from 1% to 25%. You pay nothing if you earn 4.8 million kyats a year or less.",
+      "url": "https://taxsummaries.pwc.com/myanmar/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year, with a deposit of one to three months. An agent often costs one more month.",
+      "url": "https://www.expatexchange.com/ctryguide/18335/27/Myanmar/Renting-in-Myanmar-How-to-Rent-a-Home-in-Myanmar"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Yangon",
+        "studio": null,
+        "one": 753000,
+        "three": 2200000,
+        "pay": null
+      }
+    ],
+    "food": 448000,
+    "utilities": 185200,
+    "transport": 24600,
+    "transport_label": "Yangon transit pass",
+    "per_usd": 2094,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about MMK 416,500 and three about MMK 1,400,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Yangon prices and exchange rate, December 2026",
+        "url": "https://citycost.org/yangon/"
+      }
+    ]
+  }
+}

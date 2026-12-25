@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa, and you must apply online before you travel. A tourist visa for one entry costs US$50.",
+      "url": "https://entrybrief.com/br-passport/ug/"
+    },
+    "paths": [
+      {
+        "name": "Work permit (class G2)",
+        "who": "People with a job offer from a company in Uganda",
+        "text": "It lasts 6 to 36 months. One guide lists US$2,500 for 12 months. Your employer must show that no Ugandan could be hired.",
+        "url": "https://remotepeople.com/countries/uganda/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Special pass",
+        "who": "People with a short work task",
+        "text": "It lasts three months and can be extended by two. The listed fee is US$400.",
+        "url": "https://remotepeople.com/countries/uganda/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Student pass",
+        "who": "Students at a school or university in Uganda",
+        "text": "You do not need a sponsor.",
+        "url": "https://visaatlas.org/visas/uganda"
+      },
+      {
+        "name": "Dependant pass",
+        "who": "Family of people with a work permit",
+        "text": "One guide lists US$350 for a spouse and US$200 for a child.",
+        "url": "https://remotepeople.com/countries/uganda/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Residence with outside income",
+        "who": "People who live on money from outside Uganda",
+        "text": "One entry permit class covers this. The page lists no amount, so ask the immigration office.",
+        "url": "https://visaatlas.org/visas/uganda/entry-permit-work-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa online",
+      "text": "You get a letter by email. Print it and show it when you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Without it, you may be vaccinated at the airport, held or refused.",
+      "url": "https://entrybrief.com/br-passport/ug/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need a police record, certified diplomas, a signed contract and a letter from your employer.",
+      "url": "https://remotepeople.com/countries/uganda/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a copy of your passport",
+      "text": "Officials may ask for ID at any time.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Choose safe transport",
+      "text": "Avoid motorbike taxis, minibuses and night buses. Accidents are common.",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign a lease",
+      "text": "Deposits are usually one to three months of rent. Landlords ask for your passport, permit and proof of income.",
+      "url": "https://expatexchange.com/article/18373/Renting-in-Uganda-How-to-Rent-a-Home-in-Uganda"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your social security",
+      "text": "Your employer pays 10% of your salary to the fund and takes 5% from your pay.",
+      "url": "https://www.playroll.com/global-hiring-guides/uganda"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Think about long-term residence",
+      "text": "You can apply after ten years of legal residence, or three years of marriage to a Ugandan.",
+      "url": "https://visaatlas.org/visas/uganda/certificate-of-residence"
+    }
+  ]
+}

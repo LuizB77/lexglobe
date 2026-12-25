@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. Apply online before you travel, then collect it at Abidjan airport.",
+      "url": "https://entrybrief.com/br-passport/ci/"
+    },
+    "paths": [
+      {
+        "name": "Long-term work visa",
+        "who": "People with a job contract for more than 90 days",
+        "text": "Work permits usually last one year and can be renewed. Your employer must give company and tax papers.",
+        "url": "https://www.playroll.com/work-permit-visas/ivory-coast"
+      },
+      {
+        "name": "Resident card",
+        "who": "People who will live in Ivory Coast",
+        "text": "One guide lists 300,000 francs for most nationalities. Ask the ID office, called ONECI, for the exact list of papers.",
+        "url": "https://visaatlas.org/visas/cote-divoire/resident-card"
+      },
+      {
+        "name": "Spouse resident card",
+        "who": "People married to an Ivorian or to a resident",
+        "text": "Your spouse must sign a support letter and prove their income. The first request takes about 45 days.",
+        "url": "https://visaatlas.org/visas/cote-divoire/spouse-resident-card"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Everyone needs one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the online visa",
+      "text": "Do it at least 10 working days before you fly. It costs 73 euros, and you do not get it back if they say no.",
+      "url": "https://visaatlas.org/visas/cote-divoire/evisa",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare proof of where you will stay",
+      "text": "The online visa asks for an official invitation or lodging certificate. A hotel booking is not enough.",
+      "url": "https://visaatlas.org/visas/cote-divoire/evisa",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Collect your visa at Abidjan airport",
+      "text": "Bring the printed receipt, the approval, your passport and your yellow fever certificate.",
+      "url": "https://visaatlas.org/visas/cote-divoire/evisa",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "You can bring in up to 500,000 francs. You must declare foreign money.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your resident card",
+      "text": "Papers that are not in French need a certified translation.",
+      "url": "https://visaatlas.org/visas/cote-divoire/resident-card"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your lease",
+      "text": "It should state the length, the rent, the deposit and the guarantee.",
+      "url": "https://ufe.org/dossier-pays/cote-divoire/habiter-en-cote-divoire-le-logement"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get the right driving licence",
+      "text": "You need a 1968 international permit or a local licence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/safety-and-security"
+    }
+  ]
+}

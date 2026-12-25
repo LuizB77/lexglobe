@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Armed robbery happens, including in tourist areas. Avoid dark streets, go out in groups at night and do not leave drinks alone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahamas/safety-and-security"
+    },
+    {
+      "topic": "Sea and sharks",
+      "text": "Jet skis and boat trips are poorly controlled, and shark attacks happen. Use registered companies.",
+      "url": "https://www.gov.uk/foreign-travel-advice/bahamas/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is B$260 a week, or B$6.50 an hour.",
+      "url": "https://www.niural.com/blog/hiring-in-the-bahamas-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid 50% more, and double on holidays.",
+      "url": "https://www.niural.com/blog/hiring-in-the-bahamas-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Tax",
+      "text": "There is no income tax on pay. About 4.65% goes to national insurance.",
+      "url": "https://www.niural.com/blog/hiring-in-the-bahamas-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Tax on shopping",
+      "text": "A 10% tax (VAT) applies to most things you buy.",
+      "url": "https://www.riotimesonline.com/bahamas-visa-residency/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Leases usually last 1 year, with a deposit of one month’s rent.",
+      "url": "https://www.expatfocus.com/bahamas/guide/bahamas-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Nassau",
+        "studio": null,
+        "one": 2245,
+        "three": 4069,
+        "pay": null
+      }
+    ],
+    "food": 632,
+    "utilities": 260,
+    "transport": 150,
+    "transport_label": "Nassau transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about B$1,998 and three about the same as in the centre. One Bahamian dollar equals one US dollar. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Nassau prices, December 2026",
+        "url": "https://citycost.org/nassau/"
+      }
+    ]
+  }
+}

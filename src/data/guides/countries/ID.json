@@ -1,0 +1,70 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. After a year you get at least 12 days of paid holiday.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Holiday bonus",
+      "text": "Workers get an extra month of salary, called THR, before their main religious holiday.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates go from 5% to 35%. If you stay more than 183 days in 12 months, you usually pay tax on income from everywhere.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Contract language",
+      "text": "If there are two versions, the Indonesian one counts. Get a certified translation before you sign.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Landlords usually want 1 or 2 years of rent before you move in. The deposit is normally 1 month.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-lease-agreements"
+    },
+    {
+      "topic": "Staying too long",
+      "text": "Each extra day after your visa ends costs 1,000,000 rupiah.",
+      "url": "https://bali.com/pt/visto-bali-para-brasileiros/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Jakarta",
+        "studio": null,
+        "one": 6350000,
+        "three": 21500000,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": 2020000,
+    "transport": 276000,
+    "transport_label": "Jakarta transit pass",
+    "per_usd": 18420,
+    "note": "Rents are for central Jakarta in April 2026. In Bali, a one-bedroom villa in the popular areas costs 25 to 45 million rupiah a month, and a simple guesthouse 5 to 10 million. We found no reliable food price. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Jakarta rents and bills, April 2026",
+        "url": "https://www.expatarrivals.com/indonesia/cost-of-living-in-indonesia"
+      },
+      {
+        "what": "Bali rents, 2026",
+        "url": "https://www.villabalisale.com/blog/cost-of-living-bali-2026"
+      },
+      {
+        "what": "Transit pass, converted from US$15",
+        "url": "https://www.asialifestylemagazine.com/cost-of-living/jakarta"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

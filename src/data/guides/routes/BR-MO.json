@@ -1,0 +1,79 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. Your passport must be valid for at least 30 days after your stay.",
+      "url": "https://mundialvistos.com.br/guia_vistos/macau/"
+    },
+    "paths": [
+      {
+        "name": "Worker’s card (blue card)",
+        "who": "People hired by an employer in Macau",
+        "text": "The employer needs a permit to hire you. It usually lasts 1 or 2 years and is tied to that job.",
+        "url": "https://remotepeople.com/countries/macau/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Self-employed permit",
+        "who": "People who want to work for themselves",
+        "text": "You must show past work and enough money, with bank papers from the last 3 months.",
+        "url": "https://www.gov.mo/en/services/ps-1402/ps-1402a/"
+      },
+      {
+        "name": "Family stay",
+        "who": "Family of some workers with special skills",
+        "text": "It is free and takes about 50 days. It does not let them work.",
+        "url": "https://www.gov.mo/en/services/ps-1478/ps-1478a/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Wait for the permit",
+      "text": "Working without permission can cost you MOP 20,000 to 50,000.",
+      "url": "https://www.gov.mo/en/services/ps-1402/ps-1402a/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your work papers",
+      "text": "You need a police record, a medical exam and certified diplomas. The answer takes 4 to 8 weeks.",
+      "url": "https://remotepeople.com/countries/macau/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Tell your family to wait",
+      "text": "They should travel only after their own stay is approved. If not, they enter as visitors.",
+      "url": "https://www.gov.mo/en/services/ps-1478/ps-1478a/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Going to mainland China too?",
+      "text": "You need to check that visa apart. Entering Macau does not let you into the mainland.",
+      "url": "https://mundialvistos.com.br/guia_vistos/macau/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not stay too long",
+      "text": "The fine is MOP 500 to 800 for each extra day.",
+      "url": "https://www.gov.mo/en/services/ps-1474/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your worker’s card",
+      "text": "Your employer’s permit must be valid, and so must your passport. The immigration office is in Taipa.",
+      "url": "https://www.gov.mo/en/services/ps-1477/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Think before you quit",
+      "text": "If your stay is cancelled, you usually cannot get a new one for 6 months. Ending the job by agreement can avoid this.",
+      "url": "https://www.gov.mo/en/services/ps-1477/faqs/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not count on permanent residence",
+      "text": "The worker’s card alone does not give it. Ask the immigration office which kinds of stay count.",
+      "url": "https://citiesinsider.com/country/china/macao/work-permits-and-visas/en"
+    }
+  ]
+}

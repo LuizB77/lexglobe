@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa from a Brunei embassy before you travel. One guide lists 20 Brunei dollars for a visit of up to 30 days.",
+      "url": "https://entrybrief.com/br-passport/bn/"
+    },
+    "paths": [
+      {
+        "name": "Work pass",
+        "who": "People with a job offer in Brunei",
+        "text": "Your employer needs a licence to hire you, and arranges your visa and medical insurance. The pass can last up to five years.",
+        "url": "https://visaatlas.org/visas/brunei/work-pass"
+      },
+      {
+        "name": "Dependent pass",
+        "who": "Family of people with an employment pass",
+        "text": "You need a marriage or birth certificate and medical insurance. It ends when your relative's pass ends.",
+        "url": "https://visaatlas.org/visas/brunei/dependent-pass"
+      },
+      {
+        "name": "Student pass",
+        "who": "Students with a place at a Brunei school or university",
+        "text": "You need proof of your place. It does not let you work.",
+        "url": "https://visaatlas.org/visas/brunei/student-pass"
+      },
+      {
+        "name": "Long-term pass",
+        "who": "Business owners, needed experts and some family of locals",
+        "text": "It lasts up to five years. Small shops, restaurants and salons do not count as a business for this pass.",
+        "url": "https://visaatlas.org/visas/brunei/long-term-pass"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check that your employer has the licence",
+      "text": "The job must first be advertised locally for at least two weeks.",
+      "url": "https://remotepeople.com/countries/brunei/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do your medical exam",
+      "text": "It must be at an approved clinic. You also need a police certificate.",
+      "url": "https://remotepeople.com/countries/brunei/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa early",
+      "text": "It can take from a few days to four weeks.",
+      "url": "https://entrybrief.com/br-passport/bn/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months and have no damage.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the arrival forms online",
+      "text": "There is an arrival card and a health form.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Budget for moving in",
+      "text": "You may pay an agent and a refundable deposit for power and water, as well as the rent deposit.",
+      "url": "https://www.expatexchange.com/article/18267/Renting-in-Brunei-How-to-Rent-a-Home-in-Brunei"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "You can use a foreign licence for up to 90 days.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know where to get care",
+      "text": "The main hospitals are RIPAS and Jerudong Park. For an ambulance, call 991.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Never stay past your pass",
+      "text": "People who do can be held and even caned.",
+      "url": "https://www.gov.uk/foreign-travel-advice/brunei/entry-requirements"
+    }
+  ]
+}

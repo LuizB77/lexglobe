@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "This is a high-risk country. The UK advises against all travel to many areas, and against non-essential travel to most of the rest, including Baghdad and Kurdistan.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq"
+    },
+    {
+      "topic": "Kidnapping and roads",
+      "text": "The kidnapping risk is high in the whole country. Road travel is dangerous, and fake checkpoints exist.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal. Sexual acts can mean 10 to 15 years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "Selling or importing alcohol can bring a large fine. Drug trafficking can mean the death penalty.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is IQD 350,000 a month. In the Kurdistan Region, it is IQD 450,000.",
+      "url": "https://www.playroll.com/global-hiring-guides/iraq"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra day hours pay 50% more. You get at least 21 paid days off after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/iraq"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Salaries are taxed from 3% to 15%. Your employer takes it from your pay.",
+      "url": "https://www.playroll.com/global-hiring-guides/iraq"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Baghdad",
+        "studio": null,
+        "one": 799000,
+        "three": 1600000,
+        "pay": null
+      }
+    ],
+    "food": 264000,
+    "utilities": 342000,
+    "transport": 30300,
+    "transport_label": "Baghdad transit pass",
+    "per_usd": 1511,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about IQD 619,000 and three about IQD 1 million. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Baghdad prices and exchange rate, December 2026",
+        "url": "https://citycost.org/baghdad/"
+      }
+    ]
+  }
+}

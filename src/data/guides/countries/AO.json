@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all but essential travel to most of Cabinda province and parts of the northeast. Read the latest advice before you book.",
+      "url": "https://www.gov.uk/foreign-travel-advice/angola/regional-risks"
+    },
+    {
+      "topic": "Crime in Luanda",
+      "text": "Robbery is common and thieves may be armed. Do not walk alone or after dark, and keep car doors locked.",
+      "url": "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 44 hours a week, or 54 with overtime.",
+      "url": "https://www.vendus.pt/blog/lei-geral-do-trabalho-em-angola/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 22 working days a year. In your first year it is 2 days for each full month.",
+      "url": "https://www.vendus.pt/blog/lei-geral-do-trabalho-em-angola/"
+    },
+    {
+      "topic": "Extra pay",
+      "text": "You get half a month’s basic pay for holidays and another half for Christmas.",
+      "url": "https://www.vendus.pt/blog/lei-geral-do-trabalho-em-angola/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The owner cannot ask for more than 3 months’ rent in advance. The rent must be in kwanzas. You also pay a deposit.",
+      "url": "https://expatarrivals.com/africa/angola/accommodation-angola"
+    },
+    {
+      "topic": "Carry your ID",
+      "text": "Keep a certified copy of your passport with you. Without ID, you can be fined 15,000 kwanzas.",
+      "url": "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Luanda",
+        "studio": null,
+        "one": 507500,
+        "three": 1200000,
+        "pay": null
+      }
+    ],
+    "food": 180000,
+    "utilities": 102500,
+    "transport": 27000,
+    "transport_label": "Luanda transit pass",
+    "per_usd": 913,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about 182,000 kwanzas and three about 649,000. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Luanda prices and exchange rate, December 2026",
+        "url": "https://citycost.org/luanda/"
+      }
+    ]
+  }
+}

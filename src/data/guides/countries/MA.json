@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "Since January 2026 it is 17.92 dirhams an hour, or about 3,400 a month. Farm work has a separate minimum.",
+      "url": "https://www.expatfocus.com/morocco/guide/morocco-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 44 hours. The first 10 extra hours a week pay 125%, and after that 150%.",
+      "url": "https://www.expatfocus.com/morocco/guide/morocco-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 18 working days a year after 6 months of work, plus 12 public holidays.",
+      "url": "https://www.expatfocus.com/morocco/guide/morocco-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Tax on your income",
+      "text": "If you spend more than 183 days in a year in Morocco, you usually pay tax there on income from everywhere. The first 40,000 dirhams a year are free of tax.",
+      "url": "https://www.riotimesonline.com/moving-to-morocco-2026/"
+    },
+    {
+      "topic": "Rent deposit",
+      "text": "It cannot be more than 2 months’ rent. The owner must give it back within 1 month after you return the keys.",
+      "url": "https://www.riotimesonline.com/renting-morocco-foreigners-2026/"
+    },
+    {
+      "topic": "Rent increases",
+      "text": "The rent cannot go up in the first 3 years. After that, the usual limit for homes is 8%.",
+      "url": "https://www.riotimesonline.com/renting-morocco-foreigners-2026/"
+    },
+    {
+      "topic": "Taking money out",
+      "text": "Bring your money in as foreign currency through a bank and keep the papers. Otherwise you may not be able to take it out again.",
+      "url": "https://www.riotimesonline.com/moving-to-morocco-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Casablanca",
+        "studio": null,
+        "one": 5847,
+        "three": 10155,
+        "pay": null
+      },
+      {
+        "name": "Marrakech",
+        "studio": null,
+        "one": 7500,
+        "three": 15000,
+        "pay": null
+      }
+    ],
+    "food": 2155,
+    "utilities": 885,
+    "transport": 230,
+    "transport_label": "Casablanca transit pass",
+    "per_usd": 10.31,
+    "note": "Casablanca rents are averages for the centre. Marrakech rents are advertised prices for furnished homes in December 2026, so they are higher. Food was converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Casablanca rents, bills and transit pass, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-casablanca-expats-2026/"
+      },
+      {
+        "what": "Marrakech rents, December 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-marrakech-expats-2026/"
+      },
+      {
+        "what": "Food and exchange rate, 2026",
+        "url": "https://citycost.org/casablanca/"
+      }
+    ]
+  }
+}

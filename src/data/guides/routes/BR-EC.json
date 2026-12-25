@@ -1,0 +1,101 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. Your passport must be valid for at least 6 months.",
+      "url": "https://entrybrief.com/br-passport/ec/"
+    },
+    "paths": [
+      {
+        "name": "Mercosur residence",
+        "who": "Brazilian citizens, with no job offer needed",
+        "text": "It lasts 2 years and can be renewed once. It costs $50 for the form and $200 for the visa.",
+        "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-mercosur",
+        "brazilOnly": true
+      },
+      {
+        "name": "Family visa",
+        "who": "Husband, wife, partner, parents or children of an Ecuadorian or a foreign resident",
+        "text": "You need a police record and proof of lawful income. It costs $50 plus $200.",
+        "url": "https://help.unhcr.org/ecuador/bienvenido-a/alternativas-migratorias/visas-y-alternativas-migratorias"
+      },
+      {
+        "name": "Retirement or fixed income",
+        "who": "People with a pension or steady income from abroad",
+        "text": "You need about $1,446 a month, plus $250 for each dependant.",
+        "url": "https://www.riotimesonline.com/residency-ecuador-foreigners-2026/"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for clients or companies abroad",
+        "text": "You need about $1,446 a month and health insurance.",
+        "url": "https://www.riotimesonline.com/residency-ecuador-foreigners-2026/"
+      },
+      {
+        "name": "Investor visa",
+        "who": "People who invest in Ecuador",
+        "text": "The minimum is about $48,200 in 2026.",
+        "url": "https://www.riotimesonline.com/residency-ecuador-foreigners-2026/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Travellers who spent more than 10 days in Brazil must show the certificate. Take the vaccine at least 10 days before you go.",
+      "url": "https://catracalivre.com.br/viagem-livre/equador-passa-a-exigir-vacina-contra-febre-amarela-de-brasileiros/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police record",
+      "text": "It must be apostilled and cover where you lived in the last 5 years. You need it for the Mercosur visa.",
+      "url": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-mercosur",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Compare the visa options",
+      "text": "The Mercosur visa needs no job offer or fixed monthly amount. The UN refugee agency’s guide lists Brazil as eligible.",
+      "url": "https://help.unhcr.org/ecuador/bienvenido-a/alternativas-migratorias/visas-y-alternativas-migratorias",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply while your stay is legal",
+      "text": "You can apply online. Do it within 90 days of arriving.",
+      "url": "https://www.riotimesonline.com/moving-to-ecuador-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your ID card",
+      "text": "The card is called a cédula and costs about $5. You use it for the bank and most services.",
+      "url": "https://www.riotimesonline.com/residency-ecuador-foreigners-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join social security",
+      "text": "People without a job can join by choice and pay 17.60% of their declared income.",
+      "url": "https://www.riotimesonline.com/residency-ecuador-foreigners-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Change your driving licence",
+      "text": "You do it at the transit agency, ANT. Bring your original licence, proof that it is valid and a blood type certificate.",
+      "url": "https://www.riotimesonline.com/moving-to-ecuador-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent residence",
+      "text": "You can ask after 21 months as a temporary resident.",
+      "url": "https://www.riotimesonline.com/residency-ecuador-foreigners-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ending a lease",
+      "text": "The owner must give 90 days’ notice if they will not renew. Check your contract for the notice you must give.",
+      "url": "https://www.expatfocus.com/ecuador/guide/ecuador-lease-agreements"
+    }
+  ]
+}

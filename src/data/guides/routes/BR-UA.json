@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days in any 180 without a visa. Plan for a passport valid for 6 months. You may also be asked for a yellow fever certificate.",
+      "url": "https://entrybrief.com/br-passport/ua/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by an employer in Ukraine",
+        "text": "The employer gets a work permit first. Then you ask for a D-04 visa and, after arriving, a residence permit.",
+        "url": "https://chambers.com/articles/legalisation-of-foreign-citizens-in-ukraine-key-points"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students at a Ukrainian school or university",
+        "text": "The card follows your study period. You need health insurance, and the card alone does not let you work.",
+        "url": "https://visaatlas.org/visas/ukraine/temporary-residence-study"
+      },
+      {
+        "name": "Family residence",
+        "who": "Relatives of a Ukrainian or of someone with a residence permit",
+        "text": "You must prove the family link.",
+        "url": "https://visitukraine.today/blog/5324/what-are-the-grounds-for-obtaining-a-residence-permit-in-ukraine"
+      },
+      {
+        "name": "Volunteer or aid work",
+        "who": "People working with a registered organisation",
+        "text": "The organisation must confirm in writing that you take part.",
+        "url": "https://visitukraine.today/blog/5324/what-are-the-grounds-for-obtaining-a-residence-permit-in-ukraine"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People married to a Ukrainian for over 2 years, or who invest US$100,000",
+        "text": "You need an immigration permit first. The permanent card does not expire.",
+        "url": "https://visitukraine.today/blog/5324/what-are-the-grounds-for-obtaining-a-residence-permit-in-ukraine"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the travel warning first",
+      "text": "Check the advice for the exact region you plan to go to. It changes with the war.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Plan your way in",
+      "text": "The borders with Russia and Belarus are closed. Entering through areas Ukraine does not control is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Translate your papers",
+      "text": "Papers from abroad need a Ukrainian translation and an apostille or legalisation.",
+      "url": "https://visitukraine.today/blog/5324/what-are-the-grounds-for-obtaining-a-residence-permit-in-ukraine",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the long-stay visa",
+      "text": "For work, ask the consulate for the D-04 visa. It costs about US$65 and lasts about 90 days.",
+      "url": "https://chambers.com/articles/legalisation-of-foreign-citizens-in-ukraine-key-points"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry your original passport",
+      "text": "Copies are not accepted if you are asked for ID.",
+      "url": "https://entrybrief.com/br-passport/ua/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your address",
+      "text": "You have 30 calendar days to do it.",
+      "url": "https://chambers.com/articles/legalisation-of-foreign-citizens-in-ukraine-key-points"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Rent safely",
+      "text": "Pay the deposit only when you move in. Check the owner’s ID and the papers that prove they own the home.",
+      "url": "https://visitukraine.today/blog/2545/yak-inozemcyu-orenduvati-kvartiru-v-ukraini-neobxidni-dokumenti-bezpecni-regioni-ta-korisni-poradi"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your study card early",
+      "text": "File at least 15 working days before your legal stay ends.",
+      "url": "https://visaatlas.org/visas/ukraine/temporary-residence-study"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask about wartime extensions",
+      "text": "Expired residence permits have been extended during martial law, plus 30 days. Check that this still covers you.",
+      "url": "https://chambers.com/articles/legalisation-of-foreign-citizens-in-ukraine-key-points"
+    }
+  ]
+}

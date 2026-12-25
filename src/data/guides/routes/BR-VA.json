@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You enter through Italy, where Brazilians can stay for up to 90 days in any 180 without a visa. You can visit the public areas of the Vatican, but that gives you no right to live or work there.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Job at the Vatican",
+        "who": "People hired by a Vatican office",
+        "text": "Open jobs are on the \"Work with Us\" page at spe.va. You can also leave your CV there.",
+        "url": "https://aleteia.org/2025/07/22/want-to-work-at-the-vatican-theres-a-website-for-that/"
+      },
+      {
+        "name": "Permission to live there",
+        "who": "People with a role there, their family and their home staff",
+        "text": "The Vatican decides case by case. The permission costs 5 euros and has an end date.",
+        "url": "https://visaatlas.org/visas/holy-see/authorised-residence"
+      },
+      {
+        "name": "Citizenship by role",
+        "who": "Cardinals, Vatican diplomats and people who must live there for their work",
+        "text": "A spouse and children can ask for it too if they live there with permission.",
+        "url": "https://visaatlas.org/visas/holy-see/office-service-citizenship"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Look for a job online",
+      "text": "Each job on the \"Work with Us\" page lists what you need.",
+      "url": "https://aleteia.org/2025/07/22/want-to-work-at-the-vatican-theres-a-website-for-that/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your offer in writing",
+      "text": "Ask who pays you, how tax and health care work, and if a home is included.",
+      "url": "https://visaatlas.org/move/holy-see"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the right to live in Italy",
+      "text": "A Vatican job does not give you this. Ask the Italian consulate before you move.",
+      "url": "https://visaatlas.org/move/holy-see"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not plan on the Swiss Guard",
+      "text": "It only takes Catholic men who are Swiss citizens.",
+      "url": "https://www.iamexpat.ch/expat-info/swiss-news/swiss-guard-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Always carry photo ID",
+      "text": "Police in Italy can ask for it at any time.",
+      "url": "https://www.gov.uk/foreign-travel-advice/italy/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Watch out for pickpockets",
+      "text": "They work in Italian city centres and at big tourist sights.",
+      "url": "https://www.gov.uk/foreign-travel-advice/italy/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your Vatican card",
+      "text": "If you are allowed to live there, the identity card costs 18 euros.",
+      "url": "https://visaatlas.org/visas/holy-see/authorised-residence"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check that your Rome lease is registered",
+      "text": "It has to be filed within 30 days. Any rent above the registered amount is not valid.",
+      "url": "https://www.uniplaces.com/city-explorer/renting-laws-in-italy-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for the end of your job",
+      "text": "Your permission to live there usually ends if you lose your assigned home.",
+      "url": "https://visaatlas.org/visas/holy-see/authorised-residence"
+    }
+  ]
+}

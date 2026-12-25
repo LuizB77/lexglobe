@@ -1,0 +1,40 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "There is an armed conflict in the region, and the UK advises against all travel. Flights can stop with little notice, and the internet is limited.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran"
+    },
+    {
+      "topic": "What you post",
+      "text": "Posting, liking or sharing political content raises your risk of being arrested. Do not photograph military or government sites.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Women must cover their hair and wear loose, long clothes. Men should wear long trousers and long sleeves in public.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and relationships",
+      "text": "Alcohol is illegal. Same-sex relationships and sex outside marriage are also illegal, and the penalty can be death.",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Foreign bank cards generally do not work. The rial also loses value fast. In November 2026, one US dollar passed 3 million rials.",
+      "url": "https://aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been about 166 million rials a month since March 2026.",
+      "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-increased-in-iran-from-20-march-2026-march-22-2026"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 44 hours. Extra hours pay 40% more. The guide we used lists 30 days of holiday a year.",
+      "url": "https://www.usemultiplier.com/iran"
+    }
+  ]
+}

@@ -1,0 +1,2538 @@
+{
+ "rules": [
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/AND",
+   "checked": "2026-10-07",
+   "for": [
+    "AD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ARE",
+   "checked": "2026-10-07",
+   "for": [
+    "AE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/AFG",
+   "checked": "2026-10-07",
+   "for": [
+    "AF"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ATG",
+   "checked": "2026-10-07",
+   "for": [
+    "AG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ALB",
+   "checked": "2026-10-07",
+   "for": [
+    "AL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ARM",
+   "checked": "2026-10-07",
+   "for": [
+    "AM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/AGO",
+   "checked": "2026-10-07",
+   "for": [
+    "AO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ARG",
+   "checked": "2026-10-07",
+   "for": [
+    "AR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/AUT",
+   "checked": "2026-10-07",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/AUS",
+   "checked": "2026-10-07",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/AZE",
+   "checked": "2026-10-07",
+   "for": [
+    "AZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BIH",
+   "checked": "2026-10-07",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/BRB",
+   "checked": "2026-10-05",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BGD",
+   "checked": "2026-10-07",
+   "for": [
+    "BD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BEL",
+   "checked": "2026-10-07",
+   "for": [
+    "BE"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "days": 90,
+   "note": "The ECOWAS Commission says citizens of Burkina Faso, Mali and Niger continue to enjoy, until further notice, the right of movement, residence and establishment without visas, in accordance with ECOWAS protocols.",
+   "url": "https://ecowas.int/wp-content/uploads/2024/08/PROTOCOL-RELATING-TO-FREE-MOVEMENT-OF-PERSONS.pdf",
+   "checked": "2026-10-07",
+   "for": [
+    "BF",
+    "ML",
+    "NE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BGR",
+   "checked": "2026-10-07",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BHR",
+   "checked": "2026-10-07",
+   "for": [
+    "BH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BDI",
+   "checked": "2026-10-07",
+   "for": [
+    "BI"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "days": 90,
+   "url": "https://www.ecowas.int/the-ecowas-commission-challenges-member-states-to-accelerate-the-implementation-as-well-as-the-abolition-of-the-90-day-stay-limitation-for-community-citizens/",
+   "checked": "2026-10-07",
+   "for": [
+    "BJ",
+    "CI",
+    "CV",
+    "GH",
+    "GM",
+    "GN",
+    "GW",
+    "LR",
+    "NG",
+    "SN",
+    "TG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BRN",
+   "checked": "2026-10-07",
+   "for": [
+    "BN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BOL",
+   "checked": "2026-10-07",
+   "for": [
+    "BO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BRA",
+   "checked": "2026-10-07",
+   "for": [
+    "BR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/BHS",
+   "checked": "2026-10-05",
+   "for": [
+    "BS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BTN",
+   "checked": "2026-10-07",
+   "for": [
+    "BT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/BWA",
+   "checked": "2026-10-05",
+   "for": [
+    "BW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BLR",
+   "checked": "2026-10-07",
+   "for": [
+    "BY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/BLZ",
+   "checked": "2026-10-07",
+   "for": [
+    "BZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CAN",
+   "checked": "2026-10-07",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/COD",
+   "checked": "2026-10-07",
+   "for": [
+    "CD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CAF",
+   "checked": "2026-10-07",
+   "for": [
+    "CF"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/COG",
+   "checked": "2026-10-07",
+   "for": [
+    "CG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CHE",
+   "checked": "2026-10-07",
+   "for": [
+    "CH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CHL",
+   "checked": "2026-10-07",
+   "for": [
+    "CL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CMR",
+   "checked": "2026-10-07",
+   "for": [
+    "CM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CHN",
+   "checked": "2026-10-07",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/COL",
+   "checked": "2026-10-07",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CRI",
+   "checked": "2026-10-07",
+   "for": [
+    "CR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CUB",
+   "checked": "2026-10-07",
+   "for": [
+    "CU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CYP",
+   "checked": "2026-10-07",
+   "for": [
+    "CY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/CZE",
+   "checked": "2026-10-07",
+   "for": [
+    "CZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/D",
+   "checked": "2026-10-07",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/DJI",
+   "checked": "2026-10-07",
+   "for": [
+    "DJ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/DNK",
+   "checked": "2026-10-07",
+   "for": [
+    "DK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/DMA",
+   "checked": "2026-10-07",
+   "for": [
+    "DM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/DOM",
+   "checked": "2026-10-07",
+   "for": [
+    "DO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/DZA",
+   "checked": "2026-10-07",
+   "for": [
+    "DZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ECU",
+   "checked": "2026-10-07",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/EST",
+   "checked": "2026-10-07",
+   "for": [
+    "EE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/EGY",
+   "checked": "2026-10-07",
+   "for": [
+    "EG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ERI",
+   "checked": "2026-10-07",
+   "for": [
+    "ER"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ESP",
+   "checked": "2026-10-07",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ETH",
+   "checked": "2026-10-07",
+   "for": [
+    "ET"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/FIN",
+   "checked": "2026-10-07",
+   "for": [
+    "FI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/FJI",
+   "checked": "2026-10-05",
+   "for": [
+    "FJ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/FSM",
+   "checked": "2026-10-07",
+   "for": [
+    "FM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/FRA",
+   "checked": "2026-10-07",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GAB",
+   "checked": "2026-10-07",
+   "for": [
+    "GA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GBR",
+   "checked": "2026-10-07",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GRD",
+   "checked": "2026-10-07",
+   "for": [
+    "GD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GEO",
+   "checked": "2026-10-07",
+   "for": [
+    "GE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GNQ",
+   "checked": "2026-10-07",
+   "for": [
+    "GQ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GRC",
+   "checked": "2026-10-07",
+   "for": [
+    "GR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GTM",
+   "checked": "2026-10-07",
+   "for": [
+    "GT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/GUY",
+   "checked": "2026-10-07",
+   "for": [
+    "GY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/HKG",
+   "checked": "2026-10-07",
+   "for": [
+    "HK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/HND",
+   "checked": "2026-10-07",
+   "for": [
+    "HN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/HRV",
+   "checked": "2026-10-07",
+   "for": [
+    "HR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/HTI",
+   "checked": "2026-10-07",
+   "for": [
+    "HT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/HUN",
+   "checked": "2026-10-07",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/IDN",
+   "checked": "2026-10-07",
+   "for": [
+    "ID"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/IRL",
+   "checked": "2026-10-07",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ISR",
+   "checked": "2026-10-07",
+   "for": [
+    "IL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/IND",
+   "checked": "2026-10-07",
+   "for": [
+    "IN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/IRQ",
+   "checked": "2026-10-07",
+   "for": [
+    "IQ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/IRN",
+   "checked": "2026-10-07",
+   "for": [
+    "IR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ISL",
+   "checked": "2026-10-07",
+   "for": [
+    "IS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ITA",
+   "checked": "2026-10-07",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/JAM",
+   "checked": "2026-10-05",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/JOR",
+   "checked": "2026-10-07",
+   "for": [
+    "JO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/JPN",
+   "checked": "2026-10-07",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/KEN",
+   "checked": "2026-10-05",
+   "for": [
+    "KE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/KGZ",
+   "checked": "2026-10-07",
+   "for": [
+    "KG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/KHM",
+   "checked": "2026-10-07",
+   "for": [
+    "KH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/KIR",
+   "checked": "2026-10-07",
+   "for": [
+    "KI"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/COM",
+   "checked": "2026-10-07",
+   "for": [
+    "KM"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/KNA",
+   "checked": "2026-10-05",
+   "for": [
+    "KN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PRK",
+   "checked": "2026-10-07",
+   "for": [
+    "KP"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/KOR",
+   "checked": "2026-10-07",
+   "for": [
+    "KR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/KWT",
+   "checked": "2026-10-07",
+   "for": [
+    "KW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/KAZ",
+   "checked": "2026-10-07",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LAO",
+   "checked": "2026-10-07",
+   "for": [
+    "LA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LBN",
+   "checked": "2026-10-07",
+   "for": [
+    "LB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LCA",
+   "checked": "2026-10-07",
+   "for": [
+    "LC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LIE",
+   "checked": "2026-10-07",
+   "for": [
+    "LI"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/LKA",
+   "checked": "2026-10-05",
+   "for": [
+    "LK"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/LSO",
+   "checked": "2026-10-05",
+   "for": [
+    "LS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LTU",
+   "checked": "2026-10-07",
+   "for": [
+    "LT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LUX",
+   "checked": "2026-10-07",
+   "for": [
+    "LU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LVA",
+   "checked": "2026-10-07",
+   "for": [
+    "LV"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/LBY",
+   "checked": "2026-10-07",
+   "for": [
+    "LY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MAR",
+   "checked": "2026-10-07",
+   "for": [
+    "MA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MCO",
+   "checked": "2026-10-07",
+   "for": [
+    "MC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MDA",
+   "checked": "2026-10-07",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MNE",
+   "checked": "2026-10-07",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MDG",
+   "checked": "2026-10-07",
+   "for": [
+    "MG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MHL",
+   "checked": "2026-10-07",
+   "for": [
+    "MH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MKD",
+   "checked": "2026-10-07",
+   "for": [
+    "MK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MMR",
+   "checked": "2026-10-07",
+   "for": [
+    "MM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MNG",
+   "checked": "2026-10-07",
+   "for": [
+    "MN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MAC",
+   "checked": "2026-10-07",
+   "for": [
+    "MO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MRT",
+   "checked": "2026-10-07",
+   "for": [
+    "MR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MLT",
+   "checked": "2026-10-07",
+   "for": [
+    "MT"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/MUS",
+   "checked": "2026-10-05",
+   "for": [
+    "MU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MDV",
+   "checked": "2026-10-07",
+   "for": [
+    "MV"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/MWI",
+   "checked": "2026-10-05",
+   "for": [
+    "MW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MEX",
+   "checked": "2026-10-07",
+   "for": [
+    "MX"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/MYS",
+   "checked": "2026-10-05",
+   "for": [
+    "MY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/MOZ",
+   "checked": "2026-10-07",
+   "for": [
+    "MZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/NAM",
+   "checked": "2026-10-07",
+   "for": [
+    "NA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/NIC",
+   "checked": "2026-10-07",
+   "for": [
+    "NI"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/NLD",
+   "checked": "2026-10-07",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/NOR",
+   "checked": "2026-10-07",
+   "for": [
+    "NO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/NPL",
+   "checked": "2026-10-07",
+   "for": [
+    "NP"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/NRU",
+   "checked": "2026-10-07",
+   "for": [
+    "NR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/NZL",
+   "checked": "2026-10-07",
+   "for": [
+    "NZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/OMN",
+   "checked": "2026-10-07",
+   "for": [
+    "OM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PAN",
+   "checked": "2026-10-07",
+   "for": [
+    "PA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PER",
+   "checked": "2026-10-07",
+   "for": [
+    "PE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PNG",
+   "checked": "2026-10-07",
+   "for": [
+    "PG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PHL",
+   "checked": "2026-10-07",
+   "for": [
+    "PH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PAK",
+   "checked": "2026-10-07",
+   "for": [
+    "PK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/POL",
+   "checked": "2026-10-07",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PSE",
+   "checked": "2026-10-07",
+   "for": [
+    "PS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PRT",
+   "checked": "2026-10-07",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PLW",
+   "checked": "2026-10-07",
+   "for": [
+    "PW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/PRY",
+   "checked": "2026-10-07",
+   "for": [
+    "PY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/QAT",
+   "checked": "2026-10-07",
+   "for": [
+    "QA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ROU",
+   "checked": "2026-10-07",
+   "for": [
+    "RO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SRB",
+   "checked": "2026-10-07",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/RUS",
+   "checked": "2026-10-07",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/RWA",
+   "checked": "2026-10-07",
+   "for": [
+    "RW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SAU",
+   "checked": "2026-10-07",
+   "for": [
+    "SA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SLB",
+   "checked": "2026-10-07",
+   "for": [
+    "SB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SYC",
+   "checked": "2026-10-07",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SDN",
+   "checked": "2026-10-07",
+   "for": [
+    "SD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SWE",
+   "checked": "2026-10-07",
+   "for": [
+    "SE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/SGP",
+   "checked": "2026-10-05",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SVN",
+   "checked": "2026-10-07",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SVK",
+   "checked": "2026-10-07",
+   "for": [
+    "SK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SMR",
+   "checked": "2026-10-07",
+   "for": [
+    "SM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SOM",
+   "checked": "2026-10-07",
+   "for": [
+    "SO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SUR",
+   "checked": "2026-10-07",
+   "for": [
+    "SR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SSD",
+   "checked": "2026-10-07",
+   "for": [
+    "SS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/STP",
+   "checked": "2026-10-07",
+   "for": [
+    "ST"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SLV",
+   "checked": "2026-10-07",
+   "for": [
+    "SV"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/SYR",
+   "checked": "2026-10-07",
+   "for": [
+    "SY"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/SWZ",
+   "checked": "2026-10-05",
+   "for": [
+    "SZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TCD",
+   "checked": "2026-10-07",
+   "for": [
+    "TD"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/THA",
+   "checked": "2026-10-07",
+   "for": [
+    "TH"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TJK",
+   "checked": "2026-10-07",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TLS",
+   "checked": "2026-10-07",
+   "for": [
+    "TL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TKM",
+   "checked": "2026-10-07",
+   "for": [
+    "TM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TUN",
+   "checked": "2026-10-07",
+   "for": [
+    "TN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TON",
+   "checked": "2026-10-07",
+   "for": [
+    "TO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TUR",
+   "checked": "2026-10-07",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://evisa.sl/Visa.WebApi/visa/TTO",
+   "checked": "2026-10-05",
+   "for": [
+    "TT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TUV",
+   "checked": "2026-10-07",
+   "for": [
+    "TV"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TWN",
+   "checked": "2026-10-07",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/TZA",
+   "checked": "2026-10-07",
+   "for": [
+    "TZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/UKR",
+   "checked": "2026-10-07",
+   "for": [
+    "UA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/UGA",
+   "checked": "2026-10-07",
+   "for": [
+    "UG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/USA",
+   "checked": "2026-10-07",
+   "for": [
+    "US"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/URY",
+   "checked": "2026-10-07",
+   "for": [
+    "UY"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/UZB",
+   "checked": "2026-10-07",
+   "for": [
+    "UZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/VAT",
+   "checked": "2026-10-07",
+   "for": [
+    "VA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/VCT",
+   "checked": "2026-10-07",
+   "for": [
+    "VC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/VEN",
+   "checked": "2026-10-07",
+   "for": [
+    "VE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/VNM",
+   "checked": "2026-10-07",
+   "for": [
+    "VN"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/VUT",
+   "checked": "2026-10-07",
+   "for": [
+    "VU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/WSM",
+   "checked": "2026-10-07",
+   "for": [
+    "WS"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/UNK",
+   "checked": "2026-10-07",
+   "for": [
+    "XK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "Sierra Leone eVisa",
+    "fee": "80 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/YEM",
+   "checked": "2026-10-07",
+   "for": [
+    "YE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ZAF",
+   "checked": "2026-10-07",
+   "for": [
+    "ZA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ZMB",
+   "checked": "2026-10-07",
+   "for": [
+    "ZM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "days": 30,
+   "visa": {
+    "name": "eVisa for African Union nationals",
+    "fee": "25 USD",
+    "apply": "https://www.evisa.sl/"
+   },
+   "url": "https://evisa.sl/Visa.WebApi/visa/ZWE",
+   "checked": "2026-10-07",
+   "for": [
+    "ZW"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after you arrive.",
+   "url": "https://www.evisa.sl/#/faq"
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Sierra Leone Health Declaration Form",
+   "text": "Not more than 72 hours before travel. Do it on the official site.",
+   "url": "https://poep.npha.gov.sl/"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.gov.uk/foreign-travel-advice/sierra-leone/entry-requirements"
+ }
+}

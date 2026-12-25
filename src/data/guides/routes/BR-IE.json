@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a visa before travelling. The officer at the airport can let you in for up to 90 days and may ask for a return ticket, proof of money and where you will stay. Ireland is not in the Schengen area.",
+      "url": "https://www.eurodicas.com.br/visto-de-estudante-para-irlanda/?trail_id=54002"
+    },
+    "paths": [
+      {
+        "name": "Critical Skills permit",
+        "who": "Graduates in jobs Ireland is short of",
+        "text": "The job must pay at least €40,904 a year with a relevant degree, or €68,911 without one. Recent graduates can qualify from €36,848. These figures are reviewed every year.",
+        "url": "https://maples.com/knowledge/irish-immigration-2026-key-changes-for-employers"
+      },
+      {
+        "name": "General Employment Permit",
+        "who": "People with a job offer in most other fields",
+        "text": "The job usually has to pay at least €36,605 a year. Some sectors, such as care work and meat processing, have a lower minimum of €32,691.",
+        "url": "https://maples.com/knowledge/irish-immigration-2026-key-changes-for-employers"
+      },
+      {
+        "name": "Company transfer permit",
+        "who": "Senior or key staff moving within a company",
+        "text": "The minimum pay is €49,523 a year. Trainees need €36,605.",
+        "url": "https://maples.com/knowledge/irish-immigration-2026-key-changes-for-employers"
+      },
+      {
+        "name": "Student permission (Stamp 2)",
+        "who": "Students on an approved course of 25 weeks or more",
+        "text": "For a course of up to 8 months, show €833 a month. For a longer one, show €10,000. You can work 20 hours a week, or 40 in the main holidays.",
+        "url": "https://www.eurodicas.com.br/visto-de-estudante-para-irlanda/?trail_id=54002"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your salary offer against the minimum",
+      "text": "The permit figures went up in March 2026 and another rise is expected in January 2027, so confirm the amount for the date you apply.",
+      "url": "https://maples.com/knowledge/irish-immigration-2026-key-changes-for-employers"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Students: choose an approved course",
+      "text": "The course must be on the government’s ILEP list and last at least 25 weeks.",
+      "url": "https://www.eurodicas.com.br/visto-de-estudante-para-irlanda/?trail_id=54002"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Print your papers for the airport",
+      "text": "Carry your school letter, proof of money, address, insurance and return ticket. The officer decides on the spot.",
+      "url": "https://www.eurodicas.com.br/visto-de-estudante-para-irlanda/?trail_id=54002"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register your immigration permission",
+      "text": "Do it within 90 days of arriving. It starts online and costs €300.",
+      "url": "https://www.eurodicas.com.br/visto-de-estudante-para-irlanda/?trail_id=54002"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your PPS number",
+      "text": "You need it for work and public services. Apply online with your passport, a job offer or other reason, and proof of address from the last 3 months.",
+      "url": "https://www.gov.ie/en/department-of-social-protection/services/get-a-personal-public-service-pps-number"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your rental agreement and photos in order",
+      "text": "Record the state of the home when you move in. There is no fixed deadline for landlords to return a deposit, so proof matters.",
+      "url": "https://settle.ie/guides/renting-in-ireland/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply for an Irish driving licence",
+      "text": "Once Ireland is your home you cannot rely on your CNH, so ask the licence service what tests you need.",
+      "url": "https://www.ndls.ie/holders-of-foreign-licences.html",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew before your permission runs out",
+      "text": "Student permission usually lasts 8 months. You can file the renewal up to 12 weeks before it ends.",
+      "url": "https://www.eurodicas.com.br/visto-de-estudante-para-irlanda/?trail_id=54002"
+    }
+  ]
+}

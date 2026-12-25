@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Tigray, Amhara and Gambela, many border areas and parts of Oromia. Fighting can close roads and flights.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia"
+    },
+    {
+      "topic": "Crime",
+      "text": "Mugging is rising in Addis Ababa, and theft is common near the airport. Robbers have used knives around Meskel Square and Entoto.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal, with 1 to 15 years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a foreign licence for only about two weeks. After that you need an Ethiopian one.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Most things are paid in cash. Cards and cash machines often fail outside cities. Keep your exchange receipts so you can change money back.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no national minimum wage, so agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/ethiopia"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 48 hours a week. Extra hours pay at least 50% more. You get 16 working days of holiday in the first year.",
+      "url": "https://www.playroll.com/global-hiring-guides/ethiopia"
+    },
+    {
+      "topic": "Income tax and pension",
+      "text": "Tax goes from 0% on the first 2,000 birr a month up to 35%. You also pay 7% of your salary for your pension.",
+      "url": "https://www.playroll.com/global-hiring-guides/ethiopia"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year. Expect a deposit of one to three months.",
+      "url": "https://expatexchange.com/article/18285/Renting-in-Ethiopia-How-to-Rent-a-Home-in-Ethiopia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Addis Ababa",
+        "studio": null,
+        "one": 114500,
+        "three": 335200,
+        "pay": null
+      }
+    ],
+    "food": 33500,
+    "utilities": 66700,
+    "transport": 3443,
+    "transport_label": "Addis Ababa transit pass",
+    "per_usd": 161,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about ETB 64,200 and three about ETB 125,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Addis Ababa prices and exchange rate, December 2026",
+        "url": "https://citycost.org/addis-ababa/"
+      }
+    ]
+  }
+}

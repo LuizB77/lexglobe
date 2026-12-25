@@ -1,0 +1,326 @@
+{
+ "rules": [
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://mfa.gov.by/en/visa/freemove/europe/",
+   "checked": "2026-10-03",
+   "for": [
+    "AD",
+    "AT",
+    "BA",
+    "BE",
+    "BG",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IS",
+    "IT",
+    "LI",
+    "LU",
+    "MC",
+    "MK",
+    "MT",
+    "NL",
+    "NO",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "SM",
+    "VA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-03",
+   "for": [
+    "AE",
+    "AR",
+    "BR",
+    "CO",
+    "IL",
+    "MN",
+    "NI",
+    "VE"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "visa": {
+    "name": "Short-term visa (C)",
+    "fee": "60 EUR"
+   },
+   "url": "https://mfa.gov.by/en/visa/oformlenie/",
+   "checked": "2026-10-08",
+   "for": [
+    "AF",
+    "AO",
+    "BD",
+    "BF",
+    "BI",
+    "BJ",
+    "BN",
+    "BS",
+    "BT",
+    "BW",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "CR",
+    "CV",
+    "DJ",
+    "DO",
+    "DZ",
+    "ER",
+    "ET",
+    "FJ",
+    "GA",
+    "GD",
+    "GH",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "GY",
+    "HN",
+    "IQ",
+    "JM",
+    "KE",
+    "KH",
+    "KI",
+    "KM",
+    "KP",
+    "LC",
+    "LK",
+    "LR",
+    "LS",
+    "LY",
+    "MA",
+    "MG",
+    "MH",
+    "ML",
+    "MR",
+    "MU",
+    "MV",
+    "MW",
+    "MZ",
+    "NE",
+    "NG",
+    "NP",
+    "NR",
+    "PG",
+    "PH",
+    "PS",
+    "PW",
+    "RW",
+    "SB",
+    "SD",
+    "SL",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UG",
+    "YE",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Belarus's Foreign Ministry says citizens of 76 countries can enter Belarus for up to 30 days, entering and leaving only through the border checkpoints at Minsk National Airport and the airports of Brest, Gomel, Grodno, Mogilev and Vitebsk.",
+   "url": "https://mfa.gov.by/kcfinder/upload/files/GKU/21.10.17_List_countries_eng.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "AG",
+    "AU",
+    "BB",
+    "BH",
+    "CA",
+    "CL",
+    "DM",
+    "FM",
+    "ID",
+    "JP",
+    "KR",
+    "KW",
+    "MX",
+    "MY",
+    "NZ",
+    "PA",
+    "PE",
+    "SA",
+    "SC",
+    "SG",
+    "SV",
+    "UY",
+    "VC",
+    "VU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-03",
+   "for": [
+    "AL",
+    "CN",
+    "CU",
+    "HK",
+    "KN",
+    "LA",
+    "ME",
+    "MM",
+    "MO",
+    "OM",
+    "QA",
+    "RS",
+    "TR",
+    "VN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "Belarus's law on the legal status of foreigners (Art. 39) says a foreigner's temporary stay is set by the validity of the visa issued and may not exceed ninety days in a calendar year, unless that Law, other legislative acts or Belarus's international treaties provide otherwise.",
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-03",
+   "for": [
+    "AM",
+    "AZ",
+    "GE",
+    "KG",
+    "KZ",
+    "MD",
+    "TJ",
+    "UA",
+    "UZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "E-visa (single entry, issued for up to 30 days)",
+    "fee": "60 EUR",
+    "apply": "https://e-pasluga.by/en_US/services/visas-and-travel/30401e-visa-issuance"
+   },
+   "url": "https://mfa.gov.by/kcfinder/upload/images/GKU/2025_evisa_eng.jpg",
+   "checked": "2026-10-03",
+   "for": [
+    "BO",
+    "PY",
+    "US"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "note": "Belarus's law on the legal status of foreigners (Art. 39) says a foreigner's temporary stay is set by the validity of the visa issued and may not exceed ninety days in a calendar year, unless that Law, other legislative acts or Belarus's international treaties provide otherwise.",
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-09",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "For visa-free entry through Belarus's airports, the Foreign Ministry says citizens of Egypt, Gambia, Haiti, India, Iran, Jordan, Lebanon, Namibia, Pakistan, Samoa, South Africa and Vietnam must also have a valid multiple-entry visa of an EU member state or the Schengen zone, with a mark in the passport showing they crossed its border, and tickets confirming departure from those Belarusian airports within 30 days of entry.",
+   "visa": {
+    "name": "Short-term visa (C)",
+    "fee": "60 EUR"
+   },
+   "url": "https://mfa.gov.by/kcfinder/upload/files/GKU/21.10.17_List_countries_eng.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "EG",
+    "GM",
+    "HT",
+    "IN",
+    "IR",
+    "JO",
+    "LB",
+    "NA",
+    "PK",
+    "WS",
+    "ZA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Belarus's Foreign Ministry says citizens of 38 European states may enter without a visa through all international road and rail border crossings, with any valid travel document, and may stay up to 30 days from the date of entry, extended to 90 days for citizens of Poland, Lithuania and Latvia (including holders of Latvia's non-citizen status).",
+   "url": "https://mfa.gov.by/en/visa/freemove/europe/",
+   "checked": "2026-10-03",
+   "for": [
+    "LT",
+    "LV",
+    "PL"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-03",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://mfa.gov.by/en/visa/freemove/general/",
+   "checked": "2026-10-03",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 3 months after the day you leave.",
+   "url": "https://gpk.gov.by/en/border-crossing/"
+  },
+  {
+   "title": "Proof of money",
+   "text": "You may have to show that you can pay for your stay.",
+   "url": "https://gpk.gov.by/en/border-crossing/"
+  },
+  {
+   "title": "Travel insurance",
+   "text": "You must have travel insurance.",
+   "url": "https://mfa.gov.by/en/visa/freemove/airport/"
+  }
+ ]
+}

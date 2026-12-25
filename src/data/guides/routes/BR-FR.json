@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit France and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Employee visa",
+        "who": "People hired by a company in France",
+        "text": "The employer first gets a work authorisation online. You then apply at the French consulate in Brazil with it attached. The permit only covers that employer and place of work.",
+        "url": "https://www.skema.edu/br/news/como-trabalhar-na-franca-o-guia-para-brasileiros",
+        "brazilOnly": true
+      },
+      {
+        "name": "Talent permit for qualified employees",
+        "who": "Graduates and staff of innovative companies",
+        "text": "In 2026 the job must pay at least €39,582 a year. The permit can last up to 4 years, and your partner can work.",
+        "url": "https://gpa.net/blogs/emea-1/france-smic-increase-impacts-2026-talent-passport-salary-thresholds"
+      },
+      {
+        "name": "Talent permit with EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "You need a contract of a year or more, a 3-year degree or 5 years of experience, and pay of at least €59,373 a year.",
+        "url": "https://france-visas.gouv.fr/en/talents-internationaux-et-attractivite-economique"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted in France",
+        "text": "You can work up to 964 hours a year without a separate permit. Going over the limit can cost you the renewal.",
+        "url": "https://www.skema.edu/br/news/como-trabalhar-na-franca-o-guia-para-brasileiros"
+      },
+      {
+        "name": "Talent permit for founders",
+        "who": "People starting or buying a business",
+        "text": "You need to invest at least €30,000 and have a master’s degree or 5 years of experience.",
+        "url": "https://france-visas.gouv.fr/en/talents-internationaux-et-attractivite-economique"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Let the employer go first",
+      "text": "For a job, the French company requests the work authorisation before you apply for the visa. Ask for a copy, because the consulate needs it.",
+      "url": "https://www.skema.edu/br/news/como-trabalhar-na-franca-o-guia-para-brasileiros"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring your birth certificate",
+      "text": "You need one that shows your parents, plus your passport, to register with the French health system.",
+      "url": "https://www.cleiss.fr/particuliers/venir/travailler"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Take your physical CNH",
+      "text": "A digital licence cannot be exchanged, and an expired one is refused. Renew it in Brazil before you go if it is close to its date.",
+      "url": "https://www.diplomatie.gouv.fr/files/files/liste-reciprocite-hors-ue-et-eee-au-1er-mai-2026.pdf",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Validate your visa online",
+      "text": "If your visa doubles as a residence permit (VLS-TS), validate it within 3 months of arriving.",
+      "url": "https://www.skema.edu/br/news/como-trabalhar-na-franca-o-guia-para-brasileiros"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your Talent card",
+      "text": "If you were given a Talent visa for a multi-year card, request the card within 2 months of arriving.",
+      "url": "https://france-visas.gouv.fr/en/talents-internationaux-et-attractivite-economique"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register with the health system (CPAM)",
+      "text": "Do it as soon as you start work, or after 3 months of residence if you do not work.",
+      "url": "https://www.cleiss.fr/particuliers/venir/travailler"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Exchange your CNH",
+      "text": "Apply online within a year of your first permit. It costs €40, and you need an official translation of the licence.",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460?lang=fr",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "File your first tax return",
+      "text": "Returns are filed in spring. In 2026 the paper deadline was May 19, and the online dates depended on where you live.",
+      "url": "https://www.integrationfrance.fr/articles/premiere-declaration-impots-france-etranger-2026"
+    }
+  ]
+}

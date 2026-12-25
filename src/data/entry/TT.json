@@ -1,0 +1,468 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://homelandsecurity.gov.tt/wp-content/uploads/2024/09/List-of-Countries-Whose-Citizens-Do-Not-Require-Entry-Visas-for-TT.pdf",
+   "checked": "2026-10-08",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BO",
+    "BT",
+    "BY",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CR",
+    "CV",
+    "DJ",
+    "DO",
+    "DZ",
+    "EC",
+    "EG",
+    "ER",
+    "ET",
+    "FJ",
+    "FM",
+    "GA",
+    "GE",
+    "GN",
+    "GQ",
+    "GT",
+    "GW",
+    "HN",
+    "HT",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JO",
+    "KG",
+    "KH",
+    "KM",
+    "KW",
+    "LA",
+    "LB",
+    "LI",
+    "LK",
+    "LR",
+    "LY",
+    "MA",
+    "MC",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MX",
+    "MZ",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RW",
+    "SA",
+    "SD",
+    "SM",
+    "SN",
+    "SO",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "YE",
+    "ZA"
+   ]
+  },
+  {
+   "need": "freedom-of-movement",
+   "days": 180,
+   "url": "https://foreign.gov.tt/services/csme/",
+   "checked": "2026-10-06",
+   "for": [
+    "AG",
+    "BB",
+    "BS",
+    "BZ",
+    "DM",
+    "GD",
+    "GY",
+    "JM",
+    "KN",
+    "LC",
+    "SR",
+    "VC"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22015A0703(08)",
+   "checked": "2026-10-03",
+   "for": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/americas/trinidad-and-tobago",
+   "checked": "2026-10-03",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "note": "Bosnia and Herzegovina's Foreign Ministry says no visa is required for BH citizens with regular, biometric or service/official passports, for up to 30 days.",
+   "url": "https://www.mvp.gov.ba/en/vize",
+   "checked": "2026-10-10",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://homelandsecurity.gov.tt/wp-content/uploads/2024/09/List-of-Countries-Whose-Citizens-Do-Not-Require-Entry-Visas-for-TT.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "BD",
+    "BN",
+    "BW",
+    "GH",
+    "GM",
+    "HK",
+    "KE",
+    "KI",
+    "LS",
+    "MU",
+    "MV",
+    "MW",
+    "MY",
+    "NA",
+    "NR",
+    "PK",
+    "SB",
+    "SC",
+    "SG",
+    "SL",
+    "SZ",
+    "TO",
+    "TV",
+    "VU",
+    "WS",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/embassy-brasilia-brazil/faq-embassy-brasila-brazil/",
+   "checked": "2026-10-13",
+   "for": [
+    "BR"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "Canada's travel advice says you must show a return or onward ticket and proof of sufficient funds to cover your stay.",
+   "url": "https://travel.gc.ca/destinations/trinidad-and-tobago",
+   "checked": "2026-10-03",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://foreign.gov.tt/missions-consuls/tt-missions-abroad/diplomatic-missions/embassy-beijing-china/faq-embassy-beijing-china/",
+   "checked": "2026-10-03",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-03",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Visa application instructions published by Trinidad and Tobago's Ministry of Foreign and CARICOM Affairs, for persons from countries whose citizens require a visa, name Cuba among the nationals whose applications must be submitted four weeks before departure.",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://foreign.gov.tt/documents/1830/Visa_application_instructions_amended.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CU"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The UK government says British visitors can get their 90-day visit extended by applying to the passport and immigration department.",
+   "url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/entry-requirements",
+   "checked": "2026-10-03",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/trinidad-and-tobago/",
+   "checked": "2026-10-13",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_253.html",
+   "checked": "2026-10-07",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Visa application instructions published by Trinidad and Tobago's Ministry of Foreign and CARICOM Affairs, for persons from countries whose citizens require a visa, name North Korea among the nationals whose applications must be submitted four weeks before departure.",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://foreign.gov.tt/documents/1830/Visa_application_instructions_amended.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "KP"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "note": "The Korea–Trinidad and Tobago exchange of notes says nationals of either country holding a valid passport may enter the other without a visa for a stay not exceeding 90 days, provided the intended stay is not for profit-making or paid activity.",
+   "url": "https://www.law.go.kr/LSW/trtyInfoP.do?trtySeq=1300",
+   "checked": "2026-10-07",
+   "for": [
+    "KR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/trinidad-and-tobago",
+   "checked": "2026-10-03",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 30,
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-07",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Visa application instructions published by Trinidad and Tobago's Ministry of Foreign and CARICOM Affairs, for persons from countries whose citizens require a visa, name The Republic of China (Taiwan) among the nationals whose applications must be submitted four weeks before departure.",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://foreign.gov.tt/documents/1830/Visa_application_instructions_amended.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-free",
+   "days": 90,
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/TrinidadandTobago.html",
+   "checked": "2026-10-15",
+   "for": [
+    "US"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://foreign.gov.tt/documents/1830/Visa_application_instructions_amended.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "VE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Visa application instructions published by Trinidad and Tobago's Ministry of Foreign and CARICOM Affairs, for persons from countries whose citizens require a visa, name Vietnam among the nationals whose applications must be submitted four weeks before departure.",
+   "visa": {
+    "name": "eVisa (multiple entry)",
+    "fee": "800 TTD",
+    "apply": "https://evisa.ttservices.online/tt-evisa-entitlement-online-ui/"
+   },
+   "url": "https://foreign.gov.tt/documents/1830/Visa_application_instructions_amended.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "VN"
+   ]
+  },
+  {
+   "need": "unconfirmed",
+   "url": "https://homelandsecurity.gov.tt/wp-content/uploads/2024/09/List-of-Countries-Whose-Citizens-Do-Not-Require-Entry-Visas-for-TT.pdf",
+   "checked": "2026-10-06",
+   "for": [
+    "XK"
+   ]
+  }
+ ],
+ "forms": [
+  {
+   "title": "Fill in the Online Arrival/Departure Card",
+   "text": "Within 72 hours before arrival. Do it on the official site.",
+   "url": "https://travel.gov.tt/en"
+  }
+ ]
+}

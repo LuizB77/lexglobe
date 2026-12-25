@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can stay for up to 180 days a year without a visa. Your passport should be valid for 6 months.",
+      "url": "https://entrybrief.com/br-passport/am/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People hired by an employer in Armenia",
+        "text": "You need an online permission to work and a work entry visa before you ask for residence.",
+        "url": "https://schneider-group.com/en/news/countries/armenia-amends-law-on-foreigners-key-changes-effective-1-november-2026/"
+      },
+      {
+        "name": "Study residence",
+        "who": "Students",
+        "text": "Temporary residence lasts up to 1 year and costs 150,000 drams.",
+        "url": "https://jam-news.net/foreigners-face-higher-costs-and-stricter-requirements-to-obtain-residency-in-armenia/"
+      },
+      {
+        "name": "Business owner",
+        "who": "People who own a business there",
+        "text": "You must show at least 1 million drams in the bank.",
+        "url": "https://jam-news.net/foreigners-face-higher-costs-and-stricter-requirements-to-obtain-residency-in-armenia/"
+      },
+      {
+        "name": "Family or Armenian roots",
+        "who": "Family of Armenians, or people of Armenian origin",
+        "text": "Both are reasons to ask for residence.",
+        "url": "https://jam-news.net/foreigners-face-higher-costs-and-stricter-requirements-to-obtain-residency-in-armenia/"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People with at least 3 years of residence and a valid reason",
+        "text": "It lasts 5 years and costs 250,000 drams.",
+        "url": "https://jam-news.net/foreigners-face-higher-costs-and-stricter-requirements-to-obtain-residency-in-armenia/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Going to work? Do not enter as a visitor",
+      "text": "Residence can be refused if you came without a visa and had no work permission first.",
+      "url": "https://schneider-group.com/en/news/countries/armenia-amends-law-on-foreigners-key-changes-effective-1-november-2026/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get the work entry visa",
+      "text": "It lasts up to 120 days and cannot be extended. You can get it only once a year.",
+      "url": "https://www.ey.com/en_am/technical/tax-and-law-alerts/amendments-to-the-ra-law-on-foreigners"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "Aim for at least 6 months left on it.",
+      "url": "https://entrybrief.com/br-passport/am/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Use a taxi app",
+      "text": "The GG app is safer than stopping a taxi in the street.",
+      "url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for residence online",
+      "text": "The answer should come within 30 days.",
+      "url": "https://jam-news.net/foreigners-face-higher-costs-and-stricter-requirements-to-obtain-residency-in-armenia/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year, and the deposit is usually 1 month. Take photos of the home before you move in.",
+      "url": "https://www.expatexchange.com/ctryguide/18250/366/Armenia/Renting-in-Armenia-How-to-Rent-a-Home-in-Armenia"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "If you lose your job",
+      "text": "You have 15 working days to find a new contract.",
+      "url": "https://schneider-group.com/en/news/countries/armenia-amends-law-on-foreigners-key-changes-effective-1-november-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply again each time",
+      "text": "Residence is no longer extended. You send a new request when it ends.",
+      "url": "https://www.ey.com/en_am/technical/tax-and-law-alerts/amendments-to-the-ra-law-on-foreigners"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Report long trips",
+      "text": "If you are away for 183 days or more, you must report it within 10 days.",
+      "url": "https://schneider-group.com/en/news/countries/armenia-amends-law-on-foreigners-key-changes-effective-1-november-2026/"
+    }
+  ]
+}

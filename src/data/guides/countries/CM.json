@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Terrorist attacks are very likely, above all in the Far North. Avoid walking alone or at night in the cities, and book taxis in advance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/safety-and-security"
+    },
+    {
+      "topic": "Areas to avoid",
+      "text": "The UK advises against all travel to the North-West, most of the South-West and Far North, and near several borders.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon"
+    },
+    {
+      "topic": "ID",
+      "text": "Always carry your residence permit, or a certified copy of your passport and visa. Police can hold you without it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/safety-and-security"
+    },
+    {
+      "topic": "Laws",
+      "text": "Same-sex activity and camouflage clothes are illegal. Do not photograph government buildings, airports or ports.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide gives two numbers, 43,969 and 60,000 francs a month. Ask the labour office which one applies to your job.",
+      "url": "https://www.playroll.com/global-hiring-guides/cameroon"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 20% more. You get 18 working days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/cameroon"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year. The deposit is usually one to three months of rent. Power, water and internet are extra.",
+      "url": "https://expatexchange.com/article/18270/Renting-in-Cameroon-How-to-Rent-a-Home-in-Cameroon"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Yaoundé",
+        "studio": null,
+        "one": 83900,
+        "three": 232000,
+        "pay": null
+      }
+    ],
+    "food": 158000,
+    "utilities": 82500,
+    "transport": 9990,
+    "transport_label": "Yaoundé transit pass",
+    "per_usd": 613,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about FCFA 61,000 and three about FCFA 122,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Yaoundé prices and exchange rate, December 2026",
+        "url": "https://citycost.org/yaounde/"
+      }
+    ]
+  }
+}

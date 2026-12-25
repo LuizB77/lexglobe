@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 120 days without a visa.",
+      "url": "https://entrybrief.com/br-passport/vu/"
+    },
+    "paths": [
+      {
+        "name": "Residence for a job",
+        "who": "People with a job of at least 12 months",
+        "text": "You also need a work permit, which lasts one year. The residence visa costs 57,600 vatu a year, and the permit costs extra.",
+        "url": "https://visaatlas.org/visas/vanuatu/employee-residence-visa"
+      },
+      {
+        "name": "Self-funded residence",
+        "who": "People with a steady income",
+        "text": "A bank in Vanuatu must confirm that you get 250,000 vatu a month, or 500,000 with a partner. You cannot include children.",
+        "url": "https://visaatlas.org/visas/vanuatu/self-funded-resident-visa"
+      },
+      {
+        "name": "Residence for investors",
+        "who": "People with an approved business",
+        "text": "You need approval from the investment agency and a business licence.",
+        "url": "https://visaatlas.org/visas/vanuatu/investor-residence-visa"
+      },
+      {
+        "name": "Residence for partners and children",
+        "who": "Family of Vanuatu citizens",
+        "text": "You need proof that you are the partner or child of a citizen.",
+        "url": "https://visaatlas.org/visas/vanuatu/partner-child-residence"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/vanuatu/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need police and medical papers, photos and your work contract.",
+      "url": "https://visaatlas.org/visas/vanuatu/employee-residence-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Save for the immigration bond",
+      "text": "Each person must leave a sum equal to a flight out.",
+      "url": "https://visaatlas.org/visas/vanuatu/employee-residence-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Be careful with bought passports",
+      "text": "Vanuatu sells citizenship, but its passport no longer gives visa-free travel to Europe's Schengen area.",
+      "url": "https://visaatlas.org/visas/vanuatu/citizenship-by-investment-dsp"
+    },
+    {
+      "stage": "On arrival",
+      "title": "See homes in person",
+      "text": "Check the air conditioning, the water and the internet. Many homes are found by word of mouth.",
+      "url": "https://www.jarniascyril.com/expatriation/vanuatu-expat-installation-guide/find-housing-vanuatu-tips-tricks/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Do it for anything that may be banned or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/vanuatu/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Prepare for cyclones",
+      "text": "The season goes from November to April, and the power can go out.",
+      "url": "https://www.jarniascyril.com/expatriation/vanuatu-expat-installation-guide/find-housing-vanuatu-tips-tricks/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Serious cases go to Australia or New Zealand. Call 115 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/vanuatu/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask about your file after 21 working days",
+      "text": "That is when the office accepts questions about a visa request.",
+      "url": "https://visaatlas.org/visas/vanuatu/employee-residence-visa"
+    }
+  ]
+}

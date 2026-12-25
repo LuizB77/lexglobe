@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage has been €2,233.61 a month before tax since July 2026. The normal week is 38 hours.",
+      "url": "https://employsome.com/blog/minimum-wage-belgium/"
+    },
+    {
+      "topic": "Holidays",
+      "text": "With a five-day week you get 20 working days of holiday a year, plus 10 public holidays.",
+      "url": "https://employsome.com/blog/minimum-wage-belgium/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "In Brussels the deposit is at most 2 months' rent. The standard lease is 9 years, but you can leave with 3 months' notice. In the first 3 years you also pay 1 to 3 months' rent.",
+      "url": "https://www.brusselstimes.com/2240888/what-to-know-while-renting-in-brussels-leases-deposits-and-local-rules"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay tax on income from anywhere in the world. Rates go from 25% to 50%, and part of your income is tax free.",
+      "url": "https://www.expatica.com/be/finance/taxes/expat-tax-incentives-belgium-103422/"
+    },
+    {
+      "topic": "Health care",
+      "text": "Health insurance is compulsory for everyone who lives in Belgium.",
+      "url": "https://housinganywhere.com/Belgium/moving-to-belgium"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can drive on a foreign licence for up to 185 days after registering. Only licences from certain countries can be exchanged, so ask your town hall whether Brazil is one of them.",
+      "url": "https://www.brussels.be/non-european-driving-licence-exchange"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Brussels",
+        "studio": null,
+        "one": 1118,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Antwerp",
+        "studio": null,
+        "one": 886,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Bruges",
+        "studio": null,
+        "one": 825,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Liège",
+        "studio": null,
+        "one": 767,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Charleroi",
+        "studio": null,
+        "one": 667,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 320,
+    "utilities": 210,
+    "transport": null,
+    "transport_label": "Monthly pass",
+    "per_usd": 0.934,
+    "note": "Rents are for a one-bedroom flat in the city centre, in August 2025. In November 2026, studios in Brussels were advertised at about €750. Food and utilities are middle estimates for one person.",
+    "sources": [
+      {
+        "what": "Rents, food and utilities, August 2025",
+        "url": "https://www.expatica.com/be/about/basics/cost-of-living-in-belgium-how-much-do-you-need-1085097/"
+      },
+      {
+        "what": "Brussels rents, November 2026",
+        "url": "https://investropa.com/blogs/news/brussels-rents"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

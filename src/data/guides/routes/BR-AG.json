@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit without a visa. One guide says for up to 180 days. You need a return or onward ticket, so check your allowed days at the border.",
+      "url": "https://entrybrief.com/br-passport/ag/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer",
+        "text": "Your employer must show it looked for local workers first. The permit lasts up to one year, can be renewed, and is tied to that employer.",
+        "url": "https://visaatlas.org/visas/antigua-and-barbuda/work-permit"
+      },
+      {
+        "name": "Digital nomad residence",
+        "who": "Remote workers who earn US$50,000 a year or more",
+        "text": "It lasts up to two years. The fee is US$1,500 for one person or US$3,000 for a family.",
+        "url": "https://www.riotimesonline.com/caribbean-digital-nomad-visas-in-2026-island-by-island-perks-drawbacks-and-whats-changing/"
+      },
+      {
+        "name": "Citizenship by investment",
+        "who": "People who can give US$230,000 or more",
+        "text": "You do not get the money back, and there are extra fees. New requests end on January 31, 2029.",
+        "url": "https://visaatlas.org/visas/antigua-and-barbuda/cbi-national-development-fund"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the arrival form online",
+      "text": "It is optional but makes entry faster. Use ArriveAntigua.com on your phone in the last 72 hours before you travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect papers for your work permit",
+      "text": "You need your passport, photo, work history and proof of your skills.",
+      "url": "https://visaatlas.org/visas/antigua-and-barbuda/work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Agree on the taxi price first",
+      "text": "Taxis have no meter. Prices depend on the area.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Wait for your permit before you work",
+      "text": "You also need an immigration stamp that lets you stay.",
+      "url": "https://visaatlas.org/visas/antigua-and-barbuda/work-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a local driving licence",
+      "text": "You need a temporary one. Your car hire company or the police station can help.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Care is expensive, and serious cases may need to leave the island. Call 911 or 999 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask before your stay ends",
+      "text": "To stay longer, you must ask the immigration office and pay. Staying too long is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/entry-requirements"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 the UK advises against all but essential travel to Cuba. Robbery and bag snatching happen, mainly in Havana.",
+      "url": "https://gov.uk/foreign-travel-advice/cuba/safety-and-security"
+    },
+    {
+      "topic": "Power and fuel",
+      "text": "The whole country lost power several times in July 2026, and fuel is short. Expect long cuts.",
+      "url": "https://www.aljazeera.com/amp/news/2026/7/14/cubas-power-grid-collapses-again-triggering-third-blackout-in-10-days"
+    },
+    {
+      "topic": "Money",
+      "text": "Visa and Mastercard do not work. Bring enough cash for your whole stay, and only change money at official Cadeca offices.",
+      "url": "https://gov.uk/foreign-travel-advice/cuba/safety-and-security"
+    },
+    {
+      "topic": "Photos and drugs",
+      "text": "Do not photograph military areas, because you can go to prison. Drug penalties are severe.",
+      "url": "https://gov.uk/foreign-travel-advice/cuba/safety-and-security"
+    },
+    {
+      "topic": "Working hours",
+      "text": "Under the 2026 labour law, the normal week is 40 to 44 hours.",
+      "url": "https://finiquitojusto.com/derechos-laborales/jornada-de-trabajo-en-cuba/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get one month of paid holiday for every 11 months of work.",
+      "url": "https://finiquitojusto.com/derechos-laborales/derechos-laborales-en-cuba/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "Foreigners can usually rent only from owners with a state licence to host them. Ask to see it before you pay.",
+      "url": "https://www.expatfocus.com/cuba/guide/cuba-finding-property-to-rent"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Havana",
+        "studio": null,
+        "one": 330000,
+        "three": 936000,
+        "pay": null
+      }
+    ],
+    "food": 279000,
+    "utilities": 161000,
+    "transport": 22000,
+    "transport_label": "Havana transit pass",
+    "per_usd": 970,
+    "note": "Prices are in dollars at the source. We used the street rate of 970 pesos, because the source’s rate of 24 is far from it. Use this only as a guide. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Havana prices in dollars, December 2026",
+        "url": "https://citycost.org/havana/"
+      },
+      {
+        "what": "Street exchange rate, December 20, 2026",
+        "url": "https://www.directoriocubano.info/cuba/precio-del-dolar-y-el-euro-hoy-en-cuba-20-de-diciembre-2026/"
+      }
+    ]
+  }
+}

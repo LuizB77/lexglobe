@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit without a visa. One guide says up to 90 days, but the UK says its citizens get one month. Ask Immigration how long you can stay.",
+      "url": "https://entrybrief.com/br-passport/ki/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a full-time job offer",
+        "text": "Your employer must show that no local person can do the job. It costs 150 Australian dollars. The first visa can last one year.",
+        "url": "https://visaatlas.org/visas/kiribati/essential-skills-work-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "People studying for more than three months",
+        "text": "It costs 150 Australian dollars and usually covers the school year you paid for. It gives no general right to work.",
+        "url": "https://visaatlas.org/visas/kiribati/student-visa"
+      },
+      {
+        "name": "Investment visa",
+        "who": "People with an approved business",
+        "text": "You need a Foreign Investment Certificate first. The visa lasts up to two years and can be renewed once for two more.",
+        "url": "https://visaatlas.org/visas/kiribati/investment-visa"
+      },
+      {
+        "name": "Residence visa",
+        "who": "People who have lived there for years",
+        "text": "It costs 1,000 Australian dollars. Official sources disagree on whether you need three or seven years. You must speak the local language.",
+        "url": "https://visaatlas.org/visas/kiribati/residence-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need the form, your passport, two recent photos and a signed job offer.",
+      "url": "https://visaatlas.org/visas/kiribati/essential-skills-work-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get a police certificate for long stays",
+      "text": "You need one if you plan to stay for 24 months or more.",
+      "url": "https://visaatlas.org/visas/kiribati/essential-skills-work-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have two blank pages.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pack your medicine",
+      "text": "It is generally not available there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/health"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring cash",
+      "text": "Very few places take cards. The cash machines are on Tarawa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare food, plants and animal products",
+      "text": "The rules are strict.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check that your employer registered you",
+      "text": "New workers must join the KPF savings fund within 14 days. You and your employer each pay 7.5%.",
+      "url": "https://remotepeople.com/countries/kiribati/employer-of-record/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "You must leave the country for anything more than basic care. Call 994 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kiribati/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask before you change jobs",
+      "text": "Your visa is only for the approved employer, job and place.",
+      "url": "https://visaatlas.org/visas/kiribati/essential-skills-work-visa"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa before they travel. A tourist e-visa costs US$50 and gives 28 days. Apply at least 7 days ahead.",
+      "url": "https://entrybrief.com/br-passport/mm/"
+    },
+    "paths": [
+      {
+        "name": "Employment visa",
+        "who": "People hired by a company registered in Myanmar",
+        "text": "You apply at an embassy with a letter from the company. It gives 70 days, and you may be able to extend it.",
+        "url": "https://visaatlas.org/visas/myanmar/employment-visa"
+      },
+      {
+        "name": "Business e-visa",
+        "who": "People invited by a registered company",
+        "text": "It costs US$70 online and gives 70 days. It is for one entry.",
+        "url": "https://visaatlas.org/visas/myanmar/business-evisa"
+      },
+      {
+        "name": "Education visa",
+        "who": "Students and teachers with a place there",
+        "text": "You need a letter from the school. It gives 90 days, and you may be able to extend it.",
+        "url": "https://visaatlas.org/visas/myanmar/education-visa"
+      },
+      {
+        "name": "Social visa",
+        "who": "People with family from Myanmar",
+        "text": "You need marriage or birth records and a letter about the family link. Being family does not guarantee it.",
+        "url": "https://visaatlas.org/visas/myanmar/social-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the safety advice first",
+      "text": "Check if your town is in an area the UK says to avoid.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa before you fly",
+      "text": "You cannot get one on arrival.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Brazil is on the list of countries that need one.",
+      "url": "https://entrybrief.com/br-passport/mm/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare cash, gold and gems",
+      "text": "You must declare US$10,000 or more in cash, and any gold or gems.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address in 24 hours",
+      "text": "You must do this at the township immigration office if you do not stay in a hotel.",
+      "url": "https://remotepeople.com/countries/myanmar/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your work and stay permits",
+      "text": "Your employer asks for the work permit. You need a stay permit within 70 days of arrival. Both last one year.",
+      "url": "https://remotepeople.com/countries/myanmar/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Join social security",
+      "text": "Your registration must be done within 30 days of starting work.",
+      "url": "https://remotepeople.com/countries/myanmar/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know where to get care",
+      "text": "Good care is hard to find outside Yangon and Mandalay, and you often pay cash first. For an ambulance, call 192.",
+      "url": "https://www.gov.uk/foreign-travel-advice/myanmar/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew before your permit ends",
+      "text": "Send your papers at least 30 days before.",
+      "url": "https://remotepeople.com/countries/myanmar/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

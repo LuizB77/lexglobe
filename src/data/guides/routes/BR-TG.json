@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa before you travel. Apply online. There is no visa on arrival now.",
+      "url": "https://visaatlas.org/visas/togo/tourist-and-business-evisa"
+    },
+    "paths": [
+      {
+        "name": "Immigration visa",
+        "who": "People who move for work, study or family",
+        "text": "It costs 65,000 francs and lasts up to 90 days. You must ask for a residence card after you arrive.",
+        "url": "https://visaatlas.org/visas/togo/immigration-visa"
+      },
+      {
+        "name": "Work approval",
+        "who": "People with a job offer in Togo",
+        "text": "Your employer asks the labour office to approve you and your contract. It lasts up to two years and can be renewed once.",
+        "url": "https://remotepeople.com/countries/togo/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "One-year residence card",
+        "who": "People who will stay more than six months",
+        "text": "One official list shows 200,000 francs, but another shows 100,000. It takes about 30 to 45 days.",
+        "url": "https://visaatlas.org/visas/togo/temporary-residence-card"
+      },
+      {
+        "name": "Student residence card",
+        "who": "Students and interns",
+        "text": "It costs 100,000 francs for one year or 250,000 for three years.",
+        "url": "https://visaatlas.org/visas/togo/student-residence-card"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Everyone needs one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 3 months after you leave Togo.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa online",
+      "text": "Do it at least six working days before you arrive. They do not return the fee if they say no.",
+      "url": "https://visaatlas.org/visas/togo/tourist-and-business-evisa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your diplomas, a police record, a medical certificate and French translations.",
+      "url": "https://remotepeople.com/countries/togo/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Fill in the travel form",
+      "text": "Togo asks for an online form when you arrive and when you leave.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a copy of your passport",
+      "text": "Keep it with you when you go out.",
+      "url": "https://www.gov.uk/foreign-travel-advice/togo/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register for your residence card",
+      "text": "One guide says to do it within 30 days of arriving.",
+      "url": "https://remotepeople.com/countries/togo/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Some banks ask for a first deposit of up to 100,000 francs. Keep cash too, because few places take cards.",
+      "url": "https://cyriljarnias.com/expatriation/sinstaller-au-togo-expatrie-guide-complet/guide-installation-expatrie-togo/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your card before it ends",
+      "text": "After at least one renewal, you can ask for a three-year card.",
+      "url": "https://visaatlas.org/visas/togo"
+    }
+  ]
+}

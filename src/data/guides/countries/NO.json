@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal limit is 9 hours a day and 40 a week. Overtime pays at least 40% more. You get 25 working days of holiday a year, and Saturdays count as working days.",
+      "url": "https://www.arbeidstilsynet.no/en/knowyourrights/"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "There is no minimum wage for the whole country. Many sectors have union agreements that set the lowest pay.",
+      "url": "https://www.oslo.kommune.no/english/welcome-to-oslo/work-business/workers-rights-obligations/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 3 months’ rent and never more than 6. It must go into a special bank account that neither side can empty alone. Refuse to pay it in cash.",
+      "url": "https://www.oslo.kommune.no/english/welcome-to-oslo/accommodation/renting-a-home/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You need a tax card before your first pay. Without one, your employer must take 50% of your income.",
+      "url": "https://www.oslo.kommune.no/english/welcome-to-oslo/work-business/workers-rights-obligations/"
+    },
+    {
+      "topic": "Health care",
+      "text": "Every resident has the right to a regular family doctor. Everyone can get emergency care.",
+      "url": "https://www.nyinorge.no/en/arrival/checklist/"
+    },
+    {
+      "topic": "Driving",
+      "text": "Brazil is not on the list of countries whose licences can be exchanged. To keep driving, you have to earn a Norwegian licence like a new driver, although you can skip parts of the course.",
+      "url": "https://www.vegvesen.no/en/driving-licences/driving-licence-holders/driving-licences-in-norway-and-abroad/exchanging-non-eueea-driving-licences/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Oslo",
+        "studio": null,
+        "one": 15260,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Bergen",
+        "studio": null,
+        "one": 11870,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Trondheim",
+        "studio": null,
+        "one": 11850,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Stavanger",
+        "studio": null,
+        "one": 11400,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 4500,
+    "utilities": 3430,
+    "transport": 850,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 9.996,
+    "note": "Rents are 2025 averages for a home with one bedroom and a living room, and new listings can cost more. A central one-bedroom in Oslo was about 18,500 kroner in April 2026. Utilities are for a standard Oslo household with internet.",
+    "sources": [
+      {
+        "what": "Rents by city, 2025 survey",
+        "url": "https://www.lifeinnorway.net/rental-costs-in-norway/"
+      },
+      {
+        "what": "Food and transit passes, 2026",
+        "url": "https://lingu.no/posts/cost-of-living-in-norway-for-immigrants-2026-guide"
+      },
+      {
+        "what": "Oslo utilities and rent, April 2026",
+        "url": "https://expatarrivals.com/europe/norway/cost-living-norway"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

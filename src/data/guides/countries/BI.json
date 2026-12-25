@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to some areas near DR Congo, because of armed groups. The border with Rwanda is closed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi"
+    },
+    {
+      "topic": "Crime",
+      "text": "Muggings, armed car thefts and grenade attacks happen. Avoid large crowds, and do not walk or use public transport after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security"
+    },
+    {
+      "topic": "Money and fuel",
+      "text": "Most places take only cash. Bring clean US dollar notes from after 2006. Fuel is very hard to find.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex activity is illegal and can mean up to two years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The legal minimum is only 160 francs a day in the main cities. It has not changed since 1988, so agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/burundi"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra hours pay at least 35% more. You get about 20 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/burundi"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bujumbura",
+        "studio": null,
+        "one": 1300000,
+        "three": 4000000,
+        "pay": null
+      }
+    ],
+    "food": 881000,
+    "utilities": null,
+    "transport": 89400,
+    "transport_label": "Bujumbura transit pass",
+    "per_usd": 2997,
+    "note": "Rents are for the centre and vary a lot. Outside it, one bedroom costs about BIF 269,000 and three about BIF 794,000. Food was converted from US dollars. Home internet costs about BIF 205,000. We found no price for power and water.",
+    "sources": [
+      {
+        "what": "Bujumbura prices and exchange rate, December 2026",
+        "url": "https://citycost.org/bujumbura/"
+      }
+    ]
+  }
+}

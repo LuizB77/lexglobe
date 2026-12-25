@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need a passport valid for 6 months and a yellow fever certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/el-salvador/"
+    },
+    "paths": [
+      {
+        "name": "Work residence",
+        "who": "People with a job in El Salvador",
+        "text": "The employer usually supports the request, and the labour ministry gives an opinion. It lasts 1 to 2 years.",
+        "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+      },
+      {
+        "name": "Remote work or fixed income",
+        "who": "People with steady income from abroad",
+        "text": "You need about US$1,635 a month, or more with a family. You cannot take a local job.",
+        "url": "https://www.imidaily.com/el-salvador-digital-nomad-visa/"
+      },
+      {
+        "name": "Retirement residence",
+        "who": "People with a pension paid from abroad",
+        "text": "You need about US$1,226 a month.",
+        "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+      },
+      {
+        "name": "Investor or business residence",
+        "who": "People who invest, trade or represent a company",
+        "text": "There are separate categories. Ask the immigration office about the amount.",
+        "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Travellers coming from Brazil need the certificate. It is valid from 10 days after the vaccine.",
+      "url": "https://mundialvistos.com.br/guia_vistos/el-salvador/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your police record",
+      "text": "It must cover the last 2 years and be apostilled. Papers that are not in Spanish need an official translation.",
+      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Count your days across 4 countries",
+      "text": "The 90 days are shared with Guatemala, Honduras and Nicaragua.",
+      "url": "https://mundialvistos.com.br/guia_vistos/el-salvador/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Need more time as a visitor?",
+      "text": "You can ask for up to 90 more days, but only before your stay ends.",
+      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "One big bank asks for a passport or residence card, a local tax number (NIT) and proof of address.",
+      "url": "https://www.riotimesonline.com/moving-to-el-salvador-2026/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your health care",
+      "text": "Use private clinics when you can. Some ask for proof of insurance before treating you.",
+      "url": "https://www.riotimesonline.com/moving-to-el-salvador-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Spend enough time there",
+      "text": "Temporary residents must spend at least 90 days a year in the country.",
+      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew on time",
+      "text": "Ask in the last 30 days before your permit ends.",
+      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent residence",
+      "text": "Most people can ask after 3 years. Pensioners, people with fixed income and spouses of Salvadorans can ask after 1.",
+      "url": "https://www.riotimesonline.com/el-salvador-visa-residency/"
+    }
+  ]
+}

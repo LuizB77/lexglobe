@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 the UK advises against non-essential travel to most of the coast, including Guayaquil, and to the area within 20 km of the Colombian border. Check the latest advice before you book.",
+      "url": "https://www.gov.uk/foreign-travel-advice/ecuador/regional-risks"
+    },
+    {
+      "topic": "Working hours and pay",
+      "text": "The normal week is 40 hours. The minimum wage in 2026 is US$482 a month. Extra hours are paid at 150% or 200%.",
+      "url": "https://www.expatfocus.com/?p=22955"
+    },
+    {
+      "topic": "Extra salaries",
+      "text": "Workers get two extra payments a year: one in December and one in March or April, depending on the region.",
+      "url": "https://www.expatfocus.com/?p=22955"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 15 days a year after your first full year.",
+      "url": "https://www.expatfocus.com/?p=22955"
+    },
+    {
+      "topic": "Social security",
+      "text": "About 9.45% is taken from an employee’s pay for social security.",
+      "url": "https://www.expatfocus.com/?p=22955"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be up to 2 months’ rent. The law sets a minimum lease of 2 years, though many contracts say 1 year. The owner must register the lease with the city.",
+      "url": "https://www.expatfocus.com/ecuador/guide/ecuador-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Quito",
+        "studio": null,
+        "one": 559,
+        "three": 1039,
+        "pay": null
+      }
+    ],
+    "food": 203,
+    "utilities": 61,
+    "transport": 21,
+    "transport_label": "Quito transit pass",
+    "per_usd": 1,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about $350 and three about $572. Ecuador uses the US dollar. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Quito prices, December 2026",
+        "url": "https://citycost.org/quito/"
+      }
+    ]
+  }
+}

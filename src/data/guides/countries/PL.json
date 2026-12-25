@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It rises to 4,950 zloty a month on January 1, 2027, or 32.30 an hour.",
+      "url": "https://arlettipartners.com/poland-minimum-wage-increase-in-2027/"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get 20 days of holiday a year, or 26 once you have 10 years of service.",
+      "url": "https://www.expatfocus.com/poland/guide/poland-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Types of contract",
+      "text": "Some jobs use a civil law contract, called umowa zlecenie. It does not give you paid holiday or sick pay like a normal work contract.",
+      "url": "https://www.expatfocus.com/poland/guide/poland-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Sick pay",
+      "text": "On a work contract, your employer pays 80% of your wage for the first 33 days. After that, social insurance pays.",
+      "url": "https://www.expatfocus.com/poland/guide/poland-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "A deposit of 1 to 2 months’ rent is typical. To leave an open-ended lease you usually give 3 months’ notice.",
+      "url": "https://www.expatfocus.com/poland/guide/poland-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Warsaw",
+        "studio": null,
+        "one": 4300,
+        "three": 7000,
+        "pay": null
+      },
+      {
+        "name": "Kraków",
+        "studio": null,
+        "one": 3700,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Gdańsk",
+        "studio": null,
+        "one": 3550,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "Wrocław",
+        "studio": null,
+        "one": 3500,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 1200,
+    "utilities": 1370,
+    "transport": 110,
+    "transport_label": "Warsaw monthly pass",
+    "per_usd": 4.146,
+    "note": "Rents are for central areas. For Kraków, Gdańsk and Wrocław they are the middle of the range. Utilities are for a standard Warsaw household with internet. Bills for a small flat can be only 350 to 600 zloty.",
+    "sources": [
+      {
+        "what": "Warsaw rents and bills, March 2026",
+        "url": "https://www.expatarrivals.com/node/2143"
+      },
+      {
+        "what": "Other cities, food and passes, 2026",
+        "url": "https://freenance.io/cost-of-living/polish-cities-cost-comparison/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

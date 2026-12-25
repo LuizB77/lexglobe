@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Small thefts happen, above all in Kingstown. Violent crime is rare.",
+      "url": "https://travel.gc.ca/destinations/saint-vincent-the-grenadines"
+    },
+    {
+      "topic": "Camouflage",
+      "text": "It is illegal to bring in or wear camouflage clothes.",
+      "url": "https://travel.gc.ca/destinations/saint-vincent-the-grenadines"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with up to 10 years in prison.",
+      "url": "https://travel.gc.ca/destinations/saint-vincent-the-grenadines"
+    },
+    {
+      "topic": "Volcano",
+      "text": "La Soufrière is active and last erupted in 2021. Follow local orders if you are told to leave.",
+      "url": "https://travel.gc.ca/destinations/saint-vincent-the-grenadines"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It depends on the sector. One guide gives about EC$8.50 an hour for most jobs in 2026.",
+      "url": "https://playroll.com/employer-of-record/st-vincent-and-grenadines"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay 50% more. You get at least 14 working days of holiday after one year.",
+      "url": "https://playroll.com/employer-of-record/st-vincent-and-grenadines"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first EC$25,000 a year is free of tax. Then rates go from 10% to 28%. A higher limit was announced for 2026, so check it.",
+      "url": "https://remotepeople.com/countries/saint-vincent-and-the-grenadines/employer-of-record/payroll-tax/"
+    },
+    {
+      "topic": "Renting",
+      "text": "The deposit is usually one month. The law does not require a written contract, so ask for one.",
+      "url": "https://www.globalpropertyguide.com/Caribbean/St-Vincent-and-Grenadines/Landlord-and-Tenant"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kingstown",
+        "studio": null,
+        "one": 776,
+        "three": 1476,
+        "pay": null
+      }
+    ],
+    "food": 1110,
+    "utilities": 340,
+    "transport": 137,
+    "transport_label": "Kingstown transit pass",
+    "per_usd": 2.7,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about EC$870 and three about EC$1,300. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Kingstown prices and exchange rate, December 2026",
+        "url": "https://citycost.org/kingstown/"
+      }
+    ]
+  }
+}

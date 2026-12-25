@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa from an Algerian embassy or consulate before you travel. One guide lists about US$60 for one entry.",
+      "url": "https://entrybrief.com/br-passport/dz/"
+    },
+    "paths": [
+      {
+        "name": "Work visa and permit",
+        "who": "People with a job contract in Algeria",
+        "text": "Your employer gets a first approval, then you ask for the visa. The permit lasts up to two years and costs 20,000 dinars.",
+        "url": "https://visaatlas.org/visas/algeria/work-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "People enrolled at an approved school",
+        "text": "You need an enrolment letter, proof of money and a sponsor in Algeria.",
+        "url": "https://visaatlas.org/visas/algeria/student-visa"
+      },
+      {
+        "name": "Family visit visa",
+        "who": "People with close family in Algeria",
+        "text": "It is for visits of up to 90 days, not for living there. You need proof of the relationship.",
+        "url": "https://visaatlas.org/visas/algeria/family-visa"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa a month ahead",
+      "text": "It usually takes 5 to 15 working days. Do not buy a ticket you cannot change before you have it.",
+      "url": "https://entrybrief.com/br-passport/dz/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Leave drones and binoculars at home",
+      "text": "You need permission to bring them in.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "Do it when you enter and leave if you have more than 5,000 euros.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Check that your work papers were filed",
+      "text": "Your employer has 15 days after you enter to ask for your work permit. Do not start before you have it.",
+      "url": "https://visaatlas.org/visas/algeria/work-visa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Connect power, gas and water",
+      "text": "You need your lease and proof of where you live.",
+      "url": "https://expatarrivals.com/africa/algeria/accommodation-algeria"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "You can use a foreign photo card licence for up to three months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Never stay past your visa",
+      "text": "You can be stopped when you leave and get up to three months in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/algeria/entry-requirements"
+    }
+  ]
+}

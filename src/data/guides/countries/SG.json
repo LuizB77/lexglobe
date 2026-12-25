@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Salary limits go up in 2027",
+      "text": "From January 1, 2027, new Employment Pass applicants need at least 6,000 dollars a month, or 6,600 in finance. Older workers need more.",
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-059.html"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 44 hours. Managers who earn more than 4,500 dollars a month are not covered by the rules on hours and overtime.",
+      "url": "https://www.expatfocus.com/?p=22994"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "The law gives only 7 days after your first year, rising to 14. Ask for more in your contract.",
+      "url": "https://www.expatfocus.com/?p=22994"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates start at 0% and reach 24%. You pay only on income earned in Singapore.",
+      "url": "https://www.expatfocus.com/?p=22994"
+    },
+    {
+      "topic": "Pension",
+      "text": "People on work passes do not pay into the local pension fund, called CPF.",
+      "url": "https://www.expatfocus.com/?p=22994"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is usually 1 month’s rent for each year of the lease. You also pay a stamp tax of 0.4% of the total rent.",
+      "url": "https://www.expatfocus.com/?p=24195"
+    },
+    {
+      "topic": "Driving",
+      "text": "Long-term residents need a local licence after 12 months, and must pass a theory test to exchange theirs. Ask the Traffic Police for the current limit.",
+      "url": "https://expat.com/en/guide/asia/singapore/1032-driving-in-singapore.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Singapore",
+        "studio": null,
+        "one": 4300,
+        "three": 7800,
+        "pay": null
+      }
+    ],
+    "food": 500,
+    "utilities": 256,
+    "transport": 130,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 1.302,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about 2,900 Singapore dollars and three about 5,200. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Rents and bills, December 2026",
+        "url": "https://www.expatarrivals.com/singapore/cost-of-living-in-singapore"
+      },
+      {
+        "what": "Food and transit pass, June 2026",
+        "url": "https://affordwhere.com/compare/kuala-lumpur-vs-singapore-city"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

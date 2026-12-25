@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days without a visa. Fill in the online arrival card before you travel, carry a yellow fever certificate, and have a passport valid for at least 6 months.",
+      "url": "https://brasilia.mfa.gov.sg/important-information/visa-free-entry-for-brazilians/"
+    },
+    "paths": [
+      {
+        "name": "Employment Pass",
+        "who": "Professionals and managers with a job offer",
+        "text": "You need the minimum salary and 40 points. The points come from your salary, diploma, nationality and employer.",
+        "url": "https://www.mom.gov.sg/compass"
+      },
+      {
+        "name": "S Pass",
+        "who": "Skilled workers with a lower salary",
+        "text": "From January 2027, new applicants need at least 3,600 Singapore dollars a month, or 4,000 in finance. Older workers need more.",
+        "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility"
+      },
+      {
+        "name": "ONE Pass",
+        "who": "Top earners and people with outstanding achievements",
+        "text": "You need a fixed salary of 30,000 Singapore dollars a month for a year. Great achievements in arts, sport or research can replace that.",
+        "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility"
+      },
+      {
+        "name": "Dependant’s Pass",
+        "who": "Family of a work pass holder",
+        "text": "The person with the work pass must earn at least 6,000 Singapore dollars a month alone.",
+        "url": "https://www.mom.gov.sg/passes-and-permits/dependants-pass/eligibility"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Count your points",
+      "text": "Do this with your employer. A salary of 22,500 Singapore dollars a month or more takes you out of the points test.",
+      "url": "https://www.mom.gov.sg/compass"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Compare your offer with the new limits",
+      "text": "They change in January 2027 and rise with age, so check the amount for yours.",
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-059.html"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not plan to work as a visitor",
+      "text": "The visitor pass does not allow paid work.",
+      "url": "https://brasilia.mfa.gov.sg/important-information/visa-free-entry-for-brazilians/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Open a bank account",
+      "text": "You need your passport, proof of address and proof of your job, such as the pass.",
+      "url": "https://www.iseas.edu.sg/wp-content/uploads/2026/08/Info-Kit-Guide-on-Relocation-to-Singapore-20-May-2026.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Pay the stamp tax on time",
+      "text": "If you sign the lease in Singapore, you have 14 days.",
+      "url": "https://www.expatfocus.com/?p=24195"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for a diplomatic clause",
+      "text": "It lets you leave the lease early if you lose your job or get moved abroad. You usually give 2 months’ notice.",
+      "url": "https://www.expatfocus.com/?p=24195"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your health cover",
+      "text": "It depends on your job contract. If it is weak, buy your own insurance.",
+      "url": "https://www.iseas.edu.sg/wp-content/uploads/2026/08/Info-Kit-Guide-on-Relocation-to-Singapore-20-May-2026.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "File your taxes",
+      "text": "You declare your income every year to the tax office, called IRAS.",
+      "url": "https://www.expatfocus.com/?p=22994"
+    }
+  ]
+}

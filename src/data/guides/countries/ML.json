@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Mali and tells people there to leave by plane if it is safe. Armed groups block roads and fuel, also near Bamako.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali"
+    },
+    {
+      "topic": "Kidnapping and crime",
+      "text": "The kidnapping risk is very high across the country. Violent crime is high in Bamako. Do not walk alone at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali/safety-and-security"
+    },
+    {
+      "topic": "Fake police",
+      "text": "Some robbers pretend to be police at night. Ask for ID and a receipt.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are illegal, with up to seven years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military or government buildings. Ask before you photograph people.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mali/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 40,000 francs a month. It has not changed since 2015.",
+      "url": "https://www.playroll.com/global-hiring-guides/mali"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 10% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/mali"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bamako",
+        "studio": null,
+        "one": 103500,
+        "three": 296600,
+        "pay": null
+      }
+    ],
+    "food": 204000,
+    "utilities": 127000,
+    "transport": null,
+    "transport_label": "Bamako transit pass",
+    "per_usd": 587,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about XOF 46,400 and three about XOF 179,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Bamako prices and exchange rate, October 2026",
+        "url": "https://citycost.org/bamako/"
+      }
+    ]
+  }
+}

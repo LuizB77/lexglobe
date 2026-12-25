@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The minimum is 3,300 bolivianos a month since January 2026.",
+      "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-increased-in-bolivia-from-02-january-2026-january-01-2026/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 8 hours a day and 48 a week. For women the law sets 40 a week. Overtime pays double.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/bolivia/law-and-practice"
+    },
+    {
+      "topic": "Holidays",
+      "text": "You get 15 working days a year after your first year, 20 after more than 5 years and 30 after more than 10.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/bolivia/law-and-practice"
+    },
+    {
+      "topic": "Christmas bonus",
+      "text": "You get one extra month of pay a year. If you worked only part of the year, you get a share of it.",
+      "url": "https://chambers.com/practice-guides/guides/employment-2026/bolivia/law-and-practice"
+    },
+    {
+      "topic": "Health care",
+      "text": "Migrants can register for the free public system with an ID card or passport. Most foreigners use private clinics, and a basic private plan costs about 100 to 130 bolivianos a month.",
+      "url": "https://www.riotimesonline.com/healthcare-bolivia-expats-2026/"
+    },
+    {
+      "topic": "Driving",
+      "text": "Only Chile and Spain have a deal to exchange licences. With a Brazilian one you have to apply for a Bolivian licence, and you need your foreigner ID card first.",
+      "url": "https://www.riotimesonline.com/moving-to-bolivia-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Santa Cruz",
+        "studio": null,
+        "one": 3310,
+        "three": null,
+        "pay": null
+      },
+      {
+        "name": "La Paz",
+        "studio": null,
+        "one": 3010,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 2300,
+    "utilities": 630,
+    "transport": 270,
+    "transport_label": "Santa Cruz transit pass",
+    "per_usd": 11.67,
+    "note": "Rents are for central areas. Outside the centre of La Paz a one-bedroom costs about 2,000 bolivianos. The boliviano has floated since June 2026, so prices move fast. Food is the middle of the US$150 to US$250 range for Santa Cruz.",
+    "sources": [
+      {
+        "what": "Santa Cruz rent, food, bills and pass, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-santa-cruz-bolivia-expats-2026/"
+      },
+      {
+        "what": "La Paz rents, September 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-la-paz-expats-2026/"
+      },
+      {
+        "what": "Exchange rate, December 23, 2026",
+        "url": "https://www.bcb.gob.bo/librerias/indicadores/otras/ultimo.php"
+      }
+    ]
+  }
+}

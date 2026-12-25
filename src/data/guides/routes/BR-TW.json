@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You must get it before you travel, online as an e-Visa or at a Taiwan office.",
+      "url": "https://mundialvistos.com.br/guia_vistos/taiwan/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by an employer in Taiwan",
+        "text": "The employer applies. It lasts up to 3 years. Office jobs must pay about NT$47,971 a month, so check the current number.",
+        "url": "https://www.expatfocus.com/taiwan/guide/taiwan-work-permits-and-working-legally"
+      },
+      {
+        "name": "Employment Gold Card",
+        "who": "Skilled people in fields such as technology, business or education",
+        "text": "You do not need a job offer. It lasts 1 to 3 years and lets you work for anyone.",
+        "url": "https://goldcard.nat.gov.tw/en/about/"
+      },
+      {
+        "name": "Permit for top graduates",
+        "who": "People who finished a degree at a top 200 university in the last 5 years",
+        "text": "You ask for it yourself, without an employer. It lasts up to 2 years.",
+        "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-009.html"
+      },
+      {
+        "name": "Stay after your studies",
+        "who": "Graduates of a school or university in Taiwan",
+        "text": "You can work for up to 2 years without a work permit.",
+        "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-009.html"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husbands and wives of foreign professionals",
+        "text": "Since January 2026, they can ask for their own work permit.",
+        "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-009.html"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa first",
+      "text": "There is no visa on arrival for Brazilians. Leave 2 to 3 weeks for the answer.",
+      "url": "https://entrybrief.com/br-passport/tw/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "The digital nomad visa is not for you yet",
+      "text": "Only people from countries that do not need a visa can use it. Brazil is not one of them.",
+      "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-009.html",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Budget for the Gold Card",
+      "text": "It costs from US$100 to US$310. The answer takes 30 to 60 days.",
+      "url": "https://goldcard.nat.gov.tw/en/about/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Ask for your residence card (ARC)",
+      "text": "Do it within 15 days of arriving. You cannot start work before you have it.",
+      "url": "https://www.expatfocus.com/taiwan/guide/taiwan-work-permits-and-working-legally"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry your ID",
+      "text": "Police can ask for it. They usually accept a printed copy of your passport page.",
+      "url": "https://www.gov.uk/foreign-travel-advice/taiwan/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know the deposit limit",
+      "text": "By law, a home deposit cannot be more than 2 months of rent.",
+      "url": "https://www.expatfocus.com/taiwan/guide/taiwan-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read how to leave the rental",
+      "text": "Leaving early usually means 30 days of notice and 1 month of rent as a penalty.",
+      "url": "https://www.expatfocus.com/taiwan/guide/taiwan-lease-agreements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Permanent residence with the Gold Card",
+      "text": "You can ask after 3 years. A degree from Taiwan can make it shorter.",
+      "url": "https://goldcard.nat.gov.tw/en/about/"
+    }
+  ]
+}

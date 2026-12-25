@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Theft and armed robbery happen, above all after dark in Malabo and Bata. Use taxis booked in advance, and avoid protests.",
+      "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/safety-and-security"
+    },
+    {
+      "topic": "ID and roadblocks",
+      "text": "Always carry your passport or residence permit, or copies. Roadblocks are common, and you can be arrested without ID.",
+      "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "It is illegal to photograph government or military buildings and airports.",
+      "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/safety-and-security"
+    },
+    {
+      "topic": "Business disputes",
+      "text": "The authorities can stop you from leaving if there is a business dispute. Foreign staff have been held for long periods.",
+      "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Only a few big hotels take cards, and there are few cash machines. Banks change euros and dollars.",
+      "url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide gives two numbers, about 117,000 and 129,000 francs a month. Ask the labour office for the current one.",
+      "url": "https://www.playroll.com/global-hiring-guides/equatorial-guinea"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra day hours pay 25% more. You get 30 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/equatorial-guinea"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first 1.4 million francs a year is tax free. Above that, rates go from 10% to 25%.",
+      "url": "https://taxsummaries.pwc.com/equatorial-guinea/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Malabo",
+        "studio": null,
+        "one": null,
+        "three": 202000,
+        "pay": null
+      }
+    ],
+    "food": 90600,
+    "utilities": null,
+    "transport": 15800,
+    "transport_label": "Malabo transit pass",
+    "per_usd": 608,
+    "note": "We found few prices. In the centre, only the three bedroom rent is listed. Outside it, one bedroom costs about FCFA 134,000 and three about FCFA 166,000. Food was converted from US dollars. We found no price for power and water.",
+    "sources": [
+      {
+        "what": "Malabo prices and exchange rate, December 2026",
+        "url": "https://citycost.org/malabo/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 15 days without a visa. For a longer trip, one guide lists a 30-day tourist visa for about US$50.",
+      "url": "https://entrybrief.com/br-passport/st/"
+    },
+    "paths": [
+      {
+        "name": "Residence for a job",
+        "who": "People with a signed work contract",
+        "text": "You need the approval of the Labour Ministry. The visa gives you two months to ask for a one-year residence card, which you can renew.",
+        "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-subordinate-professional-activity"
+      },
+      {
+        "name": "Residence for business or self-employment",
+        "who": "People who invest or work for themselves",
+        "text": "You need proof of money or an investment. No minimum amount is published.",
+        "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-company-business"
+      },
+      {
+        "name": "Residence for family",
+        "who": "People with close family there",
+        "text": "You need proof of the family link, a home and enough money for everyone.",
+        "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-family"
+      },
+      {
+        "name": "Residence for study or volunteering",
+        "who": "Students, interns and volunteers",
+        "text": "You need proof of your place. The card lasts up to one year and can be renewed.",
+        "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-study-volunteering"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask for your residence visa early",
+      "text": "People who apply online must do it at least 60 days before they travel. Online is only for countries with no São Tomé embassy.",
+      "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-subordinate-professional-activity"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need a passport valid for more than one year, a police record, a tax number and proof of where you will live.",
+      "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-subordinate-professional-activity"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Pack cash and medicine",
+      "text": "ATMs can be empty or offline. If you take regular medicine, bring enough for 3 to 6 months.",
+      "url": "https://immigrantinvest.com/blog/living-sao-tome/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Pay the entry fee",
+      "text": "It is 20 euros when you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Book a short stay first",
+      "text": "Take 2 to 4 weeks so you can see homes yourself. Check the water, the power and the air flow.",
+      "url": "https://immigrantinvest.com/blog/living-sao-tome/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence card",
+      "text": "Ask for it within the two months of your visa. You usually have to go in person.",
+      "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-subordinate-professional-activity"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "Go in person with your passport, proof of address and proof of income.",
+      "url": "https://immigrantinvest.com/blog/living-sao-tome/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know where to get care",
+      "text": "Medical care is limited, and serious cases are flown abroad. The ambulance number is 222 22 22.",
+      "url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew, then ask to stay for good",
+      "text": "Renew at least 30 days before your card ends. After five years in a row you can ask for permanent residence. You must know Portuguese.",
+      "url": "https://visaatlas.org/visas/sao-tome-and-principe/residence-fixation-company-business",
+      "brazilOnly": true
+    }
+  ]
+}

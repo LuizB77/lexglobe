@@ -1,0 +1,83 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The adult minimum wage has been $23.95 an hour since April 1, 2026.",
+      "url": "https://www.employment.govt.nz/news-and-updates/minimum-wage-is-increasing-on-1-april-2026"
+    },
+    {
+      "topic": "Holidays and sick leave",
+      "text": "Full-time workers get 4 weeks of paid holiday a year, and 10 days of paid sick leave after 6 months in the job.",
+      "url": "https://lifetimes.co.nz/blog/employment/new-zealand-employment-law-2026-holidays-sick-leave-and-resignation-rights-for-migrants"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The bond is at most 4 weeks' rent. Rent can go up once every 12 months, with 60 days' notice. If your lease has no end date, you can leave with 21 days' notice.",
+      "url": "https://www.calculate.co.nz/reference/nz-tenancy-rules.php"
+    },
+    {
+      "topic": "Health care",
+      "text": "Since December 1, 2026, a work visa gives you public health care only if it lets you work for 2 years or more. Injuries from accidents are covered for everyone.",
+      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/"
+    },
+    {
+      "topic": "Driving",
+      "text": "If you last arrived on or after November 1, 2026, you can drive on a foreign licence for 12 months. You need an English translation or an international permit.",
+      "url": "https://zagdim.com/en/working-abroad/new-zealand-first-month-work-ird-number-bank-health-driver-licence/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Auckland",
+        "studio": null,
+        "one": 2200,
+        "three": 4000,
+        "pay": null
+      },
+      {
+        "name": "Wellington",
+        "studio": null,
+        "one": 2343,
+        "three": 4260,
+        "pay": null
+      },
+      {
+        "name": "Christchurch",
+        "studio": null,
+        "one": 1970,
+        "three": 3621,
+        "pay": null
+      }
+    ],
+    "food": 575,
+    "utilities": 210,
+    "transport": 150,
+    "transport_label": "Monthly travel",
+    "per_usd": 1.867,
+    "note": "Rents are 2026 averages, and the Auckland ones are for the city centre. Homes in Auckland are about 10% to 25% cheaper outside it. Food, utilities with internet, and travel are middle estimates for one person.",
+    "sources": [
+      {
+        "what": "Auckland rents, July 2026",
+        "url": "https://expatarrivals.com/asia-pacific/new-zealand/cost-living-new-zealand"
+      },
+      {
+        "what": "Wellington rents, 2026",
+        "url": "https://lifeindexed.com/cost/oceania/new-zealand/wellington/"
+      },
+      {
+        "what": "Christchurch rents, 2026",
+        "url": "https://lifeindexed.com/cost/oceania/new-zealand/christchurch/"
+      },
+      {
+        "what": "Food, utilities and travel for one person",
+        "url": "https://www.expatica.com/nz/finance/budgeting/cost-of-living-in-new-zealand/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

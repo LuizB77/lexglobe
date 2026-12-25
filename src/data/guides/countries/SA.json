@@ -1,0 +1,78 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "In December 2026 the UK advises against all but essential travel to Saudi Arabia, and all travel near the Yemen border. Missiles and drones have hit several places, including Riyadh airport in October.",
+      "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
+    },
+    {
+      "topic": "Trial period",
+      "text": "It can last up to 180 days, and only if the contract says so.",
+      "url": "https://www.teamed.global/gulf-employment-law/saudi-contracts-probation-notice-and-leave"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 21 days a year, and at least 30 after 5 years with the same employer.",
+      "url": "https://www.teamed.global/gulf-employment-law/saudi-contracts-probation-notice-and-leave"
+    },
+    {
+      "topic": "Work contract",
+      "text": "Contracts for foreigners must have an end date. If the contract has none, it counts as one year. The Arabic text is the one that counts.",
+      "url": "https://www.teamed.global/gulf-employment-law/saudi-contracts-probation-notice-and-leave"
+    },
+    {
+      "topic": "If your job ends",
+      "text": "With a fixed-term contract, you have 60 days to find a new sponsor, renew or leave.",
+      "url": "https://www.middleeastbriefing.com/news/saudi-arabia-iqama-and-visa-rules-what-changed-in-q1-2026/"
+    },
+    {
+      "topic": "Riyadh rents are frozen",
+      "text": "Since September 25, 2025, rents in Riyadh cannot go up for 5 years. Check the last rent in Ejar, the official lease system.",
+      "url": "https://www.kslaw.com/news-and-insights/saudi-arabia-introduces-rent-controls-and-automatic-lease-renewal"
+    },
+    {
+      "topic": "Health insurance",
+      "text": "Every foreign resident must have an approved plan. The employer pays for the worker’s plan.",
+      "url": "https://www.expatfocus.com/move/healthcare-in-saudi-arabia"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Riyadh",
+        "studio": null,
+        "one": 4128,
+        "three": 8190,
+        "pay": null
+      },
+      {
+        "name": "Jeddah",
+        "studio": null,
+        "one": 3339,
+        "three": 6782,
+        "pay": null
+      }
+    ],
+    "food": 964,
+    "utilities": 656,
+    "transport": 140,
+    "transport_label": "Riyadh transit pass",
+    "per_usd": 3.75,
+    "note": "Riyadh rents are for the centre in June 2026. Outside it, one bedroom costs about 3,200 riyals and three about 4,200. Food and utilities are for one person in Riyadh.",
+    "sources": [
+      {
+        "what": "Riyadh prices, June 2026",
+        "url": "https://www.expatica.com/sa/cost-of-living/riyadh/"
+      },
+      {
+        "what": "Jeddah rents, 2026",
+        "url": "https://lifeindexed.com/cost/middle-east/saudi-arabia/jeddah/"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

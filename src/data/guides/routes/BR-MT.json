@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Malta and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Single permit",
+        "who": "People with a job offer in Malta",
+        "text": "Your employer applies online for you. The first permit costs 600 euros, or 150 for care jobs.",
+        "url": "https://identita.gov.mt/wp-content/uploads/2025/07/Fact-Sheet.pdf"
+      },
+      {
+        "name": "Key employee permit",
+        "who": "Managers and highly qualified professionals",
+        "text": "This is a faster route for people paid at least 45,000 euros a year.",
+        "url": "https://identita.gov.mt/working-residing-in-malta/"
+      },
+      {
+        "name": "Specialist employee permit",
+        "who": "Qualified workers with a lower salary",
+        "text": "This is another fast route, for people paid at least 30,000 euros a year.",
+        "url": "https://identita.gov.mt/working-residing-in-malta/"
+      },
+      {
+        "name": "Nomad residence permit",
+        "who": "People who work online for a company abroad",
+        "text": "You need 42,000 euros a year. It lasts 1 year and can be renewed 3 times. You cannot work for Maltese companies.",
+        "url": "https://nomad.residencymalta.gov.mt/new-faqs"
+      },
+      {
+        "name": "Student visa",
+        "who": "People accepted for full-time study",
+        "text": "You need proof of money equal to 75% of the minimum wage for each month, plus health insurance and a place to stay.",
+        "url": "https://www.um.edu.mt/media/um/docs/directorates/international/internationalstudents/updatedvisachecklist26.pdf"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Do the course first",
+      "text": "You have 42 days to finish the first part. Hotel and restaurant jobs need a second part too.",
+      "url": "https://homeaffairs.gov.mt/predeparture-course/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply before you travel",
+      "text": "If you are outside the Schengen area, you must apply before you enter Malta.",
+      "url": "https://identita.gov.mt/working-residing-in-malta/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Book your first 14 nights",
+      "text": "Students must show a place to stay for at least the first 14 nights.",
+      "url": "https://www.um.edu.mt/media/um/docs/directorates/international/internationalstudents/updatedvisachecklist26.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not start work too early",
+      "text": "You can begin only after you get the interim receipt or your residence document.",
+      "url": "https://identita.gov.mt/working-residing-in-malta/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Take photos of the home",
+      "text": "Sign a list of what is inside too. This protects your deposit.",
+      "url": "https://www.expatfocus.com/?p=25219"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check that the lease is registered",
+      "text": "It must be registered with the Housing Authority within 30 days. If not, the contract is not valid.",
+      "url": "https://www.expatfocus.com/?p=25219"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Learn your notice period",
+      "text": "For a lease of up to 12 months, you can leave after 6 months with 1 month’s notice.",
+      "url": "https://www.expatfocus.com/?p=25219"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit each year",
+      "text": "A renewal of the single permit costs 150 euros a year.",
+      "url": "https://identita.gov.mt/wp-content/uploads/2025/07/Fact-Sheet.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Count your months as a nomad",
+      "text": "To renew, you must have spent at least 5 of the last 12 months in Malta.",
+      "url": "https://nomad.residencymalta.gov.mt/new-faqs"
+    }
+  ]
+}

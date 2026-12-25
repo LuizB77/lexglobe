@@ -1,0 +1,66 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "It rises to 347,000 forints a month in January 2027. For jobs that need a qualification it is 396,000.",
+      "url": "https://dailynewshungary.com/minimum-wage-hungary-2027/"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. You get at least 20 working days of holiday a year, and up to 30 from age 45.",
+      "url": "https://www.expatfocus.com/?p=22964"
+    },
+    {
+      "topic": "Overtime",
+      "text": "Your boss can ask for up to 250 extra hours a year. It pays at least 50% more.",
+      "url": "https://www.expatfocus.com/?p=22964"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit is normally 2 to 3 months’ rent, and you often pay the first month when you sign.",
+      "url": "https://www.expatfocus.com/?p=23604"
+    },
+    {
+      "topic": "Health care",
+      "text": "If you work in Hungary, your employer registers you in the public system. If not, you need private insurance at first.",
+      "url": "https://hungaryunlocked.com/moving-to-hungary-checklist/"
+    },
+    {
+      "topic": "Money abroad",
+      "text": "Residents must declare what they own in other countries, such as bank accounts and property. The fines for not doing it can be severe.",
+      "url": "https://www.gov.uk/guidance/living-in-hungary"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Budapest",
+        "studio": null,
+        "one": 280000,
+        "three": 500000,
+        "pay": null
+      }
+    ],
+    "food": 110000,
+    "utilities": 57500,
+    "transport": 9200,
+    "transport_label": "Budapest monthly pass",
+    "per_usd": 341.6,
+    "note": "Rents are for central Budapest. Outside the centre a one-bedroom costs about 200,000 forints. Debrecen, Szeged and Pécs are usually 15 to 30% cheaper. Food and the pass are the middle of the published ranges.",
+    "sources": [
+      {
+        "what": "Budapest rents and bills, April 2026",
+        "url": "https://expatarrivals.com/europe/hungary/cost-living-hungary"
+      },
+      {
+        "what": "Food and transit pass, 2026",
+        "url": "https://dailynewshungary.com/cost-of-living-in-hungary-in-2026-budget/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

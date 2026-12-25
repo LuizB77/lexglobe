@@ -1,0 +1,545 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://migration.gov.bi/Apply",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BA",
+    "BD",
+    "BE",
+    "BF",
+    "BH",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CN",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EE",
+    "EG",
+    "ER",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JO",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SG",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SR",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "UA",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "note": "Australia's Smartraveller says all passengers entering or transiting Burundi must register online using the incoming/outgoing passenger form before travelling, and will receive a certificate that will be required to obtain the visa on arrival.",
+   "url": "https://www.smartraveller.gov.au/destinations/africa/burundi",
+   "checked": "2026-10-15",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 30,
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.mfa.bg/bg/embassyinfo/burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://travel.gc.ca/destinations/burundi",
+   "checked": "2026-10-08",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "visa": {
+    "name": "EAC visa",
+    "fee": "free"
+   },
+   "url": "https://migration.gov.bi/Apply/step1/8",
+   "checked": "2026-10-07",
+   "for": [
+    "CD",
+    "KE",
+    "RW",
+    "SO",
+    "SS",
+    "TZ",
+    "UG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/burundi/cestovani/visa.html",
+   "checked": "2026-10-10",
+   "for": [
+    "CZ"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "note": "Germany's Federal Foreign Office says German nationals need a visa, issued only as a visa on arrival at Bujumbura airport, and that travellers can either complete the visa application online in advance on the Burundian migration authority's website and pay the fee by credit card, or pay the visa fee in cash in USD on arrival at the airport.",
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/burundi-node/burundisicherheit-222614",
+   "checked": "2026-10-15",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-10",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/burundi/conseils-aux-voyageurs-entree-sejour",
+   "checked": "2026-10-10",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/burundi/entry-requirements",
+   "checked": "2026-10-08",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://konzinfo.mfa.gov.hu/utazasi-tanacsok-orszagonkent/burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "HU"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/burundi/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.viaggiaresicuri.it/find-country/country/BDI",
+   "checked": "2026-10-10",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "url": "https://www.anzen.mofa.go.jp/info/pcsafetymeasure_127.html",
+   "checked": "2026-10-15",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 30,
+   "url": "https://www.gov.me/diplomatske-misije/strane-misije-u-crnoj-gori/burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://odyseusz.gov.pl/BI",
+   "checked": "2026-10-10",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes/africa/burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/burundi",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "Russia's foreign ministry consular department says Russian citizens must obtain a visa at Burundi's embassy in Moscow to enter Burundi.",
+   "url": "https://www.kdmid.ru/docs/burundi/information-about-the-country/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.gov.si/drzave/burundi/",
+   "checked": "2026-10-10",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Single-entry visa (Visa d'entrée simple)",
+    "fee": "90 USD",
+    "apply": "https://migration.gov.bi/"
+   },
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-10",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-177-5d187-1.html",
+   "checked": "2026-10-10",
+   "for": [
+    "TW"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Burundi.html",
+   "checked": "2026-10-15",
+   "for": [
+    "US"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for at least 6 months after the end of your stay.",
+   "url": "https://travel.gc.ca/destinations/burundi"
+  },
+  {
+   "title": "Ticket out",
+   "text": "You must show a return or onward ticket.",
+   "url": "https://travel.gc.ca/destinations/burundi"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.gov.uk/foreign-travel-advice/burundi/entry-requirements"
+ }
+}

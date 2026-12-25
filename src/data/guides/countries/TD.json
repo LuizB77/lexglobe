@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to the borders, the Lake Chad area and Tibesti. For the rest, also N’Djamena, it says to go only if you must.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad"
+    },
+    {
+      "topic": "Crime",
+      "text": "Armed robbers stop cars outside N’Djamena, even by day. Do not walk after dark, and drive with doors locked.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security"
+    },
+    {
+      "topic": "Trips outside the capital",
+      "text": "You need permission from the interior ministry to leave N’Djamena.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "You need a permit to photograph military sites, government buildings or airports.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "Same-sex acts are illegal, with three months to two years in prison and a fine.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 60,000 francs a month. It has not changed since 2011.",
+      "url": "https://www.playroll.com/global-hiring-guides/chad"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 39 hours. Extra hours pay at least 10% more. You get 24 days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/chad"
+    },
+    {
+      "topic": "Social security",
+      "text": "You pay 3.5% of your salary, up to a limit.",
+      "url": "https://www.playroll.com/global-hiring-guides/chad"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "N’Djamena",
+        "studio": null,
+        "one": null,
+        "three": 150500,
+        "pay": null
+      }
+    ],
+    "food": 136000,
+    "utilities": 131200,
+    "transport": 50400,
+    "transport_label": "N’Djamena transit pass",
+    "per_usd": 614,
+    "note": "Rent is for the centre. Outside it, one bedroom costs about XAF 50,400 and three about XAF 98,900. The source price for one bedroom in the centre looked wrong, so we left it out. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "N’Djamena prices and exchange rate, December 2026",
+        "url": "https://citycost.org/n-djamena/"
+      }
+    ]
+  }
+}

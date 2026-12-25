@@ -1,0 +1,70 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Balochistan and parts of Khyber Pakhtunkhwa, such as Peshawar and Swat, and near the Afghan border. There is also a risk of terrorism.",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan"
+    },
+    {
+      "topic": "Religion laws",
+      "text": "Insulting religion is a crime, and the law is very broad. The penalty can be death.",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and relationships",
+      "text": "Alcohol is illegal for Muslims, and others need a licence. Sex between men is illegal.",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military sites, airports, bridges or dams. Foreigners have been arrested for this.",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "Each province sets it. The guide we used lists PKR 40,000 a month in all of them.",
+      "url": "https://www.playroll.com/global-hiring-guides/pakistan"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours, usually over six days. You get 14 paid days off after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/pakistan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first PKR 600,000 a year is free. After that, rates go from 1% to 35%.",
+      "url": "https://taxsummaries.pwc.com/pakistan/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Islamabad",
+        "studio": null,
+        "one": 71400,
+        "three": 166700,
+        "pay": null
+      },
+      {
+        "name": "Karachi",
+        "studio": null,
+        "one": 34200,
+        "three": 105100,
+        "pay": null
+      }
+    ],
+    "food": 31200,
+    "utilities": 32450,
+    "transport": 5930,
+    "transport_label": "Islamabad transit pass",
+    "per_usd": 276,
+    "note": "Rents are for the centre. Food, utilities and transport are for Islamabad. Karachi is a little cheaper. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Islamabad and Karachi prices and exchange rate, December 2026",
+        "url": "https://citycost.org/compare/islamabad-vs-karachi/"
+      }
+    ]
+  }
+}

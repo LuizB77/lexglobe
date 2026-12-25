@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Watch for bag theft and robbery, above all at Osh Bazaar in Bishkek. Do not leave your drink alone in bars.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+    },
+    {
+      "topic": "Protests",
+      "text": "They are common in Bishkek and can turn violent with little warning. Stay away.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+    },
+    {
+      "topic": "Mountains and earthquakes",
+      "text": "The earthquake risk is high. Snow and landslides often close mountain roads.",
+      "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is only 3,280 soms a month in 2026, so look at the real salary in your offer.",
+      "url": "https://www.deel.com/hiring/employees/kyrgyzstan/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. The first 2 extra hours pay 1.5 times, and later ones pay double.",
+      "url": "https://www.deel.com/hiring/employees/kyrgyzstan/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 28 calendar days a year.",
+      "url": "https://invest.gov.kg/en/invest-compass/people/labor"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 10%. Another 10% goes to the social fund.",
+      "url": "https://www.deel.com/hiring/employees/kyrgyzstan/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Bishkek",
+        "studio": null,
+        "one": 52800,
+        "three": 94200,
+        "pay": null
+      }
+    ],
+    "food": 16000,
+    "utilities": 5250,
+    "transport": 1028,
+    "transport_label": "Bishkek transit pass",
+    "per_usd": 87.45,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 35,800 soms and three about 63,600. Food was converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Bishkek prices and exchange rate, December 2026",
+        "url": "https://citycost.org/bishkek/"
+      }
+    ]
+  }
+}

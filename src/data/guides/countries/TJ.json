@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The terrorism threat is high. Take care in busy places, use licensed taxis and never leave your drink alone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/safety-and-security"
+    },
+    {
+      "topic": "Afghan border",
+      "text": "Armed attacks happen there from time to time, and there are minefields. Stay on the road.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/regional-risks"
+    },
+    {
+      "topic": "What you post",
+      "text": "Posts seen as disrespectful to religion, culture or national symbols can lead to a fine or prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been 1,300 somoni a month since September 2026.",
+      "url": "https://wageindicator.org/ai/work/minimum-wage/updates/2026/minimum-wage-updated-in-tajikistan-from-01-september-2026-september-03-2026/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid at a higher rate.",
+      "url": "https://mercans.com/employer-of-record-payroll-peo/tajikistan/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 24 calendar days a year.",
+      "url": "https://mercans.com/employer-of-record-payroll-peo/tajikistan/"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The same source gives both 12% and 15%. Ask your employer which one applies to you.",
+      "url": "https://mercans.com/employer-of-record-payroll-peo/tajikistan/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Dushanbe",
+        "studio": null,
+        "one": 6420,
+        "three": 8290,
+        "pay": null
+      }
+    ],
+    "food": 2000,
+    "utilities": 733,
+    "transport": 152,
+    "transport_label": "Dushanbe transit pass",
+    "per_usd": 9.32,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about 3,270 somoni and three about 5,160. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Dushanbe prices and exchange rate, December 2026",
+        "url": "https://citycost.org/dushanbe/"
+      }
+    ]
+  }
+}

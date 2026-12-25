@@ -1,0 +1,127 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The normal limit is 8 hours a day and 40 hours a week. The minimum wage in 2026 is €920 a month before tax. You get at least 22 working days of paid leave a year, with fewer in your first year.",
+      "url": "https://www.gov.pt/guias/trabalhar-em-portugal"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit can be at most two months' rent, and rent paid in advance at most two months. Get a written contract. After a third of the term you can leave with 120 days' notice, or 60 if the contract is under a year.",
+      "url": "https://www.uniplaces.com/city-explorer/renting-laws-in-portugal-2026/"
+    },
+    {
+      "topic": "Rent receipts",
+      "text": "The contract must be reported to the tax office, and the landlord should issue electronic receipts. Without them you cannot deduct rent on your tax return.",
+      "url": "https://www.gov.pt/guias/arrendar-e-comprar-casa"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You become a tax resident after more than 183 days in any 12 months, or sooner if you have a home here that you mean to keep. You then have 60 days to tell the tax office.",
+      "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Residir_em_Portugal/Alteracao_nao_residente_para_residente/Paginas/default.aspx"
+    },
+    {
+      "topic": "Tax return",
+      "text": "Tax returns are filed online between April 1 and June 30, on the Portal das Finanças.",
+      "url": "https://www.gov.pt/guias/imposto-sobre-o-rendimento-das-pessoas-singulares-irs-em-portugal"
+    },
+    {
+      "topic": "Health care",
+      "text": "Public care runs through the SNS. A foreign resident gets a user number at the first visit to a health centre or hospital. Having the number does not by itself mean your care is free.",
+      "url": "https://www.gov.pt/servicos/pedir-o-numero-de-utente-do-sns"
+    },
+    {
+      "topic": "Family joining you",
+      "text": "Since October 2025 you generally need two years with a valid residence permit before you can bring family. Dependent children are exempt, and couples who lived together before the move can apply sooner.",
+      "url": "https://files.diariodarepublica.pt/1s/2025/10/20400/0000900017.pdf"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Lisbon",
+        "studio": 1000,
+        "one": 1320,
+        "three": 2340,
+        "pay": null
+      },
+      {
+        "name": "Porto",
+        "studio": 840,
+        "one": 1110,
+        "three": 1960,
+        "pay": null
+      },
+      {
+        "name": "Braga",
+        "studio": 530,
+        "one": 690,
+        "three": 1130,
+        "pay": null
+      },
+      {
+        "name": "Coimbra",
+        "studio": 560,
+        "one": 750,
+        "three": 1230,
+        "pay": null
+      }
+    ],
+    "food": 240,
+    "utilities": 105,
+    "transport": 40,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 0.934,
+    "note": "Rents are market estimates for unfurnished homes, not official averages. Food and utilities are the middle of the range the source gives for one person. The transit pass is the Lisbon and Porto price. No reliable take-home pay by city was found.",
+    "sources": [
+      {
+        "what": "Rents by city, December 2026 estimate",
+        "url": "https://re-locant.com/pt/tools/rent"
+      },
+      {
+        "what": "Food, utilities and transit pass, 2026",
+        "url": "https://centraldoimigrante.pt/pilares/custo-de-vida-portugal-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  },
+  "stay": {
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a job contract or offer",
+        "text": "You need a contract, a job offer or a letter of interest from the employer. You also need travel insurance, a criminal record certificate and proof that you can support yourself.",
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+        "brazilOnly": true
+      },
+      {
+        "name": "Study visa",
+        "who": "Students accepted by a Portuguese institution",
+        "text": "You need proof of admission. Students admitted to a recognised university do not have to prove tuition, income or insurance.",
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "Remote workers paid from abroad",
+        "text": "Show average income over the last three months of at least four Portuguese minimum wages, which is €3,680 a month in 2026, plus your contract and proof of tax residence.",
+        "url": "https://www.vfsglobal.com/portugal/Brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf"
+      },
+      {
+        "name": "Retirement or own-income visa",
+        "who": "Pensioners and people living on rents or investments",
+        "text": "Prove your pension or passive income and that you can use it in Portugal. You need enough to cover at least 12 months.",
+        "url": "https://www.vfsglobal.com/Portugal/Brazil/pdf/RESIDENCE-VISA-FOR-THE-ESTABLISHMENT-OF-RESIDENCE-OF-RELIGIOUS-RETIREES-AND-PEOPLE-LIVING-ON-INCOME-new.pdf"
+      },
+      {
+        "name": "Qualified job-search visa",
+        "who": "Specialists without a job yet",
+        "text": "The old job-search visa ended in October 2025. The new one is only for specialised skills, and applications were suspended until the government lists the professions. Check that it is open before you plan around it.",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2025-10/saiba-como-nova-lei-dos-estrangeiros-afeta-brasileiros-em-portugal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa, with a passport or an RG less than 10 years old. The stay can be extended to 183 days in a year.",
+      "url": "https://mundialvistos.com.br/guia_vistos/peru"
+    },
+    "paths": [
+      {
+        "name": "Mercosur residence",
+        "who": "Most Brazilians moving to Peru",
+        "text": "Brazil is one of the countries in this agreement. The residence card lasts 2 years. If you are already in Peru, you also need Peruvian criminal records.",
+        "url": "https://www.migraciones.gob.pe/comunicados/conv_mercosur2.pdf",
+        "brazilOnly": true
+      },
+      {
+        "name": "Worker residence",
+        "who": "People with a job in Peru",
+        "text": "It is tied to a registered work contract.",
+        "url": "https://www.riotimesonline.com/peru-visa-residency/"
+      },
+      {
+        "name": "Student residence",
+        "who": "People on a course in Peru",
+        "text": "It lasts 365 days at a time.",
+        "url": "https://perugestiona.pe/migraciones/calidad-migratoria-residente/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Close family of a Peruvian or a resident",
+        "text": "It can last up to 2 years.",
+        "url": "https://perugestiona.pe/migraciones/calidad-migratoria-residente/"
+      },
+      {
+        "name": "Rentista residence",
+        "who": "People with a permanent income from abroad",
+        "text": "You need at least US$1,000 a month.",
+        "url": "https://www.riotimesonline.com/peru-visa-residency/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your criminal records",
+      "text": "Get them from Brazil and from any country you lived in during the last 5 years, with an apostille and a Spanish translation if needed.",
+      "url": "https://modelo.pe/solicitud-de-cambio-de-calidad-migratoria-a-residencia-temporal-mercosur/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring birth and marriage certificates",
+      "text": "You may need them for the Mercosur residence, above all if your family is coming too.",
+      "url": "https://modelo.pe/solicitud-de-cambio-de-calidad-migratoria-a-residencia-temporal-mercosur/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply while your stay is legal",
+      "text": "You must be in Peru legally when you ask for the Mercosur residence. Do not wait until your tourist days run out.",
+      "url": "https://modelo.pe/solicitud-de-cambio-de-calidad-migratoria-a-residencia-temporal-mercosur/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Allow 30 working days for an answer",
+      "text": "If the office has not replied by then, the law treats it as a refusal, and you can appeal.",
+      "url": "https://modelo.pe/solicitud-de-cambio-de-calidad-migratoria-a-residencia-temporal-mercosur/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your foreigner ID card",
+      "text": "It is called the carné de extranjería and costs 24 soles. You also need an Interpol check from the last 6 months.",
+      "url": "https://www.riotimesonline.com/moving-to-peru/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Open a bank account",
+      "text": "A basic account only needs your passport. A standard one usually needs your ID card and proof of address.",
+      "url": "https://www.riotimesonline.com/moving-to-peru/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your lease before you sign",
+      "text": "The usual contract is 12 months. Read how and when you get the deposit back, because no law sets a deadline.",
+      "url": "https://www.expatfocus.com/peru/guide/peru-property-rental-prices"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan your permanent residence",
+      "text": "Ask for it in the 90 days before your 2-year Mercosur residence ends.",
+      "url": "https://modelo.pe/solicitud-de-cambio-de-calidad-migratoria-a-residencia-temporal-mercosur/",
+      "brazilOnly": true
+    }
+  ]
+}

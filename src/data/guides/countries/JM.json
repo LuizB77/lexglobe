@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Crime is high, mostly in inner-city areas of Kingston, Spanish Town and Montego Bay. Avoid empty beaches, night buses and showing valuables. Use approved taxis.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jamaica/safety-and-security"
+    },
+    {
+      "topic": "LGBT+ people",
+      "text": "Sex between men is illegal, though the law is not always used. Local attitudes are often hostile.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jamaica/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is J$17,000 for a 40-hour week.",
+      "url": "https://www.niural.com/blog/hiring-in-jamaica-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid at least 50% more.",
+      "url": "https://www.niural.com/blog/hiring-in-jamaica-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 2 weeks after 1 year of work.",
+      "url": "https://www.niural.com/blog/hiring-in-jamaica-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "One month’s deposit is normal and 2 months is sometimes asked. No law sets a limit or a date to return it, so put both in the lease.",
+      "url": "https://www.expatfocus.com/jamaica/guide/jamaica-lease-agreements"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Kingston",
+        "studio": null,
+        "one": 136000,
+        "three": 246800,
+        "pay": null
+      }
+    ],
+    "food": 78100,
+    "utilities": 25200,
+    "transport": 7730,
+    "transport_label": "Kingston transit pass",
+    "per_usd": 158,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about J$80,600 and three about J$147,400. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Kingston prices",
+        "url": "https://livingcost.org/cost/kingston/port-of-spain"
+      },
+      {
+        "what": "Exchange rate, December 2026",
+        "url": "https://citycost.org/jamaica/"
+      }
+    ]
+  }
+}

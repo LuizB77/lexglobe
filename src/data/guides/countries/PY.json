@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The minimum wage has been 3,044,000 guaranis a month since July 2026. The limit is 8 hours a day and 48 a week for day work. Foreigners must be paid the same as locals.",
+      "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/"
+    },
+    {
+      "topic": "Holidays",
+      "text": "You get 12 days of paid holiday a year at first, 18 after 5 years and 30 after 10. There is also a year-end bonus, like the Brazilian 13th salary.",
+      "url": "https://clickpetroleoegas.com.br/como-trabalhar-no-paraguai-em-2027-salario-minimo-e-de-3-044-000-guaranis-por-mes-desde-julho-o-equivalente-a-r-2-829-70-1-75-vez-o-minimo-brasileiro-btl96-mhbb01/"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "There is no special rental law and no limit on the deposit, but one month's rent is usual. Get a receipt. A landlord needs a court case to evict you.",
+      "url": "https://infonegocios.com.py/infolegal/alquileres-de-vivienda-en-paraguay-derechos-y-vacios-legales"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Only income earned in Paraguay is taxed. Personal income tax applies above 80 million guaranis a year, at 8% to 10%.",
+      "url": "https://www.facilite.co/como-morar-no-paraguai"
+    },
+    {
+      "topic": "Health care",
+      "text": "Public health insurance (IPS) comes only with a formal job. Private plans cost about US$75 to US$150 a month.",
+      "url": "https://www.riotimesonline.com/moving-to-paraguay-2026/"
+    },
+    {
+      "topic": "Bringing a car",
+      "text": "Used vehicles more than 10 years old cannot be imported.",
+      "url": "https://www.riotimesonline.com/moving-to-paraguay-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Asunción",
+        "studio": null,
+        "one": 3650000,
+        "three": 6130000,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": 420000,
+    "transport": null,
+    "transport_label": "Monthly travel",
+    "per_usd": 6015,
+    "note": "Rents are city-centre averages for 2026. Outside the centre, a one-bedroom is about 2.2 million guaranis. Rents in Ciudad del Este and Encarnación are about 20% to 40% lower. Utilities include internet. A bus ride costs 2,300 to 3,400.",
+    "sources": [
+      {
+        "what": "Asunción prices and exchange rate, 2026",
+        "url": "https://www.riotimesonline.com/cost-of-living-asuncion-expats-2026/"
+      },
+      {
+        "what": "Rents in other cities, 2026",
+        "url": "https://www.riotimesonline.com/paraguay-cost-of-living-guide-for-expats-2026/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Course before you move",
+      "text": "Since March 1, 2026, first-time work permit applicants must pass an online course and an interview in English. It costs 250 euros.",
+      "url": "https://homeaffairs.gov.mt/predeparture-course/"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "In 2026 it is 229.44 euros a week for adults.",
+      "url": "https://www.expatfocus.com/malta/guide/malta-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Minimum wage in 2027",
+      "text": "The new budget raises it by 10.41 euros a week.",
+      "url": "https://www.maltatoday.com.mt/news/budget-2027/145297/budget_2027_shorts"
+    },
+    {
+      "topic": "Working hours and holidays",
+      "text": "The normal week is 40 hours. Full-time workers get 28 days of paid holiday a year.",
+      "url": "https://www.expatfocus.com/malta/guide/malta-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Losing your job",
+      "text": "You get 30 days to find new work. You can ask for 30 more if you can prove you have enough money.",
+      "url": "https://identita.gov.mt/wp-content/uploads/2025/07/Fact-Sheet.pdf"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The deposit cannot be more than 1 month’s rent. Rent increases are limited to 5% a year.",
+      "url": "https://www.expatfocus.com/?p=25219"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Valletta",
+        "studio": null,
+        "one": 1250,
+        "three": 3000,
+        "pay": null
+      },
+      {
+        "name": "Sliema and St Julian’s",
+        "studio": null,
+        "one": 1150,
+        "three": null,
+        "pay": null
+      }
+    ],
+    "food": 350,
+    "utilities": 150,
+    "transport": 26,
+    "transport_label": "Monthly bus card",
+    "per_usd": 0.934,
+    "note": "Valletta rents are for the centre in November 2026. Outside it, one bedroom costs about 950 euros. The Sliema rent is the middle of a range. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Valletta rents and bills, November 2026",
+        "url": "https://expatarrivals.com/europe/malta/cost-living-malta"
+      },
+      {
+        "what": "Sliema rents and bus card, 2026",
+        "url": "https://franksalt.com.mt/blogs/cost-of-living-malta-2026/"
+      },
+      {
+        "what": "Food, 2026",
+        "url": "https://freenance.io/cost-of-living/cost-of-living-malta-2026/"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

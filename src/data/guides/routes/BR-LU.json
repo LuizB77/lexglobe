@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit Luxembourg and the rest of the Schengen area for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Salaried worker permit",
+        "who": "People with a job offer in Luxembourg",
+        "text": "The employer first checks whether someone local can take the job. The first permit lasts up to a year and covers one occupation in one sector.",
+        "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-luxembourg_en"
+      },
+      {
+        "name": "EU Blue Card",
+        "who": "Highly qualified professionals",
+        "text": "Since March 3, 2026 the job must pay at least €65,652 a year.",
+        "url": "https://www.arendt.com/news-insights/news/eu-blue-card-increase-of-minimum-salary-threshold-2/"
+      },
+      {
+        "name": "Student permit",
+        "who": "People accepted on a course in Luxembourg",
+        "text": "You need a temporary permission to stay before you travel. You can work up to 15 hours a week on a fixed-term contract.",
+        "url": "https://mengstudien.public.lu/en/etudier-luxembourg/preparer-son-sejour.html"
+      },
+      {
+        "name": "Permit after your studies",
+        "who": "People who finished a master’s or a PhD in Luxembourg",
+        "text": "You can stay 12 months to find a job or start a business linked to your studies. Apply at least 30 days before your student permit ends.",
+        "url": "https://guichet.public.lu/en/citoyens/immigration/plus-3-mois/ressortissant-tiers/etudiant/sejour-luxembourg-apres-etudes.html"
+      },
+      {
+        "name": "Family permit",
+        "who": "Close family of someone living in Luxembourg",
+        "text": "The person in Luxembourg normally needs to earn at least the minimum wage for unskilled work, on average over 12 months.",
+        "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/family-member-luxembourg_en"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get permission to stay before you move",
+      "text": "Apply to the immigration office while you are still in Brazil. For workers, the answer can take up to 4 months.",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-luxembourg_en",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Move within 90 days",
+      "text": "A worker’s temporary permission is valid for 90 days, so plan your flight around it.",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-luxembourg_en"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your arrival within 3 working days",
+      "text": "Go to the town hall, called the commune, with your passport, proof of address and family papers.",
+      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do the medical check",
+      "text": "It includes a tuberculosis test. Your residence permit cannot move forward without the certificate.",
+      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence permit",
+      "text": "Do it within 3 months of arriving, online or by post. It costs €80.",
+      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask your bank about a rent guarantee",
+      "text": "It can replace the deposit when you sign a lease.",
+      "url": "https://lalux.lu/fileadmin/mediatheque/expats/guide-pratique-nouveaux-arrivants-luxembourg-2025-en.pdf"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Exchange your CNH",
+      "text": "You can do it after 185 days of living there, and before your first year ends. It costs €30.",
+      "url": "https://luxtoday.lu/en/life-events/moving-to-luxembourg",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your permit on time",
+      "text": "Ask for the renewal in the 2 months before it expires.",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-luxembourg_en"
+    }
+  ]
+}

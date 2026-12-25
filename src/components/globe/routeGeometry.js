@@ -1,16 +1,26 @@
 // Pure maths for the route arc: its shape, and the camera that frames it.
 // Vectors are in globe radii, on the same axes as three-globe.
 
-export const COORDS = {
+import { getCountry } from '../../utils/guides'
+
+// Hand-placed route ends; every other country uses its centre from world.json
+const COORDS = {
   BR: { lat: -14.2, lng: -51.9 },
   PT: { lat: 39.5, lng: -8 },
   ES: { lat: 40, lng: -3.7 },
   US: { lat: 38, lng: -97 },
 }
 
+export function countryCoords(code) {
+  if (COORDS[code]) return COORDS[code]
+  const { lat, lng } = getCountry(code)
+  return { lat, lng }
+}
+
 export const ARC_END_ALT = 0.012 // both ends sit just above the country polygons
 const ARC_ALT_PER_RADIAN = 0.09 // higher than this and the line leaves the ground backwards
 const MIN_ARC_ALT = 0.022
+const ARC_CLEARANCE = 1.02 // globe radii the middle of the line must stay above
 const CAMERA_FOV = 50 // vertical degrees, globe.gl's default
 const CAMERA_TILT = 11 // degrees the camera sits to the south side of the route
 const MIN_VIEW_ALT = 0.5 // any closer and the map turns blurry
@@ -37,15 +47,23 @@ const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
 const mix = (a, b, s, t) => a.map((v, i) => v * s + b[i] * t)
 const unit = a => a.map(v => v / Math.hypot(...a))
 
+// A curve between far-apart countries would cut through the globe, so it has to
+// start higher. Solves the curve's midpoint for the altitude that clears the ground.
+function clearingAltitude(angle) {
+  const ends = 0.25 * (1 + ARC_END_ALT) * Math.cos(angle / 2)
+  const control = (ARC_CLEARANCE - ends) / (0.75 * Math.cos(angle / 4))
+  return (control - 1 + ARC_END_ALT * 0.5) / 1.5
+}
+
 export function describeArc(from, to) {
-  const start = COORDS[from]
-  const end = COORDS[to]
+  const start = countryCoords(from)
+  const end = countryCoords(to)
   const angle = Math.acos(dot(toVec(start), toVec(end))) // radians
   return {
     start,
     end,
     angle,
-    altitude: Math.max(MIN_ARC_ALT, angle * ARC_ALT_PER_RADIAN),
+    altitude: Math.max(MIN_ARC_ALT, angle * ARC_ALT_PER_RADIAN, clearingAltitude(angle)),
   }
 }
 

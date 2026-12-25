@@ -56,8 +56,8 @@ export default function HeroOverlay({ onDismiss }) {
 
         {/* Subtitle */}
         <p className="text-sm text-white/60 mb-5 max-w-xs leading-relaxed">
-          Legal answers across Brazil, Portugal, Spain & the US —
-          explained in plain language, in your language.
+          Moving guides for every country, and full law libraries for
+          Brazil, Portugal, Spain & the US, in plain language.
         </p>
 
         {/* Cycling tagline */}
@@ -89,7 +89,7 @@ export default function HeroOverlay({ onDismiss }) {
 
         {/* Country + feature pills */}
         <div className="flex flex-wrap gap-2 justify-center mb-8">
-          {['🇧🇷 Brazil', '🇵🇹 Portugal', '🇪🇸 Spain', '🇺🇸 USA', '✦ Plain-Language AI'].map(badge => (
+          {['🌍 199 countries', '🇧🇷 Brazil', '🇵🇹 Portugal', '🇪🇸 Spain', '🇺🇸 USA', '✦ Plain-Language AI'].map(badge => (
             <span
               key={badge}
               className="px-3 py-1 rounded-full text-xs text-white/80"

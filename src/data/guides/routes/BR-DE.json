@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can enter without a visa. You can even apply for a residence permit after arriving, within 90 days, but not if you are coming to work. For a job, get the visa in Brazil first.",
+      "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+    },
+    "paths": [
+      {
+        "name": "EU Blue Card",
+        "who": "Graduates with a job offer",
+        "text": "The job must pay at least €50,700 a year in 2026. For shortage jobs, recent graduates and some IT specialists it is €45,934.20.",
+        "url": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card/print"
+      },
+      {
+        "name": "Skilled worker visa",
+        "who": "People with recognised training and a job offer",
+        "text": "There is no fixed minimum salary if you are under 45. From 45, the job must pay at least €55,770 a year, or you must show a good enough pension.",
+        "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/a_Fachkraefte/PDF-Dateien/3_Visum_u_Aufenthalt/Visagrafik_EN/Lebensunterhaltssicherung_Uebersicht_EN.pdf"
+      },
+      {
+        "name": "Opportunity Card",
+        "who": "People who want to look for work in Germany",
+        "text": "You need a recognised qualification or 6 points, German at A1 or English at B2, and €1,091 for each month. It lasts up to a year and allows 20 hours of work a week.",
+        "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students admitted to a German university",
+        "text": "You need proof of admission and of money for living costs, usually in a blocked account. You can work 140 full days or 280 half days a year.",
+        "url": "https://www.make-it-in-germany.com/en/visa-residence/types/studying/print"
+      },
+      {
+        "name": "Family visa",
+        "who": "Husbands and wives of residents",
+        "text": "You must be 18 or older, and your spouse needs a residence permit, health insurance and enough money for the family. Once your permit is issued, you can take any job.",
+        "url": "https://www.make-it-in-germany.com/en/visa-residence/family-reunification/spouses-joining-citizens-non-eu/print"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your visa first if you are going to work",
+      "text": "The rule that lets Brazilians apply after arriving does not cover people who want to take a job. Apply at the German consulate in Brazil.",
+      "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Choose between the Blue Card and other work visas",
+      "text": "Compare your salary offer with the 2026 minimums. The Blue Card can lead to permanent residence in 21 to 27 months.",
+      "url": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card/print"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prepare your proof of money",
+      "text": "The Opportunity Card needs €1,091 for each month of your stay. The amount for students is set separately, so check the current figure before you open a blocked account.",
+      "url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address within 2 weeks",
+      "text": "Go to the local registration office after you move in. You will also be given an 11-digit tax number, which your employer needs.",
+      "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/Willkommensmappe_English.pdf"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Sort out health insurance",
+      "text": "Cover is compulsory, so choose an insurer as soon as you start work or study.",
+      "url": "https://www.make-it-in-germany.com/fileadmin/1_Rebrush_2022/b_Arbeitgeber/PDF-Dateien/Willkommensmappe_English.pdf"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence permit",
+      "text": "If you entered without a visa, for example to study or join family, apply within 90 days of arriving.",
+      "url": "https://www.gesetze-im-internet.de/aufenthv/__41.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Start the driving licence process",
+      "text": "Your Brazilian licence only counts for the first 6 months. Get a translation and ask the licence office what you need early on.",
+      "url": "https://www.bmv.de/SharedDocs/EN/Articles/StV/Roadtraffic/validity-foreign-driving-licences-in-germany.html",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Apply for permanent residence",
+      "text": "Blue Card holders can apply after 27 months with basic German (A1), or after 21 months with level B1.",
+      "url": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card/print"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Think about citizenship",
+      "text": "You can apply after 5 years in Germany.",
+      "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet-naturalisation-2351972"
+    }
+  ]
+}

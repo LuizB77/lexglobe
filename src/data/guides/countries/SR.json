@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Robbery and break-ins happen in Paramaribo, mostly in busy shopping areas and quiet places like the Palm Garden. Use licensed taxis.",
+      "url": "https://www.gov.uk/foreign-travel-advice/suriname/safety-and-security"
+    },
+    {
+      "topic": "Trips to the interior",
+      "text": "Tourists have been robbed there. Go with a well-known tour company.",
+      "url": "https://www.gov.uk/foreign-travel-advice/suriname/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been SRD 52.47 an hour since April 2025. Check if it has gone up.",
+      "url": "https://www.playroll.com/global-hiring-guides/suriname"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 48 hours a week. Extra hours are paid 50% more, and double on Sundays.",
+      "url": "https://www.playroll.com/global-hiring-guides/suriname"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 12 working days after 1 year. This grows to 18 days from the fourth year.",
+      "url": "https://www.playroll.com/global-hiring-guides/suriname"
+    },
+    {
+      "topic": "Health insurance",
+      "text": "Everyone who lives in Suriname must have basic health insurance.",
+      "url": "https://gov.sr/wp-content/uploads/2025/06/Guide-For-Immigrants.pdf"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Paramaribo",
+        "studio": null,
+        "one": 14810,
+        "three": 27040,
+        "pay": null
+      }
+    ],
+    "food": 16780,
+    "utilities": 1990,
+    "transport": 3370,
+    "transport_label": "Paramaribo transit pass",
+    "per_usd": 37.2,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about SRD 8,260 and three about SRD 14,660. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Paramaribo prices",
+        "url": "https://livingcost.org/cost/georgetown/paramaribo"
+      },
+      {
+        "what": "Exchange rate, December 15, 2026",
+        "url": "https://tradingeconomics.com/suriname/currency"
+      }
+    ]
+  }
+}

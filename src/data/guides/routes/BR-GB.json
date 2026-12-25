@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 6 months without a visa, but need an online travel permit called an ETA first. It costs £20. It covers tourism and seeing family, not moving to the UK.",
+      "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+    },
+    "paths": [
+      {
+        "name": "Skilled Worker visa",
+        "who": "People with a job offer from an approved employer",
+        "text": "The job must be on the eligible list and usually pay at least £41,700 a year or the going rate for the role, whichever is higher. Some people qualify from £33,400.",
+        "url": "https://www.gov.uk/skilled-worker-visa/your-job"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students with a place at a licensed institution",
+        "text": "It costs £558. You can apply up to 6 months before the course and usually hear back in about 3 weeks. Work is allowed but limited.",
+        "url": "https://www.gov.uk/student-visa"
+      },
+      {
+        "name": "Partner visa",
+        "who": "Partners of British citizens and settled residents",
+        "text": "You and your partner usually need a combined income of at least £29,000 a year.",
+        "url": "https://www.gov.uk/uk-family-visa/proof-income-partner"
+      },
+      {
+        "name": "Global Talent visa",
+        "who": "Leaders in research, the arts or digital technology",
+        "text": "No job offer is needed. It costs £766 in total, lasts up to 5 years, and you may be able to settle after 3 or 5 years.",
+        "url": "https://www.gov.uk/global-talent"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check that your employer is approved",
+      "text": "Only a licensed employer can sponsor you, and the job itself must be eligible. Confirm both and the salary before you resign from anything.",
+      "url": "https://www.gov.uk/skilled-worker-visa/your-job"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prove your English",
+      "text": "The Skilled Worker visa normally needs English at level B2. Check which tests and degrees are accepted before you book one.",
+      "url": "https://www.gov.uk/skilled-worker-visa/knowledge-of-english"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Budget for the fees",
+      "text": "For a Skilled Worker visa, expect £819 for up to 3 years or £1,618 for longer, plus £1,035 for each year of health surcharge. You usually need £1,270 in savings held for 28 days.",
+      "url": "https://www.gov.uk/skilled-worker-visa/how-much-it-costs"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Skip the tuberculosis test",
+      "text": "Some visa applicants need one, but Brazil is not on the list. Check again if you have recently lived in another country.",
+      "url": "https://www.gov.uk/tb-test-visa/countries-where-you-need-a-tb-test-to-enter-the-uk",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register with a doctor (GP)",
+      "text": "Choose a practice near your home and fill in its form with the same details as your visa. Visits are free, but being registered does not by itself give you free hospital care.",
+      "url": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/how-to-access-nhs-services-in-england-if-you-are-visiting-from-abroad/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your National Insurance number",
+      "text": "You can only apply once you are in the UK. It can take up to 4 weeks, but you can start work before it arrives.",
+      "url": "https://www.gov.uk/apply-national-insurance-number"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Know your rights as a tenant",
+      "text": "In England you do not have to pay several months of rent up front. Read the tenant's guide before you sign.",
+      "url": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Pass the British driving test",
+      "text": "Your Brazilian licence stops counting 12 months after you become a resident, so book the theory and practical tests well before then.",
+      "url": "https://www.gov.uk/exchange-foreign-driving-licence/y/yes/car-or-motorcycle/other",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for settlement",
+      "text": "A Skilled Worker visa lasts up to 5 years at a time. You may be able to apply to stay permanently after 5 years.",
+      "url": "https://www.gov.uk/skilled-worker-visa"
+    }
+  ]
+}

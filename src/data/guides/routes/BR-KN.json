@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians do not need a normal visa, but must get an electronic travel authorization (eTA) before they fly. The stay is up to three months.",
+      "url": "https://visarequirements.info/countries/brazil/saint-kitts-and-nevis/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer",
+        "text": "A local employer applies and pays. It lasts for the calendar year and costs EC$1,600. For your first permit, you should be outside the country.",
+        "url": "https://visaatlas.org/visas/st-kitts-and-nevis/work-permit"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "Retired people with enough money, or people who lived there for seven years",
+        "text": "You need proof of what you own. The certificate costs EC$2,300 to EC$5,300.",
+        "url": "https://visaatlas.org/visas/st-kitts-and-nevis/permanent-residence"
+      },
+      {
+        "name": "Citizenship by investment",
+        "who": "People who can give US$250,000 or more",
+        "text": "You do not get the money back, and there are extra fees. New requests end on January 31, 2029.",
+        "url": "https://visaatlas.org/visas/st-kitts-and-nevis/cbi-contribution-fund"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your eTA early",
+      "text": "It costs about US$17. You can ask for it up to 90 days before you travel.",
+      "url": "https://visitworld.today/blog/2905/saint-kitts-and-nevis-launches-eta-system-in-2025-everything-travelers-need-to-know"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the immigration form online",
+      "text": "You can also do it when you land, on your own phone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need photos, a recent police certificate and health papers, including an HIV test.",
+      "url": "https://visaatlas.org/visas/st-kitts-and-nevis/work-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Use licensed taxis",
+      "text": "They have yellow plates with a T or TA. Agree on the price first.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a local driving licence",
+      "text": "It costs EC$62.50 for three months or EC$125 for a year. Take your licence and passport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Medical care is expensive. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit early",
+      "text": "Your employer should start at least three months before it ends.",
+      "url": "https://visaatlas.org/visas/st-kitts-and-nevis/work-permit"
+    }
+  ]
+}

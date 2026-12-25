@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to the border with Eritrea.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph ports, airports, bridges, public buildings or military sites. You can be arrested.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/safety-and-security"
+    },
+    {
+      "topic": "Alcohol",
+      "text": "You may drink, but being drunk in public can mean two years in prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/safety-and-security"
+    },
+    {
+      "topic": "Ramadan",
+      "text": "During the day, do not eat, drink or smoke in public, even in your car.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are not illegal, but showing affection in public can cause problems with the law.",
+      "url": "https://www.gov.uk/foreign-travel-advice/djibouti/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide lists 35,000 francs a month, but also says private companies have no legal minimum. Agree your pay in writing.",
+      "url": "https://www.playroll.com/global-hiring-guides/djibouti"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours, and Friday is usually free. Extra hours usually pay 25% more. You get 30 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/djibouti"
+    },
+    {
+      "topic": "Social security",
+      "text": "You pay 6% of your salary, and your employer pays 15.7%.",
+      "url": "https://www.playroll.com/global-hiring-guides/djibouti"
+    },
+    {
+      "topic": "Renting",
+      "text": "The deposit is usually one or two months. Get a written lease and a receipt. Air conditioning can make power bills very high.",
+      "url": "https://www.cyriljarnias.com/expatriation/sinstaller-a-djibouti-en-tant-que-expatrie-guide-complet/trouver-logement-djibouti-conseils-pratiques-chiffres/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Djibouti City",
+        "studio": null,
+        "one": 99900,
+        "three": 193600,
+        "pay": null
+      }
+    ],
+    "food": 59300,
+    "utilities": 57900,
+    "transport": 7675,
+    "transport_label": "Djibouti City transit pass",
+    "per_usd": 178,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about DJF 71,400 and three about DJF 115,000. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Djibouti City prices and exchange rate, December 2026",
+        "url": "https://citycost.org/djibouti/"
+      }
+    ]
+  }
+}

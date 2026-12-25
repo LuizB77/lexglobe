@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK says to go only if essential. Foreigners have been detained, sometimes with no help from their government.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea"
+    },
+    {
+      "topic": "Respect for the leaders",
+      "text": "Jokes or insults about the leaders can get you arrested. This includes how you treat their pictures.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/safety-and-security"
+    },
+    {
+      "topic": "Religion",
+      "text": "Sharing your religion or beliefs can bring severe penalties.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Ask your guide before you take any photo. Do not photograph officials or guarded buildings.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/safety-and-security"
+    },
+    {
+      "topic": "Phones and internet",
+      "text": "You must register your phone at the border. Foreign SIM cards do not work there.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
+    },
+    {
+      "topic": "Money",
+      "text": "Cards do not work. Bring euros or US dollars in cash and declare them. You cannot take local money in or out.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
+    }
+  ]
+}

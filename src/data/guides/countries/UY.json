@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Minimum wage",
+      "text": "The minimum wage has been 25,383 pesos a month since July 1, 2026.",
+      "url": "https://clickpetroleoegas.com.br/como-morar-no-uruguai-em-2027-brasileiro-pede-residencia-permanente-sem-pagar-a-taxa-e-salario-minimo-uruguaio-de-25-383-pesos-passa-de-r-3-4-mil-btl96/"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The limit is 8 hours a day and 44 or 48 hours a week, depending on the kind of business. You also get a yearly bonus, paid half in July and half in December.",
+      "url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/sites/ministerio-trabajo-seguridad-social/files/documentos/publicaciones/CARTILLA_COMO_TRABAJAR_EN_URUGUAY_LINKS_2-2.pdf"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "The state can guarantee your lease if your employer takes part. The rent can be up to half your salary and is taken from your pay. You and the landlord each pay a 3% monthly fee.",
+      "url": "https://www.gub.uy/ministerio-economia-finanzas/politicas-y-gestion/inquilinos"
+    },
+    {
+      "topic": "Health care",
+      "text": "Employees are covered through a payroll contribution called FONASA. Anyone else can join a private health plan or the public provider, ASSE, which charges a fee above certain incomes.",
+      "url": "https://www.riotimesonline.com/healthcare-uruguay-expats-2026/"
+    },
+    {
+      "topic": "Driving",
+      "text": "Visitors can drive on their own licence for a limited time. Residents are expected to switch to a local one, and each region handles its own exchanges.",
+      "url": "https://www.riotimesonline.com/driving-in-uruguay-2026/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Montevideo",
+        "studio": null,
+        "one": 23020,
+        "three": 38432,
+        "pay": null
+      }
+    ],
+    "food": null,
+    "utilities": 7098,
+    "transport": 1800,
+    "transport_label": "Monthly pass",
+    "per_usd": 41.45,
+    "note": "Rents are city-centre averages from March 2026. Outside the centre, a one-bedroom is about 18,400 pesos. Utilities include home internet. We found no reliable monthly food total.",
+    "sources": [
+      {
+        "what": "Montevideo prices, March 2026",
+        "url": "https://www.nomadglobal.com/conteudos/custo-de-vida-uruguai"
+      },
+      {
+        "what": "Exchange rate, December 22, 2026",
+        "url": "https://www.ambito.com/uruguay/economia/el-dolar-aumento-y-se-mantiene-la-franja-los-41-n6358756/amp"
+      }
+    ]
+  },
+  "stay": {
+    "paths": [
+      {
+        "name": "Permanent residence",
+        "who": "People who plan to stay in Uruguay",
+        "text": "You can ask for it directly, without having temporary residence first.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Temporary residence for work",
+        "who": "People with a job or business in Uruguay",
+        "text": "It is for stays of more than 180 days and less than 2 years. You need a letter with your pay and contract dates, certified by a notary.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Temporary residence for study",
+        "who": "Students enrolled in Uruguay",
+        "text": "It lasts up to one year and can be renewed. You must show that you can support yourself.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      },
+      {
+        "name": "Residence through family",
+        "who": "Close relatives of Uruguayans or residents",
+        "text": "This is a separate route based on a family tie, so you need papers that prove it.",
+        "url": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencia-uruguai"
+      }
+    ]
+  }
+}

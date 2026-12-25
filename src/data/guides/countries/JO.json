@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The situation in the region can change fast, and flights can be cancelled. The UK advises against all travel within 3 km of the Syrian border.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan"
+    },
+    {
+      "topic": "Couples",
+      "text": "Unmarried couples who live together may not be accepted. Some landlords ask for a marriage certificate.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security"
+    },
+    {
+      "topic": "Alcohol and drugs",
+      "text": "You can drink in bars, hotels and homes, but not on the street. Drugs can mean a long prison sentence.",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is JOD 290 a month, and this rate is fixed until the end of 2027.",
+      "url": "https://www.playroll.com/global-hiring-guides/jordan"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 48 hours. Extra hours pay at least 25% more.",
+      "url": "https://www.playroll.com/global-hiring-guides/jordan"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get 14 days a year, and 21 days after five years with the same employer.",
+      "url": "https://www.playroll.com/global-hiring-guides/jordan"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates start at 5% and go up to 30%.",
+      "url": "https://taxsummaries.pwc.com/jordan/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Amman",
+        "studio": null,
+        "one": 359,
+        "three": 532,
+        "pay": null
+      }
+    ],
+    "food": 185,
+    "utilities": 107,
+    "transport": 30,
+    "transport_label": "Amman transit pass",
+    "per_usd": 0.708,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about JOD 210 and three about JOD 312. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Amman prices and exchange rate, December 2026",
+        "url": "https://citycost.org/amman/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an online travel permit (ETA) before they fly. It covers 30 days and costs about US$35.",
+      "url": "https://entrybrief.com/br-passport/lk/"
+    },
+    "paths": [
+      {
+        "name": "Work residence visa",
+        "who": "People with a job in Sri Lanka",
+        "text": "You need papers from your employer and the right ministry. It usually lasts 1 year and can be renewed.",
+        "url": "https://immigration.gov.lk/pages_e.php?id=18"
+      },
+      {
+        "name": "Digital nomad visa",
+        "who": "People who work online for clients or companies abroad",
+        "text": "You must bring in at least US$2,000 a month. It lasts 1 year and can be renewed. You cannot take a local job.",
+        "url": "https://www.desaram.com/sri-lanka-investor-visa-digital-nomad-visa-2026/"
+      },
+      {
+        "name": "Investor visa",
+        "who": "People who invest US$100,000 or more",
+        "text": "US$100,000 gives 5 years. US$200,000 gives 10 years. Your family can come too.",
+        "url": "https://www.desaram.com/sri-lanka-investor-visa-digital-nomad-visa-2026/"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a school or university",
+        "text": "University students need a recommendation from the Ministry of Higher Education.",
+        "url": "https://immigration.gov.lk/pages_e.php?id=18"
+      },
+      {
+        "name": "Married to a Sri Lankan",
+        "who": "People married for more than 6 months",
+        "text": "You get 1 year, and the first visa is free. Your partner must come to the interview.",
+        "url": "https://immigration.gov.lk/pages_e.php?id=18"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check if your travel permit is free",
+      "text": "Since May 2026, tourists from 40 countries do not pay. We could not confirm if Brazil is on the list, so check before you pay.",
+      "url": "https://www.bal.com/immigration-news/sri-lanka-tourist-visa-fee-waiver-introduced-for-40-countries/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your vaccine certificate",
+      "text": "You need a yellow fever certificate when you arrive from Brazil.",
+      "url": "https://entrybrief.com/br-passport/lk/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://entrybrief.com/br-passport/lk/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Choose the right visa",
+      "text": "You need a residence visa to live or work there. The travel permit is only for short stays.",
+      "url": "https://www.gov.uk/guidance/living-in-sri-lanka"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Complete the health plan",
+      "text": "Most residence visas ask for the Health Protection Plan. You fill it in online.",
+      "url": "https://immigration.gov.lk/pages_e.php?id=18"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 to 3 months. Some landlords want a local guarantor.",
+      "url": "https://expatexchange.com/article/18362/Renting-in-Sri-Lanka-How-to-Rent-a-Home-in-Sri-Lanka"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Change your driving licence",
+      "text": "You need a Sri Lankan licence or a temporary one. Ask the Department of Motor Traffic about Brazilian licences.",
+      "url": "https://www.gov.uk/guidance/living-in-sri-lanka",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get health insurance",
+      "text": "Residents can use public hospitals, but foreigners pay cash.",
+      "url": "https://www.gov.uk/guidance/living-in-sri-lanka"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew every year",
+      "text": "Most residence visas last 1 year and can be renewed.",
+      "url": "https://immigration.gov.lk/pages_e.php?id=18"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "No permanent residence",
+      "text": "Sri Lanka no longer accepts new applications for it.",
+      "url": "https://www.gov.uk/guidance/living-in-sri-lanka"
+    }
+  ]
+}

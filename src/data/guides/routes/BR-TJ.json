@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days without a visa. Your passport must be valid for at least 6 months.",
+      "url": "https://mundialvistos.com.br/guia_vistos/tajiquistao/"
+    },
+    "paths": [
+      {
+        "name": "Work visa and permit",
+        "who": "People hired by an employer in Tajikistan",
+        "text": "You need both. The permit lasts up to 1 year and can be renewed. There is a yearly quota.",
+        "url": "https://remotepeople.com/countries/tajikistan/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Study visa (O1, O2)",
+        "who": "Students, researchers and language students",
+        "text": "A school or university there must support you.",
+        "url": "https://visaatlas.org/visas/tajikistan"
+      },
+      {
+        "name": "Investor visa (C, MOI)",
+        "who": "Company leaders who invest, or who work in a free economic zone",
+        "text": "Your investment must be approved first.",
+        "url": "https://visaatlas.org/move/tajikistan"
+      },
+      {
+        "name": "Residence permit",
+        "who": "People who will live there for longer",
+        "text": "You need a valid visa, registration, a tax number, an HIV test and proof of money. It can take months.",
+        "url": "https://expatexchange.com/article/5862/Moving-to-Tajikistan-Guide-to-Residency-in-Tajikistan"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get the work papers ready",
+      "text": "You need a police record, a medical exam with an HIV test, and certified diplomas.",
+      "url": "https://remotepeople.com/countries/tajikistan/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Going to the Pamir region? Get a permit",
+      "text": "You need a separate permit for GBAO. It is sometimes suspended with little notice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your papers before the airport",
+      "text": "Officials in Dushanbe have asked travellers for money over papers they said were wrong.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with OVIR",
+      "text": "If you came without an e-visa and stay more than 10 days, you must do it. If you came to work, go in the first 3 days.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not start work before both papers",
+      "text": "Wait until your visa and your work permit are active.",
+      "url": "https://visaatlas.org/move/tajikistan"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year, and the deposit is usually 1 month.",
+      "url": "https://expatexchange.com/ctryguide/18366/106/Tajikistan/Renting-in-Tajikistan-How-to-Rent-a-Home-in-Tajikistan"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Register again when you move",
+      "text": "Do it for each new address. Without it you may be stopped when you leave.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew early",
+      "text": "Ask at least 60 days before your work permit ends.",
+      "url": "https://remotepeople.com/countries/tajikistan/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

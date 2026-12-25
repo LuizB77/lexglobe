@@ -1,0 +1,470 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "checked": "2026-08-26",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BD",
+    "BE",
+    "BF",
+    "BG",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "DJ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EG",
+    "ER",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JO",
+    "JP",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KR",
+    "KW",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "ME",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RW",
+    "SA",
+    "SB",
+    "SD",
+    "SE",
+    "SI",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TJ",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TW",
+    "TZ",
+    "UA",
+    "UG",
+    "UY",
+    "UZ",
+    "VA",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/korea-dem-vr",
+   "checked": "2026-10-06",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.smartraveller.gov.au/destinations/asia/north-korea-democratic-peoples-republic-korea",
+   "checked": "2026-10-10",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mvp.gov.ba/en/vize",
+   "checked": "2026-10-10",
+   "for": [
+    "BA"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://travel.gc.ca/destinations/north-korea",
+   "checked": "2026-10-06",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "China's foreign ministry says the tourist card is issued by bodies such as the offices of North Korea's international travel agency in China, and must be applied for through a travel agency.",
+   "url": "https://cs.mfa.gov.cn/zggmcg/ljmdd/yz_645708/cx_646206/",
+   "checked": "2026-10-07",
+   "for": [
+    "CN"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The Czech foreign ministry says individual tourism does not exist in North Korea and tourist trips are permitted only as organised tourism.",
+   "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/asie/korejska_lidove_demokraticka_republika/cestovani/visa.html",
+   "checked": "2026-10-06",
+   "for": [
+    "CZ"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/koreademokratischevolksrepublik-node/koreademokratischevolksrepubliksicherheit-216104",
+   "checked": "2026-10-07",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-10",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://reisitargalt.vm.ee/sihtkoht/korea-rahvademokraatlik-vabariik/",
+   "checked": "2026-10-06",
+   "for": [
+    "EE"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Corea%20del%20Norte",
+   "checked": "2026-10-06",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "France's foreign ministry says professional journalists must obtain special authorisation to stay in North Korea and cannot enter on a tourist visa, whatever the purpose of their stay.",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/coree-du-nord/conseils-aux-voyageurs-entree-sejour",
+   "checked": "2026-10-06",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "note": "The UK government says tourists can normally only travel to North Korea as part of an organised tour, and independent travellers will need a sponsor and permission from the Ministry for Foreign Affairs.",
+   "url": "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements",
+   "checked": "2026-10-06",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/democratic-republic-of-korea/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.viaggiaresicuri.it/find-country/country/PRK",
+   "checked": "2026-10-06",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/noord-korea",
+   "checked": "2026-10-06",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://odyseusz.gov.pl/KP",
+   "checked": "2026-10-10",
+   "for": [
+    "PL"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "note": "Portugal's Foreign Ministry says the visa is compulsory and must be applied for through the organising travel agency at least 4 weeks in advance.",
+   "url": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes/asia/coreia-do-norte",
+   "checked": "2026-10-10",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/korea-dpr",
+   "checked": "2026-10-06",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.kdmid.ru/info-for-traveling-abroad/reference-information-for-traveling-abroad/list-of-countries-with-simplified-entry/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://mfa.gov.sc/wp-content/uploads/2025/12/List-of-Countries-that-Seychellois-Require-Visa-to-Enter-Updated-December-2025.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "SC"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/north-korea/",
+   "checked": "2026-10-06",
+   "for": [
+    "SG"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-06",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "banned",
+   "note": "A US State Department notice says all US passports remain invalid for travel to, in or through North Korea unless specially validated under the authority of the Secretary of State, and that this extension takes effect on 1 September 2026 and expires on 31 August 2027 unless extended or revoked.",
+   "url": "https://www.federalregister.gov/documents/2026/07/20/2026-14601/united-states-passports-invalid-for-travel-to-in-or-through-the-democratic-peoples-republic-of-korea",
+   "checked": "2026-10-06",
+   "for": [
+    "US"
+   ]
+  },
+  {
+   "need": "visa-required",
+   "url": "https://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/Updated_Visa_Requirements_List_July_2020.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "VC"
+   ]
+  }
+ ],
+ "border": [
+  {
+   "title": "Your passport",
+   "text": "It must be valid for your whole stay.",
+   "url": "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
+  }
+ ],
+ "yellowFever": {
+  "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

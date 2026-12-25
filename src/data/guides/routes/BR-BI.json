@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. You can get it at the airport or online first. It lasts one month.",
+      "url": "https://visarequirements.info/countries/brazil/burundi/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job offer in Burundi",
+        "text": "Your employer must show that no local worker can do the job. It lasts one to three years, and you cannot change employer without a new one.",
+        "url": "https://remotepeople.com/countries/burundi/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Establishment visa",
+        "who": "Workers and business owners who already live in Burundi",
+        "text": "You normally need six months in the country first. It lasts two years and costs US$500, plus a US$1,500 bank deposit.",
+        "url": "https://visaatlas.org/visas/burundi/establishment-visa"
+      },
+      {
+        "name": "Study visa",
+        "who": "Students at a school in Burundi",
+        "text": "Check first how to apply. The online form is only for some nearby countries.",
+        "url": "https://visaatlas.org/visas/burundi"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "Your insurance may not be valid if you go against official advice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Everyone needs one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive and have a blank page.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the entry form online",
+      "text": "Do it before you arrive and bring the approval. The visa costs US$90, online or in cash.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Burundi has strict rules on goods. Declare anything that may be restricted or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Plan your trips by day",
+      "text": "Roadblocks are common. Do not travel by road outside Bujumbura after dark.",
+      "url": "https://www.gov.uk/foreign-travel-advice/burundi/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your work permit",
+      "text": "You need your contract, diplomas, a police record and a health certificate.",
+      "url": "https://remotepeople.com/countries/burundi/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Prepare for the long-stay visa",
+      "text": "You need a police record, a medical certificate and proof of your job or business.",
+      "url": "https://visaatlas.org/visas/burundi/establishment-visa"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Look at permanent residence",
+      "text": "You may qualify after ten years in a row, or five years of marriage to a Burundian woman. The fee is US$1,200.",
+      "url": "https://visaatlas.org/visas/burundi/permanent-resident-visa"
+    }
+  ]
+}

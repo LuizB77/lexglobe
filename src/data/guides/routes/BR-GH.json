@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an online visa before they travel. Stays are usually up to 30 days. The normal price is about US$260. You also need a yellow fever certificate.",
+      "url": "https://entrybrief.com/br-passport/gh/"
+    },
+    "paths": [
+      {
+        "name": "Work and residence permits",
+        "who": "People hired by a company in Ghana",
+        "text": "You usually need both. Each one normally lasts 1 year and can be renewed.",
+        "url": "https://www.mondaq.com/investment-immigration/1672870/ghana-work-and-residence-permit-guide-2025-requirements-cost-and-application-process"
+      },
+      {
+        "name": "Student residence permit",
+        "who": "People who study for more than one term",
+        "text": "It usually lasts one school year. You cannot take paid work without permission.",
+        "url": "https://uds.edu.gh/students/international/visa-and-immigration"
+      },
+      {
+        "name": "Right of Abode",
+        "who": "People of African descent and former Ghanaian citizens",
+        "text": "You can live and work in Ghana with no time limit. You need your own income and two Ghanaians who speak for you.",
+        "url": "https://www.riotimesonline.com/ghana-visa-residency/"
+      },
+      {
+        "name": "Family residence",
+        "who": "Husband, wife and children of a permit holder",
+        "text": "Each person needs their own permit and foreigner ID card. It takes about 1 to 2 weeks.",
+        "url": "https://www.mondaq.com/investment-immigration/1672870/ghana-work-and-residence-permit-guide-2025-requirements-cost-and-application-process"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Do it at least 10 days before the flight and carry the original certificate.",
+      "url": "https://entrybrief.com/br-passport/gh/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check the visa price",
+      "text": "Sites show different prices. Look at the official immigration site before you pay.",
+      "url": "https://entrybrief.com/br-passport/gh/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask the company about its quota",
+      "text": "An employer needs official approval to hire a foreigner. Your permit is linked to that place.",
+      "url": "https://www.riotimesonline.com/ghana-visa-residency/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your foreigner ID card",
+      "text": "You need it for the work and residence permits. It costs about US$120 for family members.",
+      "url": "https://www.mondaq.com/investment-immigration/1672870/ghana-work-and-residence-permit-guide-2025-requirements-cost-and-application-process"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your residence permit",
+      "text": "You must have one if you stay more than 3 months.",
+      "url": "https://www.riotimesonline.com/ghana-visa-residency/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get a written contract",
+      "text": "The law asks for one if the job lasts 6 months or more.",
+      "url": "https://www.niural.com/blog/hiring-in-ghana-minimum-wage-and-employment-guide"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about the generator fee",
+      "text": "Gated buildings often charge 200 to 600 cedis a month for it, on top of the rent.",
+      "url": "https://www.riotimesonline.com/cost-of-living-ghana-foreigners-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit early",
+      "text": "Ask at least 30 days before it ends.",
+      "url": "https://www.mondaq.com/investment-immigration/1672870/ghana-work-and-residence-permit-guide-2025-requirements-cost-and-application-process"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Tell immigration if you change jobs",
+      "text": "The permit is linked to your employer. If you do not update it, you may be breaking the rules.",
+      "url": "https://www.riotimesonline.com/ghana-visa-residency/"
+    }
+  ]
+}

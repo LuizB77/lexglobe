@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Theft and muggings happen, including in tourist areas. The sea has strong currents. Watch your drinks, because some alcohol has been found to contain methanol.",
+      "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Penalties are heavy. Prison sentences start at 8 years.",
+      "url": "https://www.gov.uk/foreign-travel-advice/costa-rica/safety-and-security"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal limit is 48 hours a week.",
+      "url": "https://www.expatfocus.com/costa-rica/guide/costa-rica-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Holiday and extra pay",
+      "text": "You get 2 weeks of paid holiday after 50 weeks of work, and an extra salary every December.",
+      "url": "https://www.expatfocus.com/costa-rica/guide/costa-rica-employment-terms-and-conditions"
+    },
+    {
+      "topic": "Rent rules",
+      "text": "Home leases last at least 3 years, even if the contract says less. The deposit is limited to one month’s rent.",
+      "url": "https://www.riotimesonline.com/costa-rica-tenant-rights-ley-7527/"
+    },
+    {
+      "topic": "Rent increases",
+      "text": "For rent in colones, the yearly increase cannot be higher than inflation. Rent set in dollars cannot go up during the contract.",
+      "url": "https://www.riotimesonline.com/costa-rica-tenant-rights-ley-7527/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "San José",
+        "studio": null,
+        "one": 518000,
+        "three": 892000,
+        "pay": null
+      }
+    ],
+    "food": 172700,
+    "utilities": 69200,
+    "transport": 29800,
+    "transport_label": "San José transit pass",
+    "per_usd": 445,
+    "note": "Rents are for the centre in December 2026. Outside it, one bedroom costs about 410,000 colones and three about 631,000. Prices were converted from dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "San José prices and exchange rate, December 2026",
+        "url": "https://citycost.org/san-jose/"
+      }
+    ]
+  }
+}

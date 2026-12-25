@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can get a visa on arrival for about 30 days. Sources do not agree on the price, so ask the Tonga immigration office before you fly.",
+      "url": "https://entrybrief.com/br-passport/to/"
+    },
+    "paths": [
+      {
+        "name": "Employment visa",
+        "who": "People with a job, or doing volunteer work",
+        "text": "You need a support letter from the Labour Ministry. The fee is listed as 230, and it usually takes about a month.",
+        "url": "https://tongaembassycn.gov.to/en/going-to-tonga-en/visas-en/employment-visa-en"
+      },
+      {
+        "name": "Business visa",
+        "who": "People on a short business trip",
+        "text": "It is for meetings of up to 30 days. You cannot work with it.",
+        "url": "https://remotepeople.com/countries/tonga/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Longer visitor visa",
+        "who": "Visitors who want more than 30 days",
+        "text": "You ask for a visa before you travel. You can extend it up to six months, for about 100 paʻanga a month.",
+        "url": "https://entrybrief.com/br-passport/to/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get a police clearance",
+      "text": "It must be from the last three months.",
+      "url": "https://tongaembassycn.gov.to/en/going-to-tonga-en/visas-en/employment-visa-en"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get a medical report",
+      "text": "It must be from the last six months.",
+      "url": "https://tongaembassycn.gov.to/en/going-to-tonga-en/visas-en/employment-visa-en"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your contract",
+      "text": "It should say that your employer pays for your trip home. If not, you may have to leave a bond of 1,000 paʻanga.",
+      "url": "https://tongaembassycn.gov.to/en/going-to-tonga-en/visas-en/employment-visa-en"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "This includes food, plants, valuables worth 500 paʻanga or more, and cash above 10,000 paʻanga.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your address",
+      "text": "Workers must tell Immigration where they live within 14 days.",
+      "url": "https://remotepeople.com/countries/tonga/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Drive carefully",
+      "text": "Roads are dark at night, and the police can fine you on the spot.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "Most serious problems cannot be treated in Tonga. Call 933 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/tonga/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit each year",
+      "text": "You need a letter from the tax office that shows you paid your taxes.",
+      "url": "https://tongaembassycn.gov.to/en/going-to-tonga-en/visas-en/employment-visa-en"
+    }
+  ]
+}

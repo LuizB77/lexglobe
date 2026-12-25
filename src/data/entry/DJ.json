@@ -1,0 +1,571 @@
+{
+ "rules": [
+  {
+   "need": "unconfirmed",
+   "url": "https://www.evisa.gouv.dj/applicant-api/#/faq",
+   "checked": "2026-10-07",
+   "for": [
+    "AD",
+    "AE",
+    "AF",
+    "AG",
+    "AL",
+    "AM",
+    "AO",
+    "AR",
+    "AZ",
+    "BA",
+    "BD",
+    "BF",
+    "BH",
+    "BI",
+    "BJ",
+    "BN",
+    "BO",
+    "BR",
+    "BS",
+    "BT",
+    "BW",
+    "BY",
+    "BZ",
+    "CD",
+    "CF",
+    "CG",
+    "CH",
+    "CI",
+    "CL",
+    "CM",
+    "CN",
+    "CR",
+    "CU",
+    "CV",
+    "CY",
+    "CZ",
+    "DK",
+    "DM",
+    "DO",
+    "DZ",
+    "EE",
+    "EG",
+    "ER",
+    "ET",
+    "FI",
+    "FJ",
+    "FM",
+    "GA",
+    "GD",
+    "GE",
+    "GH",
+    "GM",
+    "GN",
+    "GQ",
+    "GR",
+    "GT",
+    "GW",
+    "GY",
+    "HK",
+    "HN",
+    "HR",
+    "HT",
+    "HU",
+    "ID",
+    "IL",
+    "IN",
+    "IQ",
+    "IR",
+    "IS",
+    "JO",
+    "KE",
+    "KG",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KP",
+    "KR",
+    "KW",
+    "LA",
+    "LB",
+    "LC",
+    "LI",
+    "LK",
+    "LR",
+    "LS",
+    "LT",
+    "LU",
+    "LV",
+    "LY",
+    "MA",
+    "MC",
+    "MG",
+    "MH",
+    "MK",
+    "ML",
+    "MM",
+    "MN",
+    "MO",
+    "MR",
+    "MT",
+    "MU",
+    "MV",
+    "MW",
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NE",
+    "NG",
+    "NI",
+    "NO",
+    "NP",
+    "NR",
+    "NZ",
+    "OM",
+    "PA",
+    "PE",
+    "PG",
+    "PH",
+    "PK",
+    "PL",
+    "PS",
+    "PW",
+    "PY",
+    "QA",
+    "RO",
+    "RW",
+    "SA",
+    "SB",
+    "SC",
+    "SD",
+    "SE",
+    "SG",
+    "SK",
+    "SL",
+    "SM",
+    "SN",
+    "SO",
+    "SR",
+    "SS",
+    "ST",
+    "SV",
+    "SY",
+    "SZ",
+    "TD",
+    "TG",
+    "TH",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TT",
+    "TV",
+    "TZ",
+    "UA",
+    "UG",
+    "US",
+    "UY",
+    "UZ",
+    "VA",
+    "VC",
+    "VE",
+    "VN",
+    "VU",
+    "WS",
+    "XK",
+    "YE",
+    "ZA",
+    "ZM",
+    "ZW"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.bmeia.gv.at/reise-services/reiseinformation/land/dschibuti",
+   "checked": "2026-10-10",
+   "for": [
+    "AT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.smartraveller.gov.au/destinations/africa/djibouti",
+   "checked": "2026-10-08",
+   "for": [
+    "AU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.foreign.gov.bb/wp-content/uploads/2025/11/Updated-visa-list-May-09-2025-002.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "BB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://diplomatie.belgium.be/fr/pays/djibouti/voyager-djibouti-conseils-aux-voyageurs/informations-pratiques-pour-djibouti",
+   "checked": "2026-10-10",
+   "for": [
+    "BE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.mfa.bg/bg/embassyinfo/djibouti",
+   "checked": "2026-10-10",
+   "for": [
+    "BG"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://travel.gc.ca/destinations/djibouti",
+   "checked": "2026-10-08",
+   "for": [
+    "CA"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.cancilleria.gov.co/sites/default/files/atencion-ciudadano/2026-09/lista-paises-exigen-visa-mayo-2026.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "CO"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/dschibuti-node/dschibutisicherheit-212168",
+   "checked": "2026-10-10",
+   "for": [
+    "DE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.cancilleria.gob.ec/2020/07/13/listado-de-paises-que-si-requieren-visa-a-los-ciudadanos-ecuatorianos/",
+   "checked": "2026-10-10",
+   "for": [
+    "EC"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Yibuti",
+   "checked": "2026-10-10",
+   "for": [
+    "ES"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/djibouti/conseils-aux-voyageurs-entree-sejour",
+   "checked": "2026-10-10",
+   "for": [
+    "FR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.gov.uk/foreign-travel-advice/djibouti/entry-requirements",
+   "checked": "2026-10-08",
+   "for": [
+    "GB"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.ireland.ie/en/dfa/overseas-travel/advice/djibouti/",
+   "checked": "2026-10-10",
+   "for": [
+    "IE"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.viaggiaresicuri.it/find-country/country/DJI",
+   "checked": "2026-10-08",
+   "for": [
+    "IT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://mfaft.gov.jm/site/wp-content/uploads/2019/03/Country-Listing-Jamaican-going-overseas-July-19-2023-1.pdf",
+   "checked": "2026-10-10",
+   "for": [
+    "JM"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.evisa.gouv.dj/applicant-api/#/faq",
+   "checked": "2026-10-07",
+   "for": [
+    "JP"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.gov.kz/memleket/entities/mfa/press/article/details/6816?lang=en",
+   "checked": "2026-10-10",
+   "for": [
+    "KZ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://mfa.gov.md/ro/content/regimul-de-vize-pentru-cetatenii-republicii-moldova-0",
+   "checked": "2026-10-10",
+   "for": [
+    "MD"
+   ]
+  },
+  {
+   "need": "visa-on-arrival",
+   "days": 30,
+   "url": "https://www.gov.me/diplomatske-misije/strane-misije-u-crnoj-gori/dzibuti",
+   "checked": "2026-10-10",
+   "for": [
+    "ME"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.nederlandwereldwijd.nl/reisadvies/djibouti",
+   "checked": "2026-10-10",
+   "for": [
+    "NL"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://portaldascomunidades.mne.gov.pt/pt/vai-viajar/conselhos-aos-viajantes/africa/djibouti",
+   "checked": "2026-10-10",
+   "for": [
+    "PT"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.mfa.gov.rs/en/citizens/travel-abroad/visas-and-states-travel-advisory/djibouti",
+   "checked": "2026-10-10",
+   "for": [
+    "RS"
+   ]
+  },
+  {
+   "need": "embassy-visa",
+   "url": "https://www.kdmid.ru/docs/djibouti/information-about-the-country/",
+   "checked": "2026-10-10",
+   "for": [
+    "RU"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.gov.si/drzave/dzibuti/",
+   "checked": "2026-10-10",
+   "for": [
+    "SI"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://consular.tj/ru/pages/visa-free/",
+   "checked": "2026-10-10",
+   "for": [
+    "TJ"
+   ]
+  },
+  {
+   "need": "evisa",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa",
+   "checked": "2026-10-10",
+   "for": [
+    "TR"
+   ]
+  },
+  {
+   "need": "evisa",
+   "note": "Taiwan's Bureau of Consular Affairs says Taiwanese nationals travelling to Djibouti for tourism or business must apply for an eVisa on Djibouti's eVisa website before travel.",
+   "visa": {
+    "name": "Short-stay eVisa (from 15 to 90 days)",
+    "fee": "23 USD",
+    "apply": "https://www.evisa.gouv.dj/"
+   },
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-01-191-a2058-1.html",
+   "checked": "2026-10-10",
+   "for": [
+    "TW"
+   ]
+  }
+ ],
+ "yellowFever": {
+  "url": "https://www.gov.uk/foreign-travel-advice/djibouti/entry-requirements",
+  "from": [
+   "AO",
+   "AR",
+   "BJ",
+   "BO",
+   "BR",
+   "BF",
+   "BI",
+   "CM",
+   "CF",
+   "TD",
+   "CO",
+   "CG",
+   "CI",
+   "CD",
+   "EC",
+   "GQ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "GY",
+   "KE",
+   "LR",
+   "ML",
+   "MR",
+   "NE",
+   "NG",
+   "PA",
+   "PY",
+   "PE",
+   "SN",
+   "SL",
+   "SS",
+   "SD",
+   "SR",
+   "TG",
+   "TT",
+   "UG",
+   "VE"
+  ]
+ }
+}

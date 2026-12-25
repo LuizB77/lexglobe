@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Fighting continues in the south. The UK advises against all travel to southern Lebanon, parts of Beirut and other areas. Read the latest advice before you book.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon"
+    },
+    {
+      "topic": "Photos and checkpoints",
+      "text": "Carry ID at all times for army checkpoints. Do not photograph military sites or southern Beirut.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon/safety-and-security"
+    },
+    {
+      "topic": "Local laws",
+      "text": "Even a little of an illegal drug can mean prison. Courts may also punish same-sex activity.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon/safety-and-security"
+    },
+    {
+      "topic": "Cash",
+      "text": "Cards do not work in many places because of the economic crisis. US dollars are widely accepted, so bring enough.",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It has been LBP 28 million a month since August 2025. It changes often.",
+      "url": "https://www.playroll.com/global-hiring-guides/lebanon"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 48 hours. Extra hours pay 50% more. You get 15 paid days off after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/lebanon"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Salaries are taxed from 2% to 25%.",
+      "url": "https://taxsummaries.pwc.com/lebanon/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Beirut",
+        "studio": null,
+        "one": 90300000,
+        "three": 205400000,
+        "pay": null
+      }
+    ],
+    "food": 25200000,
+    "utilities": 22300000,
+    "transport": 6800000,
+    "transport_label": "Beirut transit pass",
+    "per_usd": 89500,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about LBP 47.7 million and three about LBP 102.4 million. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Beirut prices and exchange rate, December 2026",
+        "url": "https://citycost.org/beirut/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You can get an e-Visa online or a visa on arrival, for up to 30 days. You need a yellow fever certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/laos/"
+    },
+    "paths": [
+      {
+        "name": "Work visa (LA-B2)",
+        "who": "People hired by an employer in Laos",
+        "text": "The employer must get approval first. The contract lasts 12 months and can be extended for up to 5 years.",
+        "url": "https://www.aseanbriefing.com/news/guide-employment-permits-foreign-workers-laos"
+      },
+      {
+        "name": "Investor visa (NI-B2)",
+        "who": "People with an approved investment",
+        "text": "Permits usually last up to 1 year and are renewed each year.",
+        "url": "https://visaatlas.org/move/laos"
+      },
+      {
+        "name": "Family stay card",
+        "who": "Family of an approved investor",
+        "text": "It follows the investor’s permit and does not let you work.",
+        "url": "https://visaatlas.org/move/laos"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "People coming from Brazil need the certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/laos/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the online arrival form",
+      "text": "Do it in the 3 days before you land, and again before you leave. It does not replace the visa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Do not go to work on a tourist visa",
+      "text": "It does not let you work or get an investor’s stay card.",
+      "url": "https://visaatlas.org/move/laos"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Bring cash and photos for the visa",
+      "text": "On arrival you pay in cash, about US$30 to US$40. Take 2 passport photos.",
+      "url": "https://entrybrief.com/br-passport/la/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Collect all your permits",
+      "text": "The visa, the work permit, the stay card and the permission to come back are separate papers.",
+      "url": "https://visaatlas.org/move/laos"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Choose a landlord who will help",
+      "text": "You need the owner’s support to register your address with the village and the police.",
+      "url": "https://visaatlas.org/move/laos"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 to 3 months.",
+      "url": "https://expatexchange.com/article/18316/Renting-in-Laos-How-to-Rent-a-Home-in-Laos"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Extend a visit on time",
+      "text": "A tourist visa can be extended twice, for up to 60 more days. After 90 days, the fine is US$2,000.",
+      "url": "https://www.gov.uk/foreign-travel-advice/laos/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew everything together",
+      "text": "Your visa, work permit and stay card should all have the same dates.",
+      "url": "https://visaatlas.org/move/laos"
+    }
+  ]
+}

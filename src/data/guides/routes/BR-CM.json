@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa, and you must apply online before you travel. There is no visa on arrival at the airports.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+    },
+    "paths": [
+      {
+        "name": "Work permit and long-stay visa",
+        "who": "People with a job offer in Cameroon",
+        "text": "The employment ministry must approve your contract first. The permit is tied to one employer.",
+        "url": "https://remotepeople.com/countries/cameroon/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Long-stay visa",
+        "who": "People who come to work, study or join family",
+        "text": "It lasts up to 12 months and costs 150,000 francs. To live there, you also need a stay card.",
+        "url": "https://visaatlas.org/visas/cameroon/long-stay-evisa"
+      },
+      {
+        "name": "Stay card",
+        "who": "Foreigners who live in Cameroon",
+        "text": "It lasts two years and can be renewed twice. It costs 300,000 francs for most non-Africans and 50,000 for students.",
+        "url": "https://visaatlas.org/visas/cameroon/carte-de-sejour"
+      },
+      {
+        "name": "Family resident card",
+        "who": "Husbands, wives and children of citizens or residents",
+        "text": "A family member must sponsor you.",
+        "url": "https://visaatlas.org/visas/cameroon"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "Everyone needs one to enter.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for your visa early",
+      "text": "Some people have technical problems with the website. The online visa works only at airports.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get travel health insurance",
+      "text": "Your visa papers may need to show that you are covered for care and for the trip home.",
+      "url": "https://remotepeople.com/countries/cameroon/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get your passport stamped",
+      "text": "Make sure the border officer does it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cameroon/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Apply for your stay card",
+      "text": "Adults must apply within three months. You need proof of address, a police record and a tax certificate.",
+      "url": "https://visaatlas.org/visas/cameroon/carte-de-sejour"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign a lease",
+      "text": "Owners usually ask for your passport, your visa or permit and proof of income.",
+      "url": "https://expatexchange.com/article/18270/Renting-in-Cameroon-How-to-Rent-a-Home-in-Cameroon"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your stay card",
+      "text": "Start at least one month before it ends.",
+      "url": "https://visaatlas.org/visas/cameroon/carte-de-sejour"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Look at the ten-year card",
+      "text": "You generally need six years in a row in Cameroon and a stay card renewed twice.",
+      "url": "https://visaatlas.org/visas/cameroon"
+    }
+  ]
+}

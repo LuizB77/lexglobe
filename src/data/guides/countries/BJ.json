@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to the northern parks and to places within 5 km of Burkina Faso, because of terrorism and kidnapping.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin"
+    },
+    {
+      "topic": "Crime",
+      "text": "Street theft is common in Cotonou, and cars are sometimes stolen by force. Do not walk alone at night or alone on the beach.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Do not photograph military sites, government buildings or the airport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/safety-and-security"
+    },
+    {
+      "topic": "Same-sex relationships",
+      "text": "They are legal, but many people do not accept them. Showing affection in public can bring trouble.",
+      "url": "https://www.gov.uk/foreign-travel-advice/benin/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 52,000 francs a month.",
+      "url": "https://www.playroll.com/global-hiring-guides/benin"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 40 hours. Extra hours pay at least 12% more. You get 24 working days of holiday a year.",
+      "url": "https://www.playroll.com/global-hiring-guides/benin"
+    },
+    {
+      "topic": "Renting",
+      "text": "The law limits the deposit and the rent in advance to three months. Some owners still ask for more. You can report them to the police.",
+      "url": "https://lanouvelletribune.info/2026/07/benin-le-gouvernement-rappelle-la-limite-de-3-mois-de-caution-face-a-la-flambee-des-loyers/"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Cotonou",
+        "studio": null,
+        "one": 106100,
+        "three": 350000,
+        "pay": null
+      }
+    ],
+    "food": 129000,
+    "utilities": 114400,
+    "transport": null,
+    "transport_label": "Cotonou transit pass",
+    "per_usd": 583,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about XOF 98,300 and three about XOF 239,000. One bus trip costs about XOF 760. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Cotonou prices and exchange rate, October 2026",
+        "url": "https://citycost.org/cotonou/"
+      }
+    ]
+  }
+}

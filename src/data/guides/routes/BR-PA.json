@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 90 days without a visa. You need a ticket out of the country. Sources disagree on the passport, so have at least 6 months left on yours.",
+      "url": "https://entrybrief.com/br-passport/pa/"
+    },
+    "paths": [
+      {
+        "name": "Friendly Nations visa",
+        "who": "Brazilians with a job, a property or a bank deposit in Panama",
+        "text": "You need a job with a Panamanian company, or $200,000 in property or a bank deposit. It starts with 2 years, then becomes permanent.",
+        "url": "https://www.globalcitizensolutions.com/pt/panama-friendly-nations-visa/",
+        "brazilOnly": true
+      },
+      {
+        "name": "Retirement visa",
+        "who": "People with a lifetime pension",
+        "text": "You need $1,000 a month, plus $250 for each dependant.",
+        "url": "https://www.riotimesonline.com/panama-visa-residency/"
+      },
+      {
+        "name": "Remote work visa",
+        "who": "People paid by a company or clients abroad",
+        "text": "You need $36,000 a year and health insurance. It lasts 9 months and can be renewed once.",
+        "url": "https://kraemerlaw.com/en/immigration/panama-digital-nomad-visa/"
+      },
+      {
+        "name": "Student permit",
+        "who": "People in full-time study at a recognised school",
+        "text": "It lasts 1 year at a time, for up to 6 years. A normal job needs a separate work permit.",
+        "url": "https://visaatlas.org/visas/panama/student-residence-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Travellers coming from Brazil must show the certificate. It is not needed if you only change planes at the airport.",
+      "url": "https://www.maisgoias.com.br/brasil/panama-passa-exigir-certificado-de-vacina-contra-febre-amarela-de-brasileiros/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your papers apostilled",
+      "text": "For the remote work visa, papers made abroad must be apostilled. The lawyer’s guide says to keep them under 6 months old.",
+      "url": "https://kraemerlaw.com/en/immigration/panama-digital-nomad-visa/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Prove your money",
+      "text": "Students must show that they can pay for the course and living costs, with a bank letter or a scholarship.",
+      "url": "https://visaatlas.org/visas/panama/student-residence-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Know what your visa allows",
+      "text": "With the remote work visa, you sign a paper promising not to work for employers or clients in Panama.",
+      "url": "https://kraemerlaw.com/en/immigration/panama-digital-nomad-visa/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "File your request",
+      "text": "For the student permit, a lawyer files the papers with the National Migration Service. The first request needs a $250 certified cheque.",
+      "url": "https://visaatlas.org/visas/panama/student-residence-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Keep the deposit receipt",
+      "text": "It proves that your deposit was registered with the housing ministry.",
+      "url": "https://www.riotimesonline.com/panama-lease-tenant-rights-2026/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Ask for permanent status",
+      "text": "With the Friendly Nations visa, you can move to permanent residence after 2 years.",
+      "url": "https://www.globalcitizensolutions.com/pt/panama-friendly-nations-visa/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Do not stay away too long",
+      "text": "Permanent residents under this route should enter Panama at least once every 2 years.",
+      "url": "https://www.globalcitizensolutions.com/pt/panama-friendly-nations-visa/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Citizenship",
+      "text": "You can ask after 5 years as a permanent resident.",
+      "url": "https://www.globalcitizensolutions.com/pt/panama-friendly-nations-visa/"
+    }
+  ]
+}

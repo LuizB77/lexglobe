@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "There is an active war. The UK advises against all travel, including to Socotra, and tells people who are there to leave now.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen"
+    },
+    {
+      "topic": "Kidnapping and landmines",
+      "text": "The risk of kidnapping is very high in the whole country. Landmines are also a danger on the roads.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/safety-and-security"
+    },
+    {
+      "topic": "Local laws",
+      "text": "Same-sex relations are illegal, and the penalty can be death. Drinking alcohol in public is not allowed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/safety-and-security"
+    },
+    {
+      "topic": "Photos",
+      "text": "Photographing military sites will probably get you arrested. Ask people before you photograph them.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The guide we used lists YER 21,000 a month.",
+      "url": "https://www.usemultiplier.com/yemen"
+    },
+    {
+      "topic": "Overtime pay",
+      "text": "Extra hours pay 50% more. Extra hours at night pay double.",
+      "url": "https://www.usemultiplier.com/yemen"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Residents pay from 10% to 15%. People who are not residents pay 20%.",
+      "url": "https://www.usemultiplier.com/yemen"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "National average",
+        "studio": null,
+        "one": 52600,
+        "three": 113700,
+        "pay": null
+      }
+    ],
+    "food": 80500,
+    "utilities": 28200,
+    "transport": 20400,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 236,
+    "note": "Prices differ a lot between areas, and so does the exchange rate. Rents are for city centres. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Yemen prices and exchange rate, December 2026",
+        "url": "https://citycost.org/yemen/"
+      }
+    ]
+  }
+}

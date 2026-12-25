@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit as tourists for up to 30 days without a visa, but you cannot extend this. For up to 60 days, get the visa on arrival, which costs 500,000 rupiah for each 30 days.",
+      "url": "https://bali.com/pt/visto-bali-para-brasileiros/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People hired by a company in Indonesia",
+        "text": "You need a degree or at least 5 years of experience. The long permit lasts up to 12 months and can be extended up to 5 times.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/indonesia/law-and-practice"
+      },
+      {
+        "name": "Remote worker visa",
+        "who": "People employed by a company abroad",
+        "text": "It is called E33G. You need US$60,000 a year and a work contract. It lasts 1 year. You cannot work for local clients.",
+        "url": "https://www.shareuhack.com/en/posts/indonesia-e33g-digital-nomad-visa-guide-2026"
+      },
+      {
+        "name": "Investor visa",
+        "who": "People who invest in an Indonesian company",
+        "text": "This group of visas, called E28, gives you the right to live there because of your investment.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/indonesia/law-and-practice"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husband, wife and children under 18 of a permit holder",
+        "text": "It does not allow work. A family member who wants a job needs their own permit.",
+        "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/indonesia/law-and-practice"
+      },
+      {
+        "name": "Long visit visa",
+        "who": "People who want to stay up to 6 months",
+        "text": "The C1 visa gives 60 days and can be extended twice. It costs 1,000,000 rupiah each time.",
+        "url": "https://bali.com/pt/visto-bali-para-brasileiros/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the arrival card",
+      "text": "Do it online in the 72 hours before you land. Your passport must be valid for at least 6 months.",
+      "url": "https://bali.com/pt/visto-bali-para-brasileiros/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport for the work permit",
+      "text": "It must be valid for at least 18 months, longer than for a visit.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/indonesia/law-and-practice"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Show your savings",
+      "text": "The remote worker visa asks for US$2,000 in the bank over the last 3 months, plus long-term health insurance.",
+      "url": "https://www.shareuhack.com/en/posts/indonesia-e33g-digital-nomad-visa-guide-2026"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Stay in the country at first",
+      "text": "Your residence permit comes by email a few days after you land. Do not travel in the first week.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/indonesia/law-and-practice"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register where you live",
+      "text": "Permit holders report to the local police and the civil registry office.",
+      "url": "https://chambers.com/practice-guides/guides/corporate-immigration-2026/indonesia/law-and-practice"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your tax number",
+      "text": "It is called NPWP, and everyone who works there needs one.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-employment-terms-and-conditions"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Write the deposit date in the lease",
+      "text": "The law gives no limit for returning it. Agree on something like 14 or 30 days.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-lease-agreements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Negotiate the extras early",
+      "text": "Foreign workers do not get the payment locals receive at the end of a fixed contract. Ask about flights home and housing.",
+      "url": "https://www.expatfocus.com/indonesia/guide/indonesia-employment-terms-and-conditions"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan the end of the remote visa",
+      "text": "You cannot renew it inside Indonesia. You have to leave and apply again.",
+      "url": "https://www.shareuhack.com/en/posts/indonesia-e33g-digital-nomad-visa-guide-2026"
+    }
+  ]
+}

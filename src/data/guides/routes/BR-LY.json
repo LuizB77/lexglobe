@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need an online visa before you travel. One guide lists about US$50 for 30 days.",
+      "url": "https://entrybrief.com/br-passport/ly/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with an employer in Libya",
+        "text": "Your employer must be registered and get approval to hire you. You cannot apply online yet, so your employer must ask how.",
+        "url": "https://visaatlas.org/visas/libya/work-purpose-electronic-visa"
+      },
+      {
+        "name": "Visa to join a relative",
+        "who": "Family of a foreigner who lives legally in Libya",
+        "text": "You need proof of the relationship and a letter from the body that sponsors your relative.",
+        "url": "https://visaatlas.org/visas/libya/joining-a-resident-visa"
+      },
+      {
+        "name": "Study visa",
+        "who": "Students at a recognised school",
+        "text": "You need approval from the school and the education ministry. You cannot apply online yet.",
+        "url": "https://visaatlas.org/visas/libya"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the official travel warning",
+      "text": "Think hard before you go. Your insurance may not be valid.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for 6 months for a visit, or one year for work. Stamps from Israel are refused.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply at least two weeks ahead",
+      "text": "You need a return or onward ticket.",
+      "url": "https://entrybrief.com/br-passport/ly/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask where your visa works",
+      "text": "A visa may not be accepted in every part of the country or at every airport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Find a tour company to sponsor you",
+      "text": "Tourists need one that is registered in Libya, and must show at least US$1,000.",
+      "url": "https://visaatlas.org/visas/libya/tourism-electronic-visa"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with the police",
+      "text": "Do it within one week. Your company or travel agency usually does it. If not, you can get a fine.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry your passport",
+      "text": "You must have it with you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your permission to work",
+      "text": "The hiring approval may not be enough. Your employer may also need a labour ministry permit.",
+      "url": "https://visaatlas.org/visas/libya/work-purpose-electronic-visa"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Know the cash rules when you leave",
+      "text": "You cannot take dinars out. Declare more than US$10,000.",
+      "url": "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements"
+    }
+  ]
+}

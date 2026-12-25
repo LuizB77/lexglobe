@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to states such as Borno, Yobe, Katsina and Zamfara, and against all but essential travel to many others. Check your state before you book.",
+      "url": "https://gov.uk/foreign-travel-advice/nigeria/regional-risks"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 70,000 naira a month in the whole country. Small companies with fewer than 25 workers may not have to pay it.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/nigeria/"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "The law gives only 6 working days after a year of work. Ask for more in your contract.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/nigeria/"
+    },
+    {
+      "topic": "Pension",
+      "text": "You pay 8% and the employer pays 10%, in companies with at least 3 workers.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/nigeria/"
+    },
+    {
+      "topic": "Overtime",
+      "text": "The law does not set a rate, so write it in the contract.",
+      "url": "https://www.payoneer.com/en-in/resources/workforce-management/employment-laws/nigeria/"
+    },
+    {
+      "topic": "Rent paid in advance",
+      "text": "In Lagos, the law limits advance rent to 1 year on a yearly lease and 6 months on a monthly one. A new law is under discussion.",
+      "url": "https://www.mondaq.com/nigeria/landlord-tenant-leases/1759858/why-tenancy-law-matters-in-lagos-state-the-key-provisions-of-the-new-lagos-state-tenancy-and-recovery-of-premises-bill-2025"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Lagos",
+        "studio": null,
+        "one": 1000000,
+        "three": 3800000,
+        "pay": null
+      },
+      {
+        "name": "Abuja",
+        "studio": null,
+        "one": 900000,
+        "three": 2500000,
+        "pay": null
+      }
+    ],
+    "food": 203000,
+    "utilities": 185000,
+    "transport": 34400,
+    "transport_label": "Lagos transit pass",
+    "per_usd": 1360,
+    "note": "Rents are for the centre in September 2026. Outside it, one bedroom costs about 800,000 naira in Lagos and 550,000 in Abuja. Food and utilities are for Lagos. Utilities include internet, but not a generator.",
+    "sources": [
+      {
+        "what": "Lagos rents and bills, September 2026",
+        "url": "https://expatarrivals.com/nigeria/cost-of-living-in-nigeria"
+      },
+      {
+        "what": "Abuja rents, September 2026",
+        "url": "https://www.expatarrivals.com/africa/nigeria/abuja/cost-living-abuja"
+      },
+      {
+        "what": "Food and transit pass, 2026",
+        "url": "https://lifeindexed.com/cost/africa/nigeria/lagos/"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

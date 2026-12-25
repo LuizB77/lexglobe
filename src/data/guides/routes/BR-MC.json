@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Monaco follows the Schengen rules, and France handles its visas. Brazilians can visit for up to 90 days in any 180 without a visa. An online travel permit called ETIAS is planned, so check whether it has started before you fly.",
+      "url": "https://italianismo.com.br/brasil-e-uniao-europeia-renovam-acordo-e-brasileiros-seguem-sem-visto-para-viajar/"
+    },
+    "paths": [
+      {
+        "name": "Residence with a job",
+        "who": "People with an approved work contract in Monaco",
+        "text": "You ask a French consulate for a long-stay visa first. If you live outside the region, companies mostly hire you by moving you from another office.",
+        "url": "https://cms.law/en/mco/publication/recruiting-foreign-talent-in-monaco"
+      },
+      {
+        "name": "Residence with your own money",
+        "who": "People who can support themselves",
+        "text": "You need a real home in Monaco and proof of money, such as a letter from a Monaco bank. No official minimum is published.",
+        "url": "https://www.expatica.com/global/moving/visas/monaco-residency-permit-2175049/"
+      },
+      {
+        "name": "Residence to open a business",
+        "who": "People starting a company",
+        "text": "You add your business application and bank details to your visa papers.",
+        "url": "https://france-visas.gouv.fr/en/monaco"
+      },
+      {
+        "name": "Visa for a short contract",
+        "who": "People with a job of three to six months",
+        "text": "The Employment Service in Monaco must approve your contract first.",
+        "url": "https://france-visas.gouv.fr/en/monaco"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Ask for the long-stay visa",
+      "text": "Fill in the form online, print it and take it to the French consulate that covers your area.",
+      "url": "https://france-visas.gouv.fr/en/monaco"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "You need a birth certificate, proof of money and home, and a police record from the last three months. Some need an apostille and a translation.",
+      "url": "https://france-visas.gouv.fr/en/monaco",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Find a home first",
+      "text": "You need a registered lease, a deed or a letter from the person who will host you.",
+      "url": "https://france-visas.gouv.fr/en/monaco"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get an international driving permit",
+      "text": "Carry the 1968 version and your normal licence. Get it before you travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your cash",
+      "text": "Do it if you carry 10,000 euros or more.",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your lease",
+      "text": "The fee is 1% of the rent and charges for the whole lease.",
+      "url": "https://www.valeri-agency.com/en/rental-guide-monaco.html"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your residence card",
+      "text": "Anyone aged 16 or over needs one to stay more than three months. The first card costs 80 euros and lasts one year.",
+      "url": "https://www.expatica.com/global/moving/visas/monaco-residency-permit-2175049/"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Save the emergency number",
+      "text": "Call 112 from a mobile or 18 from a landline for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Move up to longer cards",
+      "text": "After three years you can ask for a three-year card. After ten years you can ask for a ten-year card.",
+      "url": "https://www.expatica.com/global/moving/visas/monaco-residency-permit-2175049/"
+    }
+  ]
+}

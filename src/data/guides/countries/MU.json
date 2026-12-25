@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Most crime is theft. Do not leave bags alone, and avoid dark areas and beaches at night.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Cannabis and other drugs can mean long prison terms. Even cigarette papers are illegal. Never carry a bag for someone else.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security"
+    },
+    {
+      "topic": "Storms",
+      "text": "The cyclone season runs from November to May. You may not be allowed to go outside during a cyclone.",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 17,745 rupees a month from January 2026.",
+      "url": "https://www.playroll.com/global-hiring-guides/mauritius"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The normal week is 45 hours. Extra hours pay 50% more. You get 22 days of holiday after one year.",
+      "url": "https://www.playroll.com/global-hiring-guides/mauritius"
+    },
+    {
+      "topic": "Income tax",
+      "text": "The first 500,000 rupees a year is tax free. The next 500,000 is taxed at 10%, and the rest at 20%.",
+      "url": "https://taxsummaries.pwc.com/mauritius/individual/taxes-on-personal-income"
+    },
+    {
+      "topic": "Renting",
+      "text": "Most leases last one year and renew on their own. Deposits are often one or two months of rent. Homes are usually furnished.",
+      "url": "https://www.expat.com/en/guide/africa/mauritius/120-find-an-accommodation-in-mauritius.html"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Port Louis",
+        "studio": null,
+        "one": 24600,
+        "three": 46200,
+        "pay": null
+      }
+    ],
+    "food": 11100,
+    "utilities": 3930,
+    "transport": 1000,
+    "transport_label": "Port Louis transit pass",
+    "per_usd": 47.29,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about Rs 10,900 and three about Rs 33,500. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Port Louis prices and exchange rate, December 2026",
+        "url": "https://citycost.org/port-louis/"
+      }
+    ]
+  }
+}

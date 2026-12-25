@@ -1,0 +1,65 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Working hours and pay",
+      "text": "The normal week is 37 hours. There is no minimum wage by law. Union agreements set the lowest pay in each industry.",
+      "url": "https://odense.dk/ico/for-accompanying-partners/job-search-guide/the-danish-labor-market"
+    },
+    {
+      "topic": "Holidays",
+      "text": "You get 5 weeks of holiday a year.",
+      "url": "https://odense.dk/ico/for-accompanying-partners/job-search-guide/the-danish-labor-market"
+    },
+    {
+      "topic": "Renting a home",
+      "text": "A landlord can ask for up to 3 months’ rent as a deposit, plus up to 3 months’ rent in advance. Have that money ready before you move.",
+      "url": "https://ism.ku.dk/contact/brochures-checklists/brochures/Danish_rental_market_080725.pdf"
+    },
+    {
+      "topic": "Health care",
+      "text": "You get a yellow health card when you register your address. You can then choose a family doctor.",
+      "url": "https://lifeindenmark.borger.dk/theme/when-you-arrive"
+    },
+    {
+      "topic": "Driving",
+      "text": "You can use a Brazilian licence for up to 180 days after you get a permanent address. You can exchange it, normally without a test for an ordinary car. The fee is 520 kroner.",
+      "url": "https://international.kk.dk/artikel/foreign-driving-licences-denmark"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Copenhagen",
+        "studio": null,
+        "one": 13000,
+        "three": 22500,
+        "pay": null
+      }
+    ],
+    "food": 2430,
+    "utilities": 1470,
+    "transport": 590,
+    "transport_label": "Monthly transit pass",
+    "per_usd": 6.984,
+    "note": "Rents are for central Copenhagen in May 2026. Further out, a one-bedroom is about 9,000 kroner. In Odense, a two-bedroom flat costs about 5,000 to 11,000 kroner with utilities. Food and the pass are national averages, converted from euros.",
+    "sources": [
+      {
+        "what": "Copenhagen rents and utilities, May 2026",
+        "url": "https://expatarrivals.com/europe/denmark/cost-living-denmark"
+      },
+      {
+        "what": "Food and transit pass, December 2026",
+        "url": "https://relocate.me/cost-of-living/denmark"
+      },
+      {
+        "what": "Odense rents",
+        "url": "https://odense.dk/ico/life-in-odense/living/cost-of-living"
+      },
+      {
+        "what": "Exchange rate, December 18, 2026",
+        "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218"
+      }
+    ]
+  }
+}

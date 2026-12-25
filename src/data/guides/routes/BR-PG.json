@@ -1,0 +1,92 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need an online visa before they travel. Allow two to four weeks.",
+      "url": "https://entrybrief.com/br-passport/pg/"
+    },
+    "paths": [
+      {
+        "name": "Employment visa and work permit",
+        "who": "People hired by a company there",
+        "text": "Your employer applies and pays for both together. It lasts from six months to three years and usually takes 52 working days.",
+        "url": "https://visaatlas.org/visas/papua-new-guinea/employment-visa"
+      },
+      {
+        "name": "Business visa",
+        "who": "People on business trips",
+        "text": "You need a letter from a local sponsor. One trip of up to 30 days costs US$190, and a one-year visa for several trips costs US$350.",
+        "url": "https://visaatlas.org/visas/papua-new-guinea/business-visa"
+      },
+      {
+        "name": "Visitor visa",
+        "who": "Tourists and people visiting family",
+        "text": "It usually allows up to 60 days. Asking online costs US$50.",
+        "url": "https://visaatlas.org/visas/papua-new-guinea/visitor-visa"
+      },
+      {
+        "name": "Permanent residence",
+        "who": "People who have lived there legally for five years",
+        "text": "Each group has its own rules, such as five years of marriage to a citizen. Asking costs US$1,700.",
+        "url": "https://visaatlas.org/visas/papua-new-guinea/permanent-residence"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, diplomas, police clearance, and medical and X-ray reports.",
+      "url": "https://visaatlas.org/visas/papua-new-guinea/employment-visa"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever certificate",
+      "text": "You need one if you come from a country with a risk of yellow fever. Ask a travel clinic in Brazil.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/entry-requirements",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the digital arrival card",
+      "text": "It is free. Send it in the last 72 hours before you land.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Do not use public buses or taxis",
+      "text": "Armed criminals have attacked passengers. Keep car doors locked and windows up.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Leave fruit and animal products at home",
+      "text": "Many are illegal to bring in.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Plan your driving",
+      "text": "You can use a foreign photo card licence for six months. After an accident, go to a safe place first and then call the police.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "Hospitals are very basic. Serious cases go to Australia. Call 111 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew before your visa ends",
+      "text": "There are no extra days, and a late request costs almost double.",
+      "url": "https://visaatlas.org/visas/papua-new-guinea/employment-visa"
+    }
+  ]
+}

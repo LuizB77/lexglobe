@@ -1,0 +1,87 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need an online visa before you travel. One guide lists about US$100. There is no visa on arrival.",
+      "url": "https://entrybrief.com/br-passport/td/"
+    },
+    "paths": [
+      {
+        "name": "Work permit and visa",
+        "who": "People with an employer in Chad",
+        "text": "Your employer gets the permit first. It usually lasts one year and can be renewed. One guide lists about US$150 to US$300.",
+        "url": "https://remotepeople.com/countries/chad/employer-of-record/work-visa-permit/"
+      },
+      {
+        "name": "Visa extension",
+        "who": "People with a 15 or 30-day online visa",
+        "text": "You can extend it only once. Ask while your visa is still valid.",
+        "url": "https://visaatlas.org/visas/chad/evisa-extension-direction"
+      },
+      {
+        "name": "Long stay",
+        "who": "People who will stay more than 90 days",
+        "text": "You need a separate residence process. New rules start on January 1, 2027, so ask immigration first.",
+        "url": "https://visaatlas.org/visas/chad/evisa-extension-direction"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "Your insurance may not be valid if you go against it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your yellow fever vaccine",
+      "text": "You need it at least 10 days before you travel. Bring the certificate.",
+      "url": "https://entrybrief.com/br-passport/td/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply for the online visa",
+      "text": "Normal requests take about 10 working days. Apply at least two weeks ahead, but not more than 60 days.",
+      "url": "https://visaatlas.org/visas/chad/entry-evisa",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, a police record and proof of where you will live. Papers may need a French translation.",
+      "url": "https://remotepeople.com/countries/chad/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register with the police",
+      "text": "Do it if you stay more than 72 hours. Bring a passport photo.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry a certified copy of your passport",
+      "text": "If you live there, carry your residence permit too.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Change your driving licence",
+      "text": "You must swap it for a Chadian one to drive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad/safety-and-security"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit on time",
+      "text": "Your employer must ask before it ends.",
+      "url": "https://remotepeople.com/countries/chad/employer-of-record/work-visa-permit/"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians can visit for up to 30 days without a visa.",
+      "url": "https://entrybrief.com/br-passport/fm/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "People with a job contract",
+        "text": "Your employer applies before you travel. It lasts as long as your contract. It costs 50 dollars for private jobs, and states can add their own fees.",
+        "url": "https://visaatlas.org/visas/micronesia/alien-workers-entry-permit"
+      },
+      {
+        "name": "Student permit",
+        "who": "Full-time students at a local school",
+        "text": "It costs 5 dollars and lasts for your approved study time, normally up to one year.",
+        "url": "https://visaatlas.org/visas/micronesia/student-entry-permit"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husbands, wives and children of citizens or permit holders",
+        "text": "It costs 10 dollars. The first permit for the husband or wife of a citizen is normally one year.",
+        "url": "https://visaatlas.org/visas/micronesia/citizen-spouse-or-dependent-entry-permit"
+      },
+      {
+        "name": "Investor permit",
+        "who": "People who own an approved business there",
+        "text": "You need a valid foreign investment permit first. Your stay is tied to it.",
+        "url": "https://visaatlas.org/visas/micronesia/foreign-investors-entry-permit"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Get your permit before you travel",
+      "text": "You usually cannot change from visitor to worker while you are there.",
+      "url": "https://visaatlas.org/visas/micronesia/visitor-entry-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your work papers",
+      "text": "You need your contract, certified diplomas, police clearance and a medical certificate.",
+      "url": "https://remotepeople.com/countries/micronesia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Allow three to eight weeks",
+      "text": "That is how long a complete work permit request takes. Do not start work before you have it.",
+      "url": "https://remotepeople.com/countries/micronesia/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 120 days after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Fill in the arrival form",
+      "text": "You need it if you do not have an entry permit yet. Officers may also ask for a ticket out.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare what you bring",
+      "text": "Do it for anything that may be banned or taxed.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for more time if you are visiting",
+      "text": "Write to the immigration office before your 30 days end. It can give up to 60 more days.",
+      "url": "https://visaatlas.org/visas/micronesia/visitor-entry-permit"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get insurance that covers a flight out",
+      "text": "Serious cases go to Guam or Australia. Call 911 for an ambulance.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/health"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew at least 30 days early",
+      "text": "Ask before you take a new or second job.",
+      "url": "https://visaatlas.org/visas/micronesia/alien-workers-entry-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Keep 20 dollars for the airport",
+      "text": "You pay this tax when you leave the country.",
+      "url": "https://www.gov.uk/foreign-travel-advice/micronesia/entry-requirements"
+    }
+  ]
+}

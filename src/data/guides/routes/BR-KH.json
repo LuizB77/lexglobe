@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa. You can ask for the eVisa online for about US$30. You also need a yellow fever certificate and the free e-Arrival form.",
+      "url": "https://mundialvistos.com.br/guia_vistos/camboja/"
+    },
+    "paths": [
+      {
+        "name": "Work stay (EB)",
+        "who": "People hired in Cambodia, or who run a business there",
+        "text": "You enter with an E visa and extend it for 3, 6 or 12 months. You also need a work permit.",
+        "url": "https://www.cambodianess.com/index.php/article/cambodia-visa-2026-what-travelers-expats-and-long-stay-visitors-need-to-know"
+      },
+      {
+        "name": "Job-seeker stay (EG)",
+        "who": "People looking for work",
+        "text": "You extend an E visa. You cannot start work until you have the right permits.",
+        "url": "https://visaatlas.org/visas/cambodia"
+      },
+      {
+        "name": "Student stay (ES)",
+        "who": "Students of a recognised school",
+        "text": "The school gives you proof that you are enrolled.",
+        "url": "https://visaatlas.org/visas/cambodia"
+      },
+      {
+        "name": "Retired people (ER)",
+        "who": "People who have retired",
+        "text": "You must prove that you are retired and have enough money. It can be renewed.",
+        "url": "https://visaatlas.org/visas/cambodia"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Take the yellow fever vaccine",
+      "text": "Take it at least 10 days before you travel, and carry the international certificate.",
+      "url": "https://mundialvistos.com.br/guia_vistos/camboja/",
+      "brazilOnly": true
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Choose the right visa",
+      "text": "To live or work there, enter with the E visa. The tourist visa is only for short visits.",
+      "url": "https://www.cambodianess.com/index.php/article/cambodia-visa-2026-what-travelers-expats-and-long-stay-visitors-need-to-know"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Fill in the e-Arrival form",
+      "text": "Do it in the 7 days before you land. It is free, so do not pay a website for it.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Get registered at your address",
+      "text": "Hotels and landlords use the FPCS app. Without this, you may not be able to extend your visa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/cambodia/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your work permit",
+      "text": "You must apply within 90 days of first entering. Your employer needs a yearly quota for foreign staff.",
+      "url": "https://www.cambodianess.com/index.php/article/working-in-cambodia-in-2026-visas-work-permits-and-everyday-reality-for-foreigners"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for a real contract",
+      "text": "Some small language schools pay in cash without a contract. That can leave you in trouble in an inspection.",
+      "url": "https://www.cambodianess.com/index.php/article/working-in-cambodia-in-2026-visas-work-permits-and-everyday-reality-for-foreigners"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Read your rental contract",
+      "text": "Most last 1 year. The deposit is usually 1 to 3 months.",
+      "url": "https://expatexchange.com/article/18269/Renting-in-Cambodia-How-to-Rent-a-Home-in-Cambodia"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew your work permit every year",
+      "text": "For 2026 the deadline was March 31. Ask your employer for the 2027 date.",
+      "url": "https://www.cambodianess.com/index.php/article/working-in-cambodia-in-2026-visas-work-permits-and-everyday-reality-for-foreigners"
+    }
+  ]
+}

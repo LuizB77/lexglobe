@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "Protests can turn violent, so stay away from them. Watch for pickpockets.",
+      "url": "https://gov.uk/foreign-travel-advice/serbia/safety-and-security"
+    },
+    {
+      "topic": "Near Kosovo",
+      "text": "Some land near the Kosovo border still has mines. Stay on marked roads and paths.",
+      "url": "https://gov.uk/foreign-travel-advice/serbia/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "It is 371 dinars an hour after tax.",
+      "url": "https://www.niural.com/blog/hiring-in-serbia-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 40 hours. Extra hours are paid at least 26% more.",
+      "url": "https://www.niural.com/blog/hiring-in-serbia-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 20 working days a year.",
+      "url": "https://www.niural.com/blog/hiring-in-serbia-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Income tax",
+      "text": "You pay 10% on monthly pay above 34,221 dinars.",
+      "url": "https://www.niural.com/blog/hiring-in-serbia-minimum-wage-and-employment-guide"
+    },
+    {
+      "topic": "Public transport",
+      "text": "Buses, trams and trolleybuses in Belgrade have been free for everyone since January 2025.",
+      "url": "https://www.tob.rs/en/info/useful-info/city-public-transport"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Belgrade",
+        "studio": null,
+        "one": 79200,
+        "three": 143000,
+        "pay": null
+      }
+    ],
+    "food": 43800,
+    "utilities": 18200,
+    "transport": 0,
+    "transport_label": "Belgrade public transport (free)",
+    "per_usd": 107.4,
+    "note": "Rents are for the centre. In cheaper areas, one bedroom costs about 54,100 dinars and three about 96,600. Prices were converted from US dollars. Utilities include internet.",
+    "sources": [
+      {
+        "what": "Belgrade prices",
+        "url": "https://livingcost.org/cost/belgrade/kiev"
+      },
+      {
+        "what": "Free transport in Belgrade",
+        "url": "https://www.tob.rs/en/info/useful-info/city-public-transport"
+      },
+      {
+        "what": "Exchange rate, December 2026 (worked out from the pound)",
+        "url": "https://www.gov.uk/csv-preview/6b0d9b54c29db7468056c298/consular-exchange-rates-December-2026.csv"
+      }
+    ]
+  }
+}

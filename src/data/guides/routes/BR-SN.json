@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You can visit for up to 90 days without a visa. A visit does not let you work.",
+      "url": "https://visarequirements.info/countries/brazil/senegal/"
+    },
+    "paths": [
+      {
+        "name": "Worker card",
+        "who": "People with a signed job contract in Senegal",
+        "text": "Your employer sends the contract to the labour office, and you apply for the foreigner card. The card alone does not give you full work rights.",
+        "url": "https://visaatlas.org/visas/senegal/worker-identity-card-declaration"
+      },
+      {
+        "name": "Foreigner identity card",
+        "who": "People aged 15 or older who will live in Senegal",
+        "text": "It lasts five years, but you must present it every year. It costs 15,000 francs plus a deposit that depends on your nationality.",
+        "url": "https://visaatlas.org/visas/senegal/foreigner-identity-card"
+      },
+      {
+        "name": "Student card",
+        "who": "People enrolled at a school or university in Senegal",
+        "text": "You need proof of enrolment and of how you will pay for your stay.",
+        "url": "https://visaatlas.org/visas/senegal/student-identity-card"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months.",
+      "url": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring proof of your trip",
+      "text": "You may need to show an onward ticket and where you will stay.",
+      "url": "https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Collect your papers",
+      "text": "For the card you need a recent police record and a birth record. Some papers may need a French translation, so ask before you travel.",
+      "url": "https://visaatlas.org/visas/senegal/student-identity-card"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get your job contract approved",
+      "text": "If you will work, your employer asks the labour office to approve it. The answer should come within seven days.",
+      "url": "https://remotepeople.com/countries/senegal/employer-of-record/work-visa-permit/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Use a ride you booked",
+      "text": "Do not accept offers from drivers who approach you at the airport.",
+      "url": "https://www.gov.uk/foreign-travel-advice/senegal/safety-and-security"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Apply for your foreigner card fast",
+      "text": "The law gives only 15 days after you settle. Ask the foreigners police when your 15 days start.",
+      "url": "https://visaatlas.org/visas/senegal/foreigner-identity-card"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "See an approved doctor",
+      "text": "The medical certificate must come from an approved doctor in Senegal.",
+      "url": "https://visaatlas.org/visas/senegal/foreigner-identity-card"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Sign your lease",
+      "text": "Set up power, water and internet yourself, because rent does not usually include them.",
+      "url": "https://www.expatexchange.com/article/18355/Renting-in-Senegal-How-to-Rent-a-Home-in-Senegal"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Present your card every year",
+      "text": "Do it in the first three months of the year.",
+      "url": "https://visaatlas.org/visas/senegal/foreigner-identity-card"
+    }
+  ]
+}
