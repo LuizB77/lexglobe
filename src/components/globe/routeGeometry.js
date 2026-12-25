@@ -1,5 +1,5 @@
-// Pure maths for the route arc: its shape, and the camera that frames it.
-// Vectors are in globe radii, on the same axes as three-globe.
+// Pure maths for a route over the globe. Vectors are in globe radii, on the same
+// axes as three-globe.
 
 import { getCountry } from '../../utils/guides'
 
@@ -16,15 +16,6 @@ export function countryCoords(code) {
   const { lat, lng } = getCountry(code)
   return { lat, lng }
 }
-
-export const ARC_END_ALT = 0.012 // both ends sit just above the country polygons
-const ARC_ALT_PER_RADIAN = 0.09 // higher than this and the line leaves the ground backwards
-const MIN_ARC_ALT = 0.022
-const ARC_CLEARANCE = 1.02 // globe radii the middle of the line must stay above
-const CAMERA_FOV = 50 // vertical degrees, globe.gl's default
-const CAMERA_TILT = 11 // degrees the camera sits to the south side of the route
-const MIN_VIEW_ALT = 0.5 // any closer and the map turns blurry
-const MAX_VIEW_ALT = 4.5 // the controls' own zoom-out limit
 
 const RAD = Math.PI / 180
 
@@ -45,100 +36,71 @@ function toLatLng([x, y, z]) {
 
 const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
 const mix = (a, b, s, t) => a.map((v, i) => v * s + b[i] * t)
-const unit = a => a.map(v => v / Math.hypot(...a))
 
-// A curve between far-apart countries would cut through the globe, so it has to
-// start higher. Solves the curve's midpoint for the altitude that clears the ground.
-function clearingAltitude(angle) {
-  const ends = 0.25 * (1 + ARC_END_ALT) * Math.cos(angle / 2)
-  const control = (ARC_CLEARANCE - ends) / (0.75 * Math.cos(angle / 4))
-  return (control - 1 + ARC_END_ALT * 0.5) / 1.5
+// The shortest way over the globe from one camera centre to another
+export function blendCenters(from, to) {
+  const a = toVec(from)
+  const b = toVec(to)
+  const angle = Math.acos(Math.min(1, Math.max(-1, dot(a, b))))
+  const sin = Math.sin(angle)
+  return {
+    angle,
+    at: t => (sin < 1e-5 ? to : toLatLng(mix(a, b, Math.sin((1 - t) * angle) / sin, Math.sin(t * angle) / sin))),
+  }
 }
 
-export function describeArc(from, to) {
+const END_HEIGHT = 0.012 // both ends sit just above the country flags
+
+// The camera keeps north up, so right above a pole the globe would spin around under
+// it. It turns ahead of time instead, and passes the pole at a distance.
+const HIGHEST_VIEW = 70 // degrees of latitude
+const LOOK_AROUND = 0.28 // part of the route averaged on each side, less near the ends
+const POLAR_TURN = 0.5 // part of the route on each side of the pole used to turn
+const STEPS = 240
+
+// Where the camera looks during a flight: on the route, but with its bends evened out
+function smoothCenters(at, highest) {
+  const path = Array.from({ length: STEPS + 1 }, (_, i) => at(i / STEPS))
+  for (let i = 1; i <= STEPS; i++) {
+    while (path[i].lng - path[i - 1].lng > 180) path[i].lng -= 360
+    while (path[i].lng - path[i - 1].lng < -180) path[i].lng += 360
+  }
+  // The closer a route comes to a pole, the more its turn is spread over the flight around that point
+  const heights = path.map(p => Math.abs(p.lat))
+  const top = Math.max(...heights)
+  const polar = Math.min(1, Math.max(0, (top - highest) / 15))
+  const middle = heights.indexOf(top)
+  const first = Math.max(0, middle - POLAR_TURN * STEPS)
+  const last = Math.min(STEPS, middle + POLAR_TURN * STEPS)
+  const turned = i => {
+    const t = Math.min(1, Math.max(0, (i - first) / (last - first)))
+    return path[0].lng + (path[STEPS].lng - path[0].lng) * t * t * (3 - 2 * t)
+  }
+  const centers = path.map((_, i) => {
+    const reach = Math.min(i, STEPS - i, Math.round(LOOK_AROUND * STEPS))
+    const near = path.slice(i - reach, i + reach + 1)
+    const average = key => near.reduce((sum, p) => sum + p[key], 0) / near.length
+    return { lat: Math.min(highest, Math.max(-highest, average('lat'))), lng: average('lng') * (1 - polar) + turned(i) * polar }
+  })
+  return t => {
+    const i = Math.min(STEPS - 1, Math.floor(t * STEPS))
+    const rest = t * STEPS - i
+    const between = key => centers[i][key] + (centers[i + 1][key] - centers[i][key]) * rest
+    return { lat: between('lat'), lng: between('lng') }
+  }
+}
+
+// The path of a flight: the shortest way over the ground, higher in the middle
+export function describeRoute(from, to) {
   const start = countryCoords(from)
   const end = countryCoords(to)
-  const angle = Math.acos(dot(toVec(start), toVec(end))) // radians
+  const { angle, at } = blendCenters(start, end)
+  const top = 0.015 + 0.045 * angle
   return {
     start,
     end,
     angle,
-    altitude: Math.max(MIN_ARC_ALT, angle * ARC_ALT_PER_RADIAN, clearingAltitude(angle)),
-  }
-}
-
-// The four cubic Bézier control points used by three-globe, in unit globe radii
-export function arcControlPoints({ start, end, angle, altitude }) {
-  const a = toVec(start)
-  const b = toVec(end)
-  const sinAngle = Math.sin(angle)
-  const onGreatCircle = (t, radius) => {
-    if (sinAngle < 1e-6) return a.map(v => v * radius)
-    return mix(
-      a,
-      b,
-      (radius * Math.sin((1 - t) * angle)) / sinAngle,
-      (radius * Math.sin(t * angle)) / sinAngle,
-    )
-  }
-  const control = 1 + altitude + (altitude - ARC_END_ALT) * 0.5
-  return [
-    onGreatCircle(0, 1 + ARC_END_ALT),
-    onGreatCircle(0.25, control),
-    onGreatCircle(0.75, control),
-    onGreatCircle(1, 1 + ARC_END_ALT),
-  ]
-}
-
-// The same cubic Bézier that three-globe draws, sampled from start to end
-export function arcPoints(arc, samples = 40) {
-  const p = arcControlPoints(arc)
-  return Array.from({ length: samples + 1 }, (_, i) => {
-    const t = i / samples
-    const u = 1 - t
-    return [0, 1, 2].map(k => u ** 3 * p[0][k] + 3 * u * u * t * p[1][k] + 3 * u * t * t * p[2][k] + t ** 3 * p[3][k])
-  })
-}
-
-// Where a point lands for a camera above `center`, in pixels from the globe's centre (y down)
-export function project(point, center, altitude, screenHeight) {
-  const east = [Math.cos(center.lng * RAD), 0, -Math.sin(center.lng * RAD)]
-  const north = toVec({ lat: center.lat + 90, lng: center.lng })
-  const depth = 1 + altitude - dot(point, toVec(center))
-  const scale = screenHeight / 2 / Math.tan((CAMERA_FOV / 2) * RAD) / depth
-  return [dot(point, east) * scale, -dot(point, north) * scale]
-}
-
-// Camera position and screen shift that fit the arc into the `area` rectangle (px)
-export function frameArc(arc, screen, area) {
-  const a = toVec(arc.start)
-  const b = toVec(arc.end)
-  const mid = unit(mix(a, b, 1, 1))
-  // Sit on the southern side of the route so the arc bows upward, evenly from both ends
-  let side = unit([a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]])
-  if (side[1] > 0) side = side.map(v => -v)
-  const center = toLatLng(mix(mid, side, Math.cos(CAMERA_TILT * RAD), Math.sin(CAMERA_TILT * RAD)))
-  const points = arcPoints(arc)
-
-  let altitude = MIN_VIEW_ALT
-  let box
-  for (;;) {
-    const xy = points.map(p => project(p, center, altitude, screen.height))
-    const xs = xy.map(p => p[0])
-    const ys = xy.map(p => p[1])
-    box = { left: Math.min(...xs), right: Math.max(...xs), top: Math.min(...ys), bottom: Math.max(...ys) }
-    const fits = box.right - box.left <= area.right - area.left && box.bottom - box.top <= area.bottom - area.top
-    // the ends must also be on the near side of the globe
-    const visible = [points[0], points[points.length - 1]].every(p => dot(p, toVec(center)) > 1.1 / (1 + altitude))
-    if ((fits && visible) || altitude >= MAX_VIEW_ALT) break
-    altitude += 0.05
-  }
-
-  return {
-    view: { ...center, altitude },
-    offset: [
-      (area.left + area.right) / 2 - screen.width / 2 - (box.left + box.right) / 2,
-      (area.top + area.bottom) / 2 - screen.height / 2 - (box.top + box.bottom) / 2,
-    ],
+    pointAt: t => toVec(at(t), 1 + END_HEIGHT + top * Math.sin(Math.PI * t)),
+    centerAt: smoothCenters(at, Math.max(HIGHEST_VIEW, Math.abs(start.lat), Math.abs(end.lat))),
   }
 }

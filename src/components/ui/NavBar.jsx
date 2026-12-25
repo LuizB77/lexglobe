@@ -69,8 +69,9 @@ export default function NavBar() {
       className="fixed top-0 left-0 right-0 z-50 flex items-center
         justify-between gap-1 px-2 py-1 sm:gap-0 sm:px-4 sm:py-2"
       style={{
-        background: 'rgba(5,10,20,0.55)',
-        backdropFilter: 'blur(20px)',
+        // Blurring what is behind the bar is slow over the moving globe
+        background: isGlobe ? 'rgba(5,10,20,0.82)' : 'rgba(5,10,20,0.55)',
+        backdropFilter: isGlobe ? undefined : 'blur(20px)',
         borderBottom: '1px solid rgba(255,255,255,0.08)',
       }}
     >
@@ -95,7 +96,7 @@ export default function NavBar() {
         style={{
           backgroundColor: 'rgba(255,255,255,0.08)',
           borderColor: 'rgba(255,255,255,0.20)',
-          backdropFilter: 'blur(16px)',
+          backdropFilter: isGlobe ? undefined : 'blur(16px)',
         }}
         onMouseLeave={() => setPosition(pv => ({ ...pv, opacity: 0 }))}
       >
@@ -151,7 +152,7 @@ export default function NavBar() {
             backgroundColor: 'rgba(255,255,255,0.08)',
             borderColor: 'rgba(255,255,255,0.30)',
             color: 'white',
-            backdropFilter: 'blur(16px)',
+            backdropFilter: isGlobe ? undefined : 'blur(16px)',
           }}
         >
           <User size={20} aria-hidden="true" className="sm:hidden" />

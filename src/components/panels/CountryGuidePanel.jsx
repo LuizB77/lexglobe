@@ -158,7 +158,7 @@ export default function CountryGuidePanel({ code, from, onFromChange, onClose })
     <aside
       aria-label={`${country.name} guide`}
       className="absolute right-0 bottom-0 top-[54px] w-full sm:w-[26rem] z-30 flex flex-col
-        bg-[#070d18]/95 backdrop-blur-md border-l border-white/10 shadow-2xl"
+        bg-[#070d18]/95 border-l border-white/10 shadow-2xl"
     >
       <header className="p-5 border-b border-white/10">
         <div className="flex items-start gap-4">

@@ -14,7 +14,7 @@ const toAltitude = zoom => MAX_ALT * (MIN_ALT / MAX_ALT) ** (zoom / 100)
 // The slider runs opposite to longitude, so dragging right moves the surface right
 const toSpin = lng => Math.round(((((-lng + 180) % 360) + 360) % 360) - 180)
 
-const PANEL = 'absolute z-10 flex items-center rounded-full border border-white/15 bg-[#050a14]/70 backdrop-blur-xl'
+const PANEL = 'absolute z-10 flex items-center rounded-full border border-white/15 bg-[#050a14]/85'
 const BUTTON = `w-11 h-11 shrink-0 rounded-full text-xl text-white/80 hover:bg-white/10
   disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#6B8CAE]`
 
@@ -25,10 +25,11 @@ export default function GlobeControls({ globeRef, heldRef, onUse, onRelease, dis
   const pressedRef = useRef(false)
   const timerRef = useRef()
 
-  // Follow the camera however it moves: drag, touch, scroll, auto-rotate, routes
+  // Follow the camera however it moves: drag, touch, scroll, auto-rotate. Not during
+  // a flight, when the sliders are off and only have to be right at the end.
   useEffect(() => {
     const globe = globeRef.current
-    if (!globe) return
+    if (!globe || disabled) return
     const controls = globe.controls()
     const sync = () => {
       const { lng, altitude } = globe.pointOfView()
@@ -38,7 +39,7 @@ export default function GlobeControls({ globeRef, heldRef, onUse, onRelease, dis
     sync()
     controls.addEventListener('change', sync)
     return () => controls.removeEventListener('change', sync)
-  }, [globeRef])
+  }, [globeRef, disabled])
 
   function hold() {
     clearTimeout(timerRef.current)
