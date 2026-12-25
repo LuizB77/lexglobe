@@ -12,10 +12,10 @@ import { travelPackets } from '../data/travelPackets'
 import { LIBRARY_CODES, getCountry } from '../utils/guides'
 
 const COUNTRY_PANEL_DATA = {
-  BR: { flag: '🇧🇷', name: 'Brasil', subtitle: '6 legal codes · 4,281 articles', img: '/illustrations/brazil-hover.png', cta: 'Enter Law Library →' },
-  PT: { flag: '🇵🇹', name: 'Portugal', subtitle: '8 legal codes · 5,993 articles', img: '/illustrations/portugal-hover.png', cta: 'Enter Law Library →' },
-  ES: { flag: '🇪🇸', name: 'España', subtitle: '4 legal codes · Constitution, Penal, Civil, Labor', img: '/illustrations/spain-hover.png', cta: 'Explorar Biblioteca →' },
-  US: { flag: '🇺🇸', name: 'United States', subtitle: '10 legal codes · Constitution, Criminal, Civil Rights +', img: '/illustrations/usa-hover.png', cta: 'Explore US Law →' },
+  BR: { flag: '🇧🇷', name: 'Brasil', subtitle: '6 legal codes · 4,281 articles', img: '/illustrations/brazil-hover.webp', cta: 'Enter Law Library →' },
+  PT: { flag: '🇵🇹', name: 'Portugal', subtitle: '8 legal codes · 5,993 articles', img: '/illustrations/portugal-hover.webp', cta: 'Enter Law Library →' },
+  ES: { flag: '🇪🇸', name: 'España', subtitle: '4 legal codes · Constitution, Penal, Civil, Labor', img: '/illustrations/spain-hover.webp', cta: 'Explorar Biblioteca →' },
+  US: { flag: '🇺🇸', name: 'United States', subtitle: '10 legal codes · Constitution, Criminal, Civil Rights +', img: '/illustrations/usa-hover.webp', cta: 'Explore US Law →' },
 }
 
 function CountryHoverPanel({ visible, countryCode, onEnter, onOpenGuide }) {
