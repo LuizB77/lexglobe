@@ -1,0 +1,63 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel because of the threat of terrorism. Attacks in the region can also stop flights.",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria"
+    },
+    {
+      "topic": "Kidnapping and landmines",
+      "text": "The risk of kidnapping is very high. Landmines and old weapons remain, above all in rural areas and the desert, so stay on main roads.",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria/safety-and-security"
+    },
+    {
+      "topic": "Drugs",
+      "text": "Having drugs can mean life in prison. Trafficking can mean death.",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria/safety-and-security"
+    },
+    {
+      "topic": "Money",
+      "text": "Electronic payments are rare, and there are limits on taking out cash. Some prices are in US dollars.",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria/safety-and-security"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "One guide lists about 7,500 new Syrian pounds a month. It changes by decree, so check the latest number.",
+      "url": "https://dsr.mercans.com/?p=913"
+    },
+    {
+      "topic": "Working hours and holiday",
+      "text": "The limit is 48 hours a week. Extra day hours pay 25% more. You get at least 14 working days off a year.",
+      "url": "https://www.syria.law/?p=1538"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Salaries have been taxed from 5% to 22%. A reform is planned, so check the current rates.",
+      "url": "https://dsr.mercans.com/?p=913"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Damascus",
+        "studio": null,
+        "one": 58600,
+        "three": 104300,
+        "pay": null
+      }
+    ],
+    "food": 20700,
+    "utilities": 22200,
+    "transport": 963,
+    "transport_label": "Damascus transit pass",
+    "per_usd": 122,
+    "note": "Prices are in new Syrian pounds. Rents are for the centre. Outside it, one bedroom costs about SYP 26,900 and three about SYP 61,800. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Damascus prices and exchange rate, December 2026",
+        "url": "https://citycost.org/damascus/"
+      }
+    ]
+  }
+}

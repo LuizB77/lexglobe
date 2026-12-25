@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa from a Yemeni embassy before they travel. Tourist visas are rarely given, and most people need a sponsor in Yemen.",
+      "url": "https://entrybrief.com/br-passport/ye/"
+    },
+    "paths": [
+      {
+        "name": "Work visa",
+        "who": "People with a contract from an employer in Yemen",
+        "text": "A ministry and the immigration office must approve it. The residence permit is a separate step.",
+        "url": "https://visaatlas.org/visas/yemen/work-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a school in Yemen",
+        "text": "You need a letter from the school. The embassy in Washington lists a price of US$65.",
+        "url": "https://visaatlas.org/visas/yemen/student-visa"
+      },
+      {
+        "name": "Family of a worker",
+        "who": "Wives and children of foreign workers",
+        "text": "The worker needs a valid work permit and enough salary to support them.",
+        "url": "https://visaatlas.org/visas/yemen/special-companion-visa"
+      },
+      {
+        "name": "Visit visa",
+        "who": "People with a host in Yemen",
+        "text": "It is for short visits only. It does not let you live or work there.",
+        "url": "https://visaatlas.org/visas/yemen"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "There are no plans to evacuate people, and flights can stop with little notice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 6 months after you arrive.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Confirm with the embassy",
+      "text": "Rules and prices change. Get the answer in writing before you pay.",
+      "url": "https://visaatlas.org/visas/yemen/work-visa"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your money",
+      "text": "Declare more than US$3,000. You cannot bring local money in or take it out.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your passport",
+      "text": "If you stay more than 14 days, you must register with immigration.",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for your residence permit",
+      "text": "The law allows up to 1 year at a time, with renewal.",
+      "url": "https://visaatlas.org/visas/yemen/work-or-residence-authority-check"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your social security",
+      "text": "You pay 6% of your salary. In private companies, your employer pays 9%.",
+      "url": "https://www.usemultiplier.com/yemen"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Get an exit visa",
+      "text": "Residents need a separate paper to leave for good. You may have to pay fines first.",
+      "url": "https://visaatlas.org/visas/yemen/work-or-residence-authority-check"
+    }
+  ]
+}

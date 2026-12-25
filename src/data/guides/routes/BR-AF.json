@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa before they travel. The price differs between sources, from about US$50 to US$100. Check the official site before you pay.",
+      "url": "https://entrybrief.com/br-passport/af/"
+    },
+    "paths": [
+      {
+        "name": "Entry visa for work",
+        "who": "People invited by a licensed company or organisation",
+        "text": "It costs US$100 and lets you stay 1 month at first. You also need a separate work permit.",
+        "url": "https://visaatlas.org/visas/afghanistan/licensed-host-entry-visa"
+      },
+      {
+        "name": "Student visa",
+        "who": "Students accepted by a recognised university",
+        "text": "It costs US$40 to US$100. You need to arrange it with the university.",
+        "url": "https://visaatlas.org/visas/afghanistan/work-study-or-residence-authority-check"
+      },
+      {
+        "name": "Business visa",
+        "who": "People with a valid business licence",
+        "text": "You need the licence and bank statements.",
+        "url": "https://visaatlas.org/visas/afghanistan/work-study-or-residence-authority-check"
+      },
+      {
+        "name": "Longer residence",
+        "who": "People who already have a work, student or business visa",
+        "text": "It costs US$50 a month and lasts from 1 month to 1 year.",
+        "url": "https://visaatlas.org/visas/afghanistan/work-study-or-residence-authority-check"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "The UK has no embassy there and cannot help people in person. Ask what help Brazil can give you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Go to the embassy in person",
+      "text": "The online form is not a visa. Print it and take your passport.",
+      "url": "https://visaatlas.org/visas/afghanistan/work-study-or-residence-authority-check"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your vaccines",
+      "text": "Sources disagree on yellow fever, so bring the certificate. You may also need proof of a polio vaccine when you leave.",
+      "url": "https://entrybrief.com/br-passport/af/"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Limit your cash",
+      "text": "You cannot carry more than US$5,000 through airports, or US$500 at land borders.",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Get your work permit",
+      "text": "Do not start work on a tourist visa. The labour office must approve you.",
+      "url": "https://visaatlas.org/visas/afghanistan/licensed-host-entry-visa"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask for longer residence",
+      "text": "Do this before your first month ends.",
+      "url": "https://visaatlas.org/visas/afghanistan/licensed-host-entry-visa"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for no safety net",
+      "text": "Private workers have no national social insurance.",
+      "url": "https://www.neeyamo.com/global-guide/afghanistan"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "No path to permanent residence",
+      "text": "The work visa does not lead to it.",
+      "url": "https://visaatlas.org/visas/afghanistan/licensed-host-entry-visa"
+    }
+  ]
+}

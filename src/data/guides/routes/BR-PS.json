@@ -1,0 +1,91 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You enter through borders that Israel controls. Brazilians need an online permit before they travel, called ETA-IL. It costs ILS 25.",
+      "url": "https://entrybrief.com/br-passport/ps/"
+    },
+    "paths": [
+      {
+        "name": "Work permit",
+        "who": "Experts, teachers, doctors and investors in listed groups",
+        "text": "You need an invitation. It lasts up to 1 year at a time, and normally 27 months in total.",
+        "url": "https://visaatlas.org/visas/palestine/west-bank-work-expert-or-consultant-permit"
+      },
+      {
+        "name": "Student permit",
+        "who": "Students accepted by a West Bank university",
+        "text": "It lasts one school year. A visitor permit is not enough to study.",
+        "url": "https://visaatlas.org/visas/palestine/west-bank-student-and-academic-permit"
+      },
+      {
+        "name": "Family permit",
+        "who": "Husbands and wives of West Bank residents",
+        "text": "It can last up to 1 year at a time. A short-visit permit cannot be changed into this one.",
+        "url": "https://visaatlas.org/visas/palestine/west-bank-family-or-spouse-permit"
+      },
+      {
+        "name": "Volunteer permit",
+        "who": "Unpaid volunteers with a local organisation",
+        "text": "The organisation must ask for permission for you.",
+        "url": "https://visaatlas.org/visas/palestine"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Apply early for work",
+      "text": "Your papers should go in at least 60 days before you enter.",
+      "url": "https://visaatlas.org/visas/palestine/west-bank-work-expert-or-consultant-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Apply early to study",
+      "text": "Student papers should go in by April 1, before the school year.",
+      "url": "https://visaatlas.org/visas/palestine/west-bank-student-and-academic-permit"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Get health insurance",
+      "text": "Students and teachers need it for their permit.",
+      "url": "https://visaatlas.org/visas/palestine/west-bank-student-and-academic-permit"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Keep your entry slip",
+      "text": "You need it to cross between Israel and the West Bank, and until you leave.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Read what you sign",
+      "text": "Some people are asked to promise not to enter Palestinian areas. Breaking this can ban you for up to 10 years.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Check your contract",
+      "text": "The trial period can last up to 3 months. After it, monthly workers get 1 month of notice.",
+      "url": "https://www.remofirst.com/country-guides-airtables/palestine"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Follow checkpoint news",
+      "text": "Checkpoints can close or change hours with little notice.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/entry-requirements"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Renew two months early",
+      "text": "Family permits go through the Palestinian Authority at least 2 months before they end.",
+      "url": "https://visaatlas.org/visas/palestine/west-bank-family-or-spouse-permit"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "No path to permanent residence",
+      "text": "These permits do not lead to it.",
+      "url": "https://visaatlas.org/visas/palestine/west-bank-family-or-spouse-permit"
+    }
+  ]
+}

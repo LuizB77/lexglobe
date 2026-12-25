@@ -1,0 +1,68 @@
+{
+  "updated": "2026-12-24",
+  "rules": [
+    {
+      "topic": "Safety",
+      "text": "The UK advises against all travel to Gaza and to the north of the West Bank. For most of the rest, it says to go only if essential. Ramallah, Bethlehem and Jericho are exceptions.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine"
+    },
+    {
+      "topic": "Who controls the border",
+      "text": "Israel controls who enters. This guide covers the West Bank, because Gaza is closed to normal travel.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/entry-requirements"
+    },
+    {
+      "topic": "Checkpoints and ID",
+      "text": "Always carry your passport details and entry slip. Do not photograph soldiers, police or military sites.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/safety-and-security"
+    },
+    {
+      "topic": "Dress",
+      "text": "Cover your shoulders, upper arms and legs above the knee.",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine/safety-and-security"
+    },
+    {
+      "topic": "Working hours",
+      "text": "The normal week is 45 hours. Extra hours pay 50% more.",
+      "url": "https://www.remofirst.com/country-guides-airtables/palestine"
+    },
+    {
+      "topic": "Minimum wage",
+      "text": "The guide we used lists about ILS 1,880 a month.",
+      "url": "https://www.remofirst.com/country-guide-v-1/palestine"
+    },
+    {
+      "topic": "Paid holiday",
+      "text": "You get at least 14 days a year, and 21 days after five years.",
+      "url": "https://www.remofirst.com/country-guide-v-1/palestine"
+    },
+    {
+      "topic": "Income tax",
+      "text": "Rates are 5%, 10% and 15%. The top rate starts above ILS 150,000 a year.",
+      "url": "https://taxsummaries.pwc.com/palestinian-territories/individual/taxes-on-personal-income"
+    }
+  ],
+  "costs": {
+    "cities": [
+      {
+        "name": "Ramallah",
+        "studio": null,
+        "one": 3144,
+        "three": 4531,
+        "pay": null
+      }
+    ],
+    "food": 1190,
+    "utilities": 937,
+    "transport": 247,
+    "transport_label": "Ramallah transit pass",
+    "per_usd": 3.31,
+    "note": "Rents are for the centre. Outside it, one bedroom costs about ILS 2,113 and three about ILS 3,339. Food was converted from US dollars. Utilities are for two people and include internet.",
+    "sources": [
+      {
+        "what": "Ramallah prices and exchange rate, December 2026",
+        "url": "https://citycost.org/ramallah/"
+      }
+    ]
+  }
+}

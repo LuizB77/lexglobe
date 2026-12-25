@@ -1,0 +1,79 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "Brazilians need a visa, and tourists must join an organised tour. You cannot travel on your own.",
+      "url": "https://entrybrief.com/br-passport/kp/"
+    },
+    "paths": [
+      {
+        "name": "Organised tour",
+        "who": "Tourists",
+        "text": "The tour company asks for the visa. Your stay is as long as the tour.",
+        "url": "https://entrybrief.com/br-passport/kp/"
+      },
+      {
+        "name": "Study",
+        "who": "A small number of approved students",
+        "text": "You need permission from the government and a school. You cannot study on a tourist visa.",
+        "url": "https://visaatlas.org/visas/north-korea/work-study-or-residence-authority-check"
+      },
+      {
+        "name": "Work",
+        "who": "Diplomats, aid workers and people on approved projects",
+        "text": "There is no open job market. You need a host and special permission.",
+        "url": "https://www.youngpioneertours.com/digital-nomad-pyongyang/"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Know that moving is rarely possible",
+      "text": "There is no normal visa to live there. Long stays are only for a few approved groups.",
+      "url": "https://www.youngpioneertours.com/digital-nomad-pyongyang/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Ask if the border is open",
+      "text": "It has been mostly closed since 2020. Some tourism has started again, so ask a tour company.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for your whole stay. Six months is safer.",
+      "url": "https://entrybrief.com/br-passport/kp/"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your books and files",
+      "text": "Religious items, Korean books and films can cause problems. Banned content can mean prison.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Declare your devices",
+      "text": "GPS devices stay at customs until you leave.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Register your stay",
+      "text": "You must register for any visit over 24 hours. Most hotels do it for you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Expect assigned housing",
+      "text": "Foreigners cannot buy a home. Long-stay residents live in set areas.",
+      "url": "https://www.youngpioneertours.com/digital-nomad-pyongyang/"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Plan for little contact",
+      "text": "You may not be able to call home or use your usual apps. Tell your family before you go.",
+      "url": "https://www.gov.uk/foreign-travel-advice/north-korea"
+    }
+  ]
+}

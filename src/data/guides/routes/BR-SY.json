@@ -1,0 +1,79 @@
+{
+  "updated": "2026-12-24",
+  "visa": {
+    "entry": {
+      "text": "You need a visa. Sources disagree on whether you get it online or on arrival, and the rules changed in 2026. Ask a Syrian embassy before you book.",
+      "url": "https://www.inyourpocket.com/damascus/visas-red-tape_81028f"
+    },
+    "paths": [
+      {
+        "name": "Work and residence permits",
+        "who": "People with a job offer in Syria",
+        "text": "You need both permits. A company can only hire you if no suitable Syrian is available.",
+        "url": "https://www.syria.law/?p=1538"
+      },
+      {
+        "name": "Study or longer stay",
+        "who": "Students, workers and residents",
+        "text": "Visas for 3 months or many entries are only for people with one of these reasons.",
+        "url": "https://www.inyourpocket.com/damascus/visas-red-tape_81028f"
+      },
+      {
+        "name": "Family of a Syrian",
+        "who": "People with a Syrian husband, wife or mother",
+        "text": "Limits on how many foreigners a company can hire do not apply to you.",
+        "url": "https://www.syria.law/?p=1538"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "stage": "Before you leave",
+      "title": "Read the latest travel advice",
+      "text": "The UK cannot help its citizens inside Syria. Ask what help Brazil can give you.",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Check your passport",
+      "text": "It must be valid for at least 3 months after you arrive. A sign of travel to Israel can get you refused.",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria/entry-requirements"
+    },
+    {
+      "stage": "Before you leave",
+      "title": "Bring cash for the visa",
+      "text": "You pay in cash, and US dollars are best. The price depends on your passport.",
+      "url": "https://www.inyourpocket.com/damascus/visas-red-tape_81028f"
+    },
+    {
+      "stage": "On arrival",
+      "title": "Carry copies of your papers",
+      "text": "Foreigners must carry a copy of their passport and visa.",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria/safety-and-security"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Extend your visa",
+      "text": "Go to the immigration office in Damascus. A tourist visa can be extended for 30 days.",
+      "url": "https://www.inyourpocket.com/damascus/visas-red-tape_81028f"
+    },
+    {
+      "stage": "First 90 days",
+      "title": "Ask about social security",
+      "text": "Foreign workers usually do not have it. Ask what your contract gives you at the end.",
+      "url": "https://dsr.mercans.com/?p=913"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Limits for companies",
+      "text": "Foreigners can be at most 10% of the staff in most companies.",
+      "url": "https://www.syria.law/?p=1538"
+    },
+    {
+      "stage": "Ongoing",
+      "title": "Read your contract",
+      "text": "The notice period is usually 2 months for open contracts.",
+      "url": "https://dsr.mercans.com/?p=913"
+    }
+  ]
+}
