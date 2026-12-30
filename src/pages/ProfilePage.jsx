@@ -17,14 +17,11 @@ const REASON_LABELS = {
   business: { emoji: '💼', label: 'Business & work' },
 }
 
-function initials(name, email) {
-  if (name && name !== email?.split('@')[0]) {
-    const parts = name.trim().split(' ')
-    return parts.length >= 2
-      ? (parts[0][0] + parts[parts.length - 1][0]).toUpperCase()
-      : parts[0][0].toUpperCase()
-  }
-  return (email?.[0] ?? '?').toUpperCase()
+function initials(name) {
+  const parts = name.trim().split(' ')
+  return parts.length >= 2
+    ? (parts[0][0] + parts[parts.length - 1][0]).toUpperCase()
+    : parts[0][0].toUpperCase()
 }
 
 function cardStyle() {
@@ -37,7 +34,7 @@ function cardStyle() {
 
 export default function ProfilePage() {
   const navigate = useNavigate()
-  const { user, signOut } = useAuth()
+  const { user, removeProfile } = useAuth()
 
   const [articlesRead, setArticlesRead] = useState(0)
   const [bookmarkCount, setBookmarkCount] = useState(0)
@@ -60,14 +57,13 @@ export default function ProfilePage() {
     }
   }, [user])
 
-  const displayName = user?.name || 'Guest User'
-  const displayEmail = user?.email || 'Not signed in'
+  const displayName = user?.name || 'Guest'
   const memberSince = user?.createdAt
     ? new Date(user.createdAt).toLocaleDateString('en', { month: 'long', year: 'numeric' })
     : new Date().toLocaleDateString('en', { month: 'long', year: 'numeric' })
 
-  function handleSignOut() {
-    signOut()
+  function handleRemove() {
+    removeProfile()
     navigate('/')
   }
 
@@ -95,14 +91,14 @@ export default function ProfilePage() {
                   color: '#6B8CAE',
                 }}
               >
-                {initials(displayName, displayEmail)}
+                {initials(displayName)}
               </div>
 
               {/* Info */}
               <div>
                 <p className="text-white font-semibold text-lg leading-tight">{displayName}</p>
-                <p className="text-white/50 text-sm">{displayEmail}</p>
-                <p className="text-white/30 text-xs mt-0.5">Member since {memberSince}</p>
+                <p className="text-white/50 text-sm">Saved only in this browser</p>
+                <p className="text-white/30 text-xs mt-0.5">Here since {memberSince}</p>
               </div>
             </div>
           </div>
@@ -214,11 +210,11 @@ export default function ProfilePage() {
             ))}
           </div>
 
-          {/* ── SECTION 5: SIGN OUT / SIGN IN ── */}
+          {/* ── SECTION 5: REMOVE / SET NAME ── */}
           <div className="text-center pt-2 pb-8">
             {user ? (
               <button
-                onClick={handleSignOut}
+                onClick={handleRemove}
                 className="px-6 py-2 rounded-xl text-sm transition-all"
                 style={{
                   background: 'rgba(255,255,255,0.05)',
@@ -234,7 +230,7 @@ export default function ProfilePage() {
                   e.currentTarget.style.color = 'rgba(255,255,255,0.50)'
                 }}
               >
-                Sign Out
+                Remove my name
               </button>
             ) : (
               <button
@@ -248,7 +244,7 @@ export default function ProfilePage() {
                 onMouseEnter={e => e.currentTarget.style.background = 'rgba(107,140,174,0.25)'}
                 onMouseLeave={e => e.currentTarget.style.background = 'rgba(107,140,174,0.15)'}
               >
-                Sign In →
+                Set your name →
               </button>
             )}
             <p className="text-white/20 text-xs mt-3">

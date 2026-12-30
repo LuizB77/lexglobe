@@ -2,6 +2,17 @@
 
 React + Vite. Run `npm install`, then `npm run dev`.
 
+## Limits on AI use
+
+`api/claude.js` is open to anyone, so `api/_rateLimit.js` limits each visitor to 60 requests in 10 minutes and 300 a day, and everyone together to 3,000 a day. `npm test` checks it. Those counts live in the function's memory and restart with it, so two settings outside the code are the real stops:
+
+1. **Anthropic Console > Limits:** a monthly spend limit for the workspace this key belongs to. Nothing can go past it.
+2. **Vercel > lexglobe > Firewall > Configure > New Rule:** if Request Path equals `/api/claude`, then Rate Limit, 600 seconds, 60 requests, key IP, action 429. Save, Review Changes, Publish. The free plan includes one such rule.
+
+## No accounts
+
+LexGlobe has no login. The name box saves a name and interests in the visitor's own browser. Don't add an email or password field to it without a real login service behind it.
+
 ## Country guides
 
 Every country on the globe opens a guide, for any passport. There are two levels:

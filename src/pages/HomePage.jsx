@@ -244,7 +244,7 @@ export default function HomePage() {
       'codigoProcessoPenal', 'codigoProcessoCivil', 'codigoComercial', 'codigoEstrada']
   }
 
-  // Countries that stay highlighted without a hover: tapped, being signed in to
+  // Countries that stay highlighted without a hover: tapped, waiting on the name box
   // or entered, picked as a route end, or open as a guide
   const selectedCodes = [
     isMobile && brazilHovered && 'BR',
@@ -375,7 +375,7 @@ export default function HomePage() {
 
       <TapHint />
 
-      {/* Auth modal — globe stays visible behind */}
+      {/* Name box — globe stays visible behind */}
       {authModal && (
         <AuthModal
           countryName={authModal.country?.nameLocal || authModal.country?.name}
