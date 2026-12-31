@@ -3,6 +3,7 @@
 // inputs; the model, prompts and token limits are decided here.
 import Anthropic from '@anthropic-ai/sdk'
 import { noteFor } from '../src/utils/articleNotes.js'
+import { costOf, takeFromLimit, visitorOf } from './_rateLimit.js'
 
 const MODEL = 'claude-haiku-5-5'
 // The model thinks before it answers, and thinking counts toward max_tokens
@@ -163,7 +164,8 @@ function reply(status, body, headers = {}) {
 }
 
 // Browsers always send Origin on a POST. This stops other websites from using
-// the endpoint; it can't stop a script that fakes the header.
+// the endpoint; it can't stop a script that fakes the header. _rateLimit.js
+// limits what such a script can spend.
 function fromThisSite(request) {
   const origin = request.headers.get('origin')
   const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host')
@@ -182,10 +184,12 @@ async function handle(request) {
 
   let params
   let body
+  let bytes
   try {
     if (Number(request.headers.get('content-length')) > MAX_BODY_BYTES) throw new BadInput(413, 'input_too_long')
     const raw = await request.text()
-    if (new TextEncoder().encode(raw).length > MAX_BODY_BYTES) throw new BadInput(413, 'input_too_long')
+    bytes = new TextEncoder().encode(raw).length
+    if (bytes > MAX_BODY_BYTES) throw new BadInput(413, 'input_too_long')
     try {
       body = JSON.parse(raw)
     } catch {
@@ -197,6 +201,9 @@ async function handle(request) {
     if (err instanceof BadInput) return reply(err.status, { error: err.message })
     throw err
   }
+
+  const wait = takeFromLimit(visitorOf(request), costOf(bytes))
+  if (wait) return reply(429, { error: 'too_many_requests' }, { 'Retry-After': String(wait) })
 
   const apiKey = process.env.CLAUDE_API_KEY
   if (!apiKey) {

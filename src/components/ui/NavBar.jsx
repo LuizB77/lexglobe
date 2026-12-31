@@ -117,7 +117,7 @@ export default function NavBar() {
         <SlidingCursor position={position} isGlobe={isGlobe} />
       </ul>
 
-      {/* Right — initials avatar or sign in */}
+      {/* Right — initials avatar or set a name */}
       {user ? (
         <button
           onClick={() => navigate('/profile')}
@@ -133,7 +133,7 @@ export default function NavBar() {
           title={user.name}
         >
           {(() => {
-            const name = user.name || user.email || '?'
+            const name = user.name || '?'
             const parts = name.trim().split(' ')
             return parts.length >= 2
               ? (parts[0][0] + parts[parts.length - 1][0]).toUpperCase()
@@ -143,7 +143,7 @@ export default function NavBar() {
       ) : (
         <button
           onClick={() => navigate('/auth')}
-          aria-label="Sign in"
+          aria-label="Set your name"
           className="flex items-center justify-center w-11 h-11 sm:block
             sm:w-auto sm:h-auto sm:px-3 sm:py-2 rounded-full text-xs font-semibold
             uppercase tracking-wide transition-colors border-2
@@ -156,7 +156,7 @@ export default function NavBar() {
           }}
         >
           <User size={20} aria-hidden="true" className="sm:hidden" />
-          <span className="hidden sm:inline">Sign in</span>
+          <span className="hidden sm:inline">Your name</span>
         </button>
       )}
     </div>

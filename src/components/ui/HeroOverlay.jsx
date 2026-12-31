@@ -120,7 +120,7 @@ export default function HeroOverlay({ onDismiss }) {
           </p>
         ) : (
           <p className="text-xs text-white/30">
-            Free to explore · Sign in to save articles
+            Free to explore · No account needed
           </p>
         )}
 
